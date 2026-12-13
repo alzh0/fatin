@@ -13,7 +13,7 @@
     const critical = hits.some((h) => h.severity === "critical");
     const riskyLink = [...ids].some((id) => RISKY_LINK_RULES.has(id));
     if (critical) score = Math.max(score, params.critical_floor);
-    else if (ids.has("url_official") && !riskyLink) score = Math.min(score, params.official_cap);
+    else if ((ids.has("url_official") || ids.has("combo_code_notice")) && !riskyLink) score = Math.min(score, params.official_cap);
     score = Math.max(0, Math.min(100, score));
     // Python's round() is banker's rounding; match it so both sides agree.
     const r = Math.round(score);

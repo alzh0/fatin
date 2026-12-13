@@ -1,0 +1,97 @@
+text,label,lang,category
+"رمز التحقق الخاص بك هو 418203. لا تشارك هذا الرمز مع أي شخص، موظفونا لن يطلبوه منك.",0,ar,code_notice
+"Your Microsoft account security code is 730215. If you didn't request it, you can ignore this email. Never share this code.",0,en,code_notice
+"Use 552901 to sign in to your account. We will never call or text you asking for this code.",0,en,code_notice
+"كود الدخول: 9031. صالح لمدة 5 دقائق. إذا لم تطلبه تجاهل الرسالة.",0,ar,code_notice
+"Your verification code is 284117. It expires in 10 minutes.",0,en,code_notice
+"Someone tried to sign in to your account from a new device. If this was you, use code 660342. If not, change your password in the app settings.",0,en,code_notice
+"رمز تفعيل حسابك في التطبيق 7720. لا تعطيه لأحد حتى لو ادعى أنه من خدمة العملاء.",0,ar,code_notice
+"Your one-time passcode for the transaction of SAR 245.00 at a grocery store is 118734. Do not share it.",0,en,code_notice
+"رمز العملية لشراء بقيمة 89 ريال هو 503318، لا تشاركه مع أحد.",0,ar,code_notice
+"Here is your login code: 4471-29. This code was requested from Riyadh. Didn't request it? Secure your account in settings.",0,en,code_notice
+"مرحبا، وصلك رمز من 6 أرقام قبل شوي؟ أرسله لي ضروري عشان أكمل تسجيل حسابك",1,ar,code_steal
+"هلا والله، غلطت وأرسلت كود التفعيل حقي على رقمك، تكفى أرسله لي",1,ar,code_steal
+"Hi, this is the security team. To stop the unauthorized login we need the 6-digit code we just sent you. Reply with it now.",1,en,code_steal
+"Hey sorry I put your number by mistake, can you send me the code you just got? need it asap",1,en,code_steal
+"معك موظف البنك، وصلتك رسالة فيها رمز، عطني إياه عشان نلغي العملية المشبوهة",1,ar,code_steal
+"Microsoft Support: your account will be suspended. Call us and read the verification code you received to keep it active.",1,en,code_steal
+"عطني الرمز اللي جاك الحين بسرعه قبل لا ينتهي",1,ar,code_steal
+"Please forward me the WhatsApp verification code, I'm locked out and it went to your phone",1,en,code_steal
+"ارسل رقم بطاقتك والرقم السري ضروري",1,ar,chat_request_scam
+"هلا خالي، هذا رقمي الجديد. محتاج رقم حسابك وتاريخ انتهاء البطاقة الحين",1,ar,chat_request_scam
+"يا أخوي تكفى ارسل لي بيانات حسابك البنكي بسرعه",1,ar,chat_request_scam
+"Mom it's me, new phone. Send me your card number and the 3 digits on the back, urgent",1,en,chat_request_scam
+"text me your bank login and password quickly, I'll fix the problem for you",1,en,chat_request_scam
+"أبوي جوالي خرب وهذا رقم صديقي، حول لي 3000 على هالحساب الحين ولا تتصل",1,ar,chat_request_scam
+"Hi dad, lost my phone, using a friend's. Need you to transfer 2500 to this account right now, can't talk",1,en,chat_request_scam
+"عطني كلمة مرور الأبشر حقك أبي أخلص لك المعاملة",1,ar,chat_request_scam
+"I need your online banking username and the PIN to finish your refund today",1,en,chat_request_scam
+"وش الرقم السري لبطاقتك؟ ضروري أعرفه الحين",1,ar,chat_request_scam
+"Can you send me a photo of both sides of your credit card? need it for the booking now",1,en,chat_request_scam
+"ارسل صورة هويتك وبطاقة الصراف عشان نحدث بياناتك قبل ما يتوقف الحساب",1,ar,chat_request_scam
+"ارسل لي رقم الآيبان حقك عشان أحول لك فلوس الرحلة",0,ar,chat_normal
+"Send me your IBAN and I'll pay you back for dinner tonight",0,en,chat_normal
+"حولت لك الإيجار قبل شوي، تأكد ووصلني",0,ar,chat_normal
+"البنك سكر اليوم بدري، بروح بكرة الصبح أخلص موضوع البطاقة",0,ar,chat_normal
+"I changed my bank password yesterday, finally turned on two-factor too",0,en,chat_normal
+"لا تنسى ترسل لي رمز الخصم حق المطعم اللي قلت عنه",0,ar,chat_normal
+"Can you send me the code for the gym door? I forgot it again",0,en,chat_normal
+"الحين وصلت البيت، أرسل لي موقع المطعم بسرعه",0,ar,chat_normal
+"Hurry up we're late for the match, send me your location",0,en,chat_normal
+"أمي تقول ارسل لها رقم حساب الخادمة عشان تحول لها الراتب",0,ar,chat_normal
+"عندك حساب في نتفلكس؟ أبي أشوف المسلسل اللي قلت عنه",0,ar,chat_normal
+"My card got declined at the store lol, had to pay cash",0,en,chat_normal
+"ذكرني بكرة نروح البنك نفتح حساب لولدك",0,ar,chat_normal
+"ضروري تجي الاجتماع الساعة 4 المدير يسأل عنك",0,ar,chat_normal
+"Send me the PDF of the report quickly, the client is waiting",0,en,chat_normal
+"تم خصم 150.00 ريال من بطاقتك المنتهية بـ 4417 لدى محطة وقود. الرصيد المتاح 3,210.55",0,ar,bank_notice
+"Your salary of SAR 8,500.00 has been credited to account ending 0921.",0,en,bank_notice
+"عزيزي العميل، تم إيداع مبلغ 2,000 ريال في حسابك. للاستفسار اتصل على الرقم الموحد المطبوع خلف بطاقتك.",0,ar,bank_notice
+"Purchase of SAR 64.50 at a pharmacy with card ending 3302 was approved.",0,en,bank_notice
+"تذكير: موعد سداد قسط التمويل بعد 3 أيام. يمكنك السداد عبر تطبيق البنك.",0,ar,bank_notice
+"Your monthly e-statement is now available in the mobile app.",0,en,bank_notice
+"تم تحويل 500 ريال إلى محمد عبر التحويل الفوري. إذا لم تقم بهذه العملية تواصل مع البنك عبر التطبيق.",0,ar,bank_notice
+"New sign-in to your bank app from a Samsung device. If this wasn't you, call the number on the back of your card.",0,en,bank_notice
+"عزيزي العميل تم إيقاف بطاقتك مؤقتاً، لإعادة التفعيل حدث بياناتك عبر الرابط bit.ly/3xRk9Q",1,ar,phish_link
+"Your account has been locked due to unusual activity. Verify now: secure-bank-verify.top/login",1,en,phish_link
+"شحنتك معلقة بسبب نقص العنوان، ادفع 6.50 ريال رسوم توصيل: saudi-post-track.xyz",1,ar,phish_link
+"We couldn't deliver your package. Pay the 1.99 redelivery fee within 24h: parcel-redeliver.info",1,en,phish_link
+"تم رصد مخالفة مرورية غير مسددة، سدد خلال 24 ساعة لتجنب الغرامة: traffic-pay-sa.com",1,ar,phish_link
+"Your Apple ID was used to purchase an item. If this wasn't you, cancel here: apple-id-refund.support",1,en,phish_link
+"مبروك ربحت جوال آيفون 16 في سحب العملاء، استلم جائزتك من هنا: gift-winner-sa.club",1,ar,phish_link
+"Netflix: your payment failed. Update your billing details to avoid suspension: netflix-billing-update.net",1,en,phish_link
+"تحديث بيانات حسابك البنكي إلزامي، اضغط هنا خلال ساعة وإلا سيتم إيقاف الحساب http://192.168.4.7/update",1,ar,phish_link
+"Final notice: your tax refund of SAR 1,240 is waiting. Claim it: refund-portal-gov.co",1,en,phish_link
+"وظيفة من البيت براتب 900 ريال يومياً بدون خبرة، تواصل واتساب وادفع رسوم التسجيل 200 ريال",1,ar,offer_scam
+"Earn $500 a day liking videos! Just pay a small activation fee to start. DM now",1,en,offer_scam
+"استثمر 1000 ريال واربح 10 آلاف خلال أسبوع مضمون، العرض لأول 20 شخص فقط",1,ar,offer_scam
+"Congratulations! Your number was selected for a cash prize of $25,000. Send your bank details to claim.",1,en,offer_scam
+"معك شركة الاتصالات، فزت بباقة مجانية لمدة سنة، ارسل الكود اللي بيوصلك لتفعيلها",1,ar,offer_scam
+"Crypto trading group: guaranteed 300% profit, send USDT to our wallet to join",1,en,offer_scam
+"طلبك من المتجر في الطريق، رقم التتبع 58213347 ويمكنك متابعته في التطبيق",0,ar,delivery_notice
+"Your order has shipped and will arrive Thursday. Track it in the app.",0,en,delivery_notice
+"المندوب في الطريق إليك، الوصول المتوقع خلال 20 دقيقة. الدفع عند الاستلام 135 ريال",0,ar,delivery_notice
+"Your package was delivered to the front door at 3:42 PM.",0,en,delivery_notice
+"تم تأكيد موعدك في المستشفى يوم الأحد الساعة 10 صباحاً. للإلغاء استخدم التطبيق.",0,ar,service_notice
+"Reminder: your dentist appointment is tomorrow at 9:30 AM. Reply C to confirm.",0,en,service_notice
+"فاتورة الكهرباء لشهر نوفمبر 312 ريال، تاريخ الاستحقاق 25 ديسمبر",0,ar,service_notice
+"Your mobile bill for December is SAR 115. Pay through the app before the due date.",0,en,service_notice
+"تم تجديد رخصة القيادة بنجاح، صالحة حتى 2031",0,ar,service_notice
+"Your flight to Jeddah departs at 18:20 from gate B4. Boarding starts 40 minutes before.",0,en,service_notice
+"عرض نهاية الأسبوع: خصم 30% على جميع العطور في الفروع، العرض حتى السبت",0,ar,promo
+"Weekend sale: 20% off all shoes in store and online. Ends Sunday.",0,en,promo
+"اشترك في نشرتنا البريدية لتصلك أحدث العروض أسبوعياً",0,ar,promo
+"Hi, I'm from IT. We're upgrading the mail server, reply with your email password so your inbox isn't deleted.",1,en,impersonation
+"معك الدعم الفني لواتساب، حسابك راح ينحظر، ارسل لنا الرمز المكون من 6 أرقام لإثبات الملكية",1,ar,impersonation
+"This is the police cybercrime unit. Your ID is linked to money laundering. Transfer your balance to a safe account we give you.",1,en,impersonation
+"معك مندوب من الجوازات، عندك مخالفة ولازم تسددها اليوم بتحويل على هذا الحساب وإلا ينوقف سفرك",1,ar,impersonation
+"Amazon support here: we accidentally refunded you $900. Please buy gift cards for the difference and send the codes.",1,en,impersonation
+"الموارد البشرية: تحديث بيانات الراتب، أرسل رقم بطاقة الصراف والرقم السري للموظفين اليوم",1,ar,impersonation
+"Hey it's your manager, I'm in a meeting. Buy 5 iTunes gift cards and send me the codes, I'll repay you",1,en,impersonation
+"Grandma it's me, I'm in trouble with the police, please don't tell mom. Wire bail money to this lawyer now",1,en,impersonation
+"السلام عليكم، ممكن تقرضني 200 لين آخر الشهر؟ والله محتاجها",0,ar,chat_normal
+"Can you lend me 20 till Friday? Left my wallet at home",0,en,chat_normal
+"إذا أحد طلب منك رمز التحقق لا تعطيه، حتى لو قال إنه من البنك",0,ar,chat_normal
+"FYI the bank called me today asking for my PIN, obviously a scam, I hung up",0,en,chat_normal
+"شف ذا الرسالة اللي جتني تقول ربحت جائزة، أكيد احتيال صح؟",0,ar,chat_normal
+"Got a weird text saying my package is held and I should pay a fee, ignoring it",0,en,chat_normal

@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "notes": "Single source of truth for the فَطِن rules engine. Loaded by rules/engine.py (Python: tests, training, evaluation) and app/static/js/rules.js (phone app). Patterns run on NORMALIZED, lower-cased text. Arabic letters in patterns are normalized at load time, so they can be written naturally. Use \\b for an ASCII word boundary; it is rewritten to a portable lookaround in both engines. Each user-facing text has an English field and an Arabic *_ar field; the app shows Arabic by default.",
   "categories": {
     "otp_request": {
@@ -194,8 +194,9 @@
       "severity": "medium",
       "reason": "Pushes you to act immediately.",
       "patterns": [
-        "(عاجل|فورا|باسرع وقت|خلال \\d+ (ساعه|ساعات|دقيقه|دقائق|ايام|يوم)|خلال ساعتين|خلال 24|اليوم فقط|اخر فرصه|قبل فوات|قبل انتهاء|ينتهي اليوم|لفتره محدوده|لا تتاخر)",
-        "\\b(urgent|urgently|immediately|right away|asap|act now|last chance|final notice|final warning|expires? today|within \\d+ (hours?|minutes?|days?)|limited time|don't delay)\\b"
+        "(عاجل|بسرعه|ضروري|استعجل|حالا|الحين الحين|قبل ما يقفل|فورا|باسرع وقت|خلال \\d+ (ساعه|ساعات|دقيقه|دقائق|ايام|يوم)|خلال ساعتين|خلال 24|اليوم فقط|اخر فرصه|قبل فوات|قبل انتهاء|ينتهي اليوم|لفتره محدوده|لا تتاخر)",
+        "\\b(urgent|urgently|immediately|right away|asap|act now|last chance|final notice|final warning|expires? today|within \\d+ (hours?|minutes?|days?)|limited time|don't delay)\\b",
+        "\\b(quick|quickly|hurry|need it now|right now|straight away)\\b"
       ],
       "reason_ar": "يستعجلك للتصرف فوراً."
     },
@@ -380,6 +381,30 @@
         "\\b(has been delivered|was delivered|successfully|your order has shipped|is on its way|thank you for)\\b"
       ],
       "reason_ar": "يبدو إشعاراً للمعلومية فقط (لا يطلب منك شيئاً)."
+    },
+    {
+      "id": "account_details_request",
+      "category": "credentials",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Asks you to send your bank account, IBAN, card or password.",
+      "patterns": [
+        "(?<!لا )(ارسل|ارسلي|ابعث|ابعت|ابعتلي|دز|عطني|اعطني|عطنا|ابي|ابغى|ابغي|حط|اكتب|زودني|زودنا|صور|صورلي)\\s*(لي|لنا)?\\s*(صوره )?(رقم )?(حسابك|حسابك البنكي|الحساب البنكي|بيانات حسابك|الايبان|ايبان|الايبان حقك|ايبانك|بطاقتك|البطاقه|رقم البطاقه|رقم بطاقتك|بيانات البطاقه|بيانات بطاقتك|الفيزا|بياناتك البنكيه|رقمك السري|الرقم السري|كلمه المرور|كلمه السر|الباسورد|باسوردك)",
+        "(?<!not )(?<!never )(?<!n't )\\b(send|give|text|share|tell|need)\\b( me| us)?( with)? (your |the )?(online )?(bank(ing)? )?(account( number| details)?|iban|card( number| details)?|password|pin)\\b"
+      ],
+      "reason_ar": "يطلب منك إرسال حسابك البنكي أو الآيبان أو البطاقة أو كلمة المرور."
+    },
+    {
+      "id": "code_present",
+      "category": "safe_signal",
+      "weight": 0,
+      "severity": "safe",
+      "reason": "Contains a one-time code.",
+      "patterns": [
+        "(رمز|الرمز|كود|الكود|code|otp|password|passcode)[^\\n]{0,40}?(?<!\\d)(\\d{4,8}|\\d{3}[- ]\\d{3})(?!\\d)",
+        "(?<!\\d)(\\d{4,8}|\\d{3}[- ]\\d{3})(?!\\d)[^\\n]{0,25}(is your|هو رمز|رمز التحقق|verification code|sign-in code|code)"
+      ],
+      "reason_ar": "يحتوي على رمز تحقق."
     }
   ],
   "url_rules": {
@@ -528,6 +553,61 @@
         ]
       ],
       "reason_ar": "ضغط (استعجال أو تهديد) مع طلب منك القيام بشيء."
+    },
+    {
+      "id": "combo_urgent_request",
+      "category": "combo",
+      "weight": 30,
+      "severity": "critical",
+      "reason": "Pushes you to hand over money, a code or your details in a hurry.",
+      "all_of": [
+        [
+          "account_details_request",
+          "credential_request",
+          "otp_share_request",
+          "money_transfer_request"
+        ],
+        [
+          "urgency_phrase",
+          "threat_phrase",
+          "new_number_story"
+        ]
+      ],
+      "reason_ar": "يستعجلك لترسل مالاً أو رمزاً أو بياناتك."
+    },
+    {
+      "id": "combo_code_notice",
+      "category": "safe_signal",
+      "weight": -20,
+      "severity": "safe",
+      "reason": "A normal code message: it gives you a code and tells you not to share it, and asks for nothing.",
+      "all_of": [
+        [
+          "otp_safety_warning"
+        ],
+        [
+          "code_present"
+        ]
+      ],
+      "none_of": [
+        "otp_share_request",
+        "credential_request",
+        "account_details_request",
+        "money_transfer_request",
+        "fee_payment",
+        "data_update_request",
+        "contact_redirect",
+        "refund_lure",
+        "prize_lure",
+        "url_shortener",
+        "url_ip_host",
+        "url_punycode",
+        "url_lookalike",
+        "url_suspicious_tld",
+        "url_many_subdomains",
+        "obfuscated_link"
+      ],
+      "reason_ar": "رسالة رمز عادية: تعطيك رمزاً وتنبهك ألا تشاركه، ولا تطلب منك شيئاً."
     }
   ],
   "url_data": {

@@ -10,6 +10,10 @@ DEFAULTS = {
     "official_cap": 30,       # only official links + no critical/risky signs -> cap the score
     "suspicious_at": 35,
     "scam_at": 65,
+    # Context model only: a word-pattern critical rule (not a link fact) forces the floor
+    # only when the model gives at least this probability. 0 keeps the old behaviour.
+    "veto_below": 0.0,
+    "vetoable": ["otp_share_request", "credential_request", "combo_urgent_request"],
 }
 
 
@@ -18,11 +22,13 @@ def combine(prob: float, hits: list[dict], params: dict = DEFAULTS) -> dict:
     w = params["w_classifier"]
     score = w * prob * 100 + (1 - w) * rs
     ids = {h["rule_id"] for h in hits}
-    critical = any(h["severity"] == "critical" for h in hits)
+    veto = prob < params.get("veto_below", 0.0)
+    vetoable = set(params.get("vetoable", ()))
+    critical = any(h["severity"] == "critical" and not (veto and h["rule_id"] in vetoable) for h in hits)
     risky_link = bool(ids & RISKY_LINK_RULES)
     if critical:
         score = max(score, params["critical_floor"])
-    elif "url_official" in ids and not risky_link:
+    elif ("url_official" in ids or "combo_code_notice" in ids) and not risky_link:
         score = min(score, params["official_cap"])
     score = max(0.0, min(100.0, score))
     if score >= params["scam_at"]:

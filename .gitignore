@@ -10,3 +10,6 @@ model/artifacts/*.joblib
 # Built locally by `python -m data.build_dataset` / `python -m model.train`; not redistributed
 data/processed/*.csv
 model/errors_test.csv
+
+# context model: only the int8 export is kept
+model/tx/*.fp32.onnx

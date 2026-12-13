@@ -390,7 +390,7 @@ public final class FatinEngine {
         for (Hit h : r.hits) {
             if ("critical".equals(h.severity)) critical = true;
             if (RISKY_LINK.contains(h.ruleId)) risky = true;
-            if ("url_official".equals(h.ruleId)) official = true;
+            if ("url_official".equals(h.ruleId) || "combo_code_notice".equals(h.ruleId)) official = true;
         }
         if (critical) score = Math.max(score, p("critical_floor"));
         else if (official && !risky) score = Math.min(score, p("official_cap"));
