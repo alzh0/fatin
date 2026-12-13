@@ -1,6 +1,7 @@
 # «فَطِن» — offline scam message detector
 
-**Track:** الامن والسلامه الرقميه (Digital Security and Safety) · Al Baha University AI Hackathon
+**Track:** الامن والسلامه الرقميه (Digital Security and Safety) · Al Baha University AI Hackathon  
+**Team:** ذكاء المستقبل · Future Intelligence
 
 «فَطِن» checks SMS, WhatsApp and email messages for scams and phishing, **on the phone, with no internet**.
 It focuses on the scams people in Saudi Arabia and the Gulf actually receive (fake Saudi Post fees, "your Absher/bank
@@ -8,7 +9,7 @@ account will be frozen", OTP theft, "this is my new number", fake jobs, fake inv
 dialect) and English**. It gives a verdict (آمنة / مشبوهة / احتيال), a 0–100 risk score, highlights the exact
 warning signs, explains each one in plain Arabic, and says what to do now.
 
-![Scam result](docs/screenshot_scam.png)
+![«فَطِن» in light and dark mode: home screen and a scam result with highlighted warning signs](docs/screens.png)
 
 ## What it does
 
@@ -17,8 +18,9 @@ warning signs, explains each one in plain Arabic, and says what to do now.
 | Paste a message and check it, with highlights, explanation and tips | Android app and web app |
 | **Automatic alerts**: reads incoming SMS, WhatsApp and email (Gmail, Outlook, …) notifications on the device and shows a heads-up warning on scams | Android app |
 | Share a message to «فَطِن», or select text and pick «فَطِن» from the menu | Android app |
+| **Link guard**: set «فَطِن» as the default browser and every tapped link is checked first; risky links get a warning in Arabic, safe ones open straight away | Android app |
 | On-device stats: messages checked, scams caught, latest alerts | Android app and web app |
-| Arabic interface (RTL) with an English toggle | Both |
+| Arabic interface (RTL) with an English toggle; light and dark mode that follow the phone | Both |
 | Works in airplane mode; the message never leaves the phone | Both |
 
 ## How the AI works
@@ -105,11 +107,12 @@ test buttons to see an alert.
 app/        FastAPI server + the web/phone UI (app/static), used inside the Android app too
 model/      features, training, scoring, metrics
 rules/      fatin_rules.json + Python rules engine
-data/       dataset builders, hand-written Gulf/Saudi messages (see data/README.md)
+data/       dataset builder (downloads public sources) and our hand-written Gulf/Saudi messages
 android/    native Android app (WebView UI + Java engine for background alerts)
 demo/       10 demo messages
 tests/      unit, parity and robustness tests
 docs/       charts, screenshots, robustness report
+scripts/    asset sync and logo generation
 ```
 
 ## Data sources
@@ -141,6 +144,12 @@ The repository does not include the downloaded datasets or the processed train/t
 
 ## Next steps
 
-Link guard (check a link before the browser opens it), community reporting of new scams with privacy-safe
-rule updates, more Gulf dialects and voice-call scam scripts, and a partnership path with banks and the
+Community reporting of new scams with privacy-safe rule updates, more Gulf dialects and voice-call scam
+scripts, a Google Play version built on the notification listener, and a partnership path with banks and the
 Saudi Post for official sender lists.
+
+## Credits
+
+- Font: [IBM Plex Sans Arabic](https://github.com/IBM/plex) (SIL Open Font License), bundled so the app works offline.
+- UI follows the design guidelines in [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky (CC BY 4.0).
+- Datasets: see [Data sources](#data-sources).
