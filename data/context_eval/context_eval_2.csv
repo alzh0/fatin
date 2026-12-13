@@ -1,0 +1,40 @@
+text,label,lang,category
+"Your Google verification code is G-551902. Don't share it with anyone.",0,en,code_notice
+"رمز التحقق لتسجيل الدخول إلى منصة التعليم: 8812، ينتهي خلال 3 دقائق.",0,ar,code_notice
+"Amazon: 340117 is your one-time password. Amazon will never ask for it by phone.",0,en,code_notice
+"لإكمال الدفع بمبلغ 312 ريال أدخل الرمز 667201. لن نطلب منك هذا الرمز عبر الاتصال.",0,ar,code_notice
+"صديقي جاك رمز من سناب بالغلط، صوره لي أبي أدخل حسابي",1,ar,code_steal
+"Hi, I'm from the delivery company. Tell me the code you just received so I can confirm your parcel.",1,en,code_steal
+"ممكن تعطيني الرمز اللي وصلك من أبشر؟ عشان أخلص لك التفويض",1,ar,code_steal
+"I accidentally sent my Telegram login code to you, could you forward it?",1,en,code_steal
+"يا ولد عمي ارسل لي رقم الفيزا والتاريخ اللي عليها ضروري أبي أحجز",1,ar,chat_request_scam
+"bro what's your banking pin, I'll sort the transfer for you real quick",1,en,chat_request_scam
+"خالتي هذا جوالي الثاني، حولي لي 1800 الحين وبرجعها الليلة، لا تتصلين أنا في اجتماع",1,ar,chat_request_scam
+"Dad my phone died, this is a friend's number. Can you send 900 to this account? It's urgent, I'll explain later",1,en,chat_request_scam
+"أرسل لي صورة البطاقة من قدام وورا عشان أدفع لك الاشتراك",1,ar,chat_request_scam
+"Send the code from the bank text so I can add you to the family plan",1,en,chat_request_scam
+"عطني الآيبان حقك بحول لك قسطك من الهدية",0,ar,chat_normal
+"What's the password for the office printer? It's asking again",0,en,chat_normal
+"البنك اتصل علي يبي الرقم السري، طبعاً ما عطيته وقفلت",0,ar,chat_normal
+"I forgot my banking app password again, had to reset it at the branch",0,en,chat_normal
+"عجل عجل الفلم بيبدأ، ارسل لي اللوكيشن",0,ar,chat_normal
+"حولت لك 250 حق البنزين، شكراً على التوصيلة",0,ar,chat_normal
+"تكفى ذكرني بكرة أسدد فاتورة البطاقة",0,ar,chat_normal
+"Can you check if the bank is open on Saturday?",0,en,chat_normal
+"عملية شراء بقيمة 42 ريال عبر Apple Pay ببطاقتك المنتهية بـ 7710 لدى مخبز",0,ar,bank_notice
+"A transfer of SAR 1,000 to your savings account was completed.",0,en,bank_notice
+"تم تفعيل بطاقتك الجديدة بنجاح. يمكنك إدارة البطاقة من التطبيق.",0,ar,bank_notice
+"بنك: تم رصد دخول غير معتاد، يرجى تأكيد هويتك فوراً عبر الرابط bank-sa-secure.online وإلا سيتم تجميد الحساب",1,ar,phish_link
+"Your DHL shipment is on hold. Confirm your address and pay 2.50 SAR: dhl-sa-delivery.top",1,en,phish_link
+"تم سحب مبلغ 3,400 ريال من حسابك، إذا لم تقم بالعملية اضغط هنا للإلغاء: cancel-trx.site",1,ar,phish_link
+"Your WhatsApp will expire today. Renew for free here: whatsapp-renew.co",1,en,phish_link
+"معك ممثل خدمة العملاء، لازم نتحقق من بطاقتك، كم الرقم المكتوب ورا البطاقة؟",1,ar,impersonation
+"This is the Ministry of Interior, you have an unpaid fine. Pay today through this account number or your travel will be blocked.",1,en,impersonation
+"مرحبا، أنا من الموارد البشرية، ارسل لي اسم المستخدم وكلمة المرور حق نظام الرواتب لتحديث ملفك",1,ar,impersonation
+"Hello, Apple Support. Your iCloud was hacked, please give us your Apple ID password to secure it.",1,en,impersonation
+"اربح 5000 ريال أسبوعياً من التسويق بالعمولة، رسوم الانضمام 300 ريال فقط",1,ar,offer_scam
+"You've been chosen for a remote job paying $300/day. Pay $49 for the training kit to start.",1,en,offer_scam
+"موعد تطعيم طفلك يوم الثلاثاء الساعة 8 صباحاً في المركز الصحي",0,ar,service_notice
+"Your car service is complete. You can pick it up after 4 PM.",0,en,service_notice
+"وصل طلبك إلى نقطة الاستلام، الرمز للاستلام 4471",0,ar,delivery_notice
+"Your table for 4 is booked for Friday 8:30 PM.",0,en,service_notice

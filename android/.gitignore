@@ -1,4 +1,5 @@
 app/src/main/assets/www/
+app/src/main/assets/tx/
 .gradle/
 build/
 app/build/

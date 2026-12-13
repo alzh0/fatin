@@ -5,6 +5,7 @@ Sources (see data/README.md for licenses and citations):
   2. saudi_smishing     - Saudi-dialect SMS dataset by M. Alqahtani (GitHub). Split BY TEMPLATE so
                           test messages come from templates never seen in training.
   3. uci_sms_spam       - English SMS Spam Collection (Almeida & Hidalgo, CC BY 4.0), via a GitHub mirror.
+  4. fatin_context      - our own made-up context pairs (build_context_train.py), training split only.
 
 Run:  python -m data.build_dataset          (downloads raw files once into data/raw/)
 """
@@ -45,6 +46,15 @@ def load_handwritten():
     return [dict(text=r["text"], label=int(r["label"]), lang=r["lang"], source="fatin_handwritten", split=r["split"]) for r in rows]
 
 
+def load_context_train():
+    """Made-up context pairs (data/handwritten/build_context_train.py), training split only."""
+    p = ROOT / "handwritten/fatin_context_train.csv"
+    if not p.exists():
+        return []
+    return [dict(text=r["text"], label=int(r["label"]), lang=r["lang"], source="fatin_context", split="train")
+            for r in csv.DictReader(open(p, encoding="utf-8"))]
+
+
 def load_saudi():
     rows = csv.DictReader(open(RAW / "saudi_smishing.csv", encoding="utf-8-sig"))
     out = []
@@ -72,7 +82,7 @@ def load_uci():
 
 def main():
     fetch()
-    rows = load_handwritten() + load_saudi() + load_uci()
+    rows = load_handwritten() + load_context_train() + load_saudi() + load_uci()
     # de-duplicate on text; a text in both splits is kept in test only
     seen = {}
     for r in rows:

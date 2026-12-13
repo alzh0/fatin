@@ -18,7 +18,7 @@
       timing: (ms) => `درجة الخطر · تم التحليل على جهازك خلال ${ms} ملي ثانية`,
       noWarnTitle: "لم نجد علامات خطر", noWarnBody: "محرك القواعد لم يجد أنماط احتيال معروفة في هذه الرسالة.",
       tClf: "احتمال الاحتيال حسب المصنّف", tRules: "درجة محرك القواعد", tFinal: "الدرجة النهائية",
-      tFinalHow: (w) => `${w}% مصنّف + ${100 - w}% قواعد (+ حدود أمان)`, tCues: "أقوى مؤشرات المصنّف", tLink: "الرابط", tChecks: "الفحوصات", tNoLinks: "لا توجد روابط",
+      tFinalHow: (w) => `${w}% مصنّف + ${100 - w}% قواعد (+ حدود أمان)`, tCues: "أقوى مؤشرات المصنّف", tModel: "النموذج", mTx: "نموذج ذكاء اصطناعي يفهم السياق (على الجهاز)", mTfidf: "نموذج الكلمات", tLink: "الرابط", tChecks: "الفحوصات", tNoLinks: "لا توجد روابط",
       loadErr: "تعذر تحميل الكاشف: ",
       pTitle: "الحماية التلقائية", pOn: "«فَطِن» يفحص الرسائل الواردة وينبهك فور وصول رسالة مشبوهة", pOff: "فعّلها ليفحص «فَطِن» رسائلك الواردة تلقائياً", pChipOn: "مفعّلة", pChipOff: "غير مفعّلة",
       pBody: "يقرأ رسائل SMS وواتساب والبريد على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
@@ -42,7 +42,7 @@
       timing: (ms) => `Risk score · analyzed on this device in ${ms} ms`,
       noWarnTitle: "No warning signs found", noWarnBody: "The rules engine did not find known scam patterns in this message.",
       tClf: "AI classifier scam probability", tRules: "Rules engine score", tFinal: "Final score",
-      tFinalHow: (w) => `${w}% classifier + ${100 - w}% rules (+ safety floors)`, tCues: "Strongest AI cues", tLink: "Link", tChecks: "Checks", tNoLinks: "No links found",
+      tFinalHow: (w) => `${w}% classifier + ${100 - w}% rules (+ safety floors)`, tCues: "Strongest AI cues", tModel: "Model", mTx: "On-device context AI model", mTfidf: "Word model", tLink: "Link", tChecks: "Checks", tNoLinks: "No links found",
       loadErr: "Could not load the detector: ",
       pTitle: "Automatic protection", pOn: "«فَطِن» checks incoming messages and alerts you when one looks risky", pOff: "Turn it on so «فَطِن» checks incoming messages for you", pChipOn: "On", pChipOff: "Off",
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
@@ -108,9 +108,18 @@
   function analyze(text) {
     const t0 = performance.now();
     const ruleResult = state.engine.analyze(text);
-    const clf = state.clf.predict(text);
-    const report = FatinScorer.buildReport(text, ruleResult, clf, state.clf.params, state.categories, lang);
+    let clf = state.clf.predict(text);
+    let params = state.clf.params;
+    // On the phone, the on-device context model (reads the whole sentence) replaces the word model.
+    const ctx = contextModel();
+    if (ctx) {
+      const p = Number(native.txProb(text));
+      if (p >= 0) { clf = { prob: p, top: [] }; params = ctx; }
+    }
+    const report = FatinScorer.buildReport(text, ruleResult, clf, params, state.categories, lang);
     report.ms = performance.now() - t0;
+    report.w = params.w_classifier;
+    report.model = params.model === "tx" ? "tx" : "tfidf";
     return report;
   }
 
@@ -267,13 +276,14 @@
     // technical details
     const urls = rep.urls.length ? rep.urls.map((u) => `<tr><td dir="ltr"><code>${escapeHtml(u.host)}</code></td><td dir="ltr">${u.flags.filter((f) => f !== "url_present").join(", ") || "—"}</td></tr>`).join("") : `<tr><td colspan="2">${T("tNoLinks")}</td></tr>`;
     const top = rep.classifier_top.filter((t) => t[1] > 0).slice(0, 6).map((t) => `<code>${escapeHtml(t[0].slice(2))}</code>`).join(" · ") || "—";
-    const w = Math.round(state.clf.params.w_classifier * 100);
+    const w = Math.round((rep.w ?? state.clf.params.w_classifier) * 100);
     $("techBody").innerHTML = `
       <table>
         <tr><td>${T("tClf")}</td><td dir="ltr"><b>${(rep.classifier_prob * 100).toFixed(1)}%</b></td></tr>
         <tr><td>${T("tRules")}</td><td dir="ltr"><b>${rep.rule_score.toFixed(1)}</b> / 100</td></tr>
         <tr><td>${T("tFinal")}</td><td><b>${rep.score}</b> = ${T("tFinalHow")(w)}</td></tr>
-        <tr><td>${T("tCues")}</td><td dir="auto">${top}</td></tr>
+        <tr><td>${T("tModel")}</td><td>${T(rep.model === "tx" ? "mTx" : "mTfidf")}</td></tr>
+        ${rep.model === "tx" ? "" : `<tr><td>${T("tCues")}</td><td dir="auto">${top}</td></tr>`}
       </table>
       <table><tr><td><b>${T("tLink")}</b></td><td><b>${T("tChecks")}</b></td></tr>${urls}</table>`;
 
@@ -321,6 +331,12 @@
 
   // ---- Android app only: automatic protection (notification listener) ----
   const native = window.FatinAndroid;
+  let ctxParams = null;
+  function contextModel() {
+    if (ctxParams || !native || !native.txParams) return ctxParams;
+    try { const j = native.txParams(); if (j) ctxParams = JSON.parse(j); } catch (e) { ctxParams = null; }
+    return ctxParams;
+  }
   function refreshProtection() {
     if (!native) return;
     const on = native.isProtectionOn();

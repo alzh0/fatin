@@ -149,6 +149,7 @@ def main():
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--aug", type=float, default=0.3, help="share of extra noisy copies of training messages")
     ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--keep-fp32", action="store_true", help="also keep fatin_tx.fp32.onnx")
     a = ap.parse_args()
 
     import torch
@@ -226,19 +227,55 @@ def main():
                       dynamic_axes={"input_ids": {0: "b", 1: "t"}, "attention_mask": {0: "b", 1: "t"}, "logits": {0: "b"}},
                       opset_version=17, dynamo=False)
     from onnxruntime.quantization import QuantType, quantize_dynamic
-    int8 = out / "fatin_tx.int8.onnx"
-    quantize_dynamic(str(fp32), str(int8), weight_type=QuantType.QInt8)
-    fp32.unlink()
     # plain vocab for the Java tokenizer: one "piece<TAB>score" per line, line number = id
     with open(out / "fatin_vocab.txt", "w", encoding="utf-8", newline="\n") as f:
         for piece, score in new_json["model"]["vocab"]:
             f.write(f"{piece}\t{score:.6f}\n")
+    (out / "fatin_tx_params.json").unlink(missing_ok=True)
 
+    # Plain per-tensor int8 can wreck a few messages. Try several settings, measure each against
+    # the full-precision model on the validation part, keep the most faithful small one.
     from model.tx_infer import TxScorer
+    int8 = out / "fatin_tx.int8.onnx"
+    pv_full = predict(model, tok, Xv)
+    candidates = {
+        "per_channel": dict(per_channel=True, weight_type=QuantType.QInt8),
+        "per_channel_reduce_range": dict(per_channel=True, reduce_range=True, weight_type=QuantType.QInt8),
+        "per_channel_uint8": dict(per_channel=True, weight_type=QuantType.QUInt8),
+        "per_tensor": dict(per_channel=False, weight_type=QuantType.QInt8),
+        "matmul_only": dict(per_channel=True, weight_type=QuantType.QInt8, op_types_to_quantize=["MatMul"]),
+    }
+    trials = {}
+    for name, kw in candidates.items():
+        path = out / f"cand_{name}.onnx"
+        try:
+            quantize_dynamic(str(fp32), str(path), **kw)
+            path.replace(int8)
+            qv = TxScorer(out).probs(Xv)
+            diffs = sorted(abs(x - z) for x, z in zip(qv, pv_full))
+            flips = sum((x >= 0.5) != (z >= 0.5) for x, z in zip(qv, pv_full))
+            trials[name] = {"max_diff": round(diffs[-1], 4), "p99_diff": round(diffs[int(len(diffs) * 0.99)], 4),
+                            "flips": flips, "mb": round(int8.stat().st_size / 1e6, 1)}
+            int8.replace(out / f"cand_{name}.onnx")
+        except Exception as e:  # some settings are not supported by every onnxruntime version
+            trials[name] = {"error": str(e)[:200]}
+        print(name, trials[name], flush=True)
+    ok = {k: v for k, v in trials.items() if "error" not in v}
+    # fewest decision flips, then smallest p99 difference, then smallest file (embeddings in fp32 cost ~45 MB)
+    pick = min(ok, key=lambda k: (ok[k]["flips"], ok[k]["p99_diff"] > 0.05, ok[k]["mb"] > 60, ok[k]["p99_diff"], ok[k]["mb"]))
+    (out / f"cand_{pick}.onnx").replace(int8)
+    for k in candidates:
+        (out / f"cand_{k}.onnx").unlink(missing_ok=True)
+    if not a.keep_fp32:
+        fp32.unlink()
+    report["quantization_trials"] = trials
+    report["quantization"] = pick
+
     s = TxScorer(out)
     q = s.probs(Xt)
     report["test_int8"] = binary_metrics(yt, q)
     report["int8_vs_fp32_max_diff"] = round(max(abs(x - z) for x, z in zip(q, probs)), 4)
+    report["int8_vs_fp32_flips"] = sum((x >= 0.5) != (z >= 0.5) for x, z in zip(q, probs))
     report["int8_size_mb"] = round(int8.stat().st_size / 1e6, 1)
 
     # 4. tune the blend with the rules on the validation part, then score test + context set
@@ -263,8 +300,13 @@ def main():
     ht = [analyze(t)["hits"] for t in Xt]
     report["test_blend"] = binary_metrics(yt, [1.0 if combine(p, h, params)["verdict"] != "safe" else 0.0 for p, h in zip(q, ht)])
     (out / "fatin_tx_params.json").write_text(json.dumps(params, indent=2), encoding="utf-8")
+    # held-out context set (never trained or tuned on): report only
+    from scripts.eval_context import load_rows, report as ctx_report
+    crow = load_rows()
+    cs = TxScorer(out)
+    report["context_eval"] = ctx_report("tx", crow, [cs.verdict(r["text"]) for r in crow])[0]
     (out / "tx_metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
-    print(json.dumps({k: report[k] for k in ("test_int8", "test_blend", "blend_params", "int8_vs_fp32_max_diff", "int8_size_mb")}))
+    print(json.dumps({k: report[k] for k in ("quantization", "context_eval", "test_int8", "test_blend", "blend_params", "int8_vs_fp32_max_diff", "int8_vs_fp32_flips", "int8_size_mb")}))
 
 
 if __name__ == "__main__":

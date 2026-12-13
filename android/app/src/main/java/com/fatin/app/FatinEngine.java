@@ -2,6 +2,7 @@ package com.fatin.app;
 
 import java.text.Normalizer;
 import java.util.ArrayList;
+import java.util.Collections;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -45,7 +46,23 @@ public final class FatinEngine {
         public String verdict;
         public double ruleScore, prob;
         public List<Hit> hits;
+        /** "tx" when the on-device context model scored it, "tfidf" for the word model fallback. */
+        public String model = "tfidf";
     }
+
+    /** Anything that turns a message into a scam probability (the context model). */
+    public interface ProbSource { double prob(String text) throws Exception; }
+
+    private volatile ProbSource context;
+    private volatile Map<String, Object> contextParams;
+
+    /** Use the context model (with its own blend parameters) instead of the word model. */
+    public void setContextModel(ProbSource src, String paramsJson) {
+        contextParams = (Map<String, Object>) MiniJson.parse(paramsJson);
+        context = src;
+    }
+
+    public boolean hasContextModel() { return context != null; }
 
     // ------------------------------------------------------------ normalization
     private static final Map<Character, String> LETTER_MAP = new HashMap<>();
@@ -377,26 +394,39 @@ public final class FatinEngine {
     // ------------------------------------------------------------ final verdict
     private static final Set<String> RISKY_LINK = new HashSet<>(Arrays.asList("url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"));
 
-    private double p(String k) { return ((Number) params.get(k)).doubleValue(); }
+    private static double p(Map<String, Object> prm, String k) { return ((Number) prm.get(k)).doubleValue(); }
 
     public Result analyze(String text) {
         Result r = new Result();
         r.hits = analyzeRules(text);
-        r.prob = predictProb(text);
+        Map<String, Object> prm = params;
+        ProbSource ctx = context;
+        r.prob = -1;
+        if (ctx != null) {
+            try { r.prob = ctx.prob(text); prm = contextParams; r.model = "tx"; } catch (Exception e) { r.prob = -1; }
+        }
+        if (r.prob < 0) r.prob = predictProb(text);
         r.ruleScore = ruleScore(r.hits);
-        double w = p("w_classifier");
+        return combine(r, prm);
+    }
+
+    /** Same blend as model/scoring.py combine(). */
+    static Result combine(Result r, Map<String, Object> prm) {
+        double w = p(prm, "w_classifier");
         double score = w * r.prob * 100 + (1 - w) * r.ruleScore;
+        boolean veto = prm.containsKey("veto_below") && r.prob < p(prm, "veto_below");
+        List<Object> vetoable = prm.containsKey("vetoable") ? (List<Object>) prm.get("vetoable") : Collections.emptyList();
         boolean critical = false, risky = false, official = false;
         for (Hit h : r.hits) {
-            if ("critical".equals(h.severity)) critical = true;
+            if ("critical".equals(h.severity) && !(veto && vetoable.contains(h.ruleId))) critical = true;
             if (RISKY_LINK.contains(h.ruleId)) risky = true;
             if ("url_official".equals(h.ruleId) || "combo_code_notice".equals(h.ruleId)) official = true;
         }
-        if (critical) score = Math.max(score, p("critical_floor"));
-        else if (official && !risky) score = Math.min(score, p("official_cap"));
+        if (critical) score = Math.max(score, p(prm, "critical_floor"));
+        else if (official && !risky) score = Math.min(score, p(prm, "official_cap"));
         score = Math.max(0, Math.min(100, score));
         r.score = (int) Math.rint(score); // banker's rounding, like Python round()
-        r.verdict = r.score >= p("scam_at") ? "scam" : r.score >= p("suspicious_at") ? "suspicious" : "safe";
+        r.verdict = r.score >= p(prm, "scam_at") ? "scam" : r.score >= p(prm, "suspicious_at") ? "suspicious" : "safe";
         return r;
     }
 

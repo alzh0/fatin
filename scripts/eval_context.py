@@ -17,8 +17,8 @@ ROOT = Path(__file__).resolve().parents[1]
 EVAL = ROOT / "data/context_eval/context_eval.csv"
 
 
-def load_rows():
-    return list(csv.DictReader(open(EVAL, encoding="utf-8")))
+def load_rows(path=EVAL):
+    return list(csv.DictReader(open(path, encoding="utf-8")))
 
 
 def report(name, rows, verdicts):
@@ -68,8 +68,9 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--engine", default="tfidf", choices=["tfidf", "tx", "both"])
     ap.add_argument("--show-misses", action="store_true")
+    ap.add_argument("--set", default=str(EVAL), help="CSV to score (context_eval_2.csv is a second, fresh set)")
     a = ap.parse_args()
-    rows = load_rows()
+    rows = load_rows(Path(a.set))
     engines = ["tfidf", "tx"] if a.engine == "both" else [a.engine]
     for e in engines:
         v = tfidf_verdicts(rows) if e == "tfidf" else tx_verdicts(rows)

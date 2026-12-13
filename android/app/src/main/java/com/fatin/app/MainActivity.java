@@ -182,6 +182,13 @@ public class MainActivity extends Activity {
             simulateFrom("رسائل (تجربة)", text);
         }
 
+        /** Scam probability from the on-device context model, or -1 while it loads. */
+        @JavascriptInterface
+        public float txProb(String text) { FatinApp.engine(MainActivity.this); return FatinApp.txProb(text); }
+
+        @JavascriptInterface
+        public String txParams() { FatinApp.engine(MainActivity.this); return FatinApp.txParams(); }
+
         /** The text on the clipboard if it holds a link, else "". Read only while «فَطِن» is open. */
         @JavascriptInterface
         public String getClipboardLink() {

@@ -12,6 +12,8 @@ android {
         targetSdk 34
         versionCode 1
         versionName '1.0'
+        // 64-bit and 32-bit ARM cover practically every Android phone; skip emulator ABIs to keep the APK small.
+        ndk { abiFilters 'arm64-v8a', 'armeabi-v7a' }
     }
 
     buildTypes {
@@ -26,7 +28,7 @@ android {
         targetCompatibility JavaVersion.VERSION_17
     }
     // Keep JSON/JS assets uncompressed-friendly and readable.
-    androidResources { noCompress 'json' }
+    androidResources { noCompress 'json', 'onnx' }
 }
 
 // The phone UI, rules and model are the SAME files as the web app (../app/static).
@@ -37,4 +39,16 @@ tasks.register('syncWebAssets', Copy) {
     }
     into("${projectDir}/src/main/assets/www")
 }
-preBuild.dependsOn syncWebAssets
+// The on-device context model (model/train_tx.py) goes into assets/tx.
+tasks.register('syncContextModel', Copy) {
+    from("${rootDir}/../model/tx") {
+        include 'fatin_tx.int8.onnx', 'fatin_vocab.txt', 'fatin_tx_params.json'
+    }
+    into("${projectDir}/src/main/assets/tx")
+}
+preBuild.dependsOn syncWebAssets, syncContextModel
+
+dependencies {
+    // ONNX Runtime runs the context model on the phone's CPU, offline (MIT licence).
+    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0'
+}

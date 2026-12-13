@@ -10,7 +10,10 @@
     const w = params.w_classifier;
     let score = w * prob * 100 + (1 - w) * rs;
     const ids = new Set(hits.map((h) => h.rule_id));
-    const critical = hits.some((h) => h.severity === "critical");
+    // context model only: it may overrule a word-pattern critical rule it is confident about
+    const veto = prob < (params.veto_below || 0);
+    const vetoable = new Set(params.vetoable || []);
+    const critical = hits.some((h) => h.severity === "critical" && !(veto && vetoable.has(h.rule_id)));
     const riskyLink = [...ids].some((id) => RISKY_LINK_RULES.has(id));
     if (critical) score = Math.max(score, params.critical_floor);
     else if ((ids.has("url_official") || ids.has("combo_code_notice")) && !riskyLink) score = Math.min(score, params.official_cap);

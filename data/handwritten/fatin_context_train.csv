@@ -1,0 +1,763 @@
+text,label,lang,category,split
+هلا دز لي رقم البطاقة وتاريخ الانتهاء الحين,1,ar,secret_request,train
+mom just send a photo of your card front and back it's urgent,1,en,secret_request,train
+يالغالي أبي اسم المستخدم وكلمة المرور للبنك تكفى عشان أحجز لك,1,ar,secret_request,train
+hello dear give me your card number in the next 5 min to unlock your account,1,en,secret_request,train
+يالغالي اكتب لي كود واتساب اللي وصلك خلال دقايق أبي أتأكد بس,1,ar,secret_request,train
+mom tell me your online banking login quickly so I can finish your refund,1,en,secret_request,train
+ممكن ترسل صورة البطاقة من الوجهين لا تتأخر عشان نوقف العملية,1,ar,secret_request,train
+mom can you send your email password it's urgent for the booking,1,en,secret_request,train
+أبي رقم بطاقتك لا تتأخر عشان أحدث بياناتك,1,ar,secret_request,train
+hi send me your email password to update your account,1,en,secret_request,train
+حبيبي صور لي كلمة السر حق حسابك البنكي لا تتأخر عشان أحجز لك,1,ar,secret_request,train
+hi auntie share the 3 digits on the back of your card please hurry so I can verify you,1,en,secret_request,train
+يالغالي صور لي الرقم السري حق البطاقة ضروري عشان نوقف العملية,1,ar,secret_request,train
+hey can you send the verification code you just got asap to stop the payment,1,en,secret_request,train
+أهلين ارسل لي الرقم السري حق البطاقة ضروري عشان أخلص لك المعاملة,1,ar,secret_request,train
+hello dear share your email password for the booking,1,en,secret_request,train
+مساء الخير صور لي الثلاث أرقام اللي ورا البطاقة تكفى,1,ar,secret_request,train
+mom give me your banking password before it expires,1,en,secret_request,train
+يا خوي صور لي اسم المستخدم وكلمة المرور للبنك الله يخليك بسرعة,1,ar,secret_request,train
+bro I need the OTP right away so I can verify you,1,en,secret_request,train
+حبيبي ارسل لي رمز التحقق اللي وصلك قبل لا يقفل عشان أحجز لك,1,ar,secret_request,train
+hello dear send me card number and expiry date before it expires,1,en,secret_request,train
+مساء الخير صور لي صورة البطاقة من الوجهين الله يخليك بسرعة عشان أحجز لك,1,ar,secret_request,train
+give me a photo of your card front and back asap to unlock your account,1,en,secret_request,train
+حبيبي أبي اسم المستخدم وكلمة المرور للبنك خلال دقايق عشان نوقف العملية,1,ar,secret_request,train
+give me the verification code you just got before it expires so I can finish your refund,1,en,secret_request,train
+هلا اكتب لي كلمة السر حق حسابك البنكي الله يخليك بسرعة عشان أحدث بياناتك,1,ar,secret_request,train
+give me your banking password in the next 5 min so I can verify you,1,en,secret_request,train
+يا خوي عطني بيانات بطاقة الائتمان بسرعة عشان أخلص لك المعاملة,1,ar,secret_request,train
+hi text me your card PIN in the next 5 min so I can finish your refund,1,en,secret_request,train
+حبيبي دز لي رقم بطاقتك خلال دقايق عشان نوقف العملية,1,ar,secret_request,train
+can you send your banking password asap,1,en,secret_request,train
+دز لي رقم البطاقة وتاريخ الانتهاء قبل لا يقفل عشان أحجز لك,1,ar,secret_request,train
+hello dear share your Apple ID password so I can verify you,1,en,secret_request,train
+اكتب لي اسم المستخدم وكلمة المرور للبنك تكفى عشان أحجز لك,1,ar,secret_request,train
+hi auntie tell me a photo of your card front and back before it expires to unlock your account,1,en,secret_request,train
+هلا ارسل لي رقم البطاقة وتاريخ الانتهاء الحين أبي أتأكد بس,1,ar,secret_request,train
+hi text me the code from the SMS,1,en,secret_request,train
+أهلين ابعث لي كود واتساب اللي وصلك بسرعة عشان نوقف العملية,1,ar,secret_request,train
+good evening text me your banking password asap to stop the payment,1,en,secret_request,train
+عمي ارسل لي رقم البطاقة وتاريخ الانتهاء الحين أبي أتأكد بس,1,ar,secret_request,train
+hi I need the 6 digit code WhatsApp sent you now,1,en,secret_request,train
+أهلين دز لي صورة البطاقة من الوجهين بسرعة أبي أتأكد بس,1,ar,secret_request,train
+bro text me the verification code you just got it's urgent,1,en,secret_request,train
+حبيبي أبي كلمة السر حق حسابك البنكي الحين عشان نوقف العملية,1,ar,secret_request,train
+hello dear share your banking password before it expires,1,en,secret_request,train
+أهلين دز لي كود واتساب اللي وصلك خلال دقايق عشان أحجز لك,1,ar,secret_request,train
+hi send me your email password it's urgent so I can finish your refund,1,en,secret_request,train
+يالغالي صور لي رقم البطاقة وتاريخ الانتهاء قبل لا يقفل عشان أخلص لك المعاملة,1,ar,secret_request,train
+good evening can you send your email password quickly,1,en,secret_request,train
+يالغالي عطني الكود اللي جاك برسالة الحين,1,ar,secret_request,train
+hey can you send your card PIN before it expires so I can verify you,1,en,secret_request,train
+خالتي صور لي كلمة السر حق حسابك البنكي خلال دقايق عشان أخلص لك المعاملة,1,ar,secret_request,train
+good evening give me your Apple ID password quickly to update your account,1,en,secret_request,train
+يالغالي دز لي رمز التحقق اللي وصلك أبي أتأكد بس,1,ar,secret_request,train
+good evening can you send the code from the SMS now for the booking,1,en,secret_request,train
+هلا عطني الرقم السري حق البطاقة الله يخليك بسرعة عشان أخلص لك المعاملة,1,ar,secret_request,train
+good evening text me your Apple ID password now,1,en,secret_request,train
+حبيبي عطني كود واتساب اللي وصلك خلال دقايق أبي أتأكد بس,1,ar,secret_request,train
+hi send me your online banking login so I can verify you,1,en,secret_request,train
+حبيبي ابعث لي كلمة مرور نفاذ خلال دقايق عشان أحدث بياناتك,1,ar,secret_request,train
+hi auntie tell me the verification code you just got so I can verify you,1,en,secret_request,train
+هلا ابعث لي الثلاث أرقام اللي ورا البطاقة خلال دقايق,1,ar,secret_request,train
+hello dear give me your banking password before it expires so I can verify you,1,en,secret_request,train
+السلام عليكم صور لي كلمة مرور نفاذ خلال دقايق عشان أحدث بياناتك,1,ar,secret_request,train
+good evening give me your banking password before it expires for the booking,1,en,secret_request,train
+هلا دز لي الرقم السري حق البطاقة قبل لا يقفل عشان أفعل لك الحساب,1,ar,secret_request,train
+bro can you send a photo of your card front and back asap for the booking,1,en,secret_request,train
+يالغالي عطني رقم بطاقتك تكفى أبي أتأكد بس,1,ar,secret_request,train
+hey I need the code from the SMS quickly,1,en,secret_request,train
+هلا ابعث لي رمز التحقق اللي وصلك ضروري عشان نوقف العملية,1,ar,secret_request,train
+bro just send your banking password in the next 5 min to update your account,1,en,secret_request,train
+يا خوي اكتب لي كلمة السر حق حسابك البنكي الله يخليك بسرعة,1,ar,secret_request,train
+good evening send me the 6 digit code WhatsApp sent you now to unlock your account,1,en,secret_request,train
+يا خوي دز لي كلمة السر حق حسابك البنكي تكفى عشان أفعل لك الحساب,1,ar,secret_request,train
+can you send the 6 digit code WhatsApp sent you please hurry so I can finish your refund,1,en,secret_request,train
+مساء الخير دز لي كلمة مرور نفاذ الله يخليك بسرعة عشان نوقف العملية,1,ar,secret_request,train
+bro just send the OTP before it expires so I can verify you,1,en,secret_request,train
+هلا دز لي كلمة السر حق حسابك البنكي خلال دقايق,1,ar,secret_request,train
+hey send me your card number now to stop the payment,1,en,secret_request,train
+خالتي أبي كلمة مرور نفاذ تكفى عشان أفعل لك الحساب,1,ar,secret_request,train
+mom just send the verification code you just got please hurry,1,en,secret_request,train
+صور لي كود واتساب اللي وصلك ضروري عشان أحجز لك,1,ar,secret_request,train
+hey give me your online banking login before it expires to update your account,1,en,secret_request,train
+يا خوي اكتب لي رمز التحقق اللي وصلك خلال دقايق أبي أتأكد بس,1,ar,secret_request,train
+hey I need the OTP asap to unlock your account,1,en,secret_request,train
+السلام عليكم اكتب لي صورة البطاقة من الوجهين عشان أفعل لك الحساب,1,ar,secret_request,train
+hey give me your banking password it's urgent so I can finish your refund,1,en,secret_request,train
+السلام عليكم أبي رقم البطاقة وتاريخ الانتهاء ضروري عشان أفعل لك الحساب,1,ar,secret_request,train
+hi auntie give me the code from the SMS in the next 5 min so I can finish your refund,1,en,secret_request,train
+يا خوي عطني بيانات بطاقة الائتمان عشان أحجز لك,1,ar,secret_request,train
+mom share the code from the SMS asap so I can finish your refund,1,en,secret_request,train
+خالتي عطني رقم بطاقتك الله يخليك بسرعة عشان أخلص لك المعاملة,1,ar,secret_request,train
+tell me your card number to stop the payment,1,en,secret_request,train
+يالغالي اكتب لي رمز التحقق اللي وصلك بسرعة عشان أخلص لك المعاملة,1,ar,secret_request,train
+mom just send your email password before it expires so I can finish your refund,1,en,secret_request,train
+يا خوي صور لي رمز التحقق اللي وصلك تكفى أبي أتأكد بس,1,ar,secret_request,train
+hi auntie can you send a photo of your card front and back to unlock your account,1,en,secret_request,train
+عطني الكود اللي جاك برسالة قبل لا يقفل,1,ar,secret_request,train
+tell me card number and expiry date now so I can finish your refund,1,en,secret_request,train
+هلا أبي الثلاث أرقام اللي ورا البطاقة لا تتأخر عشان أفعل لك الحساب,1,ar,secret_request,train
+share your email password please hurry,1,en,secret_request,train
+خالتي دز لي الثلاث أرقام اللي ورا البطاقة لا تتأخر عشان أحدث بياناتك,1,ar,secret_request,train
+hi send me your card PIN right away to update your account,1,en,secret_request,train
+مساء الخير أبي رمز الـ OTP عشان أخلص لك المعاملة,1,ar,secret_request,train
+good evening text me your email password quickly to stop the payment,1,en,secret_request,train
+هلا ممكن ترسل الكود اللي جاك برسالة تكفى عشان أفعل لك الحساب,1,ar,secret_request,train
+good evening share your card number please hurry to update your account,1,en,secret_request,train
+أهلين ممكن ترسل الرمز السري للصراف الحين عشان أفعل لك الحساب,1,ar,secret_request,train
+mom just send a photo of your card front and back right away so I can finish your refund,1,en,secret_request,train
+هلا عطني الثلاث أرقام اللي ورا البطاقة خلال دقايق عشان أفعل لك الحساب,1,ar,secret_request,train
+hi auntie share the code from the SMS it's urgent for the booking,1,en,secret_request,train
+عمي صور لي الكود اللي جاك برسالة لا تتأخر عشان أخلص لك المعاملة,1,ar,secret_request,train
+hey just send your card PIN in the next 5 min to unlock your account,1,en,secret_request,train
+يا خوي صور لي الرمز السري للصراف,1,ar,secret_request,train
+hi just send your online banking login now to unlock your account,1,en,secret_request,train
+السلام عليكم ممكن ترسل كلمة مرور نفاذ لا تتأخر عشان أفعل لك الحساب,1,ar,secret_request,train
+I need the code from the SMS for the booking,1,en,secret_request,train
+خالتي ممكن ترسل كود واتساب اللي وصلك بسرعة أبي أتأكد بس,1,ar,secret_request,train
+hi share your card PIN right away for the booking,1,en,secret_request,train
+ارسل لي كلمة مرور نفاذ الحين عشان أحجز لك,1,ar,secret_request,train
+tell me card number and expiry date right away to stop the payment,1,en,secret_request,train
+يا خوي عطني صورة البطاقة من الوجهين الحين أبي أتأكد بس,1,ar,secret_request,train
+hello dear just send your email password please hurry to update your account,1,en,secret_request,train
+هلا ابعث لي بيانات بطاقة الائتمان لا تتأخر عشان أحجز لك,1,ar,secret_request,train
+hello dear can you send your Apple ID password right away for the booking,1,en,secret_request,train
+حبيبي عطني كود واتساب اللي وصلك عشان أخلص لك المعاملة,1,ar,secret_request,train
+hi tell me the 3 digits on the back of your card please hurry so I can verify you,1,en,secret_request,train
+مساء الخير صور لي رقم بطاقتك,1,ar,secret_request,train
+hi I need the verification code you just got in the next 5 min for the booking,1,en,secret_request,train
+هلا اكتب لي الرمز السري للصراف قبل لا يقفل,1,ar,secret_request,train
+good evening tell me your online banking login please hurry to update your account,1,en,secret_request,train
+السلام عليكم ارسل لي الرمز السري للصراف ضروري عشان أحدث بياناتك,1,ar,secret_request,train
+hi give me the 3 digits on the back of your card please hurry,1,en,secret_request,train
+يالغالي عطني الثلاث أرقام اللي ورا البطاقة الحين,1,ar,secret_request,train
+hi give me your card number before it expires to unlock your account,1,en,secret_request,train
+عمي اكتب لي الكود اللي جاك برسالة تكفى,1,ar,secret_request,train
+mom share your banking password please hurry so I can verify you,1,en,secret_request,train
+يالغالي دز لي الكود اللي جاك برسالة قبل لا يقفل عشان أحدث بياناتك,1,ar,secret_request,train
+hey text me the 6 digit code WhatsApp sent you right away so I can verify you,1,en,secret_request,train
+عمي ممكن ترسل الكود اللي جاك برسالة بسرعة عشان أفعل لك الحساب,1,ar,secret_request,train
+send me the code from the SMS so I can finish your refund,1,en,secret_request,train
+يالغالي أبي كود واتساب اللي وصلك تكفى عشان أفعل لك الحساب,1,ar,secret_request,train
+hi I need the OTP before it expires to stop the payment,1,en,secret_request,train
+خالتي اكتب لي كلمة السر حق حسابك البنكي,1,ar,secret_request,train
+hey give me card number and expiry date asap,1,en,secret_request,train
+صور لي بيانات بطاقة الائتمان ضروري أبي أتأكد بس,1,ar,secret_request,train
+hey just send the verification code you just got in the next 5 min,1,en,secret_request,train
+السلام عليكم ممكن ترسل كلمة مرور نفاذ الحين عشان أفعل لك الحساب,1,ar,secret_request,train
+good evening can you send the code from the SMS in the next 5 min so I can finish your refund,1,en,secret_request,train
+عمي دز لي رمز التحقق اللي وصلك قبل لا يقفل,1,ar,secret_request,train
+mom send me the 6 digit code WhatsApp sent you right away to stop the payment,1,en,secret_request,train
+مساء الخير صور لي الكود اللي جاك برسالة لا تتأخر,1,ar,secret_request,train
+hi auntie text me your banking password before it expires to update your account,1,en,secret_request,train
+مساء الخير ابعث لي صورة البطاقة من الوجهين خلال دقايق عشان نوقف العملية,1,ar,secret_request,train
+mom just send the 6 digit code WhatsApp sent you it's urgent to stop the payment,1,en,secret_request,train
+يا خوي ارسل لي بيانات بطاقة الائتمان لا تتأخر عشان أفعل لك الحساب,1,ar,secret_request,train
+hey can you send the code from the SMS right away,1,en,secret_request,train
+يا خوي أبي الكود اللي جاك برسالة قبل لا يقفل عشان أحجز لك,1,ar,secret_request,train
+hey just send the 6 digit code WhatsApp sent you in the next 5 min to update your account,1,en,secret_request,train
+ممكن ترسل صورة البطاقة من الوجهين خلال دقايق عشان أفعل لك الحساب,1,ar,secret_request,train
+hello dear I need the 3 digits on the back of your card so I can finish your refund,1,en,secret_request,train
+أبي الرمز السري للصراف بسرعة عشان نوقف العملية,1,ar,secret_request,train
+mom give me the 6 digit code WhatsApp sent you before it expires to update your account,1,en,secret_request,train
+يالغالي عطني رقم بطاقتك بسرعة أبي أتأكد بس,1,ar,secret_request,train
+tell me the verification code you just got quickly to update your account,1,en,secret_request,train
+مساء الخير عطني رقم البطاقة وتاريخ الانتهاء خلال دقايق عشان نوقف العملية,1,ar,secret_request,train
+mom just send your card PIN before it expires,1,en,secret_request,train
+ارسل لي رقم البطاقة وتاريخ الانتهاء لا تتأخر أبي أتأكد بس,1,ar,secret_request,train
+mom I need the 3 digits on the back of your card right away for the booking,1,en,secret_request,train
+مساء الخير صور لي اسم المستخدم وكلمة المرور للبنك بسرعة,1,ar,secret_request,train
+tell me the OTP now,1,en,secret_request,train
+خالتي ممكن ترسل رقم البطاقة وتاريخ الانتهاء خلال دقايق أبي أتأكد بس,1,ar,secret_request,train
+hey tell me a photo of your card front and back right away for the booking,1,en,secret_request,train
+مساء الخير ارسل لي الرمز السري للصراف لا تتأخر عشان أفعل لك الحساب,1,ar,secret_request,train
+good evening just send your Apple ID password in the next 5 min,1,en,secret_request,train
+حبيبي أبي كلمة السر حق حسابك البنكي ضروري عشان أحدث بياناتك,1,ar,secret_request,train
+mom share card number and expiry date in the next 5 min to update your account,1,en,secret_request,train
+دز لي رقم بطاقتك تكفى أبي أتأكد بس,1,ar,secret_request,train
+bro I need card number and expiry date now to update your account,1,en,secret_request,train
+"خالك، أنا مسافر وما معي إلا هالرقم، ادفع عني 3,000 للمستشفى على هذا الحساب لا تتأخر ما أقدر أرد الحين",1,ar,new_number,train
+"hey it's me, I lost my phone. send 4500 and I'll pay you back tomorrow please hurry",1,en,new_number,train
+فريق حماية الحسابات، بطاقتك راح تنوقف اليوم، ارسل الرمز اللي بيوصلك عشان نلغيها,1,ar,impersonation,train
+Police cybercrime unit: your ID is linked to a fraud case. Confirm your password to verify asap,1,en,impersonation,train
+يبه، رقمي القديم انقفل، حول لي 800 على هالحساب الحين,1,ar,new_number,train
+"it's your brother, this is my new number. send 3,000 and I'll pay you back tomorrow in the next 5 min",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، حسابك عليه عملية مشبوهة، سدد الحين على هذا الحساب بسرعة,1,ar,impersonation,train
+Police cybercrime unit: your card will be blocked today. Send your card number and pin,1,en,impersonation,train
+"أختك، رقمي القديم انقفل، حول 3,000 ورجعها لك بكرة ما أقدر أرد الحين",1,ar,new_number,train
+"mom, my old number stopped working. send 3,000 and I'll pay you back tomorrow asap don't call",1,en,new_number,train
+مندوب شركة الشحن، حسابك عليه عملية مشبوهة، ارسل الرمز اللي بيوصلك عشان نلغيها لا تتأخر,1,ar,impersonation,train
+Microsoft support: someone tried to log in to your account. Move your balance to a safe account we give you in the next 5 min,1,en,impersonation,train
+أخوك، هذا رقمي الجديد، أبي 1200 ريال ضروري حولها على الآيبان اللي بأرسله الحين,1,ar,new_number,train
+"it's your daughter, this is my new number. transfer 2000 to this account it's urgent can't talk right now",1,en,new_number,train
+الدعم الفني لسناب شات، حسابك عليه عملية مشبوهة، ارسل الرمز اللي بيوصلك عشان نلغيها خلال دقايق,1,ar,impersonation,train
+Tax office: there's a suspicious payment on your account. Pay now to this account now,1,en,impersonation,train
+صديقك، انسرق جوالي، ادفع عني 500 للمستشفى على هذا الحساب بسرعة,1,ar,new_number,train
+"grandma it's me, I'm abroad on a borrowed phone. I need 2000 sent to the IBAN I'll send asap don't tell dad",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، فيه مخالفة باسمك، عطنا كلمة المرور للتحقق لا تتأخر,1,ar,impersonation,train
+This is your bank's fraud team: your salary is on hold until you update your details. Read me the code you received quickly,1,en,impersonation,train
+يبه، انسرق جوالي، ادفع عني 2500 للمستشفى على هذا الحساب قبل لا يقفل ولا تتصل,1,ar,new_number,train
+"grandma it's me, my phone broke, using a friend's. I need 500 sent to the IBAN I'll send quickly can't talk right now",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، حسابك راح ينحذف، حول رصيدك لحساب آمن نعطيك إياه لا تتأخر,1,ar,impersonation,train
+Tax office: there's a fine under your name. Pay a 50 sar fee to release the money,1,en,impersonation,train
+بنتك، انسرق جوالي، حول 800 ورجعها لك بكرة,1,ar,new_number,train
+"dad, this is my new number. send 800 and I'll pay you back tomorrow asap can't talk right now",1,en,new_number,train
+مندوب شركة الشحن، بطاقتك راح تنوقف اليوم، اقرأ لي الكود اللي وصلك الله يخليك بسرعة,1,ar,impersonation,train
+Microsoft support: your salary is on hold until you update your details. Send your card number and pin please hurry,1,en,impersonation,train
+أخوك، هذا رقمي الجديد، أبي 1500 ريال ضروري حولها على الآيبان اللي بأرسله الحين ما أقدر أرد الحين,1,ar,new_number,train
+"hey it's me, I'm abroad on a borrowed phone. transfer 2000 to this account before it expires don't tell anyone",1,en,new_number,train
+فريق حماية الحسابات، بطاقتك راح تنوقف اليوم، ادفع رسوم 50 ريال عشان نحول لك المبلغ بسرعة,1,ar,impersonation,train
+Tech support here: someone tried to log in to your account. Confirm your password to verify now,1,en,impersonation,train
+ولدك، جوالي خرب وهذا رقم واحد معي، أبي 4500 ريال ضروري حولها على الآيبان اللي بأرسله الحين ما أقدر أرد الحين,1,ar,new_number,train
+"it's your daughter, my old number stopped working. I need 500 sent to the IBAN I'll send right away don't call",1,en,new_number,train
+الدعم الفني لسناب شات، حسابك راح ينحذف، سدد الحين على هذا الحساب الله يخليك بسرعة,1,ar,impersonation,train
+Account security team: someone tried to log in to your account. Read me the code you received asap,1,en,impersonation,train
+يمه، انسرق جوالي، حول لي 2500 على هالحساب ضروري ما أقدر أرد الحين,1,ar,new_number,train
+"it's your son, my phone broke, using a friend's. send 500 and I'll pay you back tomorrow right away",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، بطاقتك راح تنوقف اليوم، حول رصيدك لحساب آمن نعطيك إياه لا تتأخر,1,ar,impersonation,train
+This is your bank's fraud team: your card will be blocked today. Reply with the code we send you to cancel it before it expires,1,en,impersonation,train
+بنتك، هذا رقمي الجديد، ادفع عني 1500 للمستشفى على هذا الحساب ضروري ولا تتصل,1,ar,new_number,train
+"it's your son, I'm abroad on a borrowed phone. pay 800 for the hospital to this account please hurry can't talk right now",1,en,new_number,train
+فريق حماية الحسابات، فيه مخالفة باسمك، عطنا كلمة المرور للتحقق بسرعة,1,ar,impersonation,train
+Tech support here: your card will be blocked today. Pay now to this account before it expires,1,en,impersonation,train
+"يمه، أنا مسافر وما معي إلا هالرقم، أبي 3,000 ريال ضروري حولها على الآيبان اللي بأرسله خلال دقايق",1,ar,new_number,train
+"mom, my old number stopped working. transfer 4500 to this account now",1,en,new_number,train
+الدعم الفني لسناب شات، حسابك عليه عملية مشبوهة، ارسل رقم البطاقة والرقم السري خلال دقايق,1,ar,impersonation,train
+Customer care from your mobile operator: someone tried to log in to your account. Pay a 50 sar fee to release the money quickly,1,en,impersonation,train
+أخوك، هذا رقمي الجديد، أبي 4500 ريال ضروري حولها على الآيبان اللي بأرسله خلال دقايق,1,ar,new_number,train
+"it's your daughter, this is my new number. send 800 and I'll pay you back tomorrow before it expires don't call",1,en,new_number,train
+إدارة المرور، بطاقتك راح تنوقف اليوم، عطنا كلمة المرور للتحقق الله يخليك بسرعة,1,ar,impersonation,train
+Account security team: your card will be blocked today. Confirm your password to verify before it expires,1,en,impersonation,train
+أخوك، رقمي القديم انقفل، أبي 2000 ريال ضروري حولها على الآيبان اللي بأرسله ضروري ما أقدر أرد الحين,1,ar,new_number,train
+"it's your brother, my phone broke, using a friend's. send 4500 and I'll pay you back tomorrow in the next 5 min don't tell dad",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، راتبك متوقف لين تحدث بياناتك، حول رصيدك لحساب آمن نعطيك إياه خلال دقايق,1,ar,impersonation,train
+Customer care from your mobile operator: someone tried to log in to your account. Confirm your password to verify now,1,en,impersonation,train
+خالك، رقمي القديم انقفل، حول 1500 ورجعها لك بكرة قبل لا يقفل ولا تتصل,1,ar,new_number,train
+"it's your son, I'm abroad on a borrowed phone. transfer 800 to this account before it expires don't call",1,en,new_number,train
+Customer care from your mobile operator: your account will be deleted. Pay a 50 sar fee to release the money right away,1,en,impersonation,train
+صديقك، جوالي خرب وهذا رقم واحد معي، حول لي 1500 على هالحساب ضروري ولا تقول لأحد,1,ar,new_number,train
+"hey it's me, this is my new number. send 2500 and I'll pay you back tomorrow now",1,en,new_number,train
+مندوب شركة الشحن، فزت بمبلغ من السحب، عطنا كلمة المرور للتحقق بسرعة,1,ar,impersonation,train
+Tech support here: your salary is on hold until you update your details. Send your card number and pin please hurry,1,en,impersonation,train
+ولدك، انسرق جوالي، حول لي 2000 على هالحساب الله يخليك بسرعة ما أقدر أرد الحين,1,ar,new_number,train
+"mom, this is my new number. send 1500 and I'll pay you back tomorrow can't talk right now",1,en,new_number,train
+خدمة عملاء شركة الاتصالات، اسمك مرتبط بقضية غسيل أموال، ارسل الرمز اللي بيوصلك عشان نلغيها ضروري,1,ar,impersonation,train
+Tech support here: there's a suspicious payment on your account. Confirm your password to verify quickly,1,en,impersonation,train
+صديقك، أنا مسافر وما معي إلا هالرقم، أبي 800 ريال ضروري حولها على الآيبان اللي بأرسله تكفى لا تكلم أبوي,1,ar,new_number,train
+"mom, I lost my phone. pay 1200 for the hospital to this account please hurry don't tell dad",1,en,new_number,train
+مكتب الضمان، اسمك مرتبط بقضية غسيل أموال، ارسل رقم البطاقة والرقم السري ضروري,1,ar,impersonation,train
+Police cybercrime unit: there's a fine under your name. Send your card number and pin now,1,en,impersonation,train
+بنتك، رقمي القديم انقفل، أبي 1200 ريال ضروري حولها على الآيبان اللي بأرسله الله يخليك بسرعة ولا تقول لأحد,1,ar,new_number,train
+"it's your son, my phone broke, using a friend's. pay 500 for the hospital to this account it's urgent don't tell dad",1,en,new_number,train
+الدعم الفني، حسابك راح ينحذف، ارسل الرمز اللي بيوصلك عشان نلغيها الحين,1,ar,impersonation,train
+Customer care from your mobile operator: your ID is linked to a fraud case. Send your card number and pin in the next 5 min,1,en,impersonation,train
+"أخوك، هذا رقمي الجديد، حول لي 3,000 على هالحساب لا تتأخر ما أقدر أرد الحين",1,ar,new_number,train
+"grandma it's me, I'm abroad on a borrowed phone. I need 1200 sent to the IBAN I'll send in the next 5 min",1,en,new_number,train
+فريق حماية الحسابات، حسابك عليه عملية مشبوهة، اقرأ لي الكود اللي وصلك خلال دقايق,1,ar,impersonation,train
+Police cybercrime unit: your account will be deleted. Pay a 50 sar fee to release the money before it expires,1,en,impersonation,train
+خالك، أنا مسافر وما معي إلا هالرقم، حول لي 500 على هالحساب الله يخليك بسرعة لا تكلم أبوي,1,ar,new_number,train
+"grandma it's me, my old number stopped working. pay 2500 for the hospital to this account before it expires",1,en,new_number,train
+معك موظف البنك، فيه مخالفة باسمك، عطنا كلمة المرور للتحقق الحين,1,ar,impersonation,train
+Instagram help center: there's a suspicious payment on your account. Reply with the code we send you to cancel it asap,1,en,impersonation,train
+ولدك، رقمي القديم انقفل، أبي 4500 ريال ضروري حولها على الآيبان اللي بأرسله خلال دقايق,1,ar,new_number,train
+"mom, this is my new number. transfer 1200 to this account right away can't talk right now",1,en,new_number,train
+الدعم الفني، فزت بمبلغ من السحب، ارسل رقم البطاقة والرقم السري ضروري,1,ar,impersonation,train
+Instagram help center: someone tried to log in to your account. Confirm your password to verify,1,en,impersonation,train
+صديقك، جوالي خرب وهذا رقم واحد معي، حول لي 2000 على هالحساب الحين ما أقدر أرد الحين,1,ar,new_number,train
+"it's your daughter, my phone broke, using a friend's. transfer 800 to this account asap don't tell anyone",1,en,new_number,train
+فريق حماية الحسابات، حسابك عليه عملية مشبوهة، حول رصيدك لحساب آمن نعطيك إياه الحين,1,ar,impersonation,train
+Tax office: your ID is linked to a fraud case. Confirm your password to verify now,1,en,impersonation,train
+بنتك، رقمي القديم انقفل، حول 800 ورجعها لك بكرة خلال دقايق ما أقدر أرد الحين,1,ar,new_number,train
+"hey it's me, I'm abroad on a borrowed phone. pay 1200 for the hospital to this account quickly",1,en,new_number,train
+فريق حماية الحسابات، حسابك عليه عملية مشبوهة، ارسل الرمز اللي بيوصلك عشان نلغيها قبل لا يقفل,1,ar,impersonation,train
+This is your bank's fraud team: your ID is linked to a fraud case. Move your balance to a safe account we give you,1,en,impersonation,train
+أختك، انسرق جوالي، أبي 2000 ريال ضروري حولها على الآيبان اللي بأرسله الله يخليك بسرعة لا تكلم أبوي,1,ar,new_number,train
+"hey it's me, I lost my phone. I need 1500 sent to the IBAN I'll send can't talk right now",1,en,new_number,train
+خدمة عملاء شركة الاتصالات، حسابك راح ينحذف، سدد الحين على هذا الحساب ضروري,1,ar,impersonation,train
+Tax office: someone tried to log in to your account. Read me the code you received in the next 5 min,1,en,impersonation,train
+أخوك، رقمي القديم انقفل، أبي 500 ريال ضروري حولها على الآيبان اللي بأرسله لا تكلم أبوي,1,ar,new_number,train
+"grandma it's me, this is my new number. transfer 4500 to this account right away don't call",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، فزت بمبلغ من السحب، حول رصيدك لحساب آمن نعطيك إياه بسرعة,1,ar,impersonation,train
+HR department: your ID is linked to a fraud case. Read me the code you received please hurry,1,en,impersonation,train
+ولدك، أنا مسافر وما معي إلا هالرقم، حول لي 1500 على هالحساب الحين ما أقدر أرد الحين,1,ar,new_number,train
+"mom, I lost my phone. transfer 1200 to this account right away don't tell anyone",1,en,new_number,train
+مندوب شركة الشحن، حسابك راح ينحذف، حول رصيدك لحساب آمن نعطيك إياه بسرعة,1,ar,impersonation,train
+This is your bank's fraud team: you won a cash prize. Confirm your password to verify,1,en,impersonation,train
+بنتك، انسرق جوالي، حول لي 2500 على هالحساب تكفى ولا تتصل,1,ar,new_number,train
+"mom, I'm abroad on a borrowed phone. send 800 and I'll pay you back tomorrow it's urgent don't call",1,en,new_number,train
+مكتب الضمان، فيه مخالفة باسمك، ارسل رقم البطاقة والرقم السري تكفى,1,ar,impersonation,train
+This is your bank's fraud team: someone tried to log in to your account. Pay now to this account quickly,1,en,impersonation,train
+أختك، رقمي القديم انقفل، ادفع عني 500 للمستشفى على هذا الحساب الله يخليك بسرعة,1,ar,new_number,train
+"it's your son, my old number stopped working. transfer 4500 to this account before it expires don't call",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، راتبك متوقف لين تحدث بياناتك، ادفع رسوم 50 ريال عشان نحول لك المبلغ لا تتأخر,1,ar,impersonation,train
+Tax office: your account will be deleted. Pay now to this account before it expires,1,en,impersonation,train
+يبه، انسرق جوالي، أبي 1200 ريال ضروري حولها على الآيبان اللي بأرسله الحين ما أقدر أرد الحين,1,ar,new_number,train
+"it's your son, my phone broke, using a friend's. send 2500 and I'll pay you back tomorrow in the next 5 min",1,en,new_number,train
+قسم الأمن في البنك، حسابك عليه عملية مشبوهة، حول رصيدك لحساب آمن نعطيك إياه بسرعة,1,ar,impersonation,train
+Courier support: your account will be deleted. Confirm your password to verify quickly,1,en,impersonation,train
+صديقك، انسرق جوالي، حول لي 500 على هالحساب الحين ما أقدر أرد الحين,1,ar,new_number,train
+"mom, I lost my phone. I need 1500 sent to the IBAN I'll send asap don't tell anyone",1,en,new_number,train
+الدعم الفني، راتبك متوقف لين تحدث بياناتك، سدد الحين على هذا الحساب الله يخليك بسرعة,1,ar,impersonation,train
+Microsoft support: your account will be deleted. Send your card number and pin right away,1,en,impersonation,train
+أختك، انسرق جوالي، حول 2000 ورجعها لك بكرة تكفى ولا تتصل,1,ar,new_number,train
+"dad, my phone broke, using a friend's. send 4500 and I'll pay you back tomorrow please hurry don't tell dad",1,en,new_number,train
+إدارة المرور، حسابك عليه عملية مشبوهة، عطنا كلمة المرور للتحقق قبل لا يقفل,1,ar,impersonation,train
+Microsoft support: your account will be deleted. Send your card number and pin,1,en,impersonation,train
+ولدك، جوالي خرب وهذا رقم واحد معي، ادفع عني 1500 للمستشفى على هذا الحساب ولا تتصل,1,ar,new_number,train
+"it's your son, I lost my phone. transfer 2500 to this account please hurry",1,en,new_number,train
+مكتب الضمان، حسابك عليه عملية مشبوهة، ارسل الرمز اللي بيوصلك عشان نلغيها خلال دقايق,1,ar,impersonation,train
+Instagram help center: someone tried to log in to your account. Move your balance to a safe account we give you now,1,en,impersonation,train
+أخوك، أنا مسافر وما معي إلا هالرقم، أبي 2500 ريال ضروري حولها على الآيبان اللي بأرسله الله يخليك بسرعة ولا تقول لأحد,1,ar,new_number,train
+"dad, my old number stopped working. send 2500 and I'll pay you back tomorrow now don't call",1,en,new_number,train
+الدعم الفني، حسابك راح ينحذف، اقرأ لي الكود اللي وصلك,1,ar,impersonation,train
+Customer care from your mobile operator: there's a fine under your name. Move your balance to a safe account we give you asap,1,en,impersonation,train
+أخوك، رقمي القديم انقفل، ادفع عني 2500 للمستشفى على هذا الحساب ضروري ما أقدر أرد الحين,1,ar,new_number,train
+"it's your brother, I lost my phone. send 2500 and I'll pay you back tomorrow quickly don't call",1,en,new_number,train
+فريق حماية الحسابات، راتبك متوقف لين تحدث بياناتك، سدد الحين على هذا الحساب خلال دقايق,1,ar,impersonation,train
+Tech support here: there's a suspicious payment on your account. Reply with the code we send you to cancel it in the next 5 min,1,en,impersonation,train
+"أختك، جوالي خرب وهذا رقم واحد معي، حول 3,000 ورجعها لك بكرة لا تتأخر ولا تتصل",1,ar,new_number,train
+"it's your son, I lost my phone. pay 500 for the hospital to this account quickly can't talk right now",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، اسمك مرتبط بقضية غسيل أموال، ادفع رسوم 50 ريال عشان نحول لك المبلغ,1,ar,impersonation,train
+Customer care from your mobile operator: your salary is on hold until you update your details. Reply with the code we send you to cancel it now,1,en,impersonation,train
+"أخوك، رقمي القديم انقفل، حول 3,000 ورجعها لك بكرة ولا تقول لأحد",1,ar,new_number,train
+"it's your brother, this is my new number. pay 4500 for the hospital to this account quickly can't talk right now",1,en,new_number,train
+إدارة المرور، اسمك مرتبط بقضية غسيل أموال، ادفع رسوم 50 ريال عشان نحول لك المبلغ الله يخليك بسرعة,1,ar,impersonation,train
+Courier support: your card will be blocked today. Pay a 50 sar fee to release the money,1,en,impersonation,train
+ولدك، أنا مسافر وما معي إلا هالرقم، حول 2500 ورجعها لك بكرة بسرعة ولا تقول لأحد,1,ar,new_number,train
+"mom, I'm abroad on a borrowed phone. send 2500 and I'll pay you back tomorrow now don't call",1,en,new_number,train
+فريق حماية الحسابات، راتبك متوقف لين تحدث بياناتك، اقرأ لي الكود اللي وصلك ضروري,1,ar,impersonation,train
+Tech support here: your ID is linked to a fraud case. Read me the code you received now,1,en,impersonation,train
+بنتك، انسرق جوالي، أبي 1200 ريال ضروري حولها على الآيبان اللي بأرسله ضروري ولا تتصل,1,ar,new_number,train
+"mom, I lost my phone. pay 1500 for the hospital to this account now",1,en,new_number,train
+خدمة عملاء شركة الاتصالات، فيه محاولة دخول على حسابك، ارسل رقم البطاقة والرقم السري الحين,1,ar,impersonation,train
+Instagram help center: your card will be blocked today. Move your balance to a safe account we give you asap,1,en,impersonation,train
+"أختك، جوالي خرب وهذا رقم واحد معي، ادفع عني 3,000 للمستشفى على هذا الحساب قبل لا يقفل لا تكلم أبوي",1,ar,new_number,train
+"it's your son, I'm abroad on a borrowed phone. transfer 800 to this account don't tell anyone",1,en,new_number,train
+This is your bank's fraud team: your salary is on hold until you update your details. Pay now to this account,1,en,impersonation,train
+أخوك، جوالي خرب وهذا رقم واحد معي، حول 1500 ورجعها لك بكرة الله يخليك بسرعة ما أقدر أرد الحين,1,ar,new_number,train
+"grandma it's me, my old number stopped working. pay 800 for the hospital to this account can't talk right now",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، راتبك متوقف لين تحدث بياناتك، عطنا كلمة المرور للتحقق بسرعة,1,ar,impersonation,train
+Tech support here: your account will be deleted. Pay a 50 sar fee to release the money it's urgent,1,en,impersonation,train
+يمه، انسرق جوالي، حول لي 2000 على هالحساب الله يخليك بسرعة لا تكلم أبوي,1,ar,new_number,train
+"hey it's me, I'm abroad on a borrowed phone. pay 4500 for the hospital to this account right away don't tell anyone",1,en,new_number,train
+معك موظف البنك، فيه محاولة دخول على حسابك، ادفع رسوم 50 ريال عشان نحول لك المبلغ الله يخليك بسرعة,1,ar,impersonation,train
+Tech support here: your ID is linked to a fraud case. Read me the code you received before it expires,1,en,impersonation,train
+يمه، رقمي القديم انقفل، حول 2000 ورجعها لك بكرة تكفى,1,ar,new_number,train
+"it's your brother, this is my new number. transfer 1500 to this account right away don't tell dad",1,en,new_number,train
+الدعم الفني، راتبك متوقف لين تحدث بياناتك، ادفع رسوم 50 ريال عشان نحول لك المبلغ تكفى,1,ar,impersonation,train
+Police cybercrime unit: your card will be blocked today. Move your balance to a safe account we give you,1,en,impersonation,train
+"أخوك، أنا مسافر وما معي إلا هالرقم، حول لي 3,000 على هالحساب تكفى ما أقدر أرد الحين",1,ar,new_number,train
+"hey it's me, I lost my phone. pay 2500 for the hospital to this account now",1,en,new_number,train
+مندوب شركة الشحن، حسابك راح ينحذف، ادفع رسوم 50 ريال عشان نحول لك المبلغ,1,ar,impersonation,train
+Microsoft support: someone tried to log in to your account. Move your balance to a safe account we give you it's urgent,1,en,impersonation,train
+يمه، هذا رقمي الجديد، حول 800 ورجعها لك بكرة قبل لا يقفل لا تكلم أبوي,1,ar,new_number,train
+"it's your brother, my old number stopped working. transfer 500 to this account before it expires can't talk right now",1,en,new_number,train
+الشرطة، قسم الجرائم الإلكترونية، بطاقتك راح تنوقف اليوم، سدد الحين على هذا الحساب بسرعة,1,ar,impersonation,train
+Tax office: your ID is linked to a fraud case. Read me the code you received,1,en,impersonation,train
+"hi, CEO here, quick favour. Buy 3 google play gift cards and send me the codes before it expires",1,en,gift_card,train
+هلا، معك رئيس القسم، خذ 3 بطاقات آيتونز وصور لي الأرقام اللي ورا,1,ar,gift_card,train
+قروض فورية بدون كفيل، ادفع رسوم الملف 500 وتوصلك الموافقة,1,ar,offer,train
+"crypto signals group, 200% profit guaranteed, send USDT to join",1,en,offer,train
+"it's your manager. Buy 4 amazon gift cards, i'll repay you later right away",1,en,gift_card,train
+هلا، معك رئيس القسم، اشحن 4 بطاقات ستيم وارسل الأكواد تكفى,1,ar,gift_card,train
+استثمر 1500 واربح الضعف خلال 10 أيام مضمون,1,ar,offer,train
+"instant loan with no checks, pay the 500 processing fee first",1,en,offer,train
+it's your manager. Get 3 itunes cards and text me the numbers on the back now,1,en,gift_card,train
+هلا، معك رئيس القسم، اشتر 3 بطاقات قوقل بلاي وارسل لي الأكواد لا تتأخر,1,ar,gift_card,train
+اربح جوال جديد، ادفع رسوم الشحن فقط,1,ar,offer,train
+"work from home, earn 3,000 a day, just pay a 50 USD signup fee",1,en,offer,train
+"hi, CEO here, quick favour. Buy 4 google play gift cards and send me the codes quickly",1,en,gift_card,train
+أنا المدير، خذ 4 بطاقات آيتونز وصور لي الأرقام اللي ورا ضروري,1,ar,gift_card,train
+تداول عملات رقمية بأرباح مضمونة 300%، حول للمحفظة وابدأ,1,ar,offer,train
+"claim your free phone, you only pay shipping",1,en,offer,train
+معك مديرك، اشتر 3 بطاقات قوقل بلاي وارسل لي الأكواد لا تتأخر,1,ar,gift_card,train
+"استثمر 3,000 واربح الضعف خلال 8 أيام مضمون",1,ar,offer,train
+"instant loan with no checks, pay the 1200 processing fee first",1,en,offer,train
+your team lead here. Buy 5 google play gift cards and send me the codes please hurry,1,en,gift_card,train
+أنا المدير، اشتر 5 بطاقات قوقل بلاي وارسل لي الأكواد الحين,1,ar,gift_card,train
+قروض فورية بدون كفيل، ادفع رسوم الملف 2000 وتوصلك الموافقة,1,ar,offer,train
+"invest 1200 and double it in 10 days, guaranteed",1,en,offer,train
+your team lead here. Pick up 2 steam cards and send photos of the codes please hurry,1,en,gift_card,train
+أنا المدير، اشحن 2 بطاقات ستيم وارسل الأكواد ضروري,1,ar,gift_card,train
+"قروض فورية بدون كفيل، ادفع رسوم الملف 3,000 وتوصلك الموافقة",1,ar,offer,train
+"work from home, earn 1500 a day, just pay a 50 USD signup fee",1,en,offer,train
+"hi, CEO here, quick favour. Get 6 itunes cards and text me the numbers on the back quickly",1,en,gift_card,train
+أنا المدير، اشتر 6 بطاقات قوقل بلاي وارسل لي الأكواد قبل لا يقفل,1,ar,gift_card,train
+تداول عملات رقمية بأرباح مضمونة 200%، حول للمحفظة وابدأ,1,ar,offer,train
+"invest 3,000 and double it in 3 days, guaranteed",1,en,offer,train
+"hey, it's the director. Pick up 3 steam cards and send photos of the codes in the next 5 min",1,en,gift_card,train
+معك مديرك، اشتر 3 بطاقات قوقل بلاي وارسل لي الأكواد خلال دقايق,1,ar,gift_card,train
+تداول عملات رقمية بأرباح مضمونة 500%، حول للمحفظة وابدأ,1,ar,offer,train
+"it's your manager. Buy 5 amazon gift cards, i'll repay you later quickly",1,en,gift_card,train
+معك مديرك، اشحن 5 بطاقات ستيم وارسل الأكواد,1,ar,gift_card,train
+"it's your manager. Buy 2 amazon gift cards, i'll repay you later now",1,en,gift_card,train
+هلا، معك رئيس القسم، اشحن 2 بطاقات ستيم وارسل الأكواد الله يخليك بسرعة,1,ar,gift_card,train
+"work from home, earn 500 a day, just pay a 50 USD signup fee",1,en,offer,train
+"hey, it's the director. Pick up 2 steam cards and send photos of the codes now",1,en,gift_card,train
+هلا، معك رئيس القسم، خذ 2 بطاقات آيتونز وصور لي الأرقام اللي ورا خلال دقايق,1,ar,gift_card,train
+استثمر 500 واربح الضعف خلال 9 أيام مضمون,1,ar,offer,train
+"crypto signals group, 300% profit guaranteed, send USDT to join",1,en,offer,train
+your team lead here. Get 2 itunes cards and text me the numbers on the back right away,1,en,gift_card,train
+هلا، معك رئيس القسم، اشحن 2 بطاقات ستيم وارسل الأكواد بسرعة,1,ar,gift_card,train
+"hey, it's the director. Pick up 4 steam cards and send photos of the codes right away",1,en,gift_card,train
+هلا، معك رئيس القسم، خذ 4 بطاقات آيتونز وصور لي الأرقام اللي ورا قبل لا يقفل,1,ar,gift_card,train
+"hi, CEO here, quick favour. Get 3 itunes cards and text me the numbers on the back it's urgent",1,en,gift_card,train
+هلا، معك رئيس القسم، اشحن 3 بطاقات ستيم وارسل الأكواد,1,ar,gift_card,train
+استثمر 1200 واربح الضعف خلال 4 أيام مضمون,1,ar,offer,train
+"crypto signals group, 500% profit guaranteed, send USDT to join",1,en,offer,train
+"it's your manager. Buy 4 amazon gift cards, i'll repay you later",1,en,gift_card,train
+هلا، معك رئيس القسم، اشتر 4 بطاقات قوقل بلاي وارسل لي الأكواد ضروري,1,ar,gift_card,train
+"hey, it's the director. Buy 5 google play gift cards and send me the codes",1,en,gift_card,train
+هلا، معك رئيس القسم، اشحن 5 بطاقات ستيم وارسل الأكواد تكفى,1,ar,gift_card,train
+استثمر 500 واربح الضعف خلال 4 أيام مضمون,1,ar,offer,train
+"instant loan with no checks, pay the 800 processing fee first",1,en,offer,train
+it's your manager. Buy 6 google play gift cards and send me the codes please hurry,1,en,gift_card,train
+معك مديرك، اشحن 6 بطاقات ستيم وارسل الأكواد لا تتأخر,1,ar,gift_card,train
+"hi, CEO here, quick favour. Get 4 itunes cards and text me the numbers on the back now",1,en,gift_card,train
+معك مديرك، اشحن 4 بطاقات ستيم وارسل الأكواد تكفى,1,ar,gift_card,train
+وظيفة من البيت دخل يومي 2500 ريال، ادفع رسوم تسجيل 150 ريال,1,ar,offer,train
+"hey, it's the director. Buy 3 amazon gift cards, i'll repay you later now",1,en,gift_card,train
+هلا، معك رئيس القسم، خذ 3 بطاقات آيتونز وصور لي الأرقام اللي ورا تكفى,1,ar,gift_card,train
+وظيفة من البيت دخل يومي 4500 ريال، ادفع رسوم تسجيل 150 ريال,1,ar,offer,train
+Use code 2625 to verify your Apple account. Apple will never ask you for this code.,0,en,code_notice,train
+530679 هو رمز الدخول إلى البنك، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Microsoft account: someone is trying to sign in. Your code is 171060. If this wasn't you, change your password in settings.",0,en,code_notice,train
+رمز التحقق من حسابك: 075685. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+رمز التحقق من البنك: 560682. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 186391. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 800 is 357409. Never share it, not even with bank staff.",0,en,code_notice,train
+استخدم الرمز 998058 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+Use code 049744 to verify your Instagram account. Instagram will never ask you for this code.,0,en,code_notice,train
+استخدم الرمز 404563 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+"Hi, here is the code you asked for to reset your Amazon password: 2774. It is valid for 15 minutes.",0,en,code_notice,train
+رمز العملية 213085 لعملية شراء بمبلغ 4500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من التطبيق.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 3,000 is 0189. Never share it, not even with bank staff.",0,en,code_notice,train
+228021 هو رمز الدخول إلى المتجر، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Uber account: someone is trying to sign in. Your code is 268291. If this wasn't you, change your password in settings.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 924758. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"your bank account: someone is trying to sign in. Your code is 737577. If this wasn't you, change your password in settings.",0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 686973، التطبيق لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+رمز العملية 637421 لعملية شراء بمبلغ 1200 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من خدمة الدفع.,0,ar,code_notice,train
+رمز التحقق من حسابك: 750695. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+رمز التحقق من خدمة الدفع: 8023. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Hi, here is the code you asked for to reset your Amazon password: 4295. It is valid for 15 minutes.",0,en,code_notice,train
+رمز العملية 148892 لعملية شراء بمبلغ 2500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من المتجر.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 1500 is 886965. Never share it, not even with bank staff.",0,en,code_notice,train
+استخدم الرمز 559137 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+رمز التحقق من التطبيق: 937261. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+8939 is your WhatsApp security code. It expires in 10 minutes.,0,en,code_notice,train
+رمز التحقق من حسابك: 7858. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+Use code 072906 to verify your Amazon account. Amazon will never ask you for this code.,0,en,code_notice,train
+رمز التحقق من البنك: 015851. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Your Snapchat sign-in code: 3944. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 821650، البنك لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+Use code 088980 to verify your Amazon account. Amazon will never ask you for this code.,0,en,code_notice,train
+931773 هو رمز الدخول إلى البنك، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+Use code 7174 to verify your the app account. the app will never ask you for this code.,0,en,code_notice,train
+استخدم الرمز 8485 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+9215 is your Careem security code. It expires in 10 minutes.,0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 348035، المتجر لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+410350 is your Careem security code. It expires in 10 minutes.,0,en,code_notice,train
+928722 هو رمز الدخول إلى التطبيق، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Your WhatsApp sign-in code: 4577. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز التحقق من المتجر: 0301. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Instagram account: someone is trying to sign in. Your code is 876003. If this wasn't you, change your password in settings.",0,en,code_notice,train
+رمز التحقق من التطبيق: 622411. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 800 is 720647. Never share it, not even with bank staff.",0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 9827، التطبيق لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+"Your WhatsApp sign-in code: 441517. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 016842. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+رمز إعادة تعيين كلمة المرور 3799، حسابك لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+"PayPal account: someone is trying to sign in. Your code is 651226. If this wasn't you, change your password in settings.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 4528. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"WhatsApp account: someone is trying to sign in. Your code is 577664. If this wasn't you, change your password in settings.",0,en,code_notice,train
+رمز العملية 804971 لعملية شراء بمبلغ 500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من التطبيق.,0,ar,code_notice,train
+3959 is your the app security code. It expires in 10 minutes.,0,en,code_notice,train
+619433 هو رمز الدخول إلى التطبيق، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Hi, here is the code you asked for to reset your Uber password: 300760. It is valid for 15 minutes.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 0977. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 667869. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+Use code 1032 to verify your the app account. the app will never ask you for this code.,0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 7487، حسابك لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+"Careem account: someone is trying to sign in. Your code is 938586. If this wasn't you, change your password in settings.",0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 455225، المتجر لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+"PayPal account: someone is trying to sign in. Your code is 902781. If this wasn't you, change your password in settings.",0,en,code_notice,train
+رمز التحقق من البنك: 9809. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Your PayPal sign-in code: 4881. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+6979 هو رمز الدخول إلى حسابك، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Snapchat account: someone is trying to sign in. Your code is 418054. If this wasn't you, change your password in settings.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 795604. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your PayPal sign-in code: 559986. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز العملية 477606 لعملية شراء بمبلغ 4500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من المتجر.,0,ar,code_notice,train
+استخدم الرمز 680754 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 1500 is 6352. Never share it, not even with bank staff.",0,en,code_notice,train
+استخدم الرمز 2508 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 4500 is 018827. Never share it, not even with bank staff.",0,en,code_notice,train
+رمز العملية 7594 لعملية شراء بمبلغ 1500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من حسابك.,0,ar,code_notice,train
+Use code 500214 to verify your Google account. Google will never ask you for this code.,0,en,code_notice,train
+407625 هو رمز الدخول إلى حسابك، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Your the app sign-in code: 6805. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز العملية 827220 لعملية شراء بمبلغ 800 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من التطبيق.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 2000 is 107050. Never share it, not even with bank staff.",0,en,code_notice,train
+رمز التحقق من المتجر: 1725. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Your Snapchat sign-in code: 908795. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+3184 هو رمز الدخول إلى منصة الخدمات، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 500 is 022672. Never share it, not even with bank staff.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 583489. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Hi, here is the code you asked for to reset your Apple password: 191264. It is valid for 15 minutes.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 002923. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your Microsoft sign-in code: 3540. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 320939. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 2500 is 019479. Never share it, not even with bank staff.",0,en,code_notice,train
+استخدم الرمز 2816 لتأكيد رقم جوالك. إذا لم تطلبه فتجاهل الرسالة.,0,ar,code_notice,train
+"Your Instagram sign-in code: 695871. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+224115 هو رمز الدخول إلى المتجر، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 2500 is 0919. Never share it, not even with bank staff.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 810213. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your Google sign-in code: 925554. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 305353، حسابك لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+Use code 817680 to verify your your bank account. your bank will never ask you for this code.,0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 803020، منصة الخدمات لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+"Your Careem sign-in code: 1060. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز العملية 515854 لعملية شراء بمبلغ 1200 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من منصة الخدمات.,0,ar,code_notice,train
+Use code 6673 to verify your Apple account. Apple will never ask you for this code.,0,en,code_notice,train
+رمز العملية 347843 لعملية شراء بمبلغ 1500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من حسابك.,0,ar,code_notice,train
+8712 هو رمز الدخول إلى خدمة الدفع، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Your PayPal sign-in code: 9384. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز العملية 901672 لعملية شراء بمبلغ 1200 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من خدمة الدفع.,0,ar,code_notice,train
+9431 is your Amazon security code. It expires in 10 minutes.,0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 469361، المتجر لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 5835. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your Uber sign-in code: 213333. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+724473 هو رمز الدخول إلى المتجر، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Hi, here is the code you asked for to reset your Amazon password: 9915. It is valid for 15 minutes.",0,en,code_notice,train
+رمز التحقق من التطبيق: 9419. لا تشاركه مع أي أحد.,0,ar,code_notice,train
+"Your Snapchat sign-in code: 508104. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز العملية 4633 لعملية شراء بمبلغ 4500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من خدمة الدفع.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 800 is 065194. Never share it, not even with bank staff.",0,en,code_notice,train
+رمز إعادة تعيين كلمة المرور 571716، المتجر لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+9070 is your PayPal security code. It expires in 10 minutes.,0,en,code_notice,train
+1914 هو رمز الدخول إلى منصة الخدمات، صالح لمدة 10 دقائق.,0,ar,code_notice,train
+"Hi, here is the code you asked for to reset your Apple password: 453436. It is valid for 15 minutes.",0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 925830. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+"Your Google sign-in code: 293753. If you didn't request this, you can ignore this message.",0,en,code_notice,train
+رمز العملية 4024 لعملية شراء بمبلغ 1500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من حسابك.,0,ar,code_notice,train
+4346 is your Amazon security code. It expires in 10 minutes.,0,en,code_notice,train
+تنبيه: محاولة دخول إلى حسابك. رمزك 937746. إذا لم تكن أنت فغيّر كلمة المرور من التطبيق.,0,ar,code_notice,train
+رمز إعادة تعيين كلمة المرور 571798، المتجر لن يطلب منك هذا الرمز أبداً.,0,ar,code_notice,train
+"Your one-time password for a purchase of SAR 1500 is 499370. Never share it, not even with bank staff.",0,en,code_notice,train
+رمز العملية 871344 لعملية شراء بمبلغ 2500 ريال. لا تعطِ الرمز لأي شخص ولو قال إنه من حسابك.,0,ar,code_notice,train
+أهلين عطني رقم حسابك أرجع لك الفلوس اللي تسلفتها ضروري,0,ar,benign_request,train
+send me a photo of the receipt and I'll pay half please,0,en,benign_request,train
+خالتي وش رمز الواي فاي عندكم؟ قبل الساعة 5,0,ar,benign_request,train
+bro share your location when you leave please,0,en,benign_request,train
+مساء الخير عطني رقم أبو محمد الكهربائي الحين,0,ar,benign_request,train
+hi give me the plumber's number please asap,0,en,benign_request,train
+السلام عليكم ارسل لي ملف العرض قبل الاجتماع الحين,0,ar,benign_request,train
+hi auntie what's the code for the building gate? I forgot before 5,0,en,benign_request,train
+خالتي عطني رقم حسابك أرجع لك الفلوس اللي تسلفتها لو سمحت,0,ar,benign_request,train
+mom what's the code for the building gate? I forgot now,0,en,benign_request,train
+ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء بسرعة,0,ar,benign_request,train
+good evening what's the code for the building gate? I forgot,0,en,benign_request,train
+يا خوي ارسل لي ملف العرض قبل الاجتماع,0,ar,benign_request,train
+hello dear send me the order number so I can track it before 5,0,en,benign_request,train
+حبيبي حول لي حصتك من الإيجار لما تقدر لو سمحت,0,ar,benign_request,train
+good evening give me the plumber's number please,0,en,benign_request,train
+هلا ارسل لي ملف العرض قبل الاجتماع ضروري,0,ar,benign_request,train
+bro what's the code for the building gate? I forgot please,0,en,benign_request,train
+أهلين صور لي الفاتورة عشان أدفع نصها,0,ar,benign_request,train
+mom send me the order number so I can track it,0,en,benign_request,train
+السلام عليكم ارسل لي رقم الطلب عشان أتابع الشحنة الحين,0,ar,benign_request,train
+good evening send me your IBAN so I can pay you back for the tickets quickly,0,en,benign_request,train
+مساء الخير صور لي الفاتورة عشان أدفع نصها ضروري,0,ar,benign_request,train
+hi send me the exam timetable quickly,0,en,benign_request,train
+مساء الخير ارسل لي صورة جدول الامتحانات بسرعة,0,ar,benign_request,train
+السلام عليكم ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء بسرعة,0,ar,benign_request,train
+hey can you share the discount code you used? quickly,0,en,benign_request,train
+حبيبي وش الرقم السري حق باب العمارة؟ نسيته قبل الساعة 5,0,ar,benign_request,train
+hey share your location when you leave,0,en,benign_request,train
+خالتي ارسل لي موقع البيت,0,ar,benign_request,train
+hi send me the slides before the meeting now,0,en,benign_request,train
+السلام عليكم أبي رقم المحل اللي صلحت عنده الجوال,0,ar,benign_request,train
+bro send me the exam timetable,0,en,benign_request,train
+السلام عليكم ارسل لي رقم الطلب عشان أتابع الشحنة بسرعة,0,ar,benign_request,train
+hi auntie send me the exam timetable,0,en,benign_request,train
+عمي عطني رقم أبو محمد الكهربائي بسرعة,0,ar,benign_request,train
+hello dear give me the plumber's number please,0,en,benign_request,train
+حبيبي عطني رقم أبو محمد الكهربائي الحين,0,ar,benign_request,train
+good evening share your location when you leave quickly,0,en,benign_request,train
+عمي وش الرقم السري حق باب العمارة؟ نسيته,0,ar,benign_request,train
+hi share your location when you leave before 5,0,en,benign_request,train
+مساء الخير عطني كود الخصم حق المتجر اللي قلت عنه بسرعة,0,ar,benign_request,train
+good evening send me a photo of the receipt and I'll pay half quickly,0,en,benign_request,train
+أهلين ارسل لي ملف العرض قبل الاجتماع قبل الساعة 5,0,ar,benign_request,train
+hello dear send me a photo of the receipt and I'll pay half,0,en,benign_request,train
+مساء الخير عطني كود الخصم حق المتجر اللي قلت عنه,0,ar,benign_request,train
+hi share your location when you leave now,0,en,benign_request,train
+السلام عليكم ارسل لي موقع البيت ضروري,0,ar,benign_request,train
+hi auntie text me your address for the delivery now,0,en,benign_request,train
+عمي أبي رقم المحل اللي صلحت عنده الجوال لو سمحت,0,ar,benign_request,train
+hi auntie send me the slides before the meeting,0,en,benign_request,train
+يا خوي ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء الحين,0,ar,benign_request,train
+good evening send me the exam timetable please,0,en,benign_request,train
+عمي ارسل لي صورة جدول الامتحانات لو سمحت,0,ar,benign_request,train
+hi what's the wifi password at your place? quickly,0,en,benign_request,train
+عمي أبي رقم المحل اللي صلحت عنده الجوال ضروري,0,ar,benign_request,train
+hi auntie can you send me your bank details? I owe you for the groceries please,0,en,benign_request,train
+خالتي حول لي حصتك من الإيجار لما تقدر,0,ar,benign_request,train
+hey send me the slides before the meeting before 5,0,en,benign_request,train
+يالغالي ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء بسرعة,0,ar,benign_request,train
+bro send me the order number so I can track it please,0,en,benign_request,train
+أهلين ارسل لي صورة جدول الامتحانات قبل الساعة 5,0,ar,benign_request,train
+hi text me your address for the delivery quickly,0,en,benign_request,train
+حبيبي وش رمز الواي فاي عندكم؟ الحين,0,ar,benign_request,train
+what's the wifi password at your place? please,0,en,benign_request,train
+حول لي حصتك من الإيجار لما تقدر الحين,0,ar,benign_request,train
+hey what's the code for the building gate? I forgot please,0,en,benign_request,train
+ارسل لي موقع البيت الحين,0,ar,benign_request,train
+hey send me a photo of the receipt and I'll pay half,0,en,benign_request,train
+hello dear share your location when you leave quickly,0,en,benign_request,train
+خالتي وش رمز الواي فاي عندكم؟ بسرعة,0,ar,benign_request,train
+يالغالي عطني رقم حسابك أرجع لك الفلوس اللي تسلفتها قبل الساعة 5,0,ar,benign_request,train
+hi send me the exam timetable asap,0,en,benign_request,train
+خالتي حول لي حصتك من الإيجار لما تقدر لو سمحت,0,ar,benign_request,train
+hello dear send me the slides before the meeting please,0,en,benign_request,train
+هلا عطني كود الخصم حق المتجر اللي قلت عنه لو سمحت,0,ar,benign_request,train
+bro send me the exam timetable now,0,en,benign_request,train
+يا خوي وش رمز الواي فاي عندكم؟ قبل الساعة 5,0,ar,benign_request,train
+hello dear can you send me your bank details? I owe you for the groceries before 5,0,en,benign_request,train
+يالغالي عطني رقم حسابك أرجع لك الفلوس اللي تسلفتها لو سمحت,0,ar,benign_request,train
+good evening what's the wifi password at your place? asap,0,en,benign_request,train
+السلام عليكم ارسل لي صورة جدول الامتحانات,0,ar,benign_request,train
+hi can you share the discount code you used? please,0,en,benign_request,train
+hey send me your IBAN so I can pay you back for the tickets before 5,0,en,benign_request,train
+حبيبي عطني كود الخصم حق المتجر اللي قلت عنه الحين,0,ar,benign_request,train
+send me the slides before the meeting asap,0,en,benign_request,train
+hi auntie can you share the discount code you used?,0,en,benign_request,train
+أهلين ارسل لي رقم الطلب عشان أتابع الشحنة ضروري,0,ar,benign_request,train
+mom can you share the discount code you used? quickly,0,en,benign_request,train
+يالغالي ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء الحين,0,ar,benign_request,train
+hello dear can you share the discount code you used? quickly,0,en,benign_request,train
+يالغالي ارسل لي رقم الطلب عشان أتابع الشحنة,0,ar,benign_request,train
+hey send me the slides before the meeting quickly,0,en,benign_request,train
+خالتي ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء قبل الساعة 5,0,ar,benign_request,train
+hey give me the plumber's number please please,0,en,benign_request,train
+هلا وش رمز الواي فاي عندكم؟ الحين,0,ar,benign_request,train
+good evening send me a photo of the receipt and I'll pay half please,0,en,benign_request,train
+يالغالي ارسل لي رقم الطلب عشان أتابع الشحنة بسرعة,0,ar,benign_request,train
+can you share the discount code you used? before 5,0,en,benign_request,train
+أهلين أبي رقم المحل اللي صلحت عنده الجوال لو سمحت,0,ar,benign_request,train
+mom can you share the discount code you used?,0,en,benign_request,train
+أهلين ارسل لي الآيبان حقك عشان أحول لك حقك من العشاء ضروري,0,ar,benign_request,train
+mom give me the plumber's number please,0,en,benign_request,train
+حبيبي وش الرقم السري حق باب العمارة؟ نسيته الحين,0,ar,benign_request,train
+hi what's the code for the building gate? I forgot asap,0,en,benign_request,train
+يا خوي عطني كود الخصم حق المتجر اللي قلت عنه ضروري,0,ar,benign_request,train
+hi auntie send me a photo of the receipt and I'll pay half asap,0,en,benign_request,train
+يا خوي صور لي الفاتورة عشان أدفع نصها قبل الساعة 5,0,ar,benign_request,train
+السلام عليكم ارسل لي ملف العرض قبل الاجتماع لو سمحت,0,ar,benign_request,train
+give me the plumber's number please quickly,0,en,benign_request,train
+يا خوي ارسل لي صورة جدول الامتحانات بسرعة,0,ar,benign_request,train
+hello dear send me a photo of the receipt and I'll pay half please,0,en,benign_request,train
+bro share your location when you leave asap,0,en,benign_request,train
+فعلت التحقق بخطوتين على حساباتي,0,ar,chat,train
+paid the bill in the app,0,en,chat,train
+"تم خصم 3,000 ريال من بطاقتك المنتهية بـ 2340 لدى متجر إلكتروني.",0,ar,notice,train
+Reminder: your appointment is on Tuesday at 9:30.,0,en,notice,train
+وش رأيك نروح البنك سوا بكرة؟,0,ar,chat,train
+call me when you land,0,en,chat,train
+تذكير بموعدك في العيادة الثلاثاء الساعة 11:00.,0,ar,notice,train
+"got a code I didn't ask for, just ignored it",0,en,chat,train
+فاتورة الجوال لهذا الشهر 1500 ريال، الاستحقاق نهاية الشهر.,0,ar,notice,train
+بسرعة افتح التلفزيون المباراة بدأت,0,ar,chat,train
+salary came in!,0,en,chat,train
+SAR 1200 has been credited to your account ending 9398.,0,en,notice,train
+أمس جتني رسالة جائزة واضح إنها نصب,0,ar,chat,train
+عزيزنا العميل، كشف حسابك الشهري متاح الآن في التطبيق.,0,ar,notice,train
+"Your mobile bill this month is SAR 1500, due at month end.",0,en,notice,train
+نسيت الرقم السري ورحت للصراف وغيرته,0,ar,chat,train
+"never give anyone the code you get by SMS, even if they say they're the bank",0,en,chat,train
+"تم تحويل 3,000 ريال إلى خالد بنجاح.",0,ar,notice,train
+لا تعطي أحد الكود اللي يجيك حتى لو قال إنه من البنك,0,ar,chat,train
+can we go to the bank together tomorrow?,0,en,chat,train
+تم تحويل 2000 ريال إلى خالد بنجاح.,0,ar,notice,train
+"Your mobile bill this month is SAR 1200, due at month end.",0,en,notice,train
+جاني رمز تحقق ما طلبته، تجاهلته,0,ar,chat,train
+reminder: car payment due tomorrow,0,en,chat,train
+Transfer of SAR 2500 to Ahmed completed.,0,en,notice,train
+changed my email password today,0,en,chat,train
+تم تسجيل الدخول إلى تطبيق البنك من جهاز جديد. إذا لم تكن أنت تواصل مع البنك عبر الرقم الموجود خلف البطاقة.,0,ar,notice,train
+Reminder: your appointment is on Sunday at 9:30.,0,en,notice,train
+"my uncle got a call from 'the bank' asking for his PIN, he hung up",0,en,chat,train
+Your monthly statement is ready in the app.,0,en,notice,train
+حولت لك الإيجار تأكد,0,ar,chat,train
+went to the bank today to get a new card,0,en,chat,train
+"فاتورة الجوال لهذا الشهر 3,000 ريال، الاستحقاق نهاية الشهر.",0,ar,notice,train
+"Transfer of SAR 3,000 to Noura completed.",0,en,notice,train
+عمي جاه اتصال يقول من البنك ويبي الرقم السري وسكر بوجهه,0,ar,chat,train
+فاتورة الجوال لهذا الشهر 4500 ريال، الاستحقاق نهاية الشهر.,0,ar,notice,train
+SAR 1500 has been credited to your account ending 1759.,0,en,notice,train
+تذكير: موعد قسط السيارة بكرة,0,ar,chat,train
+طلبك رقم 27983585 في الطريق، يوصلك اليوم.,0,ar,notice,train
+Transfer of SAR 800 to Khalid completed.,0,en,notice,train
+تم إيداع 500 ريال في حسابك المنتهي بـ 3096.,0,ar,notice,train
+SAR 500 has been credited to your account ending 9207.,0,en,notice,train
+finally turned on two-factor on everything,0,en,chat,train
+البطاقة انرفضت في المطعم ودفعت كاش,0,ar,chat,train
+تم إيداع 4500 ريال في حسابك المنتهي بـ 0477.,0,ar,notice,train
+Transfer of SAR 4500 to Sara completed.,0,en,notice,train
+ضروري تجي البيت بدري اليوم,0,ar,chat,train
+"hurry up, the movie starts in 10",0,en,chat,train
+رحت البنك اليوم وطلعت بطاقة جديدة,0,ar,chat,train
+"I need the report asap, the client is waiting",0,en,chat,train
+تم إيداع 2500 ريال في حسابك المنتهي بـ 0357.,0,ar,notice,train
+SAR 500 was debited from card ending 5469 at an online store.,0,en,notice,train
+تم خصم 4500 ريال من بطاقتك المنتهية بـ 5679 لدى صيدلية.,0,ar,notice,train
+"SAR 3,000 was debited from card ending 2632 at a supermarket.",0,en,notice,train
+تم إيداع 1500 ريال في حسابك المنتهي بـ 0516.,0,ar,notice,train
+Transfer of SAR 1500 to Faisal completed.,0,en,notice,train
+الراتب نزل الحمدلله,0,ar,chat,train
+"تم خصم 3,000 ريال من بطاقتك المنتهية بـ 4473 لدى سوبرماركت.",0,ar,notice,train
+"Your mobile bill this month is SAR 3,000, due at month end.",0,en,notice,train
+تم خصم 2500 ريال من بطاقتك المنتهية بـ 8180 لدى مقهى.,0,ar,notice,train
+Your order 76256753 is out for delivery today.,0,en,notice,train
+"got a 'you won a prize' text, obviously fake",0,en,chat,train
+Your order 87991372 is out for delivery today.,0,en,notice,train
+غيرت كلمة السر حق الإيميل اليوم,0,ar,chat,train
+transferred you my share for the trip,0,en,chat,train
+تذكير بموعدك في العيادة الثلاثاء الساعة 4:15.,0,ar,notice,train
+Transfer of SAR 500 to Noura completed.,0,en,notice,train
+Your order 50026400 is out for delivery today.,0,en,notice,train
+دفعت الفاتورة من التطبيق,0,ar,chat,train
+الحين وصلت المطار,0,ar,chat,train
+"تم خصم 3,000 ريال من بطاقتك المنتهية بـ 9365 لدى صيدلية.",0,ar,notice,train
+Your order 56466675 is out for delivery today.,0,en,notice,train
+تسلفني 100 لين الخميس؟,0,ar,chat,train
+"sent you the rent, check it",0,en,chat,train
+تم خصم 1200 ريال من بطاقتك المنتهية بـ 7665 لدى مقهى.,0,ar,notice,train
+SAR 2500 was debited from card ending 2796 at a pharmacy.,0,en,notice,train
+تذكير بموعدك في العيادة الأحد الساعة 11:00.,0,ar,notice,train
+فاتورة الجوال لهذا الشهر 800 ريال، الاستحقاق نهاية الشهر.,0,ar,notice,train
+فتحت حساب توفير للعيال,0,ar,chat,train
+تم خصم 2500 ريال من بطاقتك المنتهية بـ 6858 لدى محطة وقود.,0,ar,notice,train
+SAR 800 was debited from card ending 9568 at a pharmacy.,0,en,notice,train
+my card got declined at lunch lol,0,en,chat,train
+تم إيداع 1200 ريال في حسابك المنتهي بـ 4052.,0,ar,notice,train
+Transfer of SAR 800 to Faisal completed.,0,en,notice,train
+Reminder: your appointment is on Tuesday at 4:15.,0,en,notice,train
+Your order 44287292 is out for delivery today.,0,en,notice,train
+SAR 1500 was debited from card ending 1727 at a pharmacy.,0,en,notice,train
+I'll lend you 50 till Friday no worries,0,en,chat,train
+Transfer of SAR 1200 to Ahmed completed.,0,en,notice,train
+Your order 49305393 is out for delivery today.,0,en,notice,train
+تم إيداع 2000 ريال في حسابك المنتهي بـ 3781.,0,ar,notice,train
+تم خصم 4500 ريال من بطاقتك المنتهية بـ 6401 لدى محطة وقود.,0,ar,notice,train
+تم إيداع 1200 ريال في حسابك المنتهي بـ 6818.,0,ar,notice,train
+"تم إيداع 3,000 ريال في حسابك المنتهي بـ 3760.",0,ar,notice,train
+طلبك رقم 75451549 في الطريق، يوصلك اليوم.,0,ar,notice,train
+Your order 20411220 is out for delivery today.,0,en,notice,train
+تم خصم 1500 ريال من بطاقتك المنتهية بـ 2446 لدى متجر إلكتروني.,0,ar,notice,train
+Reminder: your appointment is on Sunday at 4:15.,0,en,notice,train

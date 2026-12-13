@@ -107,6 +107,11 @@ def load_sets():
 
 
 def get_scorer():
+    """The phone's scorer: the context model when it is trained (model/tx), else the word model."""
+    if (ROOT / "model/tx/fatin_tx.int8.onnx").exists():
+        from model.tx_infer import TxScorer
+        tx = TxScorer()
+        return lambda texts: [tx.result(t) for t in texts]
     import joblib
 
     from model.scoring import combine

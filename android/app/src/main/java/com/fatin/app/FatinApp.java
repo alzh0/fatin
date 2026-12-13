@@ -24,10 +24,52 @@ public final class FatinApp {
             synchronized (FatinApp.class) {
                 if (engine == null) {
                     engine = new FatinEngine(readAsset(ctx, "www/rules/fatin_rules.json"), readAsset(ctx, "www/model/fatin_model.json"));
+                    loadContextModel(ctx.getApplicationContext(), engine);
                 }
             }
         }
         return engine;
+    }
+
+    private static volatile TxModel txModel;
+    private static volatile String txParams;
+
+    /** Loads the on-device context model in the background (about a second). Until it is ready,
+     *  or if this phone can't run it, the word model is used, so checks never wait or fail. */
+    private static void loadContextModel(Context app, FatinEngine eng) {
+        new Thread(() -> {
+            try (InputStream vocab = app.getAssets().open("tx/fatin_vocab.txt")) {
+                long t0 = System.currentTimeMillis();
+                TxModel m = new TxModel(readBytes(app, "tx/fatin_tx.int8.onnx"), vocab);
+                String prm = readAsset(app, "tx/fatin_tx_params.json");
+                m.prob("warm up");
+                txModel = m;
+                txParams = prm;
+                eng.setContextModel(m::prob, prm);
+                android.util.Log.d("Fatin", "context model ready in " + (System.currentTimeMillis() - t0) + " ms");
+            } catch (Throwable e) {
+                android.util.Log.w("Fatin", "context model unavailable, using word model", e);
+            }
+        }, "fatin-tx-load").start();
+    }
+
+    /** Scam probability from the context model, or -1 if it isn't loaded. */
+    static float txProb(String text) {
+        TxModel m = txModel;
+        if (m == null) return -1f;
+        try { return m.prob(text); } catch (Exception e) { return -1f; }
+    }
+
+    static String txParams() { return txModel == null ? "" : txParams; }
+
+    static byte[] readBytes(Context ctx, String path) throws java.io.IOException {
+        try (InputStream in = ctx.getAssets().open(path)) {
+            ByteArrayOutputStream out = new ByteArrayOutputStream();
+            byte[] buf = new byte[65536];
+            int n;
+            while ((n = in.read(buf)) > 0) out.write(buf, 0, n);
+            return out.toByteArray();
+        }
     }
 
     static String readAsset(Context ctx, String path) {
@@ -115,7 +157,8 @@ public final class FatinApp {
         FatinEngine.Result r = engine(ctx).analyze(text);
         // Everyday chats: a "suspicious" score from wording alone, with no rule or link evidence,
         // is too weak to interrupt anyone. Count it as checked, but don't flag it.
-        if (!force && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
+        // (Only for the word model: the context model reads the whole sentence, so its score stands.)
+        if (!force && "tfidf".equals(r.model) && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
         android.util.Log.d("Fatin", "checked message from " + source + ": " + r.verdict + " " + r.score);
         FatinStats.record(ctx, source, r.verdict, r.score, text, true);
         if (!"safe".equals(r.verdict)) postAlert(ctx, source, text, r);
