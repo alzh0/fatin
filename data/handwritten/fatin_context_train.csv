@@ -713,7 +713,6 @@ Transfer of SAR 4500 to Sara completed.,0,en,notice,train
 "hurry up, the movie starts in 10",0,en,chat,train
 رحت البنك اليوم وطلعت بطاقة جديدة,0,ar,chat,train
 "I need the report asap, the client is waiting",0,en,chat,train
-تم إيداع 2500 ريال في حسابك المنتهي بـ 0357.,0,ar,notice,train
 SAR 500 was debited from card ending 5469 at an online store.,0,en,notice,train
 تم خصم 4500 ريال من بطاقتك المنتهية بـ 5679 لدى صيدلية.,0,ar,notice,train
 "SAR 3,000 was debited from card ending 2632 at a supermarket.",0,en,notice,train
@@ -899,7 +898,6 @@ Your card has been BLOCKED due to unusual activity. Verify now to restore access
 "Dear customer, your account is suspended. Update your details within 24h: bit.ly/acc-rstr",1,en,banking:fake_account_suspended,train
 "This is the bank fraud team. We detected a SAR 5,200 transfer. Please read me the 6-digit code we just sent so we can cancel it.",1,en,banking:fake_bank_call,train
 "Hi, I need your full card number, expiry and CVV to send you the refund",1,en,banking:card_details_request,train
-"hey sorry I sent my verification code to your number by mistake, can you forward it to me?",1,en,banking:otp_request,train
 Security alert: unauthorized login detected. Confirm your identity by entering your PIN here: secure-login-sa.xyz,1,en,banking:fake_login_alert,train
 You have a pending refund of SAR 540. Claim it by entering your card details at refunds-bank-sa.info,1,en,banking:fake_refund,train
 Call us immediately on 0501111111 and provide the code you receive to keep your account active.,1,en,banking:fake_bank_call,train
@@ -1146,7 +1144,6 @@ Dad can you send me some money for gas? Running low,0,en,chats:family_money_norm
 مسابقة متابعين: عشان نرسل لك الهدية نحتاج كود التحقق من واتساب عشان نوثق رقمك,1,ar,codes:otp_prize_pretext,train
 مبروك ربحت ٥٠٠٠ ريال من برنامج ولاء! تواصل معنا وزودنا بالكود المرسل لجوالك لاستلام الجائزة,1,ar,codes:otp_prize_pretext,train
 اخوي انا مندوب التوصيل، النظام يطلب كود من رسايل البنك عشان اسلمك الطلب، ارسله لي بالواتس,1,ar,codes:otp_prize_pretext,train
-رمز التحقق الخاص بك هو 482915. لا تشارك هذا الرمز مع أي شخص. صالح لمدة 5 دقائق.,0,ar,codes:otp_genuine_notice,train
 رمزك لتسجيل الدخول: 730642. لن نطلب منك هذا الرمز أبدا عبر الهاتف أو الرسائل.,0,ar,codes:otp_genuine_notice,train
 أبشر: رمز التحقق 5819. لا تشاركه مع أحد حتى لو ادعى أنه موظف حكومي.,0,ar,codes:otp_genuine_notice,train
 نفاذ: رمز الدخول الخاص بك 9034. إذا لم تطلب هذا الرمز تجاهل هذه الرسالة.,0,ar,codes:otp_genuine_notice,train
@@ -1527,7 +1524,6 @@ Thank you for subscribing to our offers. We will never ask for your password or 
 عيال، الطيارة تأخرت ساعتين، لا تجون المطار بدري,0,ar,services:family_chat,train
 تذكير: آخر موعد لسداد قسط الاشتراك في النادي الرياضي نهاية الشهر. يمكنك الدفع في الاستقبال.,0,ar,services:subscription_notice,train
 Your parcel could not be delivered due to an unpaid shipping fee of 2.00 SAR. Pay within 24h to avoid return: https://parcel-fee-sa.top/track,1,en,services:parcel_fee,train
-FINAL NOTICE: You have an outstanding traffic fine of SAR 750. Failure to pay today will result in vehicle impoundment. Pay now: http://ksa-fines-portal.online,1,en,services:fake_fine,train
 "Hi this is the courier, I'm outside with your package. The system sent you a 6 digit code, please send it to me so I can mark it delivered",1,en,services:courier_otp,train
 Your visa application has been flagged. Pay the 250 SAR verification fee within 6 hours or your visa will be cancelled: bit.ly/visa-chk22,1,en,services:visa_threat,train
 We were unable to process your subscription payment. Update your billing info to keep your account active: http://stream-acct-billing.co/update,1,en,services:subscription_billing,train
