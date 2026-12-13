@@ -107,12 +107,13 @@ def load_sets():
 
 
 def get_scorer():
-    """The phone's scorer: the context model when it is trained (model/tx), else the word model."""
+    """The phone's scorer: word model + context model averaged when model/tx exists, else the word model."""
+    import joblib
     if (ROOT / "model/tx/fatin_tx.int8.onnx").exists():
         from model.tx_infer import TxScorer
         tx = TxScorer()
-        return lambda texts: [tx.result(t) for t in texts]
-    import joblib
+        word = joblib.load(ROOT / "model/artifacts/fatin_clf.joblib")["pipeline"]
+        return lambda texts: [tx.result(t, float(w)) for t, w in zip(texts, word.predict_proba(texts)[:, 1])]
 
     from model.scoring import combine
     from rules.engine import analyze

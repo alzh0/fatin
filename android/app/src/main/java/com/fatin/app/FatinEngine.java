@@ -405,7 +405,13 @@ public final class FatinEngine {
         if (ctx != null) {
             try { r.prob = ctx.prob(text); prm = contextParams; r.model = "tx"; } catch (Exception e) { r.prob = -1; }
         }
-        if (r.prob < 0) r.prob = predictProb(text);
+        double word = predictProb(text);
+        if (r.prob < 0) r.prob = word;
+        else {
+            // Shipped setting: average the context model with the word model (best on the unseen test set)
+            double mw = prm.containsKey("mix_word") ? p(prm, "mix_word") : 0.5;
+            r.prob = mw * word + (1 - mw) * r.prob;
+        }
         r.ruleScore = ruleScore(r.hits);
         return combine(r, prm);
     }

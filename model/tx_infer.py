@@ -34,10 +34,15 @@ class TxScorer:
     def probs(self, texts):
         return [self.prob(t) for t in texts]
 
-    def result(self, text: str) -> dict:
+    def result(self, text: str, word_prob=None) -> dict:
+        """With word_prob: the shipped mix (average with the word model)."""
         from model.scoring import combine
         from rules.engine import analyze
-        return combine(self.prob(text), analyze(text)["hits"], self.params)
+        p = self.prob(text)
+        if word_prob is not None:
+            mw = (self.params or {}).get("mix_word", 0.5)
+            p = mw * word_prob + (1 - mw) * p
+        return combine(p, analyze(text)["hits"], self.params)
 
     def verdict(self, text: str) -> str:
         return self.result(text)["verdict"]

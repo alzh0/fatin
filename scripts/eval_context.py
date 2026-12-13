@@ -78,7 +78,7 @@ def mix_verdicts(rows):
     tx = TxScorer(TXDIR)
     texts = [r["text"] for r in rows]
     pw = pipe.predict_proba(texts)[:, 1]
-    return [combine((float(a) + tx.prob(t)) / 2, analyze(t)["hits"], tx.params)["verdict"] for t, a in zip(texts, pw)]
+    return [tx.result(t, float(a))["verdict"] for t, a in zip(texts, pw)]
 
 
 def main():

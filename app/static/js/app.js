@@ -114,7 +114,11 @@
     const ctx = contextModel();
     if (ctx) {
       const p = Number(native.txProb(text));
-      if (p >= 0) { clf = { prob: p, top: [] }; params = ctx; }
+      if (p >= 0) {
+        const mw = ctx.mix_word ?? 0.5; // average with the word model, as on the phone's background check
+        clf = { prob: mw * clf.prob + (1 - mw) * p, top: clf.top };
+        params = ctx;
+      }
     }
     const report = FatinScorer.buildReport(text, ruleResult, clf, params, state.categories, lang);
     report.ms = performance.now() - t0;
