@@ -14,7 +14,7 @@ import java.util.regex.Pattern;
 /**
  * SentencePiece-style Unigram tokenizer for the on-device context model.
  * Matches model/tx/tokenizer.json (HF tokenizers) exactly:
- *   NFKC, whitespace runs -> " ", trim, then "▁" word marks (prepend always, split),
+ *   NFKC, drop invisible marks/tatweel/diacritics, whitespace runs -> " ", trim, then "▁" word marks (prepend always, split),
  *   Viterbi over the vocabulary scores, unknown characters -> <unk> (consecutive ones fused),
  *   then <s> ... </s>, at most MAX_LEN ids.
  * Plain Java (no Android classes) so tests can run it with javac.
@@ -24,6 +24,7 @@ public final class TxTokenizer {
     static final int BOS = 0, EOS = 2, UNK = 3;
     private static final char MARK = '▁';
     private static final Pattern WS = Pattern.compile("(?U)\\s+");
+    private static final Pattern INVISIBLE = Pattern.compile("[\\u00AD\\u0640\\u064B-\\u065F\\u0670\\u200B-\\u200F\\u202A-\\u202E\\u2060-\\u206F\\uFEFF]");
 
     private final HashMap<String, Integer> ids = new HashMap<>();
     private final float[] scores;
@@ -58,6 +59,7 @@ public final class TxTokenizer {
 
     static String normalize(String text) {
         String t = Normalizer.normalize(text, Normalizer.Form.NFKC);
+        t = INVISIBLE.matcher(t).replaceAll("");
         t = WS.matcher(t).replaceAll(" ");
         int a = 0, b = t.length();
         while (a < b && t.charAt(a) == ' ') a++;

@@ -83,6 +83,8 @@ def prune_tokenizer(tok_json: dict, keep_top: int) -> tuple[dict, list[int]]:
     # NFKC, any run of whitespace -> one space, trim; then SentencePiece-style "▁" word marks.
     new["normalizer"] = {"type": "Sequence", "normalizers": [
         {"type": "NFKC"},
+        # invisible characters, tatweel and Arabic diacritics carry no meaning but break words apart
+        {"type": "Replace", "pattern": {"Regex": "[\\u00AD\\u0640\\u064B-\\u065F\\u0670\\u200B-\\u200F\\u202A-\\u202E\\u2060-\\u206F\\uFEFF]"}, "content": ""},
         {"type": "Replace", "pattern": {"Regex": "\\s+"}, "content": " "},
         {"type": "Strip", "strip_left": True, "strip_right": True}]}
     new["pre_tokenizer"] = {"type": "Metaspace", "replacement": "\u2581", "prepend_scheme": "always", "split": True}
@@ -244,21 +246,37 @@ def main():
     # the full-precision model on the validation part, keep the most faithful small one.
     from model.tx_infer import TxScorer
     int8 = out / "fatin_tx.int8.onnx"
-    pv_full = predict(model, tok, Xv)
+    # fidelity sample: validation part + 1000 training messages (never the test sets)
+    fid = Xv + random.Random(a.seed + 1).sample(X, min(1000, len(X)))
+    pv_full = predict(model, tok, fid)
+    # recommended pre-processing (shape inference + graph clean-up) makes quantization more faithful
+    try:
+        from onnxruntime.quantization.shape_inference import quant_pre_process
+        pre = out / "fatin_tx.pre.onnx"
+        quant_pre_process(str(fp32), str(pre), skip_symbolic_shape=True)
+        src_model = pre
+    except Exception as e:
+        print("pre-processing skipped:", str(e)[:120])
+        src_model = fp32
+    import onnx
+    head_nodes = [n.name for n in onnx.load(str(src_model)).graph.node
+                  if n.op_type in ("MatMul", "Gemm") and ("classifier" in n.name or "pooler" in n.name)]
     candidates = {
         "per_channel": dict(per_channel=True, weight_type=QuantType.QInt8),
         "per_channel_reduce_range": dict(per_channel=True, reduce_range=True, weight_type=QuantType.QInt8),
         "per_channel_uint8": dict(per_channel=True, weight_type=QuantType.QUInt8),
         "per_tensor": dict(per_channel=False, weight_type=QuantType.QInt8),
         "matmul_only": dict(per_channel=True, weight_type=QuantType.QInt8, op_types_to_quantize=["MatMul"]),
+        "per_channel_fp32_head": dict(per_channel=True, weight_type=QuantType.QInt8, nodes_to_exclude=head_nodes),
+        "per_channel_fp32_head_reduce": dict(per_channel=True, reduce_range=True, weight_type=QuantType.QInt8, nodes_to_exclude=head_nodes),
     }
     trials = {}
     for name, kw in candidates.items():
         path = out / f"cand_{name}.onnx"
         try:
-            quantize_dynamic(str(fp32), str(path), **kw)
+            quantize_dynamic(str(src_model), str(path), **kw)
             path.replace(int8)
-            qv = TxScorer(out).probs(Xv)
+            qv = TxScorer(out).probs(fid)
             diffs = sorted(abs(x - z) for x, z in zip(qv, pv_full))
             flips = sum((x >= 0.5) != (z >= 0.5) for x, z in zip(qv, pv_full))
             trials[name] = {"max_diff": round(diffs[-1], 4), "p99_diff": round(diffs[int(len(diffs) * 0.99)], 4),
@@ -273,6 +291,8 @@ def main():
     (out / f"cand_{pick}.onnx").replace(int8)
     for k in candidates:
         (out / f"cand_{k}.onnx").unlink(missing_ok=True)
+    if src_model != fp32:
+        src_model.unlink(missing_ok=True)
     if not a.keep_fp32:
         fp32.unlink()
     report["quantization_trials"] = trials
