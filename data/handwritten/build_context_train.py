@@ -187,7 +187,8 @@ def main():
     dropped = 0
     # hand-written extra messages per topic (data/handwritten/extra/*.csv), same filter
     extra = []
-    for f in sorted(HERE.glob("extra*/*.csv")):
+    # Only the reviewed folders: extra/ (hand-written) and extra_llm/ (filtered AI-generated rows).
+    for f in sorted([*HERE.glob("extra/*.csv"), *HERE.glob("extra_llm/*.csv")]):
         for r in csv.DictReader(open(f, encoding="utf-8")):
             if r.get("text") and r.get("label") in ("0", "1"):
                 extra.append({"text": r["text"].strip(), "label": int(r["label"]), "lang": r.get("lang", ""), "category": f.stem + ":" + r.get("category", "")})
