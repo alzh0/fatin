@@ -47,6 +47,23 @@
             </intent-filter>
         </service>
 
+        <!-- Link guard: pick «فَطِن» as default browser; links are checked, then opened in the real browser. -->
+        <activity
+            android:name=".LinkGuardActivity"
+            android:exported="true"
+            android:excludeFromRecents="true"
+            android:noHistory="true"
+            android:taskAffinity=""
+            android:label="@string/link_guard_label">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <category android:name="android.intent.category.BROWSABLE" />
+                <data android:scheme="http" />
+                <data android:scheme="https" />
+            </intent-filter>
+        </activity>
+
         <!-- Incoming SMS -> checked on the device. -->
         <receiver
             android:name=".SmsReceiver"

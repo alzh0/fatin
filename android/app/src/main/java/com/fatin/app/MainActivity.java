@@ -164,6 +164,16 @@ public class MainActivity extends Activity {
             simulateFrom("رسائل (تجربة)", text);
         }
 
+        /** Opens Default apps so the user can pick «فَطِن» as browser (link guard). */
+        @JavascriptInterface
+        public void openLinkGuardSettings() {
+            try {
+                startActivity(new Intent(Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS));
+            } catch (Exception e) {
+                startActivity(new Intent(Settings.ACTION_SETTINGS));
+            }
+        }
+
         /** Demo: pretend a message arrived from SMS / WhatsApp / email, 3 seconds from now. */
         @JavascriptInterface
         public void simulateFrom(String source, String text) {

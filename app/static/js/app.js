@@ -24,6 +24,7 @@
       pBody: "يفحص إشعارات الرسائل (SMS وواتساب والبريد) على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
       pEnable: "فعّل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً يصل كأنه من:", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
       simSms: "SMS", simWa: "واتساب", simMail: "بريد إلكتروني",
+      lgBody: "فحص الروابط: اختر «فَطِن» كمتصفح افتراضي، وسيفحص كل رابط تضغط عليه قبل فتحه في متصفحك.", lgBtn: "فعّل فحص الروابط",
       sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
       sNone: "لا توجد تنبيهات بعد.", sPrivate: "هذه الأرقام محفوظة على جهازك فقط.", sReset: "تصفير",
       vScam: "احتيال", vSuspicious: "مشبوهة", sAuto: "تلقائي", sManual: "يدوي",
@@ -47,6 +48,7 @@
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
       pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Send a test alert as if it came from:", pTestSent: "A test alert will arrive in 3 seconds…",
       simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
+      lgBody: "Link guard: choose «فَطِن» as the default browser and every link you tap is checked before it opens in your browser.", lgBtn: "Turn on link guard",
       sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
       sNone: "No alerts yet.", sPrivate: "These numbers are stored on this phone only.", sReset: "Reset",
       vScam: "Scam", vSuspicious: "Suspicious", sAuto: "automatic", sManual: "manual",
@@ -338,6 +340,7 @@
   };
   if (native) {
     $("protectBtn").addEventListener("click", () => native.openProtectionSettings());
+    $("linkGuardBtn").addEventListener("click", () => native.openLinkGuardSettings && native.openLinkGuardSettings());
     document.querySelectorAll("[data-sim]").forEach((b) =>
       b.addEventListener("click", () => {
         const [src, text] = SIM[b.dataset.sim];

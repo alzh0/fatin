@@ -4,4 +4,5 @@
     <string name="listener_label">فَطِن – الحماية التلقائية من رسائل الاحتيال</string>
     <string name="channel_name">تنبيهات الاحتيال</string>
     <string name="channel_desc">تنبيه فوري عندما تصلك رسالة احتيال أو مشبوهة</string>
+    <string name="link_guard_label">فَطِن · فحص الروابط</string>
 </resources>
