@@ -1,0 +1,40 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.fatin.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.fatin.app'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            // Signed with the debug key so the hackathon APK installs directly.
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    // Keep JSON/JS assets uncompressed-friendly and readable.
+    androidResources { noCompress 'json' }
+}
+
+// The phone UI, rules and model are the SAME files as the web app (../app/static).
+// Copy them into the APK assets before every build so there is one source of truth.
+tasks.register('syncWebAssets', Copy) {
+    from("${rootDir}/../app/static") {
+        exclude 'sw.js'
+    }
+    into("${projectDir}/src/main/assets/www")
+}
+preBuild.dependsOn syncWebAssets

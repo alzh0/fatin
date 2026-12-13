@@ -20,6 +20,9 @@
       tClf: "احتمال الاحتيال حسب المصنّف", tRules: "درجة محرك القواعد", tFinal: "الدرجة النهائية",
       tFinalHow: (w) => `${w}% مصنّف + ${100 - w}% قواعد (+ حدود أمان)`, tCues: "أقوى مؤشرات المصنّف", tLink: "الرابط", tChecks: "الفحوصات", tNoLinks: "لا توجد روابط",
       loadErr: "تعذر تحميل الكاشف: ",
+      pTitle: "الحماية التلقائية", pOn: "مفعّلة: «فَطِن» يفحص الرسائل الواردة وينبهك فوراً", pOff: "غير مفعّلة",
+      pBody: "يفحص إشعارات الرسائل (SMS وواتساب والبريد) على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
+      pEnable: "فعّل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيه", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
     },
     en: {
       tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.",
@@ -36,6 +39,9 @@
       tClf: "AI classifier scam probability", tRules: "Rules engine score", tFinal: "Final score",
       tFinalHow: (w) => `${w}% classifier + ${100 - w}% rules (+ safety floors)`, tCues: "Strongest AI cues", tLink: "Link", tChecks: "Checks", tNoLinks: "No links found",
       loadErr: "Could not load the detector: ",
+      pTitle: "Automatic protection", pOn: "On: «فَطِن» checks incoming messages and alerts you instantly", pOff: "Off",
+      pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
+      pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Test an alert", pTestSent: "A test alert will arrive in 3 seconds…",
     },
   };
   let lang = localStorage.getItem("fatin-lang") || "ar";
@@ -52,6 +58,7 @@
     document.querySelectorAll("[data-i18n-title]").forEach((el) => (el.title = T(el.dataset.i18nTitle)));
     $("langBtn").textContent = lang === "ar" ? "EN" : "عربي";
     if (lastDemos.length) renderDemos(lastDemos);
+    refreshProtection();
     if (lastText && !$("result").classList.contains("hidden")) render(lastText, analyze(lastText));
   }
 
@@ -228,13 +235,36 @@
     if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run();
   });
 
+  // ---- Android app only: automatic protection (notification listener) ----
+  const native = window.FatinAndroid;
+  function refreshProtection() {
+    if (!native) return;
+    const on = native.isProtectionOn();
+    const card = $("protectCard");
+    card.classList.remove("hidden", "on", "off");
+    card.classList.add(on ? "on" : "off");
+    $("protectStatus").textContent = on ? T("pOn") : T("pOff");
+    $("protectBtn").textContent = on ? T("pManage") : T("pEnable");
+    $("protectBtn").classList.toggle("primary", !on);
+    $("protectBtn").classList.toggle("ghost", on);
+  }
+  window.fatinNativeChanged = refreshProtection;
+  if (native) {
+    $("protectBtn").addEventListener("click", () => native.openProtectionSettings());
+    $("simulateBtn").addEventListener("click", () => {
+      native.simulateIncoming("البريد السعودي: شحنتك معلقة بسبب عنوان غير مكتمل. ادفع 9 ريال رسوم إعادة التوصيل خلال ساعتين: https://bit.ly/spl-pay");
+      $("simulateBtn").textContent = T("pTestSent");
+      setTimeout(() => ($("simulateBtn").textContent = T("pTest")), 4000);
+    });
+  }
+
   $("langBtn").addEventListener("click", () => {
     lang = lang === "ar" ? "en" : "ar";
     localStorage.setItem("fatin-lang", lang);
     applyLang();
   });
 
-  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+  if (!native && "serviceWorker" in navigator && location.protocol !== "file:") {
     navigator.serviceWorker.register("sw.js").catch((e) => console.warn("SW failed", e));
   }
   applyLang();

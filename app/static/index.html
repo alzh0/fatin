@@ -31,6 +31,21 @@
   </header>
 
   <main>
+    <section class="card protect hidden" id="protectCard">
+      <div class="protect-row">
+        <div>
+          <h2 data-i18n="pTitle">الحماية التلقائية</h2>
+          <p id="protectStatus" class="protect-status"></p>
+          <p class="hint" data-i18n="pBody"></p>
+        </div>
+        <span class="dot" id="protectDot"></span>
+      </div>
+      <div class="actions">
+        <button id="protectBtn" class="primary" type="button" data-i18n="pEnable">فعّل الحماية</button>
+        <button id="simulateBtn" class="ghost" type="button" data-i18n="pTest">جرّب تنبيه</button>
+      </div>
+    </section>
+
     <section class="card input-card">
       <label for="msg" class="label" data-i18n="inputLabel">الصق الرسالة (SMS أو واتساب أو بريد). عربي أو إنجليزي.</label>
       <textarea id="msg" dir="auto" rows="6" data-i18n-placeholder="placeholder"></textarea>

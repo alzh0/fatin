@@ -1,0 +1,411 @@
+package com.fatin.app;
+
+import java.text.Normalizer;
+import java.util.ArrayList;
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
+import java.util.List;
+import java.util.Locale;
+import java.util.Map;
+import java.util.Set;
+import java.util.regex.Matcher;
+import java.util.regex.Pattern;
+
+/**
+ * فَطِن detector for background use (Android notification listener).
+ * Java port of rules/engine.py + model/features.py + model/scoring.py, driven by the
+ * same rules JSON and exported model JSON. tests/test_java_parity.py checks it
+ * against the Python reference.
+ */
+@SuppressWarnings("unchecked")
+public final class FatinEngine {
+
+    // ------------------------------------------------------------ result types
+    public static final class Hit {
+        public final String ruleId, category, severity, reason, reasonAr;
+        public final double weight;
+        public final List<int[]> spans = new ArrayList<>();
+        public final List<String> matches = new ArrayList<>();
+
+        Hit(String id, Map<String, Object> meta) {
+            ruleId = id;
+            category = (String) meta.get("category");
+            weight = ((Number) meta.get("weight")).doubleValue();
+            severity = (String) meta.get("severity");
+            reason = (String) meta.get("reason");
+            Object ra = meta.get("reason_ar");
+            reasonAr = ra == null ? "" : (String) ra;
+        }
+    }
+
+    public static final class Result {
+        public int score;
+        public String verdict;
+        public double ruleScore, prob;
+        public List<Hit> hits;
+    }
+
+    // ------------------------------------------------------------ normalization
+    private static final Map<Character, String> LETTER_MAP = new HashMap<>();
+    private static final Set<Character> DROP = new HashSet<>();
+
+    static {
+        String[][] m = {{"أ", "ا"}, {"إ", "ا"}, {"آ", "ا"}, {"ٱ", "ا"}, {"ى", "ي"}, {"ئ", "ي"}, {"ؤ", "و"}, {"ة", "ه"},
+                {"’", "'"}, {"‘", "'"}, {"ʼ", "'"}};
+        for (String[] p : m) LETTER_MAP.put(p[0].charAt(0), p[1]);
+        String ar = "٠١٢٣٤٥٦٧٨٩", fa = "۰۱۲۳۴۵۶۷۸۹";
+        for (int d = 0; d < 10; d++) {
+            LETTER_MAP.put(ar.charAt(d), String.valueOf(d));
+            LETTER_MAP.put(fa.charAt(d), String.valueOf(d));
+        }
+        for (char c = 0x064B; c < 0x0653; c++) DROP.add(c);
+        for (char c : new char[]{'ٰ', 'ـ', '‌', '‍', '‎', '‏', '؜', '﻿'}) DROP.add(c);
+    }
+
+    /** Normalized text plus, for every normalized char, the [start,end) of the original code point. */
+    static final class Norm {
+        final String text;
+        final int[] start, end;
+        Norm(String t, int[] s, int[] e) { text = t; start = s; end = e; }
+    }
+
+    static Norm normalizeWithMap(String text) {
+        StringBuilder out = new StringBuilder();
+        List<Integer> st = new ArrayList<>(), en = new ArrayList<>();
+        int i = 0;
+        while (i < text.length()) {
+            int cp = text.codePointAt(i);
+            int len = Character.charCount(cp);
+            int s = i, e = i + len;
+            i = e;
+            String ch = new String(Character.toChars(cp));
+            if (len == 1 && DROP.contains(ch.charAt(0))) continue;
+            String piece = Normalizer.normalize(ch, Normalizer.Form.NFKC);
+            int j = 0;
+            while (j < piece.length()) {
+                int cp2 = piece.codePointAt(j);
+                String c0 = new String(Character.toChars(cp2));
+                j += Character.charCount(cp2);
+                if (c0.length() == 1 && DROP.contains(c0.charAt(0))) continue;
+                String mapped = c0.length() == 1 && LETTER_MAP.containsKey(c0.charAt(0)) ? LETTER_MAP.get(c0.charAt(0)) : c0;
+                String c = mapped.toLowerCase(Locale.ROOT);
+                for (int k = 0; k < c.length(); k++) {
+                    out.append(c.charAt(k));
+                    st.add(s);
+                    en.add(e);
+                }
+            }
+        }
+        int[] a = new int[st.size()], b = new int[en.size()];
+        for (int k = 0; k < a.length; k++) { a[k] = st.get(k); b[k] = en.get(k); }
+        return new Norm(out.toString(), a, b);
+    }
+
+    public static String normalize(String text) { return normalizeWithMap(text).text; }
+
+    static String normalizePattern(String p) {
+        StringBuilder b = new StringBuilder();
+        for (int i = 0; i < p.length(); i++) {
+            char c = p.charAt(i);
+            if (DROP.contains(c)) continue;
+            b.append(LETTER_MAP.containsKey(c) ? LETTER_MAP.get(c) : String.valueOf(c));
+        }
+        return b.toString();
+    }
+
+    private static final String ASCII_B = "(?:(?<![a-z0-9_])(?=[a-z0-9_])|(?<=[a-z0-9_])(?![a-z0-9_]))";
+    private static final String AR_START = "(?<![\\u0600-\\u06FFa-z0-9])(?:وال|بال|فال|لل|ال|و|ب|ل|ف)?";
+    private static final String AR_END = "(?![\\u0600-\\u06FF])";
+
+    static Pattern compilePattern(String p) {
+        p = normalizePattern(p).replace("\\b", ASCII_B).replace("⟨", AR_START).replace("⟩", AR_END);
+        return Pattern.compile(p);
+    }
+
+    private static final String TLD_HINT = "(?:com|net|org|sa|info|me|cc|xyz|top|co|io|ly|gd|at|gl|ee|id|to|ws|pw|tk|ml|ga|cf|gq|link|site|online|shop|live|click|icu|buzz|vip|work|support|cfd|sbs|rest|fun|app|store|life|lol|best|today|services|help|center|ae|kw|qa|bh|om|eg|jo|uk|us|biz|cyou|monster|quest|tech|xn--[a-z0-9-]+)";
+    private static final Pattern URL_RE = Pattern.compile(
+            "(?:https?://|www\\.)[^\\s<>\"'،]+"
+                    + "|(?<![a-z0-9@._-])(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+" + TLD_HINT + "(?![a-z0-9-])(?:[/?#][^\\s<>\"'،]*)?");
+    private static final String TRAIL = ".,;:!?)]}>،؟»\"'*";
+
+    // ------------------------------------------------------------ rules data
+    private final Map<String, Object> categories;
+    private final List<Map<String, Object>> rules = new ArrayList<>();
+    private final List<List<Pattern>> compiled = new ArrayList<>();
+    private final Map<String, Object> urlRules;
+    private final List<Map<String, Object>> comboRules;
+    private final Set<String> shorteners, suspiciousTlds, multiSuffixes, officialDomains, officialLabels = new HashSet<>();
+    private final List<String> officialSuffixes;
+    private final Map<String, Object> brands;
+
+    // ------------------------------------------------------------ model data
+    private final Map<String, double[]> features = new HashMap<>();
+    private final int[] charN;
+    private final double intercept;
+    private final boolean sublinear;
+    private final Map<String, Object> params;
+
+    public FatinEngine(String rulesJson, String modelJson) {
+        Map<String, Object> d = (Map<String, Object>) MiniJson.parse(rulesJson);
+        categories = (Map<String, Object>) d.get("categories");
+        for (Object o : (List<Object>) d.get("rules")) {
+            Map<String, Object> r = (Map<String, Object>) o;
+            rules.add(r);
+            List<Pattern> ps = new ArrayList<>();
+            for (Object p : (List<Object>) r.get("patterns")) ps.add(compilePattern((String) p));
+            compiled.add(ps);
+        }
+        urlRules = (Map<String, Object>) d.get("url_rules");
+        comboRules = new ArrayList<>();
+        for (Object o : (List<Object>) d.get("combo_rules")) comboRules.add((Map<String, Object>) o);
+        Map<String, Object> ud = (Map<String, Object>) d.get("url_data");
+        shorteners = strSet(ud.get("shorteners"));
+        suspiciousTlds = strSet(ud.get("suspicious_tlds"));
+        multiSuffixes = strSet(ud.get("multi_part_suffixes"));
+        officialDomains = strSet(ud.get("official_domains"));
+        officialSuffixes = new ArrayList<>(strList(ud.get("official_suffixes")));
+        brands = (Map<String, Object>) ud.get("brands");
+        for (String dom : officialDomains) officialLabels.add(dom.split("\\.")[0]);
+
+        Map<String, Object> m = (Map<String, Object>) MiniJson.parse(modelJson);
+        if (!"fatin-tfidf-lr-v1".equals(m.get("format"))) throw new IllegalArgumentException("Unknown model format");
+        for (Map.Entry<String, Object> e : ((Map<String, Object>) m.get("features")).entrySet()) {
+            List<Object> v = (List<Object>) e.getValue();
+            features.put(e.getKey(), new double[]{((Number) v.get(0)).doubleValue(), ((Number) v.get(1)).doubleValue()});
+        }
+        List<Object> cn = (List<Object>) m.get("char_n");
+        charN = new int[cn.size()];
+        for (int k = 0; k < charN.length; k++) charN[k] = ((Number) cn.get(k)).intValue();
+        intercept = ((Number) m.get("intercept")).doubleValue();
+        sublinear = Boolean.TRUE.equals(m.get("sublinear_tf"));
+        params = (Map<String, Object>) m.get("params");
+    }
+
+    private static List<String> strList(Object o) {
+        List<String> out = new ArrayList<>();
+        for (Object x : (List<Object>) o) out.add((String) x);
+        return out;
+    }
+
+    private static Set<String> strSet(Object o) { return new HashSet<>(strList(o)); }
+
+    public Map<String, Object> category(String id) { return (Map<String, Object>) categories.get(id); }
+
+    // ------------------------------------------------------------ URLs
+    String registeredDomain(String host) {
+        String[] parts = host.split("\\.", -1);
+        int n = parts.length;
+        if (n >= 3 && multiSuffixes.contains(parts[n - 2] + "." + parts[n - 1])) return parts[n - 3] + "." + parts[n - 2] + "." + parts[n - 1];
+        if (n >= 2) return parts[n - 2] + "." + parts[n - 1];
+        return host;
+    }
+
+    boolean isOfficial(String host) {
+        String reg = registeredDomain(host);
+        if (officialDomains.contains(reg) || officialDomains.contains(host)) return true;
+        for (String s : officialSuffixes) if (host.equals(s) || host.endsWith("." + s)) return true;
+        return false;
+    }
+
+    static int levenshtein(String a, String b) {
+        if (a.equals(b)) return 0;
+        int[] prev = new int[b.length() + 1];
+        for (int j = 0; j <= b.length(); j++) prev[j] = j;
+        for (int i = 1; i <= a.length(); i++) {
+            int[] cur = new int[b.length() + 1];
+            cur[0] = i;
+            for (int j = 1; j <= b.length(); j++)
+                cur[j] = Math.min(Math.min(prev[j] + 1, cur[j - 1] + 1), prev[j - 1] + (a.charAt(i - 1) != b.charAt(j - 1) ? 1 : 0));
+            prev = cur;
+        }
+        return prev[b.length()];
+    }
+
+    String brandHit(String host, String reg) {
+        String[] tokens = host.split("[.\\-_]", -1);
+        for (Map.Entry<String, Object> e : brands.entrySet()) {
+            for (String kw : strList(e.getValue())) {
+                if (kw.length() <= 4) {
+                    for (String t : tokens) if (t.equals(kw) || t.startsWith(kw) || t.endsWith(kw)) return e.getKey();
+                } else if (host.contains(kw)) return e.getKey();
+            }
+        }
+        String label = reg.split("\\.")[0];
+        if (label.length() >= 5) {
+            for (String off : officialLabels)
+                if (off.length() >= 5 && !label.equals(off) && levenshtein(label, off) <= 2) return off;
+        }
+        return null;
+    }
+
+    List<String> analyzeUrl(String raw) {
+        List<String> flags = new ArrayList<>();
+        flags.add("url_present");
+        if (raw.startsWith("http://")) flags.add("url_no_https");
+        String s = raw.replaceFirst("^https?://", "");
+        String host = s.split("[/?#]", 2)[0];
+        String[] at = host.split("@", -1);
+        host = at[at.length - 1].split(":", -1)[0];
+        host = host.replaceAll("^\\.+|\\.+$", "");
+        if (host.startsWith("www.")) host = host.substring(4);
+        String reg = registeredDomain(host);
+        if (host.matches("\\d{1,3}(\\.\\d{1,3}){3}")) {
+            boolean ok = true;
+            for (String o : host.split("\\.")) if (Integer.parseInt(o) > 255) ok = false;
+            if (ok) { flags.add("url_ip_host"); return flags; }
+        }
+        if (isOfficial(host)) { flags.add("url_official"); return flags; }
+        if (shorteners.contains(host) || shorteners.contains(reg)) { flags.add("url_shortener"); return flags; }
+        if (host.contains("xn--")) flags.add("url_punycode");
+        if (brandHit(host, reg) != null) flags.add("url_lookalike");
+        String tld = host.substring(host.lastIndexOf('.') + 1);
+        if (suspiciousTlds.contains(tld)) flags.add("url_suspicious_tld");
+        int dots = 0, hy = 0;
+        for (char c : host.toCharArray()) { if (c == '.') dots++; if (c == '-') hy++; }
+        if (dots >= 3 || hy >= 2) flags.add("url_many_subdomains");
+        return flags;
+    }
+
+    // ------------------------------------------------------------ rules
+    public List<Hit> analyzeRules(String text) {
+        Norm n = normalizeWithMap(text);
+        LinkedHashMap<String, Hit> hits = new LinkedHashMap<>();
+        for (int r = 0; r < rules.size(); r++) {
+            Map<String, Object> rule = rules.get(r);
+            for (Pattern p : compiled.get(r)) {
+                Matcher m = p.matcher(n.text);
+                while (m.find()) {
+                    if (m.end() <= m.start()) continue;
+                    add(hits, (String) rule.get("id"), rule, new int[]{n.start[m.start()], n.end[m.end() - 1]}, text);
+                }
+            }
+        }
+        Matcher m = URL_RE.matcher(n.text);
+        while (m.find()) {
+            String raw = m.group();
+            int e = m.end();
+            while (!raw.isEmpty() && TRAIL.indexOf(raw.charAt(raw.length() - 1)) >= 0) { raw = raw.substring(0, raw.length() - 1); e--; }
+            if (raw.isEmpty() || !raw.contains(".")) continue;
+            int[] span = {n.start[m.start()], n.end[e - 1]};
+            for (String f : analyzeUrl(raw)) add(hits, f, (Map<String, Object>) urlRules.get(f), span, text);
+        }
+        Set<String> fired = new HashSet<>(hits.keySet());
+        for (Map<String, Object> c : comboRules) {
+            boolean ok = true;
+            for (Object g : (List<Object>) c.get("all_of")) {
+                boolean any = false;
+                for (String id : strList(g)) if (fired.contains(id)) { any = true; break; }
+                if (!any) { ok = false; break; }
+            }
+            Object none = c.get("none_of");
+            if (ok && none != null) for (String id : strList(none)) if (fired.contains(id)) { ok = false; break; }
+            if (ok) add(hits, (String) c.get("id"), c, null, text);
+        }
+        List<Hit> out = new ArrayList<>(hits.values());
+        out.sort((a, b) -> Double.compare(b.weight, a.weight));
+        return out;
+    }
+
+    private static void add(Map<String, Hit> hits, String id, Map<String, Object> meta, int[] span, String text) {
+        Hit h = hits.get(id);
+        if (h == null) { h = new Hit(id, meta); hits.put(id, h); }
+        if (span != null) {
+            for (int[] s : h.spans) if (s[0] == span[0] && s[1] == span[1]) return;
+            h.spans.add(span);
+            h.matches.add(text.substring(span[0], span[1]));
+        }
+    }
+
+    public static double ruleScore(List<Hit> hits) {
+        double keep = 1, neg = 0;
+        for (Hit h : hits) {
+            if (h.weight > 0) keep *= 1 - Math.min(h.weight, 95) / 100.0;
+            else neg += -h.weight;
+        }
+        return Math.max(0, Math.min(100, (1 - keep) * 100 - neg));
+    }
+
+    // ------------------------------------------------------------ classifier
+    private static final Pattern C_URL = Pattern.compile("(?:https?://|www\\.)[^\\s]+|(?<![a-z0-9@._-])(?:[a-z0-9-]+\\.)+[a-z]{2,}(?:/[^\\s]*)?");
+    private static final Pattern C_PHONE = Pattern.compile("(?:\\+?966|00966|0)5[0-9]{8}|(?:\\+|00)[0-9]{9,14}|[0-9]{9,}");
+    private static final Pattern C_NUM = Pattern.compile("[0-9]+");
+    private static final Pattern C_TOKEN = Pattern.compile("[a-z0-9_\\u0600-\\u06FF]+");
+
+    static String clean(String text) {
+        String t = normalize(text);
+        t = C_URL.matcher(t).replaceAll(" urltok ");
+        t = C_PHONE.matcher(t).replaceAll(" phonetok ");
+        return C_NUM.matcher(t).replaceAll("0");
+    }
+
+    List<String> featuresOf(String text) {
+        String t = clean(text);
+        List<String> words = new ArrayList<>();
+        Matcher m = C_TOKEN.matcher(t);
+        while (m.find()) words.add(m.group());
+        List<String> f = new ArrayList<>();
+        for (String w : words) f.add("w:" + w);
+        for (int i = 0; i + 1 < words.size(); i++) f.add("b:" + words.get(i) + " " + words.get(i + 1));
+        for (String w : words) {
+            String p = " " + w + " ";
+            for (int n : charN) for (int i = 0; i + n <= p.length(); i++) f.add("c:" + p.substring(i, i + n));
+        }
+        return f;
+    }
+
+    public double predictProb(String text) {
+        Map<String, Integer> counts = new HashMap<>();
+        for (String f : featuresOf(text)) if (features.containsKey(f)) counts.merge(f, 1, Integer::sum);
+        double norm = 0;
+        List<double[]> vals = new ArrayList<>();
+        for (Map.Entry<String, Integer> e : counts.entrySet()) {
+            double[] ic = features.get(e.getKey());
+            double v = (sublinear ? 1 + Math.log(e.getValue()) : e.getValue()) * ic[0];
+            vals.add(new double[]{v, ic[1]});
+            norm += v * v;
+        }
+        norm = Math.sqrt(norm);
+        if (norm == 0) norm = 1;
+        double z = intercept;
+        for (double[] vc : vals) z += vc[0] / norm * vc[1];
+        return 1 / (1 + Math.exp(-z));
+    }
+
+    // ------------------------------------------------------------ final verdict
+    private static final Set<String> RISKY_LINK = new HashSet<>(Arrays.asList("url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"));
+
+    private double p(String k) { return ((Number) params.get(k)).doubleValue(); }
+
+    public Result analyze(String text) {
+        Result r = new Result();
+        r.hits = analyzeRules(text);
+        r.prob = predictProb(text);
+        r.ruleScore = ruleScore(r.hits);
+        double w = p("w_classifier");
+        double score = w * r.prob * 100 + (1 - w) * r.ruleScore;
+        boolean critical = false, risky = false, official = false;
+        for (Hit h : r.hits) {
+            if ("critical".equals(h.severity)) critical = true;
+            if (RISKY_LINK.contains(h.ruleId)) risky = true;
+            if ("url_official".equals(h.ruleId)) official = true;
+        }
+        if (critical) score = Math.max(score, p("critical_floor"));
+        else if (official && !risky) score = Math.min(score, p("official_cap"));
+        score = Math.max(0, Math.min(100, score));
+        r.score = (int) Math.rint(score); // banker's rounding, like Python round()
+        r.verdict = r.score >= p("scam_at") ? "scam" : r.score >= p("suspicious_at") ? "suspicious" : "safe";
+        return r;
+    }
+
+    /** Short Arabic reason for the alert notification (strongest category title). */
+    public String topReasonAr(Result r) {
+        for (Hit h : r.hits) {
+            if (h.weight <= 0 || "combo".equals(h.category)) continue;
+            Map<String, Object> c = category(h.category);
+            if (c != null && c.get("title_ar") != null) return (String) c.get("title_ar");
+        }
+        return "";
+    }
+}

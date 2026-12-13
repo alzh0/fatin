@@ -1,0 +1,153 @@
+package com.fatin.app;
+
+import android.Manifest;
+import android.app.Activity;
+import android.content.ComponentName;
+import android.content.Intent;
+import android.content.pm.PackageManager;
+import android.net.Uri;
+import android.os.Build;
+import android.os.Bundle;
+import android.os.Handler;
+import android.os.Looper;
+import android.provider.Settings;
+import android.webkit.JavascriptInterface;
+import android.webkit.WebResourceRequest;
+import android.webkit.WebResourceResponse;
+import android.webkit.WebSettings;
+import android.webkit.WebView;
+import android.webkit.WebViewClient;
+
+import java.io.InputStream;
+import java.net.URLEncoder;
+import java.nio.charset.StandardCharsets;
+
+/**
+ * Hosts the فَطِن UI (the same HTML/JS as the web app, bundled in the APK) and
+ * exposes a small bridge so the page can turn on automatic protection.
+ * Pages are served from a fake https origin mapped to APK assets, so the app
+ * works with no network at all.
+ */
+public class MainActivity extends Activity {
+    public static final String EXTRA_TEXT = "fatin_text";
+    private static final String ORIGIN = "https://fatin.local/";
+    private WebView web;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        web = new WebView(this);
+        setContentView(web);
+        WebSettings s = web.getSettings();
+        s.setJavaScriptEnabled(true);
+        s.setDomStorageEnabled(true);
+        s.setAllowFileAccess(false);
+        s.setAllowContentAccess(false);
+        web.setWebViewClient(new AssetClient());
+        web.addJavascriptInterface(new Bridge(), "FatinAndroid");
+        web.loadUrl(urlFor(incomingText(getIntent())));
+        FatinApp.ensureChannel(this);
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
+        }
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        String t = incomingText(intent);
+        if (t != null) web.loadUrl(urlFor(t));
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (web != null) web.evaluateJavascript("window.fatinNativeChanged && window.fatinNativeChanged()", null);
+    }
+
+    @Override
+    public void onBackPressed() {
+        if (web.canGoBack()) web.goBack(); else super.onBackPressed();
+    }
+
+    private static String incomingText(Intent i) {
+        if (i == null) return null;
+        if (i.hasExtra(EXTRA_TEXT)) return i.getStringExtra(EXTRA_TEXT);
+        if (Intent.ACTION_SEND.equals(i.getAction())) return i.getStringExtra(Intent.EXTRA_TEXT);
+        if (Intent.ACTION_PROCESS_TEXT.equals(i.getAction())) {
+            CharSequence cs = i.getCharSequenceExtra(Intent.EXTRA_PROCESS_TEXT);
+            return cs == null ? null : cs.toString();
+        }
+        return null;
+    }
+
+    private static String urlFor(String text) {
+        String u = ORIGIN + "index.html";
+        if (text != null && !text.isEmpty()) {
+            try {
+                u += "?text=" + URLEncoder.encode(text, "UTF-8");
+            } catch (Exception ignored) { }
+        }
+        return u;
+    }
+
+    boolean listenerEnabled() {
+        String flat = Settings.Secure.getString(getContentResolver(), "enabled_notification_listeners");
+        ComponentName me = new ComponentName(this, FatinNotificationListener.class);
+        return flat != null && flat.contains(me.flattenToString());
+    }
+
+    /** Serves https://fatin.local/* from assets/www/* — no network involved. */
+    private class AssetClient extends WebViewClient {
+        @Override
+        public WebResourceResponse shouldInterceptRequest(WebView view, WebResourceRequest req) {
+            Uri u = req.getUrl();
+            if (!"fatin.local".equals(u.getHost())) {
+                return new WebResourceResponse("text/plain", "utf-8", 403, "Blocked", null, null); // offline by design
+            }
+            String path = u.getPath();
+            if (path == null || path.equals("/") || path.isEmpty()) path = "/index.html";
+            try {
+                InputStream in = getAssets().open("www" + path);
+                return new WebResourceResponse(mime(path), "utf-8", in);
+            } catch (Exception e) {
+                return new WebResourceResponse("text/plain", "utf-8", 404, "Not found", null, null);
+            }
+        }
+
+        @Override
+        public boolean shouldOverrideUrlLoading(WebView view, WebResourceRequest req) {
+            return !"fatin.local".equals(req.getUrl().getHost()); // never open external links
+        }
+    }
+
+    private static String mime(String p) {
+        if (p.endsWith(".html")) return "text/html";
+        if (p.endsWith(".js")) return "application/javascript";
+        if (p.endsWith(".css")) return "text/css";
+        if (p.endsWith(".json") || p.endsWith(".webmanifest")) return "application/json";
+        if (p.endsWith(".svg")) return "image/svg+xml";
+        if (p.endsWith(".png")) return "image/png";
+        return "application/octet-stream";
+    }
+
+    /** window.FatinAndroid.* — called from js/app.js */
+    private class Bridge {
+        @JavascriptInterface
+        public boolean isProtectionOn() { return listenerEnabled(); }
+
+        @JavascriptInterface
+        public void openProtectionSettings() {
+            runOnUiThread(() -> startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)));
+        }
+
+        /** Demo helper: pretend a message arrived; alert after a short delay, exactly like a real one. */
+        @JavascriptInterface
+        public void simulateIncoming(String text) {
+            new Handler(Looper.getMainLooper()).postDelayed(() -> new Thread(() -> {
+                FatinEngine.Result r = FatinApp.engine(MainActivity.this).analyze(text);
+                if (!"safe".equals(r.verdict)) FatinApp.postAlert(MainActivity.this, "رسائل (تجربة)", text, r);
+            }).start(), 3000);
+        }
+    }
+}
