@@ -1,1 +1,144 @@
-# fatin
+# «فَطِن» — offline scam message detector
+
+**Track:** الامن والسلامه الرقميه (Digital Security and Safety) · Al Baha University AI Hackathon
+
+«فَطِن» checks SMS, WhatsApp and email messages for scams and phishing, **on the phone, with no internet**.
+It focuses on the scams people in Saudi Arabia and the Gulf actually receive (fake Saudi Post fees, "your Absher/bank
+account will be frozen", OTP theft, "this is my new number", fake jobs, fake investment) in **Arabic (incl. Gulf
+dialect) and English**. It gives a verdict (آمنة / مشبوهة / احتيال), a 0–100 risk score, highlights the exact
+warning signs, explains each one in plain Arabic, and says what to do now.
+
+![Scam result](docs/screenshot_scam.png)
+
+## What it does
+
+| Feature | Where |
+|---|---|
+| Paste a message and check it, with highlights, explanation and tips | Android app and web app |
+| **Automatic alerts**: reads incoming SMS, WhatsApp and email (Gmail, Outlook, …) notifications on the device and shows a heads-up warning on scams | Android app |
+| Share a message to «فَطِن», or select text and pick «فَطِن» from the menu | Android app |
+| On-device stats: messages checked, scams caught, latest alerts | Android app and web app |
+| Arabic interface (RTL) with an English toggle | Both |
+| Works in airplane mode; the message never leaves the phone | Both |
+
+## How the AI works
+
+```
+message ─► normalize (Arabic letters, digits, tashkeel, tatweel, zero-width chars)
+        ├─► rules + link engine ──► rule score + highlighted spans + reasons
+        └─► AI text classifier ───► scam probability + strongest cues
+                     ▼
+        risk score = 0.7 × classifier + 0.3 × rules, then safety floors
+        (a critical sign such as an OTP request ⇒ at least 70; only official links ⇒ at most 30)
+                     ▼
+        verdict: < 35 safe · 35–64 suspicious · ≥ 65 scam   +  Arabic explanation and tips
+```
+
+1. **Rules and link engine** (`rules/fatin_rules.json`): ~20 rules for OTP/credential requests, urgency, threats,
+   prizes, fake fees, job and investment lures, "new number" stories, plus link checks (shorteners, IP hosts,
+   punycode, look-alike domains of Saudi brands such as `alrajhi-verify.com`, typo-squats, suspicious TLDs) and
+   safe signals (official `gov.sa` domains, "never share this code" notices).
+2. **AI text classifier**: TF-IDF (word 1–2 grams + character 2–4 grams, robust to dialect and misspellings)
+   with Logistic Regression, trained in Python (`model/train.py`) and exported to a small JSON file that runs in
+   JavaScript and Java on the phone.
+3. **Explanations** come from templates, so there's no LLM and nothing to send to a server.
+
+One rules file drives three engines (Python for training/tests, JavaScript for the app UI, Java for Android
+background alerts). Parity tests check all three give the same results.
+
+## Results
+
+Held-out test set: **1,102 messages** never used in training (train: 4,161).
+
+| | Accuracy | Precision | Recall | F1 |
+|---|---|---|---|---|
+| Rules only | 86.8% | 91.4% | 72.4% | 80.8% |
+| Classifier only | 91.2% | 87.1% | 90.6% | 88.8% |
+| **«فَطِن» (combined)** | **97.2%** | **94.4%** | **98.6%** | **96.4%** |
+
+Combined, by source: Saudi smishing 97.4% accuracy (100% of scams caught), our Gulf/Saudi hand-written set 96.5%
+(100% caught), English UCI SMS 97.0%. Out of 424 scams, 418 were flagged; out of 678 safe messages, 25 were flagged.
+
+![Confusion matrix](docs/confusion_matrix.png)
+
+**Messy messages** ([docs/robustness.md](docs/robustness.md)): scams with typos, emoji, stretched letters,
+diacritics, zero-width characters, Arabic digits, `hxxp://bit[.]ly` style links or mixed case are still
+caught **100%** of the time (88% when all punctuation is removed), with 3–12% false alarms.
+
+## Run it
+
+Requires Python 3.10+.
+
+```bash
+pip install -r requirements.txt     # one-time install
+python -m app.server                 # open http://localhost:8000
+python -m app.server --lan           # open it from a phone on the same Wi-Fi
+```
+
+Retrain (downloads public datasets, rebuilds the model, writes metrics):
+
+```bash
+python -m data.build_dataset && python -m model.train && python scripts/sync_app_assets.py
+```
+
+Tests (unit tests, Python↔JS↔Java parity, robustness):
+
+```bash
+python -m pytest -q
+```
+
+### Android app
+
+Requires JDK 17 and the Android SDK (platform 34). From `android/`:
+
+```bash
+./gradlew assembleDebug             # Windows: .\gradlew.bat assembleDebug
+adb install -r app/build/outputs/apk/debug/app-debug.apk
+```
+
+In the app, tap **فعّل الحماية** and allow notification access for «فَطِن». Then use the SMS / WhatsApp / email
+test buttons to see an alert.
+
+## Project layout
+
+```
+app/        FastAPI server + the web/phone UI (app/static), used inside the Android app too
+model/      features, training, scoring, metrics
+rules/      fatin_rules.json + Python rules engine
+data/       dataset builders, hand-written Gulf/Saudi messages (see data/README.md)
+android/    native Android app (WebView UI + Java engine for background alerts)
+demo/       10 demo messages
+tests/      unit, parity and robustness tests
+docs/       charts, screenshots, robustness report
+```
+
+## Data sources
+
+| Source | What | License |
+|---|---|---|
+| Hand-written set (`data/handwritten`) | 172 Saudi/Gulf Arabic and English messages written by us, based on scams publicly reported in Saudi Arabia | ours |
+| [Saudi Arabic smishing dataset](https://github.com/mahaalqahtani1/Smishing-Detection-for-Saudi-Arabic-SMS) | synthetic Saudi Arabic SMS (smishing + legitimate) | no license stated: cited, used for research only |
+| [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) | English SMS spam/ham | CC BY 4.0 |
+
+No real personal messages were collected.
+
+## Guardrails we followed
+
+- **Synthetic and public data only.** No one's real inbox; demo phone numbers and links are made up.
+- **Explain before acting.** «فَطِن» never deletes, blocks or replies. It warns and explains why; the person decides.
+- **Private by design.** All analysis is on the device. The app has no internet permission. Stats stay on the phone.
+- **Small, tested changes.** Every rule change runs the unit, parity and robustness tests before it ships.
+
+## Limitations
+
+- It's a decision aid, not a guarantee. New scam wording can slip through; please report misses.
+- Notifications only show what the sending app puts in them. Long emails are judged on subject + preview.
+- Reading SMS directly (`RECEIVE_SMS`) is fine for a side-loaded app, but Google Play only allows it for
+  default SMS apps. A Play release would rely on the notification listener alone.
+- The training data is partly synthetic; accuracy on real traffic would need a field test.
+
+## Next steps
+
+Link guard (check a link before the browser opens it), community reporting of new scams with privacy-safe
+rule updates, more Gulf dialects and voice-call scam scripts, and a partnership path with banks and the
+Saudi Post for official sender lists.
