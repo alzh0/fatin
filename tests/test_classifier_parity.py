@@ -11,6 +11,13 @@ import pytest
 ROOT = Path(__file__).resolve().parents[1]
 NODE = shutil.which("node")
 JOBLIB = ROOT / "model/artifacts/fatin_clf.joblib"
+
+
+def _test_csv():
+    """The held-out set is rebuilt locally by `python -m data.build_dataset` and is not in the repo
+    (one source has no licence, so we don't redistribute it). Fall back to our own hand-written set."""
+    p = ROOT / "data/processed/test.csv"
+    return p if p.exists() else ROOT / "data/handwritten/fatin_handwritten.csv"
 APP_MODEL = ROOT / "app/static/model/fatin_model.json"
 
 
@@ -24,7 +31,7 @@ def test_js_classifier_matches_python():
 
     bundle = joblib.load(JOBLIB)
     pipe, params = bundle["pipeline"], bundle["params"]
-    rows = list(csv.DictReader(open(ROOT / "data/processed/test.csv", encoding="utf-8")))[::5]
+    rows = list(csv.DictReader(open(_test_csv(), encoding="utf-8")))[::5]
     msgs = [r["text"] for r in rows]
     script = r"""
 const root = process.argv[1];

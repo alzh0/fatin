@@ -14,6 +14,13 @@ JAVAC, JAVA = shutil.which("javac"), shutil.which("java")
 JOBLIB = ROOT / "model/artifacts/fatin_clf.joblib"
 
 
+def _test_csv():
+    """The held-out set is rebuilt locally by `python -m data.build_dataset` and is not in the repo
+    (one source has no licence, so we don't redistribute it). Fall back to our own hand-written set."""
+    p = ROOT / "data/processed/test.csv"
+    return p if p.exists() else ROOT / "data/handwritten/fatin_handwritten.csv"
+
+
 @pytest.mark.skipif(not (JAVAC and JAVA and JOBLIB.exists()), reason="needs a JDK and a trained model")
 def test_java_engine_matches_python():
     import joblib
@@ -23,7 +30,7 @@ def test_java_engine_matches_python():
 
     bundle = joblib.load(JOBLIB)
     msgs = [r["text"] for r in csv.DictReader(open(ROOT / "data/handwritten/fatin_handwritten.csv", encoding="utf-8"))]
-    msgs += [r["text"] for r in list(csv.DictReader(open(ROOT / "data/processed/test.csv", encoding="utf-8")))[::7]]
+    msgs += [r["text"] for r in list(csv.DictReader(open(_test_csv(), encoding="utf-8")))[::7]]
     src = ROOT / "android/app/src/main/java/com/fatin/app"
     with tempfile.TemporaryDirectory() as out:
         subprocess.run([JAVAC, "-encoding", "UTF-8", "-d", out, str(src / "MiniJson.java"), str(src / "FatinEngine.java"), str(ROOT / "tests/java/Parity.java")], check=True, capture_output=True)

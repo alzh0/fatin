@@ -122,6 +122,8 @@ docs/       charts, screenshots, robustness report
 
 No real personal messages were collected.
 
+The repository does not include the downloaded datasets or the processed train/test split, because the Saudi smishing dataset has no licence and we don't redistribute it. `python -m data.build_dataset` downloads the sources from their original pages and rebuilds `data/processed/` on your machine. The trained model in `app/static/model/` holds only the learned weights, not the messages.
+
 ## Guardrails we followed
 
 - **Synthetic and public data only.** No one's real inbox; demo phone numbers and links are made up.

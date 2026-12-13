@@ -6,3 +6,7 @@ data/raw/*
 !data/raw/README.md
 model/artifacts/*.joblib
 .DS_Store
+
+# Built locally by `python -m data.build_dataset` / `python -m model.train`; not redistributed
+data/processed/*.csv
+model/errors_test.csv
