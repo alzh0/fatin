@@ -50,7 +50,7 @@ public class FatinNotificationListener extends NotificationListenerService {
         Notification n = sbn.getNotification();
         if (n == null || (n.flags & Notification.FLAG_GROUP_SUMMARY) != 0 || sbn.isOngoing()) return;
 
-        final String text = extractText(n);
+        final String text = extractText(n, sbn.getPackageName());
         if (text == null || text.trim().length() < MIN_LEN) return;
         String key = sbn.getPackageName() + "|" + text;
         long now = System.currentTimeMillis();
@@ -62,31 +62,66 @@ public class FatinNotificationListener extends NotificationListenerService {
         final String source = sourceLabel(sbn, n);
         worker.post(() -> {
             try {
-                FatinEngine.Result r = FatinApp.engine(this).analyze(text);
-                Log.d(TAG, "checked notification from " + sbn.getPackageName() + ": " + r.verdict + " " + r.score);
-                if (!"safe".equals(r.verdict)) FatinApp.postAlert(this, source, text, r);
+                FatinApp.checkIncoming(this, source, text);
             } catch (Exception e) {
                 Log.e(TAG, "detector failed", e);
             }
         });
     }
 
-    /** Pulls the message body out of a notification (handles MessagingStyle used by SMS/WhatsApp). */
-    static String extractText(Notification n) {
+    /** Email apps whose notifications carry a subject + preview rather than a chat message. */
+    static boolean isEmailApp(String pkg) {
+        return pkg != null && (pkg.equals("com.google.android.gm") || pkg.startsWith("com.microsoft.office.outlook")
+                || pkg.equals("com.yahoo.mobile.client.android.mail") || pkg.equals("com.samsung.android.email.provider")
+                || pkg.equals("ch.protonmail.android") || pkg.equals("com.google.android.apps.inbox")
+                || pkg.contains(".mail") || pkg.contains("email"));
+    }
+
+    /**
+     * Pulls the message text out of a notification.
+     *  - WhatsApp / Telegram / Google Messages use MessagingStyle: we take the newest message(s).
+     *  - Gmail / Outlook put the subject in TEXT and "subject + preview" in BIG_TEXT; we use the longest
+     *    version and, for email, prepend the subject so phishing subjects ("Your account is locked") count.
+     *  - InboxStyle (several emails/messages in one notification) puts each line in TEXT_LINES.
+     */
+    static String extractText(Notification n, String pkg) {
         Bundle ex = n.extras;
         if (ex == null) return null;
         Parcelable[] msgs = ex.getParcelableArray(Notification.EXTRA_MESSAGES);
         if (msgs != null && msgs.length > 0) {
-            Parcelable last = msgs[msgs.length - 1];
-            if (last instanceof Bundle) {
-                CharSequence t = ((Bundle) last).getCharSequence("text");
-                if (t != null) return t.toString();
+            // Newest message, plus the one before it when the sender split a scam over two bubbles.
+            StringBuilder sb = new StringBuilder();
+            for (int i = Math.max(0, msgs.length - 2); i < msgs.length; i++) {
+                if (!(msgs[i] instanceof Bundle)) continue;
+                CharSequence t = ((Bundle) msgs[i]).getCharSequence("text");
+                if (t != null && t.length() > 0) { if (sb.length() > 0) sb.append('\n'); sb.append(t); }
             }
+            if (sb.length() > 0) return sb.toString();
         }
-        CharSequence big = ex.getCharSequence(Notification.EXTRA_BIG_TEXT);
-        if (big != null && big.length() > 0) return big.toString();
-        CharSequence t = ex.getCharSequence(Notification.EXTRA_TEXT);
-        return t == null ? null : t.toString();
+        String best = longest(ex.getCharSequence(Notification.EXTRA_BIG_TEXT), ex.getCharSequence(Notification.EXTRA_TEXT));
+        CharSequence[] lines = ex.getCharSequenceArray(Notification.EXTRA_TEXT_LINES);
+        if ((best == null || best.length() < MIN_LEN) && lines != null && lines.length > 0) {
+            CharSequence last = lines[lines.length - 1];
+            best = last == null ? best : last.toString();
+        }
+        if (best == null) return null;
+        if (isEmailApp(pkg)) {
+            CharSequence subj = ex.getCharSequence(Notification.EXTRA_TITLE_BIG);
+            if (subj != null && subj.length() > 0 && !best.contains(subj)) best = subj + "\n" + best;
+        }
+        return looksLikeSummary(best) ? null : best;
+    }
+
+    private static String longest(CharSequence a, CharSequence b) {
+        if (a == null || a.length() == 0) return b == null ? null : b.toString();
+        if (b == null || b.length() <= a.length()) return a.toString();
+        return b.toString();
+    }
+
+    /** Skip "5 new messages" / "3 رسائل جديدة" style summaries: no message text to judge. */
+    static boolean looksLikeSummary(String t) {
+        String s = t.trim();
+        return s.length() < 40 && s.matches("^[0-9\u0660-\u0669]+\\s*\\+?\\s*(new )?(messages?|emails?|رسائل|رسالة|رساله)( جديدة| جديده)?.*$");
     }
 
     private String sourceLabel(StatusBarNotification sbn, Notification n) {

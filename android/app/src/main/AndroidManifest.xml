@@ -3,6 +3,8 @@
 
     <!-- Needed only to SHOW our own alert notifications (Android 13+). No internet permission: the app is fully offline. -->
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Read incoming SMS on the device to check them (demo build; see SmsReceiver for Play limits). -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
 
     <application
         android:allowBackup="false"
@@ -44,5 +46,15 @@
                 <action android:name="android.service.notification.NotificationListenerService" />
             </intent-filter>
         </service>
+
+        <!-- Incoming SMS -> checked on the device. -->
+        <receiver
+            android:name=".SmsReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
     </application>
 </manifest>

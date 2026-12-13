@@ -30,6 +30,7 @@ for _i, _d in enumerate("۰۱۲۳۴۵۶۷۸۹"):
 
 # Arabic diacritics (tashkeel), superscript alef, tatweel, zero-width chars
 _DROP = set(chr(c) for c in range(0x064B, 0x0653)) | {"ٰ", "ـ", "‌", "‍", "‎", "‏", "؜", "﻿"}
+_DROP |= {"\u200b", "\u2060", "\u00ad"}  # zero-width space, word joiner, soft hyphen
 
 
 def normalize_with_map(text: str) -> tuple[str, list[int]]:

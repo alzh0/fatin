@@ -42,8 +42,14 @@
       </div>
       <div class="actions">
         <button id="protectBtn" class="primary" type="button" data-i18n="pEnable">فعّل الحماية</button>
-        <button id="simulateBtn" class="ghost" type="button" data-i18n="pTest">جرّب تنبيه</button>
       </div>
+      <p class="hint" data-i18n="pTest">جرّب تنبيهاً تجريبياً:</p>
+      <div class="actions sim-row">
+        <button class="ghost sim" type="button" data-sim="sms" data-i18n="simSms">SMS</button>
+        <button class="ghost sim" type="button" data-sim="wa" data-i18n="simWa">واتساب</button>
+        <button class="ghost sim" type="button" data-sim="mail" data-i18n="simMail">بريد</button>
+      </div>
+      <p class="hint hidden" id="simSent" data-i18n="pTestSent"></p>
     </section>
 
     <section class="card input-card">
@@ -97,6 +103,18 @@
         <summary data-i18n="hTech">كيف قرر «فَطِن»؟</summary>
         <div id="techBody"></div>
       </details>
+    </section>
+
+    <section class="card stats" id="statsCard">
+      <h2 data-i18n="sTitle">حمايتك</h2>
+      <div class="stat-grid">
+        <div class="stat"><b id="stChecked">0</b><span data-i18n="sChecked">رسائل فُحصت</span></div>
+        <div class="stat scam"><b id="stScam">0</b><span data-i18n="sScam">احتيال</span></div>
+        <div class="stat sus"><b id="stSus">0</b><span data-i18n="sSus">مشبوهة</span></div>
+      </div>
+      <h3 data-i18n="sLatest">آخر التنبيهات</h3>
+      <ul id="stAlerts" class="alerts"></ul>
+      <p class="hint"><span data-i18n="sPrivate"></span> <button id="stReset" class="linkish" type="button" data-i18n="sReset">تصفير</button></p>
     </section>
 
     <section class="card about">

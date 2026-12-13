@@ -62,6 +62,7 @@ public final class FatinEngine {
         }
         for (char c = 0x064B; c < 0x0653; c++) DROP.add(c);
         for (char c : new char[]{'ٰ', 'ـ', '‌', '‍', '‎', '‏', '؜', '﻿'}) DROP.add(c);
+        for (char c : new char[]{'\u200b', '\u2060', '\u00ad'}) DROP.add(c); // zero-width space, word joiner, soft hyphen
     }
 
     /** Normalized text plus, for every normalized char, the [start,end) of the original code point. */

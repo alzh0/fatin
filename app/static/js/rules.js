@@ -15,6 +15,7 @@
   "۰۱۲۳۴۵۶۷۸۹".split("").forEach((d, i) => (LETTER_MAP[d] = String(i)));
 
   const DROP = new Set(["ٰ", "ـ", "‌", "‍", "‎", "‏", "؜", "﻿"]);
+  ["\u200b", "\u2060", "\u00ad"].forEach((c) => DROP.add(c)); // zero-width space, word joiner, soft hyphen
   for (let c = 0x064b; c < 0x0653; c++) DROP.add(String.fromCharCode(c));
 
   /** Returns {norm, start[], end[]} where start/end map each normalized

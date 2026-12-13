@@ -47,9 +47,12 @@ public class MainActivity extends Activity {
         web.addJavascriptInterface(new Bridge(), "FatinAndroid");
         web.loadUrl(urlFor(incomingText(getIntent())));
         FatinApp.ensureChannel(this);
-        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED) {
-            requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS}, 1);
-        }
+        java.util.List<String> need = new java.util.ArrayList<>();
+        if (Build.VERSION.SDK_INT >= 33 && checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED)
+            need.add(Manifest.permission.POST_NOTIFICATIONS);
+        if (checkSelfPermission(Manifest.permission.RECEIVE_SMS) != PackageManager.PERMISSION_GRANTED)
+            need.add(Manifest.permission.RECEIVE_SMS); // read incoming SMS in full (demo build; restricted on Google Play)
+        if (!need.isEmpty()) requestPermissions(need.toArray(new String[0]), 1);
     }
 
     @Override
@@ -137,17 +140,36 @@ public class MainActivity extends Activity {
         public boolean isProtectionOn() { return listenerEnabled(); }
 
         @JavascriptInterface
+        public boolean isSmsOn() { return checkSelfPermission(Manifest.permission.RECEIVE_SMS) == PackageManager.PERMISSION_GRANTED; }
+
+        @JavascriptInterface
         public void openProtectionSettings() {
             runOnUiThread(() -> startActivity(new Intent(Settings.ACTION_NOTIFICATION_LISTENER_SETTINGS)));
         }
 
+        @JavascriptInterface
+        public String getStats() { return FatinStats.json(MainActivity.this); }
+
+        @JavascriptInterface
+        public void recordManual(String verdict, int score, String text) {
+            FatinStats.record(MainActivity.this, "فحص يدوي", verdict, score, text, false);
+        }
+
+        @JavascriptInterface
+        public void resetStats() { FatinStats.reset(MainActivity.this); }
+
         /** Demo helper: pretend a message arrived; alert after a short delay, exactly like a real one. */
         @JavascriptInterface
         public void simulateIncoming(String text) {
-            new Handler(Looper.getMainLooper()).postDelayed(() -> new Thread(() -> {
-                FatinEngine.Result r = FatinApp.engine(MainActivity.this).analyze(text);
-                if (!"safe".equals(r.verdict)) FatinApp.postAlert(MainActivity.this, "رسائل (تجربة)", text, r);
-            }).start(), 3000);
+            simulateFrom("رسائل (تجربة)", text);
+        }
+
+        /** Demo: pretend a message arrived from SMS / WhatsApp / email, 3 seconds from now. */
+        @JavascriptInterface
+        public void simulateFrom(String source, String text) {
+            new Handler(Looper.getMainLooper()).postDelayed(() -> new Thread(() ->
+                    FatinApp.checkIncoming(MainActivity.this, source, text, true)
+            ).start(), 3000);
         }
     }
 }

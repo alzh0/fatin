@@ -185,6 +185,22 @@ SAFE = [
     ("خالتي تسلم عليك وتقول لا تنسى تزورها", "ar-sa"),
     ("Mobily: Your bill of SAR 145 is due on 10 Dec. Pay easily through the Mobily app.", "en"),
     ("الراجحي: نود إشعارك بأن الفرع سيكون مغلقاً يوم الجمعة للصيانة", "ar-sa"),
+    # --- more genuine English service notices (balance the English data)
+    ("Uber: Your trip with Khalid has ended. SAR 31.20 was charged to your Visa ending 4412.", "en"),
+    ("Jahez: Your order from Kudu has been delivered. Enjoy your meal!", "en"),
+    ("Your Apple Pay card ending 7781 was used for SAR 18.00 at Dunkin. Available balance SAR 2,140.", "en"),
+    ("STC: Your monthly bill of SAR 230 is ready. View it in the MySTC app.", "en"),
+    ("Zain: You have used 80% of your data bundle. Renew anytime from the Zain app.", "en"),
+    ("Your appointment at the dental clinic is confirmed for Sunday 10:30 AM. Reply 1 to confirm attendance.", "en"),
+    ("HungerStation: Your rider is nearby. Please be ready to receive your order.", "en"),
+    ("Thank you for shopping at Jarir Bookstore. Your invoice total is SAR 349.", "en"),
+    ("Your flight SV1023 to Jeddah departs at 18:40 from Terminal 1. Check in online in the Saudia app.", "en"),
+    ("Careem Plus: Your subscription renews on 3 January. Manage it in the app.", "en"),
+    ("Dear student, the library will close at 8 PM during the exam period.", "en"),
+    ("Your package from AliExpress has arrived at the SMSA branch in Abha. Pick it up with your ID.", "en"),
+    ("Reminder: team meeting moved to 2 PM, room B12.", "en"),
+    ("Your Noon order of SAR 129 has been confirmed. Estimated delivery: Thursday.", "en"),
+    ("Al Rajhi Bank: Transfer of SAR 500 to Fahad was completed successfully.", "en"),
 ]
 
 

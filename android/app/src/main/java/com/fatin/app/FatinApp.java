@@ -84,6 +84,38 @@ public final class FatinApp {
         ctx.getSystemService(NotificationManager.class).notify(id, n);
     }
 
+    private static final java.util.LinkedHashMap<String, Long> RECENT = new java.util.LinkedHashMap<String, Long>() {
+        @Override protected boolean removeEldestEntry(java.util.Map.Entry<String, Long> e) { return size() > 200; }
+    };
+
+    /** Same message can arrive twice (SMS broadcast + its notification, which may be cut short).
+     *  Key on the first characters of the normalized text so both count once. */
+    private static boolean firstTime(String text) {
+        String n = FatinEngine.normalize(text).replaceAll("\\s+", " ").trim();
+        String key = n.length() > 40 ? n.substring(0, 40) : n;
+        long now = System.currentTimeMillis();
+        synchronized (RECENT) {
+            Long seen = RECENT.get(key);
+            RECENT.put(key, now);
+            return seen == null || now - seen > 5 * 60 * 1000;
+        }
+    }
+
+    /** Check a message that arrived automatically (SMS, notification) and alert if needed. */
+    static void checkIncoming(Context ctx, String source, String text) {
+        checkIncoming(ctx, source, text, false);
+    }
+
+    /** force=true skips the duplicate filter (used by the in-app "test an alert" buttons). */
+    static void checkIncoming(Context ctx, String source, String text, boolean force) {
+        if (text == null || text.trim().length() < 12) return;
+        if (!force && !firstTime(text)) return;
+        FatinEngine.Result r = engine(ctx).analyze(text);
+        android.util.Log.d("Fatin", "checked message from " + source + ": " + r.verdict + " " + r.score);
+        FatinStats.record(ctx, source, r.verdict, r.score, text, true);
+        if (!"safe".equals(r.verdict)) postAlert(ctx, source, text, r);
+    }
+
     static String truncate(String s, int n) {
         return s.length() <= n ? s : s.substring(0, n) + "…";
     }

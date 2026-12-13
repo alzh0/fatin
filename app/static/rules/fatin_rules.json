@@ -319,6 +319,19 @@
       "reason_ar": "يستخدم اسم بنك أو جهة حكومية أو شركة شحن."
     },
     {
+      "id": "obfuscated_link",
+      "category": "link",
+      "weight": 40,
+      "severity": "critical",
+      "reason": "The link is deliberately broken (hxxp, [.] or spaces) to dodge filters.",
+      "reason_ar": "الرابط مكسور عمداً (hxxp أو [.] أو مسافات) للتهرب من الفلاتر.",
+      "patterns": [
+        "hxxps?:?/?/?",
+        "\\[\\.\\]|\\(\\.\\)|\\[dot\\]|\\(dot\\)|\\{\\.\\}",
+        "(?<![a-z0-9])[a-z0-9-]+ ?(\\. | \\.)(com|net|org|sa|ly|top|xyz|info|cc|me|co|site|online|shop|live|click|vip)(?![a-z])"
+      ]
+    },
+    {
       "id": "contact_redirect",
       "category": "contact_redirect",
       "weight": 20,

@@ -22,7 +22,11 @@
       loadErr: "تعذر تحميل الكاشف: ",
       pTitle: "الحماية التلقائية", pOn: "مفعّلة: «فَطِن» يفحص الرسائل الواردة وينبهك فوراً", pOff: "غير مفعّلة",
       pBody: "يفحص إشعارات الرسائل (SMS وواتساب والبريد) على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
-      pEnable: "فعّل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيه", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
+      pEnable: "فعّل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً يصل كأنه من:", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
+      simSms: "SMS", simWa: "واتساب", simMail: "بريد إلكتروني",
+      sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
+      sNone: "لا توجد تنبيهات بعد.", sPrivate: "هذه الأرقام محفوظة على جهازك فقط.", sReset: "تصفير",
+      vScam: "احتيال", vSuspicious: "مشبوهة", sAuto: "تلقائي", sManual: "يدوي",
     },
     en: {
       tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.",
@@ -41,7 +45,11 @@
       loadErr: "Could not load the detector: ",
       pTitle: "Automatic protection", pOn: "On: «فَطِن» checks incoming messages and alerts you instantly", pOff: "Off",
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
-      pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Test an alert", pTestSent: "A test alert will arrive in 3 seconds…",
+      pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Send a test alert as if it came from:", pTestSent: "A test alert will arrive in 3 seconds…",
+      simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
+      sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
+      sNone: "No alerts yet.", sPrivate: "These numbers are stored on this phone only.", sReset: "Reset",
+      vScam: "Scam", vSuspicious: "Suspicious", sAuto: "automatic", sManual: "manual",
     },
   };
   let lang = localStorage.getItem("fatin-lang") || "ar";
@@ -59,6 +67,7 @@
     $("langBtn").textContent = lang === "ar" ? "EN" : "عربي";
     if (lastDemos.length) renderDemos(lastDemos);
     refreshProtection();
+    renderStats();
     if (lastText && !$("result").classList.contains("hidden")) render(lastText, analyze(lastText));
   }
 
@@ -126,8 +135,80 @@
   function run() {
     const text = $("msg").value;
     if (!text.trim() || !state.engine) return;
-    render(text, analyze(text));
+    const rep = analyze(text);
+    render(text, rep);
+    recordCheck(rep.verdict, rep.score, text);
   }
+
+  // ---- On-device stats (Android: native SharedPreferences; web: localStorage). Never uploaded. ----
+  const STATS_KEY = "fatin-stats";
+  function loadStats() {
+    if (window.FatinAndroid && window.FatinAndroid.getStats) {
+      try { return JSON.parse(window.FatinAndroid.getStats()); } catch (e) { /* fall through */ }
+    }
+    try { return JSON.parse(localStorage.getItem(STATS_KEY)) || null; } catch (e) { return null; }
+  }
+  function recordCheck(verdict, score, text) {
+    if (window.FatinAndroid && window.FatinAndroid.recordManual) {
+      window.FatinAndroid.recordManual(verdict, score, text);
+    } else {
+      const s = loadStats() || { checked: 0, scam: 0, suspicious: 0, alerts: [] };
+      s.checked++;
+      if (verdict === "scam") s.scam++;
+      if (verdict === "suspicious") s.suspicious++;
+      if (verdict !== "safe") {
+        s.alerts.unshift({ time: Date.now(), source: "", verdict, score, text: text.replace(/\s+/g, " ").slice(0, 90), auto: false });
+        s.alerts = s.alerts.slice(0, 15);
+      }
+      localStorage.setItem(STATS_KEY, JSON.stringify(s));
+    }
+    renderStats();
+  }
+  function timeAgo(t) {
+    const m = Math.max(0, Math.round((Date.now() - t) / 60000));
+    if (lang === "ar") return m < 1 ? "الآن" : m < 60 ? `قبل ${m} د` : m < 1440 ? `قبل ${Math.round(m / 60)} س` : `قبل ${Math.round(m / 1440)} يوم`;
+    return m < 1 ? "now" : m < 60 ? `${m}m ago` : m < 1440 ? `${Math.round(m / 60)}h ago` : `${Math.round(m / 1440)}d ago`;
+  }
+  function renderStats() {
+    const s = loadStats() || { checked: 0, scam: 0, suspicious: 0, alerts: [] };
+    $("stChecked").textContent = s.checked;
+    $("stScam").textContent = s.scam;
+    $("stSus").textContent = s.suspicious;
+    const ul = $("stAlerts");
+    ul.innerHTML = "";
+    if (!s.alerts || !s.alerts.length) {
+      const li = document.createElement("li");
+      li.className = "empty";
+      li.textContent = T("sNone");
+      ul.appendChild(li);
+      return;
+    }
+    s.alerts.slice(0, 5).forEach((a) => {
+      const li = document.createElement("li");
+      li.className = "v-" + a.verdict;
+      const head = document.createElement("div");
+      head.className = "alert-head";
+      const pill = document.createElement("span");
+      pill.className = "mini-pill";
+      pill.textContent = `${a.verdict === "scam" ? T("vScam") : T("vSuspicious")} · ${a.score}`;
+      const meta = document.createElement("span");
+      meta.className = "alert-meta";
+      meta.textContent = [a.source || (a.auto ? T("sAuto") : T("sManual")), timeAgo(a.time)].join(" · ");
+      head.append(pill, meta);
+      const body = document.createElement("div");
+      body.className = "alert-text";
+      body.dir = "auto";
+      body.textContent = a.text;
+      li.append(head, body);
+      li.addEventListener("click", () => { $("msg").value = a.text; run(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      ul.appendChild(li);
+    });
+  }
+  $("stReset").addEventListener("click", () => {
+    if (window.FatinAndroid && window.FatinAndroid.resetStats) window.FatinAndroid.resetStats();
+    localStorage.removeItem(STATS_KEY);
+    renderStats();
+  });
 
   function render(text, rep) {
     lastText = text;
@@ -248,14 +329,22 @@
     $("protectBtn").classList.toggle("primary", !on);
     $("protectBtn").classList.toggle("ghost", on);
   }
-  window.fatinNativeChanged = refreshProtection;
+  window.fatinNativeChanged = () => { refreshProtection(); renderStats(); };
+  const SIM = {
+    sms: ["رسائل SMS (تجربة)", "البريد السعودي: شحنتك معلقة بسبب عنوان غير مكتمل. ادفع 9 ريال رسوم إعادة التوصيل خلال ساعتين: https://bit.ly/spl-pay"],
+    wa: ["واتساب (تجربة)", "هلا والله، هذا رقمي الجديد 🙏 جوالي خرب. ممكن تحول لي 1500 ريال ضروري الحين وأرجعها لك بكرة؟ وإذا وصلك كود على جوالك أرسله لي"],
+    mail: ["Gmail (تجربة)", "Your Al Rajhi account has been suspended\nDear customer, unusual activity was detected. Verify your account within 24 hours to avoid permanent closure: http://alrajhi-verify-login.com/secure"],
+  };
   if (native) {
     $("protectBtn").addEventListener("click", () => native.openProtectionSettings());
-    $("simulateBtn").addEventListener("click", () => {
-      native.simulateIncoming("البريد السعودي: شحنتك معلقة بسبب عنوان غير مكتمل. ادفع 9 ريال رسوم إعادة التوصيل خلال ساعتين: https://bit.ly/spl-pay");
-      $("simulateBtn").textContent = T("pTestSent");
-      setTimeout(() => ($("simulateBtn").textContent = T("pTest")), 4000);
-    });
+    document.querySelectorAll("[data-sim]").forEach((b) =>
+      b.addEventListener("click", () => {
+        const [src, text] = SIM[b.dataset.sim];
+        if (native.simulateFrom) native.simulateFrom(src, text); else native.simulateIncoming(text);
+        $("simSent").classList.remove("hidden");
+        setTimeout(() => { $("simSent").classList.add("hidden"); renderStats(); }, 4500);
+      })
+    );
   }
 
   $("langBtn").addEventListener("click", () => {
