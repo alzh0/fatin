@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>فَطِن – كاشف رسائل الاحتيال</title>
   <meta name="description" content="Offline scam and phishing message checker for Arabic and English. Runs 100% on your device.">
-  <meta name="theme-color" content="#0b1020">
+  <meta name="theme-color" content="#ffffff">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -14,44 +14,50 @@
 <body>
   <!-- All visible strings come from the I18N table in js/app.js (Arabic by default, English toggle). -->
   <header class="top">
-    <div class="brand">
-      <img src="icons/icon.svg" alt="" class="logo">
-      <div>
-        <h1 lang="ar">فَطِن</h1>
-        <p class="tagline" data-i18n="tagline">كاشف رسائل الاحتيال</p>
+    <div class="top-inner">
+      <div class="brand">
+        <div>
+          <h1 lang="ar">فَطِن</h1>
+          <p class="tagline" data-i18n="tagline">كاشف رسائل الاحتيال</p>
+        </div>
       </div>
-    </div>
-    <div class="top-right">
-      <span class="badge" id="offlineBadge" data-i18n-title="badgeTitle" title="">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z"/></svg>
-        <span data-i18n="badge">على جهازك · خاص</span>
-      </span>
-      <button id="langBtn" class="ghost lang-btn" type="button">EN</button>
+      <div class="top-right">
+        <span class="badge" id="offlineBadge" data-i18n-title="badgeTitle" title="">
+          <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+          <span data-i18n="badge">على جهازك · خاص</span>
+        </span>
+        <button id="langBtn" class="ghost lang-btn" type="button">EN</button>
+      </div>
     </div>
   </header>
 
   <main>
     <section class="card protect hidden" id="protectCard">
-      <div class="protect-row">
-        <div>
-          <h2 data-i18n="pTitle">الحماية التلقائية</h2>
-          <p id="protectStatus" class="protect-status"></p>
-          <p class="hint" data-i18n="pBody"></p>
-        </div>
-        <span class="dot" id="protectDot"></span>
+      <div class="protect-head">
+        <h2 class="card-title" data-i18n="pTitle">الحماية التلقائية</h2>
+        <span class="status-chip"><span class="dot" id="protectDot"></span><span id="protectChip"></span></span>
       </div>
+      <p id="protectStatus" class="protect-status"></p>
+      <p class="hint" data-i18n="pBody"></p>
       <div class="actions">
         <button id="protectBtn" class="primary" type="button" data-i18n="pEnable">فعّل الحماية</button>
       </div>
-      <p class="hint" data-i18n="pTest">جرّب تنبيهاً تجريبياً:</p>
-      <div class="actions sim-row">
-        <button class="ghost sim" type="button" data-sim="sms" data-i18n="simSms">SMS</button>
-        <button class="ghost sim" type="button" data-sim="wa" data-i18n="simWa">واتساب</button>
-        <button class="ghost sim" type="button" data-sim="mail" data-i18n="simMail">بريد</button>
+      <div class="sub">
+        <p class="sub-title" data-i18n="pTest">جرّب تنبيهاً تجريبياً</p>
+        <div class="segmented">
+          <button type="button" data-sim="sms" data-i18n="simSms">SMS</button>
+          <button type="button" data-sim="wa" data-i18n="simWa">واتساب</button>
+          <button type="button" data-sim="mail" data-i18n="simMail">بريد</button>
+        </div>
+        <p class="sent-note hidden" id="simSent" data-i18n="pTestSent"></p>
       </div>
-      <p class="hint hidden" id="simSent" data-i18n="pTestSent"></p>
-      <p class="hint" data-i18n="lgBody"></p>
-      <div class="actions"><button id="linkGuardBtn" class="ghost" type="button" data-i18n="lgBtn">فعّل فحص الروابط</button></div>
+      <div class="sub row-link">
+        <div>
+          <p class="sub-title" data-i18n="lgTitle">فحص الروابط</p>
+          <p class="hint" data-i18n="lgBody"></p>
+        </div>
+        <button id="linkGuardBtn" class="ghost" type="button" data-i18n="lgBtn">تفعيل</button>
+      </div>
     </section>
 
     <section class="card input-card">
@@ -69,7 +75,7 @@
     </section>
 
     <section id="result" class="card result hidden" aria-live="polite">
-      <div class="verdict-row">
+      <div class="result-head">
         <div class="gauge" id="gauge" dir="ltr">
           <svg viewBox="0 0 120 120" aria-hidden="true">
             <circle cx="60" cy="60" r="52" class="gauge-bg"/>
@@ -83,44 +89,46 @@
           <p class="meta" id="timing"></p>
         </div>
       </div>
+      <div class="result-body">
 
-      <h2 data-i18n="hMessage">الرسالة</h2>
+      <h2 class="section-title" data-i18n="hMessage">الرسالة</h2>
       <p class="hint" data-i18n="hint">الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.</p>
       <div id="highlighted" class="highlighted" dir="auto"></div>
       <div id="spanReason" class="span-reason hidden"></div>
 
       <div id="warningsBlock">
-        <h2 data-i18n="hWhy">لماذا؟</h2>
+        <h2 class="section-title" data-i18n="hWhy">لماذا؟</h2>
         <div id="warnings" class="warnings"></div>
       </div>
       <div id="reassureBlock" class="hidden">
-        <h2 data-i18n="hReassure">علامات مطمئنة</h2>
+        <h2 class="section-title" data-i18n="hReassure">علامات مطمئنة</h2>
         <div id="reassure" class="warnings"></div>
       </div>
 
-      <h2 data-i18n="hTips">ماذا تفعل الآن؟</h2>
+      <h2 class="section-title" data-i18n="hTips">ماذا تفعل الآن؟</h2>
       <ul id="tips" class="tips"></ul>
 
       <details class="tech">
         <summary data-i18n="hTech">كيف قرر «فَطِن»؟</summary>
         <div id="techBody"></div>
       </details>
+      </div>
     </section>
 
     <section class="card stats" id="statsCard">
-      <h2 data-i18n="sTitle">حمايتك</h2>
+      <h2 class="card-title" data-i18n="sTitle">حمايتك</h2>
       <div class="stat-grid">
         <div class="stat"><b id="stChecked">0</b><span data-i18n="sChecked">رسائل فُحصت</span></div>
         <div class="stat scam"><b id="stScam">0</b><span data-i18n="sScam">احتيال</span></div>
         <div class="stat sus"><b id="stSus">0</b><span data-i18n="sSus">مشبوهة</span></div>
       </div>
-      <h3 data-i18n="sLatest">آخر التنبيهات</h3>
+      <h3 class="section-title" data-i18n="sLatest">آخر التنبيهات</h3>
       <ul id="stAlerts" class="alerts"></ul>
-      <p class="hint"><span data-i18n="sPrivate"></span> <button id="stReset" class="linkish" type="button" data-i18n="sReset">تصفير</button></p>
+      <div class="stats-foot"><p class="hint" data-i18n="sPrivate"></p><button id="stReset" class="linkish" type="button" data-i18n="sReset">تصفير</button></div>
     </section>
 
     <section class="card about">
-      <h2 data-i18n="hHow">كيف يعمل؟</h2>
+      <h2 class="card-title" data-i18n="hHow">كيف يعمل؟</h2>
       <ol>
         <li data-i18n-html="how1"></li>
         <li data-i18n-html="how2"></li>
@@ -131,6 +139,7 @@
 
   <footer>
     <p data-i18n="footer"></p>
+    <p class="motto" lang="ar">همّة حتى القمّة</p>
     <p class="small" id="modelInfo" dir="ltr"></p>
   </footer>
 

@@ -57,47 +57,47 @@ public class LinkGuardActivity extends Activity {
 
     private View buildView(String url, String verdict, int score, List<FatinEngine.Hit> hits, boolean official) {
         boolean scam = "scam".equals(verdict);
-        int accent = scam ? 0xFFEF4444 : 0xFFF5A524;
+        int accent = scam ? 0xFFB4302A : 0xFF9A5B00;
         float d = getResources().getDisplayMetrics().density;
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
-        root.setBackgroundColor(0xFF0B1020);
+        root.setBackgroundColor(0xFFF4F6F4);
         int pad = (int) (24 * d);
         root.setPadding(pad, (int) (48 * d), pad, pad);
 
-        TextView title = text(scam ? "⚠️ رابط احتيال على الأغلب" : "⚠️ رابط مشبوه", 24, accent, true);
+        TextView title = text(scam ? "رابط احتيال على الأغلب" : "رابط مشبوه", 22, accent, true);
         root.addView(title);
-        root.addView(text("فحصه «فَطِن» على جهازك قبل فتحه · درجة الخطر " + score + "/100", 14, 0xFF9AA4BF, false));
+        root.addView(text("فحصه «فَطِن» على جهازك قبل فتحه · درجة الخطر " + score + "/100", 15, 0xFF46554E, false));
 
-        TextView link = text(url, 15, Color.WHITE, false);
+        TextView link = text(url, 15, 0xFF14241D, false);
         link.setTextDirection(View.TEXT_DIRECTION_LTR);
         GradientDrawable box = new GradientDrawable();
-        box.setColor(0xFF161D33); box.setCornerRadius(12 * d); box.setStroke((int) d, 0x33FFFFFF);
+        box.setColor(Color.WHITE); box.setCornerRadius(12 * d); box.setStroke((int) d, 0xFFDCE3DF);
         link.setBackground(box);
         link.setPadding(pad / 2, pad / 2, pad / 2, pad / 2);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
         lp.setMargins(0, (int) (20 * d), 0, (int) (16 * d));
         root.addView(link, lp);
 
-        root.addView(text("لماذا؟", 16, Color.WHITE, true));
+        root.addView(text("لماذا؟", 17, 0xFF14241D, true));
         Set<String> reasons = new LinkedHashSet<>();
         for (FatinEngine.Hit h : hits) {
             if (h.weight <= 0 || h.ruleId.equals("url_present")) continue; // "contains a link" says nothing here
             String r = h.reasonAr != null && !h.reasonAr.isEmpty() ? h.reasonAr : h.reason;
             if (r != null && !r.isEmpty()) reasons.add(r);
         }
-        for (String r : reasons) root.addView(text("• " + r, 15, 0xFFE6E9F2, false));
-        root.addView(text("\nلا تُدخل كلمة مرور أو بيانات بطاقة أو رمز تحقق في هذه الصفحة. إذا كانت الرسالة من جهة تعرفها، افتح تطبيقها الرسمي بدلاً من الرابط.", 14, 0xFF9AA4BF, false));
+        for (String r : reasons) root.addView(text("• " + r, 16, 0xFF14241D, false));
+        root.addView(text("\nلا تُدخل كلمة مرور أو بيانات بطاقة أو رمز تحقق في هذه الصفحة. إذا كانت الرسالة من جهة تعرفها، افتح تطبيقها الرسمي بدلاً من الرابط.", 15, 0xFF46554E, false));
 
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
         LinearLayout.LayoutParams rowLp = new LinearLayout.LayoutParams(-1, -2);
         rowLp.setMargins(0, (int) (28 * d), 0, 0);
-        Button back = button("رجوع (آمن)", accent, Color.WHITE, d);
+        Button back = button("رجوع (آمن)", 0xFF0D6B4E, Color.WHITE, d);
         back.setOnClickListener(v -> finish());
-        Button open = button("افتح على أي حال", 0xFF161D33, 0xFF9AA4BF, d);
+        Button open = button("افتح على أي حال", 0xFFEEF2EF, 0xFF46554E, d);
         open.setOnClickListener(v -> openInBrowser());
         LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, (int) (52 * d), 1f);
         bl.setMarginEnd((int) (10 * d));
@@ -112,7 +112,7 @@ public class LinkGuardActivity extends Activity {
         t.setText(s);
         t.setTextSize(sp);
         t.setTextColor(color);
-        t.setLineSpacing(0, 1.25f);
+        t.setLineSpacing(0, 1.4f);
         t.setGravity(Gravity.START);
         if (bold) t.setTypeface(Typeface.DEFAULT_BOLD);
         t.setPadding(0, 6, 0, 6);
@@ -125,7 +125,7 @@ public class LinkGuardActivity extends Activity {
         b.setAllCaps(false);
         b.setTextColor(fg);
         GradientDrawable g = new GradientDrawable();
-        g.setColor(bg); g.setCornerRadius(12 * d);
+        g.setColor(bg); g.setCornerRadius(10 * d);
         b.setBackground(g);
         return b;
     }

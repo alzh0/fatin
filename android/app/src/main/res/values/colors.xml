@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="bg">#0B1020</color>
-    <color name="accent">#5B8CFF</color>
-    <color name="scam">#EF4444</color>
+    <color name="bg">#F4F6F4</color>
+    <color name="bar">#FFFFFF</color>
+    <color name="brand">#0D6B4E</color>
+    <color name="accent">#0D6B4E</color>
+    <color name="scam">#B4302A</color>
 </resources>

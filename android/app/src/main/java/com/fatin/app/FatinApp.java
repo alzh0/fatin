@@ -58,7 +58,7 @@ public final class FatinApp {
     static void postAlert(Context ctx, String sourceLabel, String text, FatinEngine.Result r) {
         ensureChannel(ctx);
         boolean scam = "scam".equals(r.verdict);
-        String title = scam ? "⚠️ فَطِن: رسالة احتيال" : "⚠️ فَطِن: رسالة مشبوهة";
+        String title = scam ? "فَطِن: رسالة احتيال" : "فَطِن: رسالة مشبوهة";
         String reason = engine(ctx).topReasonAr(r);
         String body = (sourceLabel == null || sourceLabel.isEmpty() ? "" : "من " + sourceLabel + " · ")
                 + (reason.isEmpty() ? "" : reason + " · ")
@@ -73,7 +73,7 @@ public final class FatinApp {
 
         Notification n = new Notification.Builder(ctx, CHANNEL_ID)
                 .setSmallIcon(R.drawable.ic_stat_fatin)
-                .setColor(scam ? 0xFFEF4444 : 0xFFF5A524)
+                .setColor(scam ? 0xFFB4302A : 0xFF9A5B00)
                 .setContentTitle(title)
                 .setContentText(body)
                 .setStyle(new Notification.BigTextStyle().bigText(body + "\n\n«" + truncate(text, 140) + "»"))

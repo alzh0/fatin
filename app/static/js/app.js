@@ -7,12 +7,12 @@
   const I18N = {
     ar: {
       tagline: "كاشف رسائل الاحتيال", badge: "على جهازك · خاص", badgeTitle: "كل التحليل يتم على هذا الجهاز. لا يتم رفع أي شيء.",
-      inputLabel: "الصق الرسالة (SMS أو واتساب أو بريد). عربي أو إنجليزي.", placeholder: "الصق الرسالة هنا…",
-      check: "افحص الرسالة", paste: "لصق", clear: "مسح", demos: "جرّب رسالة تجريبية",
+      inputLabel: "الصق رسالة SMS أو واتساب أو بريد، بالعربي أو الإنجليزي", placeholder: "الصق الرسالة هنا…",
+      check: "فحص الرسالة", paste: "لصق", clear: "مسح", demos: "رسائل تجريبية",
       hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
       hTips: "ماذا تفعل الآن؟", hTech: "كيف قرر «فَطِن»؟", hHow: "كيف يعمل؟",
       how1: "<b>محرك القواعد والروابط</b> يكتشف طلب رموز التحقق، وطلب البطاقة أو كلمة المرور، والاستعجال، والتهديد، والجوائز، والرسوم المزيفة، واحتيال الوظائف، والروابط المختصرة أو المقلدة.",
-      how2: "<b>مصنّف نصوص بالذكاء الاصطناعي</b> (TF-IDF + Logistic Regression) مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً.",
+      how2: "<b>مصنّف نصوص بالذكاء الاصطناعي</b> <bdi dir='ltr' style='white-space:nowrap'>(TF-IDF + Logistic Regression)</bdi> مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً.",
       how3: "يتم دمجهما في <b>درجة خطر</b> واحدة. كل شيء يعمل داخل التطبيق، حتى في وضع الطيران.",
       footer: "رسالتك لا تغادر جهازك أبداً. «فَطِن» أداة مساعدة وليست ضماناً. إذا شككت، تواصل مع الجهة عبر تطبيقها الرسمي.",
       timing: (ms) => `درجة الخطر · تم التحليل على جهازك خلال ${ms} ملي ثانية`,
@@ -20,19 +20,19 @@
       tClf: "احتمال الاحتيال حسب المصنّف", tRules: "درجة محرك القواعد", tFinal: "الدرجة النهائية",
       tFinalHow: (w) => `${w}% مصنّف + ${100 - w}% قواعد (+ حدود أمان)`, tCues: "أقوى مؤشرات المصنّف", tLink: "الرابط", tChecks: "الفحوصات", tNoLinks: "لا توجد روابط",
       loadErr: "تعذر تحميل الكاشف: ",
-      pTitle: "الحماية التلقائية", pOn: "مفعّلة: «فَطِن» يفحص الرسائل الواردة وينبهك فوراً", pOff: "غير مفعّلة",
-      pBody: "يفحص إشعارات الرسائل (SMS وواتساب والبريد) على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
-      pEnable: "فعّل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً يصل كأنه من:", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
+      pTitle: "الحماية التلقائية", pOn: "«فَطِن» يفحص الرسائل الواردة وينبهك فور وصول رسالة مشبوهة", pOff: "فعّلها ليفحص «فَطِن» رسائلك الواردة تلقائياً", pChipOn: "مفعّلة", pChipOff: "غير مفعّلة",
+      pBody: "يقرأ رسائل SMS وواتساب والبريد على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
+      pEnable: "تفعيل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
       simSms: "SMS", simWa: "واتساب", simMail: "بريد إلكتروني",
-      lgBody: "فحص الروابط: اختر «فَطِن» كمتصفح افتراضي، وسيفحص كل رابط تضغط عليه قبل فتحه في متصفحك.", lgBtn: "فعّل فحص الروابط",
+      lgTitle: "فحص الروابط", lgBody: "اختر «فَطِن» متصفحاً افتراضياً ليفحص كل رابط قبل فتحه", lgBtn: "تفعيل",
       sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
       sNone: "لا توجد تنبيهات بعد.", sPrivate: "هذه الأرقام محفوظة على جهازك فقط.", sReset: "تصفير",
       vScam: "احتيال", vSuspicious: "مشبوهة", sAuto: "تلقائي", sManual: "يدوي",
     },
     en: {
       tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.",
-      inputLabel: "Paste a message (SMS, WhatsApp, email). Arabic or English.", placeholder: "Paste the message here…",
-      check: "Check message", paste: "Paste", clear: "Clear", demos: "Try a demo message",
+      inputLabel: "Paste an SMS, WhatsApp or email message, in Arabic or English", placeholder: "Paste the message here…",
+      check: "Check message", paste: "Paste", clear: "Clear", demos: "Demo messages",
       hMessage: "Message", hint: "Highlighted parts are warning signs. Tap one to see why.", hWhy: "Why", hReassure: "Reassuring signs",
       hTips: "What to do now", hTech: "How «فَطِن» decided", hHow: "How it works",
       how1: "<b>Rules &amp; link engine</b> spots OTP requests, card/password requests, urgency, threats, prizes, fake fees, job scams and look-alike or shortened links.",
@@ -44,11 +44,11 @@
       tClf: "AI classifier scam probability", tRules: "Rules engine score", tFinal: "Final score",
       tFinalHow: (w) => `${w}% classifier + ${100 - w}% rules (+ safety floors)`, tCues: "Strongest AI cues", tLink: "Link", tChecks: "Checks", tNoLinks: "No links found",
       loadErr: "Could not load the detector: ",
-      pTitle: "Automatic protection", pOn: "On: «فَطِن» checks incoming messages and alerts you instantly", pOff: "Off",
+      pTitle: "Automatic protection", pOn: "«فَطِن» checks incoming messages and alerts you when one looks risky", pOff: "Turn it on so «فَطِن» checks incoming messages for you", pChipOn: "On", pChipOff: "Off",
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
-      pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Send a test alert as if it came from:", pTestSent: "A test alert will arrive in 3 seconds…",
+      pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
       simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
-      lgBody: "Link guard: choose «فَطِن» as the default browser and every link you tap is checked before it opens in your browser.", lgBtn: "Turn on link guard",
+      lgTitle: "Link guard", lgBody: "Set «فَطِن» as the default browser to check every link before it opens", lgBtn: "Set up",
       sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
       sNone: "No alerts yet.", sPrivate: "These numbers are stored on this phone only.", sReset: "Reset",
       vScam: "Scam", vSuspicious: "Suspicious", sAuto: "automatic", sManual: "manual",
@@ -328,9 +328,11 @@
     card.classList.remove("hidden", "on", "off");
     card.classList.add(on ? "on" : "off");
     $("protectStatus").textContent = on ? T("pOn") : T("pOff");
+    $("protectChip").textContent = on ? T("pChipOn") : T("pChipOff");
     $("protectBtn").textContent = on ? T("pManage") : T("pEnable");
     $("protectBtn").classList.toggle("primary", !on);
     $("protectBtn").classList.toggle("ghost", on);
+    $("protectBtn").parentElement.classList.toggle("hidden", false);
   }
   window.fatinNativeChanged = () => { refreshProtection(); renderStats(); };
   const SIM = {
