@@ -6,7 +6,7 @@
 
   const I18N = {
     ar: {
-      tagline: "كاشف رسائل الاحتيال", badge: "على جهازك · خاص", badgeTitle: "كل التحليل يتم على هذا الجهاز. لا يتم رفع أي شيء.",
+      tagline: "كاشف رسائل الاحتيال", badge: "على جهازك · خاص", badgeTitle: "كل التحليل يتم على هذا الجهاز. لا يتم رفع أي شيء.", themeTitle: "الوضع الليلي / النهاري",
       inputLabel: "الصق رسالة SMS أو واتساب أو بريد، بالعربي أو الإنجليزي", placeholder: "الصق الرسالة هنا…",
       check: "فحص الرسالة", paste: "لصق", clear: "مسح", demos: "رسائل تجريبية",
       hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
@@ -30,7 +30,7 @@
       vScam: "احتيال", vSuspicious: "مشبوهة", sAuto: "تلقائي", sManual: "يدوي",
     },
     en: {
-      tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.",
+      tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.", themeTitle: "Dark / light mode",
       inputLabel: "Paste an SMS, WhatsApp or email message, in Arabic or English", placeholder: "Paste the message here…",
       check: "Check message", paste: "Paste", clear: "Clear", demos: "Demo messages",
       hMessage: "Message", hint: "Highlighted parts are warning signs. Tap one to see why.", hWhy: "Why", hReassure: "Reassuring signs",
@@ -352,6 +352,8 @@
       })
     );
   }
+
+  $("themeBtn").addEventListener("click", () => window.FatinTheme && window.FatinTheme.toggle());
 
   $("langBtn").addEventListener("click", () => {
     lang = lang === "ar" ? "en" : "ar";

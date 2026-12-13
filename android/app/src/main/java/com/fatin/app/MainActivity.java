@@ -37,6 +37,7 @@ public class MainActivity extends Activity {
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         web = new WebView(this);
+        web.setBackgroundColor(getColor(R.color.bg)); // no white flash in dark mode
         setContentView(web);
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -136,6 +137,20 @@ public class MainActivity extends Activity {
 
     /** window.FatinAndroid.* — called from js/app.js */
     private class Bridge {
+        /** The page picked light or dark: match the status and navigation bars to it. */
+        @JavascriptInterface
+        public void setDarkBars(boolean dark) {
+            runOnUiThread(() -> {
+                android.view.Window w = getWindow();
+                w.setStatusBarColor(dark ? 0xFF10291F : 0xFFFFFFFF);
+                w.setNavigationBarColor(dark ? 0xFF0A1F17 : 0xFFF4F6F4);
+                web.setBackgroundColor(dark ? 0xFF0A1F17 : 0xFFF4F6F4);
+                int f = w.getDecorView().getSystemUiVisibility();
+                int light = android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
+                w.getDecorView().setSystemUiVisibility(dark ? (f & ~light) : (f | light));
+            });
+        }
+
         @JavascriptInterface
         public boolean isProtectionOn() { return listenerEnabled(); }
 

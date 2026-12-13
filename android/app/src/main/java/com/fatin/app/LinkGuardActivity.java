@@ -57,47 +57,51 @@ public class LinkGuardActivity extends Activity {
 
     private View buildView(String url, String verdict, int score, List<FatinEngine.Hit> hits, boolean official) {
         boolean scam = "scam".equals(verdict);
-        int accent = scam ? 0xFFB4302A : 0xFF9A5B00;
+        boolean dark = (getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK)
+                == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+        int bg = dark ? 0xFF0A1F17 : 0xFFF4F6F4, card = dark ? 0xFF10291F : Color.WHITE, line = dark ? 0xFF234A3A : 0xFFDCE3DF;
+        int ink = dark ? 0xFFE9F2ED : 0xFF14241D, ink2 = dark ? 0xFFB7CBC0 : 0xFF46554E;
+        int accent = scam ? (dark ? 0xFFF0827A : 0xFFB4302A) : (dark ? 0xFFE3AA55 : 0xFF9A5B00);
         float d = getResources().getDisplayMetrics().density;
 
         LinearLayout root = new LinearLayout(this);
         root.setOrientation(LinearLayout.VERTICAL);
         root.setLayoutDirection(View.LAYOUT_DIRECTION_RTL);
-        root.setBackgroundColor(0xFFF4F6F4);
+        root.setBackgroundColor(bg);
         int pad = (int) (24 * d);
         root.setPadding(pad, (int) (48 * d), pad, pad);
 
         TextView title = text(scam ? "رابط احتيال على الأغلب" : "رابط مشبوه", 22, accent, true);
         root.addView(title);
-        root.addView(text("فحصه «فَطِن» على جهازك قبل فتحه · درجة الخطر " + score + "/100", 15, 0xFF46554E, false));
+        root.addView(text("فحصه «فَطِن» على جهازك قبل فتحه · درجة الخطر " + score + "/100", 15, ink2, false));
 
-        TextView link = text(url, 15, 0xFF14241D, false);
+        TextView link = text(url, 15, ink, false);
         link.setTextDirection(View.TEXT_DIRECTION_LTR);
         GradientDrawable box = new GradientDrawable();
-        box.setColor(Color.WHITE); box.setCornerRadius(12 * d); box.setStroke((int) d, 0xFFDCE3DF);
+        box.setColor(card); box.setCornerRadius(12 * d); box.setStroke((int) d, line);
         link.setBackground(box);
         link.setPadding(pad / 2, pad / 2, pad / 2, pad / 2);
         LinearLayout.LayoutParams lp = new LinearLayout.LayoutParams(-1, -2);
         lp.setMargins(0, (int) (20 * d), 0, (int) (16 * d));
         root.addView(link, lp);
 
-        root.addView(text("لماذا؟", 17, 0xFF14241D, true));
+        root.addView(text("لماذا؟", 17, ink, true));
         Set<String> reasons = new LinkedHashSet<>();
         for (FatinEngine.Hit h : hits) {
             if (h.weight <= 0 || h.ruleId.equals("url_present")) continue; // "contains a link" says nothing here
             String r = h.reasonAr != null && !h.reasonAr.isEmpty() ? h.reasonAr : h.reason;
             if (r != null && !r.isEmpty()) reasons.add(r);
         }
-        for (String r : reasons) root.addView(text("• " + r, 16, 0xFF14241D, false));
-        root.addView(text("\nلا تُدخل كلمة مرور أو بيانات بطاقة أو رمز تحقق في هذه الصفحة. إذا كانت الرسالة من جهة تعرفها، افتح تطبيقها الرسمي بدلاً من الرابط.", 15, 0xFF46554E, false));
+        for (String r : reasons) root.addView(text("• " + r, 16, ink, false));
+        root.addView(text("\nلا تُدخل كلمة مرور أو بيانات بطاقة أو رمز تحقق في هذه الصفحة. إذا كانت الرسالة من جهة تعرفها، افتح تطبيقها الرسمي بدلاً من الرابط.", 15, ink2, false));
 
         LinearLayout row = new LinearLayout(this);
         row.setOrientation(LinearLayout.HORIZONTAL);
         LinearLayout.LayoutParams rowLp = new LinearLayout.LayoutParams(-1, -2);
         rowLp.setMargins(0, (int) (28 * d), 0, 0);
-        Button back = button("رجوع (آمن)", 0xFF0D6B4E, Color.WHITE, d);
+        Button back = button("رجوع (آمن)", dark ? 0xFF5FD0A3 : 0xFF0D6B4E, dark ? 0xFF05241A : Color.WHITE, d);
         back.setOnClickListener(v -> finish());
-        Button open = button("افتح على أي حال", 0xFFEEF2EF, 0xFF46554E, d);
+        Button open = button("افتح على أي حال", dark ? 0xFF163428 : 0xFFEEF2EF, ink2, d);
         open.setOnClickListener(v -> openInBrowser());
         LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(0, (int) (52 * d), 1f);
         bl.setMarginEnd((int) (10 * d));

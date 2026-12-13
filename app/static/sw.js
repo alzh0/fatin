@@ -1,8 +1,10 @@
 /* فَطِن service worker: caches the whole app so it works fully offline. */
-const CACHE = "fatin-v1";
+const CACHE = "fatin-v2";
 const ASSETS = [
   "./", "index.html", "style.css", "manifest.webmanifest",
-  "js/rules.js", "js/classifier.js", "js/scorer.js", "js/app.js",
+  "js/rules.js", "js/classifier.js", "js/scorer.js", "js/app.js", "js/theme.js",
+  "fonts/fonts.css", "fonts/plex-arabic-400-arabic.woff2", "fonts/plex-arabic-400-latin.woff2", "fonts/plex-arabic-500-arabic.woff2",
+  "fonts/plex-arabic-500-latin.woff2", "fonts/plex-arabic-600-arabic.woff2", "fonts/plex-arabic-600-latin.woff2",
   "rules/fatin_rules.json", "model/fatin_model.json", "demo/demo_messages.json",
   "icons/icon.svg", "icons/icon-192.png", "icons/icon-512.png",
 ];
