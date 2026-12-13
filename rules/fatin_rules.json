@@ -371,12 +371,26 @@
           "org_mention"
         ],
         [
-          "url_shortener",
           "url_ip_host",
           "url_punycode",
           "url_lookalike",
           "url_suspicious_tld",
           "url_many_subdomains"
+        ]
+      ]
+    },
+    {
+      "id": "combo_brand_short_link",
+      "category": "combo",
+      "weight": 30,
+      "severity": "high",
+      "reason": "Trusted name used together with a shortened link that hides where it goes.",
+      "all_of": [
+        [
+          "org_mention"
+        ],
+        [
+          "url_shortener"
         ]
       ]
     },
