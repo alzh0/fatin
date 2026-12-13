@@ -84,7 +84,7 @@ public class LinkGuardActivity extends Activity {
         root.addView(text("لماذا؟", 16, Color.WHITE, true));
         Set<String> reasons = new LinkedHashSet<>();
         for (FatinEngine.Hit h : hits) {
-            if (h.weight <= 0) continue;
+            if (h.weight <= 0 || h.ruleId.equals("url_present")) continue; // "contains a link" says nothing here
             String r = h.reasonAr != null && !h.reasonAr.isEmpty() ? h.reasonAr : h.reason;
             if (r != null && !r.isEmpty()) reasons.add(r);
         }
