@@ -108,12 +108,31 @@ public final class FatinApp {
 
     /** force=true skips the duplicate filter (used by the in-app "test an alert" buttons). */
     static void checkIncoming(Context ctx, String source, String text, boolean force) {
-        if (text == null || text.trim().length() < 12) return;
+        if (text == null) return;
+        text = PINNED.matcher(text).replaceFirst("").trim();
+        if (text.length() < 12 || MEDIA_ONLY.matcher(text).matches()) return;
         if (!force && !firstTime(text)) return;
         FatinEngine.Result r = engine(ctx).analyze(text);
+        // Everyday chats: a "suspicious" score from wording alone, with no rule or link evidence,
+        // is too weak to interrupt anyone. Count it as checked, but don't flag it.
+        if (!force && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
         android.util.Log.d("Fatin", "checked message from " + source + ": " + r.verdict + " " + r.score);
         FatinStats.record(ctx, source, r.verdict, r.score, text, true);
         if (!"safe".equals(r.verdict)) postAlert(ctx, source, text, r);
+    }
+
+    /** "📌 Pinned" style prefixes that WhatsApp adds to pinned-chat notifications. */
+    private static final java.util.regex.Pattern PINNED = java.util.regex.Pattern.compile("^[\\p{So}\\p{Sk}\\p{Cs}\\p{Cf}\\p{P}\\s]*(Pinned|مثبتة|مثبّتة)\\s*[:：]?\\s*");
+    /** Notifications that only say a photo, voice note, sticker, etc. was sent. */
+    private static final java.util.regex.Pattern MEDIA_ONLY = java.util.regex.Pattern.compile(
+            "^[\\p{So}\\p{Sk}\\p{Cs}\\p{Cf}\\p{P}\\s]*(sent (a|an) )?(photo|image|video|gif|sticker|voice message|audio|document|file|location|contact)s?[\\p{So}\\p{Sk}\\p{Cs}\\p{Cf}\\p{P}\\s]*$"
+            + "|^[\\p{So}\\p{Sk}\\p{Cs}\\p{Cf}\\p{P}\\s]*(أرسل|ارسل|أرسلت|ارسلت)?\\s*(صورة|فيديو|ملصق|رسالة صوتية|مقطع صوتي|ملف|مستند|موقع|جهة اتصال)[\\p{So}\\p{Sk}\\p{Cs}\\p{Cf}\\p{P}\\s]*$",
+            java.util.regex.Pattern.CASE_INSENSITIVE | java.util.regex.Pattern.UNICODE_CASE);
+
+    /** True if a positive rule fired (a link, a request for codes, a fee, urgency, ...). */
+    private static boolean hasEvidence(FatinEngine.Result r) {
+        for (FatinEngine.Hit h : r.hits) if (h.weight > 0 && !"url_present".equals(h.ruleId)) return true;
+        return false;
     }
 
     static String truncate(String s, int n) {

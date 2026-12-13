@@ -37,12 +37,12 @@
 
   const GENERAL_TIPS = {
     en: {
-      scam: ["Do not open the link or call the number in the message.", "Block the sender and delete the message.", "If you already shared a code or card details, call your bank immediately and report it to the bank's fraud line."],
+      scam: ["Do not open the link or call the number in the message.", "Block the sender and delete the message.", "If you already shared a code or card details, call your bank immediately and report it to the competent authorities."],
       suspicious: ["Do not use the link in the message; open the official app or website yourself.", "Call the organization on its official number to confirm."],
       safe: ["Never share one-time codes, passwords or card details with anyone."],
     },
     ar: {
-      scam: ["لا تفتح الرابط ولا تتصل بالرقم الموجود في الرسالة.", "احظر المرسل واحذف الرسالة.", "إذا شاركت رمزاً أو بيانات بطاقتك، اتصل ببنكك فوراً وبلّغ عن عملية احتيال."],
+      scam: ["لا تفتح الرابط ولا تتصل بالرقم الموجود في الرسالة.", "احظر المرسل واحذف الرسالة.", "إذا شاركت رمزاً أو بيانات بطاقتك، اتصل ببنكك فوراً وبلّغ الجهات المختصة."],
       suspicious: ["لا تستخدم الرابط الموجود في الرسالة، وافتح التطبيق أو الموقع الرسمي بنفسك.", "اتصل بالجهة على رقمها الرسمي للتأكد."],
       safe: ["لا تشارك رموز التحقق أو كلمات المرور أو بيانات البطاقة مع أي أحد."],
     },
