@@ -185,7 +185,13 @@ def main():
     rows, seen = [], set()
     eval_grams = [grams(r["text"]) for p in EVALS for r in csv.DictReader(open(p, encoding="utf-8"))]
     dropped = 0
-    for r in generate():
+    # hand-written extra messages per topic (data/handwritten/extra/*.csv), same filter
+    extra = []
+    for f in sorted((HERE / "extra").glob("*.csv")):
+        for r in csv.DictReader(open(f, encoding="utf-8")):
+            if r.get("text") and r.get("label") in ("0", "1"):
+                extra.append({"text": r["text"].strip(), "label": int(r["label"]), "lang": r.get("lang", ""), "category": f.stem + ":" + r.get("category", "")})
+    for r in generate() + extra:
         k = r["text"].strip()
         if not k or k in seen:
             continue

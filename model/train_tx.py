@@ -124,7 +124,8 @@ def predict(model, tok, texts, bs=64):
     with torch.no_grad():
         for i in range(0, len(texts), bs):
             enc = tok(texts[i:i + bs], padding=True, truncation=True, max_length=MAX_LEN, return_tensors="pt")
-            out += torch.softmax(model(**enc).logits, -1)[:, 1].tolist()
+            enc = {k: v.to(model.device) for k, v in enc.items()}
+            out += torch.softmax(model(**enc).logits, -1)[:, 1].float().cpu().tolist()
     return out
 
 
@@ -149,6 +150,7 @@ def main():
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--aug", type=float, default=0.3, help="share of extra noisy copies of training messages")
     ap.add_argument("--seed", type=int, default=2026)
+    ap.add_argument("--device", default="auto", help="auto (GPU if available), cpu or cuda")
     ap.add_argument("--keep-fp32", action="store_true", help="also keep fatin_tx.fp32.onnx")
     a = ap.parse_args()
 
@@ -187,7 +189,10 @@ def main():
     # class balance: weight the loss so scams (minority) count as much as safe messages
     pos = sum(l for _, l in pairs)
     w = torch.tensor([len(pairs) / (2 * (len(pairs) - pos)), len(pairs) / (2 * pos)], dtype=torch.float)
-    lossf = torch.nn.CrossEntropyLoss(weight=w)
+    dev = torch.device("cuda" if a.device == "auto" and torch.cuda.is_available() else ("cpu" if a.device == "auto" else a.device))
+    model.to(dev)
+    print("training on", dev, torch.cuda.get_device_name(0) if dev.type == "cuda" else "", flush=True)
+    lossf = torch.nn.CrossEntropyLoss(weight=w.to(dev))
     opt = torch.optim.AdamW(model.parameters(), lr=a.lr, weight_decay=0.01)
     steps = int(len(pairs) / a.bs * a.epochs)
     sched = torch.optim.lr_scheduler.LambdaLR(opt, lambda s: min(1.0, s / max(1, steps * 0.06)) * max(0.0, (steps - s) / steps))
@@ -200,7 +205,8 @@ def main():
                 break
             batch = pairs[i:i + a.bs]
             enc = tok([b[0] for b in batch], padding=True, truncation=True, max_length=MAX_LEN, return_tensors="pt")
-            loss = lossf(model(**enc).logits, torch.tensor([b[1] for b in batch]))
+            enc = {k: v.to(dev) for k, v in enc.items()}
+            loss = lossf(model(**enc).logits, torch.tensor([b[1] for b in batch], device=dev))
             loss.backward()
             torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0)
             opt.step(); sched.step(); opt.zero_grad()
@@ -218,7 +224,8 @@ def main():
     report["test_by_source"] = {k: binary_metrics(v[0], v[1]) for k, v in by_src.items()}
     print(json.dumps(report["test"]))
 
-    # 3. export ONNX + int8
+    # 3. export ONNX + int8 (always from the CPU copy)
+    model.to("cpu")
     model.eval()
     enc = tok(["test message"], return_tensors="pt")
     fp32 = out / "fatin_tx.fp32.onnx"
