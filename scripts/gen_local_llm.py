@@ -33,7 +33,9 @@ KINDS = [
     ("promo_real", 0, "genuine store promotions, appointment reminders, bills and service notices with no request for personal data"),
     ("chat_normal_urgent", 0, "normal urgent chats (hurry up, call me now, send the file asap, where are you) with nothing suspicious"),
 ]
-STYLES = ["Saudi/Gulf dialect Arabic (وش، ابي، الحين، تكفى، يا خوي)", "formal Modern Standard Arabic", "casual English as written by people in Saudi Arabia", "mixed Arabic with some English words"]
+STYLES = ["Najdi Saudi dialect (وش، ابي، الحين، تكفى، يا خوي، زين)", "Hijazi Saudi dialect (إيش، أبغى، دحين، مرة، يا شيخ)",
+          "Gulf dialect as written in Kuwait/UAE/Qatar/Bahrain (شلونك، أبي، الحين، چذي، وايد)", "formal Modern Standard Arabic as used by banks and service companies in Saudi Arabia",
+          "casual English as written by people living in Saudi Arabia (some Arabic words like inshallah, yalla)", "Arabic mixed with English words, as Saudis text"]
 
 
 def load_key():
@@ -81,10 +83,14 @@ def main():
         new = []
         for i in range(a.rounds):
             style = STYLES[i % len(STYLES)]
-            prompt = (f"Write 10 different realistic short phone messages (SMS, WhatsApp or email preview). Kind: {desc}. "
-                      f"Language/style: {style}. Vary length (3 to 40 words), tone and wording; some with small typos or emoji. "
-                      "Use only made-up names, amounts and codes; no real phone numbers; links must be made-up domains. "
-                      "Output ONLY a JSON array of 10 strings, nothing else.")
+            channel = rng.choice(["SMS", "WhatsApp", "email subject plus first line", "SMS", "WhatsApp"])
+            prompt = (f"You are helping build an anti-scam app for people in Saudi Arabia and the Gulf. Write 10 different, highly realistic "
+                      f"{channel} messages exactly as they really arrive on phones in Saudi Arabia. Kind: {desc}. "
+                      f"Language/style: {style}. Make them as authentic as possible: local situations (salary day, Ramadan, Eid, school, "
+                      "rent, iqama/visa, traffic fines, deliveries, istiraha, family groups), amounts in SAR (ريال), Saudi-style phone formats "
+                      "but always fake numbers made of 05 followed by zeros, local first names. Use FICTIONAL brand, bank, app and agency names only "
+                      "(never real company or government names). Links must be made-up domains. Vary length (3 to 45 words), tone, typos and emoji "
+                      "the way real people and real companies write. Output ONLY a JSON array of 10 strings, nothing else.")
             try:
                 txt = ask(a.model, prompt, a.url)
                 arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
