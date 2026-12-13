@@ -96,6 +96,7 @@
         $("msg").value = shared;
         run();
       }
+      $("checkBtn").disabled = !$("msg").value.trim(); // after any shared text is filled in
     } catch (e) {
       console.error(e);
       $("modelInfo").textContent = T("loadErr") + e.message;
