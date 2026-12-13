@@ -13,3 +13,4 @@ model/errors_test.csv
 
 # context model: only the int8 export is kept
 model/tx/*.fp32.onnx
+model/tx_runs/

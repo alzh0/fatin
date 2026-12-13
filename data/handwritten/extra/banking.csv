@@ -1,0 +1,161 @@
+text,label,lang,category
+"شراء عبر نقاط البيع بمبلغ 87.50 ريال من بطاقة مدى المنتهية بـ 4417 لدى بنده العليا. الرصيد المتاح 3,210.40 ريال",0,ar,debit_alert
+تم خصم 45 ريال من حسابك ****8823 مقابل اشتراك شهري. للاستفسار تواصل مع خدمة العملاء عبر الرقم الموجود خلف البطاقة,0,ar,debit_alert
+"حوالة واردة: 2,500 ر.س من فهد ع. إلى حسابك المنتهي بـ 0912",0,ar,incoming_transfer
+"تم إيداع الراتب 11,850 ريال في حسابك. نتمنى لك شهراً سعيداً",0,ar,salary_deposit
+رمز التحقق لعملية الدفع لدى نون بقيمة 312 ريال هو 5521. لا تشارك هذا الرمز مع أي شخص حتى لو ادعى انه من البنك,0,ar,otp_genuine
+تم تسجيل دخول جديد إلى تطبيق البنك من جهاز iPhone. إذا لم تكن أنت، اتصل بالرقم المدون خلف بطاقتك فوراً,0,ar,login_alert
+عزيزي العميل، ستنتهي صلاحية بطاقتك الائتمانية المنتهية بـ 6604 في 03/27. سيتم إرسال البطاقة الجديدة لعنوانك الوطني المسجل,0,ar,card_renewal
+تم تحديث رقم جوالك بنجاح عبر التطبيق. إذا لم تقم بهذا الإجراء تواصل معنا من خلال القنوات الرسمية,0,ar,account_update
+تذكير: موعد سداد بطاقتك الائتمانية 15 ديسمبر، المبلغ المستحق الأدنى 420 ريال. يمكنك السداد من خلال التطبيق,0,ar,payment_reminder
+عملية سحب نقدي 500 ريال من صراف آلي - حي الروضة - بطاقة ****3390,0,ar,atm_withdrawal
+لن يطلب منك البنك أبداً رمز التحقق أو الرقم السري عبر الهاتف أو الرسائل. احمِ حسابك,0,ar,bank_awareness
+"تم رفض عملية شراء دولية بقيمة 1,140 ريال لعدم تفعيل الشراء الدولي. يمكنك التفعيل من الإعدادات في التطبيق",0,ar,declined_tx
+اهلين ابو خالد، عطني الايبان حقك عشان احول لك فلوس العشا امس,0,ar,friend_iban_request
+هذا الايبان حقي SA00 0000 1111 2222 3333 4444 حوّل عليه متى ما تفضى، لا تستعجل,0,ar,friend_iban_share
+حولت لك ٣٠٠ الحين، شيك وقولي اذا وصلت,0,ar,friend_transfer
+وصلت الحوالة؟ البنك عندي يقول تمت بس احيانا تتاخر ساعة,0,ar,friend_transfer
+والله البنك ذا مقرف، صار لي ساعة انتظر خدمة العملاء وماحد رد 😤,0,ar,bank_complaint
+التطبيق عطلان من الصبح ما قدرت احول ولا ريال، فيه احد عنده نفس المشكلة؟,0,ar,bank_complaint
+يمه نزل الراتب؟ ابي اسدد قسط السيارة اليوم,0,ar,family_money_chat
+تكفى يا اخوي سلفني ٥٠٠ لين ينزل الراتب، برجعها لك ٢٧ بإذن الله,0,ar,family_money_chat
+لا تنسى تجدد بطاقة الصراف حقتك، امس جاتني رسالة ان حقتي بتخلص الشهر الجاي ورحت الفرع,0,ar,friend_bank_chat
+جاني اتصال واحد يقول انه من البنك ويبي الرمز، سكرت بوجهه طبعا 😂 انتبهوا ترا كثرت هالسوالف,0,ar,scam_awareness_chat
+يا جماعة لا احد يعطي رمز التحقق لأحد، خالي انسرق من حسابه ٨ آلاف بنفس الطريقة,0,ar,scam_awareness_chat
+طلبت بطاقة ائتمانية جديدة من التطبيق، يقولون توصل خلال ٧ ايام عمل,0,ar,friend_bank_chat
+تم تفعيل بطاقتك الجديدة المنتهية بـ 2275 بنجاح,0,ar,card_activation
+تمت إضافة مستفيد جديد (سارة م.) إلى قائمة المستفيدين. ستتمكن من التحويل له بعد ساعة من الإضافة لأغراض أمنية,0,ar,beneficiary_added
+"تحويل صادر 1,200 ريال إلى حساب ****5561 - رسوم 0.50 ريال. الرصيد 6,034.12",0,ar,outgoing_transfer
+كشف حسابك لشهر نوفمبر متاح الآن في التطبيق ضمن قسم المستندات,0,ar,statement_ready
+استرداد مبلغ 230 ريال لبطاقتك المنتهية بـ 7781 من متجر إلكتروني,0,ar,refund
+عميلنا العزيز، سيتم إيقاف الخدمات الإلكترونية مؤقتاً يوم الجمعة من 2 إلى 4 فجراً لأعمال الصيانة الدورية,0,ar,maintenance_notice
+ابوي يقول البنك اتصل عليه يذكره بتحديث الهوية، قلت له روح الفرع بنفسك ولا تعطي احد شي بالتلفون,0,ar,family_money_chat
+فلوس الجمعية هالشهر عليك يا نوف، حوليها على ايبان ام سعد مثل كل مرة,0,ar,family_money_chat
+كم رسوم التحويل الدولي عندكم؟ ابي احول لاخوي اللي يدرس برا,0,ar,customer_question
+انتهت هويتك الوطنية المسجلة لدينا، يرجى تحديثها عبر تطبيق البنك أو زيارة أقرب فرع لتجنب تقييد الحساب,0,ar,id_update_genuine
+رصيدك الحالي: 845.30 ريال,0,ar,balance_alert
+دفعت فاتورة الكهربا من التطبيق، خلاص لا تدفعها مرة ثانية,0,ar,family_money_chat
+عطيني رقم حسابك او الايبان بس، مو لازم شي ثاني، بحول لك نصيبك من الورث,0,ar,friend_iban_request
+تمت عملية الشراء عبر Apple Pay بمبلغ 19 ريال لدى كافيه. بطاقة ****1028,0,ar,debit_alert
+اخيرا البنك رد علي ورجعوا لي المبلغ اللي انخصم مرتين 🙏,0,ar,bank_complaint
+وش رايكم بالبطاقات اللي فيها كاش باك؟ تستاهل ولا لا,0,ar,friend_bank_chat
+تم قفل بطاقتك مؤقتاً بناءً على طلبك من التطبيق. يمكنك إلغاء القفل في أي وقت من نفس الشاشة,0,ar,card_lock_genuine
+محاولات دخول خاطئة متعددة على حسابك. تم إيقاف الدخول مؤقتاً، أعد تعيين كلمة المرور من التطبيق أو اتصل بالرقم الموحد المطبوع على بطاقتك,0,ar,login_alert
+ترا حولت لك غلط ٢٠٠ بدال ٢٠، رجعها لي الله يخليك 😅,0,ar,friend_transfer
+رحت البنك اليوم عشان افتح حساب لولدي، طلبوا الهوية وشهادة الميلاد بس,0,ar,friend_bank_chat
+تمت الموافقة على طلب التمويل الشخصي المبدئي. سيتواصل معك موظف من رقم البنك الموحد لاستكمال الإجراءات في الفرع,0,ar,loan_genuine
+حط لي صورة الحوالة اذا تقدر، ابي اتاكد للمحاسب,0,ar,friend_transfer
+الحين كل ما اشتري شي من برا البنك ياخذ رسوم ٢٪ ، مدري ليه ما احد يقول,0,ar,bank_complaint
+"تنبيه: تم تغيير حد الشراء اليومي لبطاقتك إلى 10,000 ريال عبر التطبيق",0,ar,account_update
+ارسل لي رقم الايبان واسم صاحب الحساب كامل عشان ادفع لك الايجار,0,ar,friend_iban_request
+ماما لا تخافين، الرسالة اللي جاتك عن الخصم هي حقة اشتراك نتفلكس، انا اللي مشترك من بطاقتك,0,ar,family_money_chat
+ميزانية البيت هالشهر طلعت زايدة، لازم نخفف طلبات المطاعم 😂,0,ar,family_money_chat
+تم استلام طلب الاعتراض على العملية رقم 448812 وسيتم الرد خلال 10 أيام عمل,0,ar,dispute_ack
+عملية شراء إلكتروني 64.99 ريال - بطاقة ائتمانية ****9130 - متجر تطبيقات,0,ar,debit_alert
+ابي اغير البنك، أحد يعرف بنك تطبيقه زين وما يعلق؟,0,ar,friend_bank_chat
+حوالتك الدولية رقم 7731 قيد المعالجة وسيتم إشعارك عند التنفيذ,0,ar,outgoing_transfer
+موظف الفرع قال لي البنك ما يتصل يطلب رمز ابدا، اللي يتصل ويطلبه نصاب,0,ar,scam_awareness_chat
+عميلنا العزيز تم إيقاف بطاقتك مدى بشكل مؤقت لعدم تحديث البيانات، يرجى التحديث فوراً عبر الرابط: mada-update-sa.top,1,ar,fake_card_blocked
+تم تعليق حسابك البنكي. لتفعيله ادخل هنا خلال 24 ساعة bit.ly/3xBnk7 وإلا سيتم إغلاقه نهائياً,1,ar,fake_account_suspended
+معك موظف البنك، عندنا عملية مشبوهة على حسابك، ابيك تقرا لي الرمز اللي بيوصلك الحين عشان نلغيها,1,ar,fake_bank_call
+"السلام عليكم، معك قسم الأمن والحماية في البنك. لإلغاء عملية سحب 4,800 ريال من حسابك اتصل على 0500000000 وزودنا برمز التحقق",1,ar,fake_bank_call
+انتهت صلاحية هويتك في البنك، حدّث بياناتك الآن لتجنب إيقاف الحساب: alrajhi-kyc.online,1,ar,fake_id_update
+"مبروك! حصلت على نقاط مكافآت بقيمة 1,500 ريال من بطاقتك، استبدلها الآن قبل انتهاءها: points-redeem-ksa.xyz",1,ar,fake_reward_points
+عطني رقم البطاقة كامل والرقم اللي ورا (الثلاث أرقام) وتاريخ الانتهاء عشان اقدر احول لك المبلغ,1,ar,card_details_request
+اخوي ارسل لي رمز التحقق اللي وصلك بالغلط، كنت بسجل رقمي وكتبت رقمك 🙏,1,ar,otp_request
+تم رصد دخول غير مصرح لحسابك. لحماية أموالك اضغط على الرابط وأدخل الرقم السري للبطاقة: secure-bank-check.top/sa,1,ar,fake_login_alert
+عميلنا الكريم، لديك مبلغ مسترد 760 ريال، لاستلامه أدخل بيانات بطاقتك عبر refund-sa-bank.info,1,ar,fake_refund
+انا من البنك المركزي، حسابك عليه حجز بسبب عملية غسيل أموال ولازم تحول رصيدك لحساب آمن عشان نحميه,1,ar,fake_regulator_call
+تحديث إلزامي من ساما: جميع العملاء مطالبون بتحديث بيانات البطاقة عبر sama-verify.net قبل نهاية الأسبوع,1,ar,fake_regulator_sms
+تبي قرض فوري بدون كفيل وبدون تحويل راتب؟ بس ارسل صورة الهوية والبطاقة البنكية مع الرقم السري ونخلصه لك بيوم,1,ar,fake_loan
+حبيبي ابي منك خدمة، عطني بيانات دخول تطبيق البنك حقك ابي اسوي تحويل لأن حسابي مقفل، وارجعها لك,1,ar,credentials_request
+مرحبا معك موظفة خدمة العملاء، بطاقتك بتنقفل اليوم الا اذا حدثناها، بيوصلك كود من 4 أرقام ارسليه لي,1,ar,fake_bank_call
+تم ايقاف بطاقتك الاتمانية لاشتباه احتيال، اتصل بنا فوراً على الرقم 0599999999 لإعادة التفعيل,1,ar,fake_card_blocked
+"عزيزي العميل حصلت على زيادة في حد البطاقة الى 50,000 ريال، لتأكيد الزيادة ادخل الرمز في الرابط cc-limit-up.site",1,ar,fake_limit_increase
+"وصلتك حوالة 3,200 ريال معلقة، لاستلامها ادخل رقم البطاقة والـ CVV هنا: transfer-hold.top",1,ar,fake_incoming_transfer
+ياخي حولت لك ٢٠٠٠ بالغلط، ممكن ترجعها؟ بيجيك كود من البنك عطني اياه عشان الغي التحويل,1,ar,otp_request
+"تنبيه هام: سيتم خصم 1,999 ريال من حسابك مقابل اشتراك سنوي. للإلغاء اضغط: cancel-sub-sa.click",1,ar,fake_debit_cancel
+السلام عليكم معك الاستاذ فيصل من إدارة الاحتيال، نبي نتأكد من هويتك، وش آخر 4 أرقام من بطاقتك وكم الرقم السري؟,1,ar,fake_bank_call
+حسابك سيتم تجميده خلال ساعتين بسبب عدم تحديث العنوان الوطني 👇 nationaladdress-bank.cc,1,ar,fake_account_suspended
+"مبارك فوزك بسحب البنك على 25,000 ريال! لاستلام الجائزة ادفع رسوم تحويل 150 ريال على الايبان التالي",1,ar,fake_prize
+ابشرك تم قبولك بتمويل 80 الف، بس نحتاج رسوم فتح ملف ٧٥٠ ريال تحولها قبل ما نصرف المبلغ,1,ar,advance_fee_loan
+عميلنا العزيز، جهازك غير موثق. وثّق جهازك لاستمرار استخدام الخدمات البنكية: device-auth-ksa.top,1,ar,fake_device_verify
+اتصل عليك الحين من رقم البنك، لا تقفل، بس اقرالي الرسالة اللي توصلك وكل شي بيكون تمام,1,ar,fake_bank_call
+بنكك يدعوك لاسترجاع رسوم إدارية مخصومة بقيمة 420 ريال. سجل دخولك بكلمة المرور هنا: fees-back.online,1,ar,fake_refund
+تكفى ساعدني، انا في المطار وبطاقتي انقفلت، حول لي ٣ آلاف على هالايبان وارجعها لك بكرة. لا تقول لأحد,1,ar,impersonation_urgent_money
+هلا خالتي، انا ولد اختك غيرت رقمي، احتاج ١٥٠٠ ضروري للمستشفى، حوليها على حساب صاحبي,1,ar,impersonation_urgent_money
+ارسل صورة وجه البطاقة وظهرها عشان نتحقق انك صاحبها ونرجع لك المبلغ,1,ar,card_details_request
+تم ايقاف خدمة ابل باي لبطاقتك، لاعادة الربط اضغط الرابط وادخل رمز التحقق: applepay-sa-relink.top,1,ar,fake_card_blocked
+نعتذر عن الخلل التقني، تم خصم مبلغ مكرر من حسابك. لاسترجاعه زودنا برقم البطاقة والرمز السري عبر الواتساب,1,ar,fake_refund
+استثمر 1000 ريال واربح 7000 خلال اسبوع مضمون 💰 حول على الايبان وارسل الايصال,1,ar,investment_scam
+هذي رسالة من البنك: حدث بياناتك اونلاين الحين وإلا تنقفل البطاقة ⚠️ www.bnk-sa-update.live,1,ar,fake_card_blocked
+الحين بيوصلك رمز مكون من ٦ أرقام، هذا رمز إلغاء العملية المشبوهة، لازم تعطيني اياه خلال دقيقة,1,ar,fake_bank_call
+انا موظف في شركة الشحن والطرد حقك محجوز بالجمارك، ادفع 12 ريال برسوم بالبطاقة هنا customs-pay-ksa.top,1,ar,fake_payment_link
+عميلنا العزيز، تم اختيارك لترقية حسابك الى بريميوم مجانا. ادخل بيانات الدخول للتطبيق للتفعيل: premium-upgrade.site,1,ar,fake_upgrade
+ابيك تحمل تطبيق AnyDesk عشان اساعدك تحدث تطبيق البنك من جوالك، انا من الدعم الفني للبنك,1,ar,remote_access_scam
+"تنبيه امني: بطاقتك استخدمت في عملية شراء من الخارج بقيمة 3,450 ريال. اذا لم تكن انت اضغط هنا لايقافها bit.ly/stp-tx9",1,ar,fake_fraud_alert
+يا هلا، شفت اعلانك عن بيع الجوال، بحول لك الحين، بس ارسل لي رقم بطاقتك ورمز التحقق عشان التحويل يمشي,1,ar,marketplace_otp_scam
+"انت مستحق لدعم حكومي 3,000 ريال، يصرف على بطاقتك البنكية بعد إدخال بياناتها في الرابط gov-support-sa.top",1,ar,fake_gov_support
+معك البنك، سجلنا عليك مخالفة في الحساب ولازم تسدد غرامة ٥٠٠ ريال الحين عن طريق تحويل لحساب التسويات,1,ar,fake_bank_call
+ارسلي الرقم السري حق الصراف عشان اسحب لك الفلوس من بطاقتك وانتي بالبيت، ماعليك,1,ar,pin_request
+الرجاء تأكيد هويتك برد رسالة تحتوي على رقم البطاقة كامل وتاريخ الانتهاء. فريق الحماية,1,ar,card_details_request
+شبكة مدى: تم تقييد بطاقتك. لرفع التقييد يجب التحقق خلال 12 ساعة >> mada-unlock.info,1,ar,fake_card_blocked
+"عميلنا, تم ايداع مبلغ 9,500 في حسابك بالخطأ من طرفنا ونرجو اعادته فورا لحساب الموظف المختص وإلا سيتم اتخاذ اجراء قانوني",1,ar,fake_mistaken_deposit
+حساب الراتب متوقف لعدم ربط ابشر، اربطه الحين من هنا absher-bank-link.cc,1,ar,fake_account_suspended
+كلمني واتساب ضروري بخصوص حسابك البنكي، فيه مبلغ كبير بيضيع عليك اذا ما تصرفت اليوم,1,ar,fake_bank_contact
+ابي ايبانك ورقم سري البطاقة عشان ارسل لك الراتب الجديد من الشركة,1,ar,pin_request
+مرحبا، انا من فريق التحقق في البنك، صوّر لي الرسالة اللي فيها الكود وارسلها هنا بالخاص,1,ar,otp_request
+تمت تعبئة رصيد محفظتك 2000 ريال هدية من البنك 🎁 فعّلها بإدخال رقم البطاقة: wallet-gift.top,1,ar,fake_reward_points
+بطاقتك منتهية، لاستلام البطاقة الجديدة ادفع رسوم التوصيل 9 ريال فقط عبر card-delivery-sa.xyz,1,ar,fake_card_renewal
+حبيبتي حولي لي ٨٠٠ بسرعة على هالحساب، جوالي خربان واكلمك من رقم صديقتي,1,ar,impersonation_urgent_money
+رصيدك من نقاط الولاء سينتهي الليلة! استبدلها بكاش على حسابك عبر رابط: loyalty-cash.click,1,ar,fake_reward_points
+لتجنب ايقاف الحساب ارسل كلمة المرور الخاصة بالتطبيق ورقم الهوية رداً على هذه الرسالة,1,ar,credentials_request
+معك من البنك، بنفعّل لك خدمة الحماية المجانية، اعطني الرمز اللي وصلك الحين بس عشان التفعيل,1,ar,fake_bank_call
+"POS purchase SAR 132.00 at a supermarket using card ending 5512. Available balance SAR 4,880.20",0,en,debit_alert
+"Your salary of SAR 9,400 has been credited to account ****3307.",0,en,salary_deposit
+"Your OTP for the online purchase of SAR 249 is 8130. Never share this code with anyone, including bank staff.",0,en,otp_genuine
+New sign-in to your banking app from a Samsung device. Not you? Call the number on the back of your card.,0,en,login_alert
+hey can u send me ur IBAN? I owe you for the concert tickets,0,en,friend_iban_request
+"sent u 150 for dinner, check ur account",0,en,friend_transfer
+Ugh my bank app logged me out 3 times today. worst update ever,0,en,bank_complaint
+Your credit card statement is ready. Minimum due SAR 310 by 20 Dec. Pay through the app.,0,en,payment_reminder
+Card ending 7720 has been temporarily locked at your request. Unlock anytime from Cards > Settings in the app.,0,en,card_lock_genuine
+Incoming transfer: SAR 600 from Omar A. to your account ending 1194,0,en,incoming_transfer
+"Reminder: we will never ask for your PIN, password or OTP by phone, SMS or email.",0,en,bank_awareness
+"ATM withdrawal SAR 300, card ****6081.",0,en,atm_withdrawal
+My dad almost gave his OTP to some guy claiming to be from the bank. Please warn your parents lol,0,en,scam_awareness_chat
+Your international transaction of USD 89.00 was declined as online international payments are disabled. Enable them in the app if this was you.,0,en,declined_tx
+Refund of SAR 75.00 processed to card ending 2263.,0,en,refund
+Just here's my IBAN for the rent split: SA00 1234 0000 0000 9999 8888. no rush,0,en,friend_iban_share
+did the transfer go through? mine says completed,0,en,friend_transfer
+Your new debit card has been dispatched to your registered national address and should arrive in 5-7 working days.,0,en,card_renewal
+"Beneficiary 'Lina K.' added. For your security, transfers to new beneficiaries are enabled after 1 hour.",0,en,beneficiary_added
+Anyone know if the bank branch in the mall is open on Saturday? need to update my ID,0,en,friend_bank_chat
+Your dispute for transaction ref 90217 has been received. We will update you within 10 business days.,0,en,dispute_ack
+"Mom the SAR 39 charge is Spotify, I used your card last month sorry 😅",0,en,family_money_chat
+Scheduled maintenance: online banking will be unavailable Friday 1-3 AM.,0,en,maintenance_notice
+bank finally reversed the double charge 🙌 took them 2 weeks though,0,en,bank_complaint
+Your card has been BLOCKED due to unusual activity. Verify now to restore access: card-verify-ksa.top,1,en,fake_card_blocked
+"Dear customer, your account is suspended. Update your details within 24h: bit.ly/acc-rstr",1,en,fake_account_suspended
+"This is the bank fraud team. We detected a SAR 5,200 transfer. Please read me the 6-digit code we just sent so we can cancel it.",1,en,fake_bank_call
+"Hi, I need your full card number, expiry and CVV to send you the refund",1,en,card_details_request
+"hey sorry I sent my verification code to your number by mistake, can you forward it to me?",1,en,otp_request
+Security alert: unauthorized login detected. Confirm your identity by entering your PIN here: secure-login-sa.xyz,1,en,fake_login_alert
+You have a pending refund of SAR 540. Claim it by entering your card details at refunds-bank-sa.info,1,en,fake_refund
+Call us immediately on 0501111111 and provide the code you receive to keep your account active.,1,en,fake_bank_call
+"Congratulations! Your card earned SAR 2,000 in reward points. Redeem before midnight: rewards-claim.click",1,en,fake_reward_points
+Your national ID has expired in our records. Update now or your account will be frozen: kyc-update-bank.online,1,en,fake_id_update
+"Pre-approved loan SAR 100,000! No salary transfer needed. Just pay SAR 900 processing fee to the IBAN below.",1,en,advance_fee_loan
+"A charge of SAR 2,499 will be debited from your account. If this wasn't you, cancel here: stop-charge.site",1,en,fake_debit_cancel
+I'm from the bank's IT support. Please install AnyDesk so I can fix your banking app remotely.,1,en,remote_access_scam
+"Mom it's me, new number. My card got blocked, can you transfer 2000 to my friend's account? urgent pls don't call",1,en,impersonation_urgent_money
+SAMA notice: all cardholders must re-verify card information by Friday at sama-cardcheck.net,1,en,fake_regulator_sms
+"You received SAR 4,100 but it's on hold. Release it by confirming card number and OTP: release-funds.top",1,en,fake_incoming_transfer
+"Buyer here, I'll pay for your item now. Just send me the code the bank texts you so the payment goes through",1,en,marketplace_otp_scam
+Your Apple Pay card was removed. Re-link it now and enter the code: applepay-relink-sa.live,1,en,fake_card_blocked
+"Double your money in 5 days guaranteed. Send SAR 1,000 to our IBAN and WhatsApp the receipt",1,en,investment_scam
+"We deposited SAR 7,000 to your account in error. Return it today to our officer's account to avoid legal action.",1,en,fake_mistaken_deposit
+"bro send me your banking app username and password, I'll do the transfer myself it's faster",1,en,credentials_request
+Your replacement card is ready. Pay SAR 8 delivery fee to receive it: card-courier-ksa.xyz,1,en,fake_card_renewal
+Bank Security: reply with your card PIN to confirm you are the account holder.,1,en,pin_request
+Your device is not verified for mobile banking. Verify here to avoid service interruption: device-check-bank.top,1,en,fake_device_verify

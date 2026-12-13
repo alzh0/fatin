@@ -1,6 +1,6 @@
 {
   "params": {
-    "w_classifier": 0.6,
+    "w_classifier": 0.55,
     "critical_floor": 70,
     "official_cap": 30,
     "suspicious_at": 35,
@@ -13,24 +13,24 @@
     ]
   },
   "C": 8,
-  "cv_f1_classifier": 0.946,
-  "train_size": 4955,
+  "cv_f1_classifier": 0.9368,
+  "train_size": 5770,
   "test_size": 1118,
   "overall": {
     "classifier": {
       "n": 1118,
-      "accuracy": 0.9123,
-      "precision": 0.8675,
-      "recall": 0.9118,
-      "f1": 0.8891,
+      "accuracy": 0.9267,
+      "precision": 0.8554,
+      "recall": 0.9745,
+      "f1": 0.9111,
       "confusion_matrix": [
         [
-          627,
-          60
+          616,
+          71
         ],
         [
-          38,
-          393
+          11,
+          420
         ]
       ]
     },
@@ -53,18 +53,18 @@
     },
     "combined": {
       "n": 1118,
-      "accuracy": 0.9732,
-      "precision": 0.9465,
-      "recall": 0.9861,
-      "f1": 0.9659,
+      "accuracy": 0.9696,
+      "precision": 0.9481,
+      "recall": 0.9745,
+      "f1": 0.9611,
       "confusion_matrix": [
         [
-          663,
-          24
+          664,
+          23
         ],
         [
-          6,
-          425
+          11,
+          420
         ]
       ]
     }
@@ -73,14 +73,14 @@
     "fatin_handwritten": {
       "classifier": {
         "n": 73,
-        "accuracy": 0.9041,
-        "precision": 0.8611,
+        "accuracy": 0.9452,
+        "precision": 0.9394,
         "recall": 0.9394,
-        "f1": 0.8986,
+        "f1": 0.9394,
         "confusion_matrix": [
           [
-            35,
-            5
+            38,
+            2
           ],
           [
             2,
@@ -108,17 +108,17 @@
       "combined": {
         "n": 73,
         "accuracy": 0.9726,
-        "precision": 0.9429,
-        "recall": 1.0,
-        "f1": 0.9706,
+        "precision": 0.9697,
+        "recall": 0.9697,
+        "f1": 0.9697,
         "confusion_matrix": [
           [
-            38,
-            2
+            39,
+            1
           ],
           [
-            0,
-            33
+            1,
+            32
           ]
         ]
       }
@@ -126,18 +126,18 @@
     "saudi_smishing": {
       "classifier": {
         "n": 606,
-        "accuracy": 0.8713,
-        "precision": 0.8339,
-        "recall": 0.8893,
-        "f1": 0.8607,
+        "accuracy": 0.8927,
+        "precision": 0.8102,
+        "recall": 0.9926,
+        "f1": 0.8922,
         "confusion_matrix": [
           [
-            287,
-            48
+            272,
+            63
           ],
           [
-            30,
-            241
+            2,
+            269
           ]
         ]
       },
@@ -160,14 +160,14 @@
       },
       "combined": {
         "n": 606,
-        "accuracy": 0.9752,
-        "precision": 0.9476,
+        "accuracy": 0.9736,
+        "precision": 0.9443,
         "recall": 1.0,
-        "f1": 0.9731,
+        "f1": 0.9713,
         "confusion_matrix": [
           [
-            320,
-            15
+            319,
+            16
           ],
           [
             0,
@@ -180,17 +180,17 @@
       "classifier": {
         "n": 439,
         "accuracy": 0.9704,
-        "precision": 0.9453,
-        "recall": 0.9528,
-        "f1": 0.949,
+        "precision": 0.9524,
+        "recall": 0.9449,
+        "f1": 0.9486,
         "confusion_matrix": [
           [
-            305,
-            7
+            306,
+            6
           ],
           [
-            6,
-            121
+            7,
+            120
           ]
         ]
       },
@@ -213,18 +213,18 @@
       },
       "combined": {
         "n": 439,
-        "accuracy": 0.9704,
-        "precision": 0.9453,
-        "recall": 0.9528,
-        "f1": 0.949,
+        "accuracy": 0.9636,
+        "precision": 0.9512,
+        "recall": 0.9213,
+        "f1": 0.936,
         "confusion_matrix": [
           [
-            305,
-            7
+            306,
+            6
           ],
           [
-            6,
-            121
+            10,
+            117
           ]
         ]
       }
@@ -232,14 +232,14 @@
   },
   "verdict_counts": {
     "safe_messages": {
-      "safe": 663,
-      "suspicious": 23,
-      "scam": 1
+      "safe": 664,
+      "suspicious": 18,
+      "scam": 5
     },
     "scam_messages": {
-      "safe": 6,
-      "suspicious": 130,
-      "scam": 295
+      "safe": 11,
+      "suspicious": 113,
+      "scam": 307
     }
   }
 }

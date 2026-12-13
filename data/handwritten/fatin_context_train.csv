@@ -761,3 +761,824 @@ Your order 49305393 is out for delivery today.,0,en,notice,train
 Your order 20411220 is out for delivery today.,0,en,notice,train
 تم خصم 1500 ريال من بطاقتك المنتهية بـ 2446 لدى متجر إلكتروني.,0,ar,notice,train
 Reminder: your appointment is on Sunday at 4:15.,0,en,notice,train
+"شراء عبر نقاط البيع بمبلغ 87.50 ريال من بطاقة مدى المنتهية بـ 4417 لدى بنده العليا. الرصيد المتاح 3,210.40 ريال",0,ar,banking:debit_alert,train
+تم خصم 45 ريال من حسابك ****8823 مقابل اشتراك شهري. للاستفسار تواصل مع خدمة العملاء عبر الرقم الموجود خلف البطاقة,0,ar,banking:debit_alert,train
+"حوالة واردة: 2,500 ر.س من فهد ع. إلى حسابك المنتهي بـ 0912",0,ar,banking:incoming_transfer,train
+"تم إيداع الراتب 11,850 ريال في حسابك. نتمنى لك شهراً سعيداً",0,ar,banking:salary_deposit,train
+رمز التحقق لعملية الدفع لدى نون بقيمة 312 ريال هو 5521. لا تشارك هذا الرمز مع أي شخص حتى لو ادعى انه من البنك,0,ar,banking:otp_genuine,train
+تم تسجيل دخول جديد إلى تطبيق البنك من جهاز iPhone. إذا لم تكن أنت، اتصل بالرقم المدون خلف بطاقتك فوراً,0,ar,banking:login_alert,train
+عزيزي العميل، ستنتهي صلاحية بطاقتك الائتمانية المنتهية بـ 6604 في 03/27. سيتم إرسال البطاقة الجديدة لعنوانك الوطني المسجل,0,ar,banking:card_renewal,train
+تم تحديث رقم جوالك بنجاح عبر التطبيق. إذا لم تقم بهذا الإجراء تواصل معنا من خلال القنوات الرسمية,0,ar,banking:account_update,train
+تذكير: موعد سداد بطاقتك الائتمانية 15 ديسمبر، المبلغ المستحق الأدنى 420 ريال. يمكنك السداد من خلال التطبيق,0,ar,banking:payment_reminder,train
+عملية سحب نقدي 500 ريال من صراف آلي - حي الروضة - بطاقة ****3390,0,ar,banking:atm_withdrawal,train
+لن يطلب منك البنك أبداً رمز التحقق أو الرقم السري عبر الهاتف أو الرسائل. احمِ حسابك,0,ar,banking:bank_awareness,train
+"تم رفض عملية شراء دولية بقيمة 1,140 ريال لعدم تفعيل الشراء الدولي. يمكنك التفعيل من الإعدادات في التطبيق",0,ar,banking:declined_tx,train
+اهلين ابو خالد، عطني الايبان حقك عشان احول لك فلوس العشا امس,0,ar,banking:friend_iban_request,train
+هذا الايبان حقي SA00 0000 1111 2222 3333 4444 حوّل عليه متى ما تفضى، لا تستعجل,0,ar,banking:friend_iban_share,train
+حولت لك ٣٠٠ الحين، شيك وقولي اذا وصلت,0,ar,banking:friend_transfer,train
+وصلت الحوالة؟ البنك عندي يقول تمت بس احيانا تتاخر ساعة,0,ar,banking:friend_transfer,train
+والله البنك ذا مقرف، صار لي ساعة انتظر خدمة العملاء وماحد رد 😤,0,ar,banking:bank_complaint,train
+التطبيق عطلان من الصبح ما قدرت احول ولا ريال، فيه احد عنده نفس المشكلة؟,0,ar,banking:bank_complaint,train
+يمه نزل الراتب؟ ابي اسدد قسط السيارة اليوم,0,ar,banking:family_money_chat,train
+تكفى يا اخوي سلفني ٥٠٠ لين ينزل الراتب، برجعها لك ٢٧ بإذن الله,0,ar,banking:family_money_chat,train
+لا تنسى تجدد بطاقة الصراف حقتك، امس جاتني رسالة ان حقتي بتخلص الشهر الجاي ورحت الفرع,0,ar,banking:friend_bank_chat,train
+جاني اتصال واحد يقول انه من البنك ويبي الرمز، سكرت بوجهه طبعا 😂 انتبهوا ترا كثرت هالسوالف,0,ar,banking:scam_awareness_chat,train
+يا جماعة لا احد يعطي رمز التحقق لأحد، خالي انسرق من حسابه ٨ آلاف بنفس الطريقة,0,ar,banking:scam_awareness_chat,train
+طلبت بطاقة ائتمانية جديدة من التطبيق، يقولون توصل خلال ٧ ايام عمل,0,ar,banking:friend_bank_chat,train
+تم تفعيل بطاقتك الجديدة المنتهية بـ 2275 بنجاح,0,ar,banking:card_activation,train
+تمت إضافة مستفيد جديد (سارة م.) إلى قائمة المستفيدين. ستتمكن من التحويل له بعد ساعة من الإضافة لأغراض أمنية,0,ar,banking:beneficiary_added,train
+"تحويل صادر 1,200 ريال إلى حساب ****5561 - رسوم 0.50 ريال. الرصيد 6,034.12",0,ar,banking:outgoing_transfer,train
+كشف حسابك لشهر نوفمبر متاح الآن في التطبيق ضمن قسم المستندات,0,ar,banking:statement_ready,train
+استرداد مبلغ 230 ريال لبطاقتك المنتهية بـ 7781 من متجر إلكتروني,0,ar,banking:refund,train
+عميلنا العزيز، سيتم إيقاف الخدمات الإلكترونية مؤقتاً يوم الجمعة من 2 إلى 4 فجراً لأعمال الصيانة الدورية,0,ar,banking:maintenance_notice,train
+ابوي يقول البنك اتصل عليه يذكره بتحديث الهوية، قلت له روح الفرع بنفسك ولا تعطي احد شي بالتلفون,0,ar,banking:family_money_chat,train
+فلوس الجمعية هالشهر عليك يا نوف، حوليها على ايبان ام سعد مثل كل مرة,0,ar,banking:family_money_chat,train
+كم رسوم التحويل الدولي عندكم؟ ابي احول لاخوي اللي يدرس برا,0,ar,banking:customer_question,train
+انتهت هويتك الوطنية المسجلة لدينا، يرجى تحديثها عبر تطبيق البنك أو زيارة أقرب فرع لتجنب تقييد الحساب,0,ar,banking:id_update_genuine,train
+رصيدك الحالي: 845.30 ريال,0,ar,banking:balance_alert,train
+دفعت فاتورة الكهربا من التطبيق، خلاص لا تدفعها مرة ثانية,0,ar,banking:family_money_chat,train
+عطيني رقم حسابك او الايبان بس، مو لازم شي ثاني، بحول لك نصيبك من الورث,0,ar,banking:friend_iban_request,train
+تمت عملية الشراء عبر Apple Pay بمبلغ 19 ريال لدى كافيه. بطاقة ****1028,0,ar,banking:debit_alert,train
+اخيرا البنك رد علي ورجعوا لي المبلغ اللي انخصم مرتين 🙏,0,ar,banking:bank_complaint,train
+وش رايكم بالبطاقات اللي فيها كاش باك؟ تستاهل ولا لا,0,ar,banking:friend_bank_chat,train
+تم قفل بطاقتك مؤقتاً بناءً على طلبك من التطبيق. يمكنك إلغاء القفل في أي وقت من نفس الشاشة,0,ar,banking:card_lock_genuine,train
+محاولات دخول خاطئة متعددة على حسابك. تم إيقاف الدخول مؤقتاً، أعد تعيين كلمة المرور من التطبيق أو اتصل بالرقم الموحد المطبوع على بطاقتك,0,ar,banking:login_alert,train
+ترا حولت لك غلط ٢٠٠ بدال ٢٠، رجعها لي الله يخليك 😅,0,ar,banking:friend_transfer,train
+رحت البنك اليوم عشان افتح حساب لولدي، طلبوا الهوية وشهادة الميلاد بس,0,ar,banking:friend_bank_chat,train
+تمت الموافقة على طلب التمويل الشخصي المبدئي. سيتواصل معك موظف من رقم البنك الموحد لاستكمال الإجراءات في الفرع,0,ar,banking:loan_genuine,train
+حط لي صورة الحوالة اذا تقدر، ابي اتاكد للمحاسب,0,ar,banking:friend_transfer,train
+الحين كل ما اشتري شي من برا البنك ياخذ رسوم ٢٪ ، مدري ليه ما احد يقول,0,ar,banking:bank_complaint,train
+"تنبيه: تم تغيير حد الشراء اليومي لبطاقتك إلى 10,000 ريال عبر التطبيق",0,ar,banking:account_update,train
+ارسل لي رقم الايبان واسم صاحب الحساب كامل عشان ادفع لك الايجار,0,ar,banking:friend_iban_request,train
+ماما لا تخافين، الرسالة اللي جاتك عن الخصم هي حقة اشتراك نتفلكس، انا اللي مشترك من بطاقتك,0,ar,banking:family_money_chat,train
+ميزانية البيت هالشهر طلعت زايدة، لازم نخفف طلبات المطاعم 😂,0,ar,banking:family_money_chat,train
+تم استلام طلب الاعتراض على العملية رقم 448812 وسيتم الرد خلال 10 أيام عمل,0,ar,banking:dispute_ack,train
+عملية شراء إلكتروني 64.99 ريال - بطاقة ائتمانية ****9130 - متجر تطبيقات,0,ar,banking:debit_alert,train
+ابي اغير البنك، أحد يعرف بنك تطبيقه زين وما يعلق؟,0,ar,banking:friend_bank_chat,train
+حوالتك الدولية رقم 7731 قيد المعالجة وسيتم إشعارك عند التنفيذ,0,ar,banking:outgoing_transfer,train
+موظف الفرع قال لي البنك ما يتصل يطلب رمز ابدا، اللي يتصل ويطلبه نصاب,0,ar,banking:scam_awareness_chat,train
+عميلنا العزيز تم إيقاف بطاقتك مدى بشكل مؤقت لعدم تحديث البيانات، يرجى التحديث فوراً عبر الرابط: mada-update-sa.top,1,ar,banking:fake_card_blocked,train
+تم تعليق حسابك البنكي. لتفعيله ادخل هنا خلال 24 ساعة bit.ly/3xBnk7 وإلا سيتم إغلاقه نهائياً,1,ar,banking:fake_account_suspended,train
+معك موظف البنك، عندنا عملية مشبوهة على حسابك، ابيك تقرا لي الرمز اللي بيوصلك الحين عشان نلغيها,1,ar,banking:fake_bank_call,train
+"السلام عليكم، معك قسم الأمن والحماية في البنك. لإلغاء عملية سحب 4,800 ريال من حسابك اتصل على 0500000000 وزودنا برمز التحقق",1,ar,banking:fake_bank_call,train
+انتهت صلاحية هويتك في البنك، حدّث بياناتك الآن لتجنب إيقاف الحساب: alrajhi-kyc.online,1,ar,banking:fake_id_update,train
+"مبروك! حصلت على نقاط مكافآت بقيمة 1,500 ريال من بطاقتك، استبدلها الآن قبل انتهاءها: points-redeem-ksa.xyz",1,ar,banking:fake_reward_points,train
+عطني رقم البطاقة كامل والرقم اللي ورا (الثلاث أرقام) وتاريخ الانتهاء عشان اقدر احول لك المبلغ,1,ar,banking:card_details_request,train
+اخوي ارسل لي رمز التحقق اللي وصلك بالغلط، كنت بسجل رقمي وكتبت رقمك 🙏,1,ar,banking:otp_request,train
+تم رصد دخول غير مصرح لحسابك. لحماية أموالك اضغط على الرابط وأدخل الرقم السري للبطاقة: secure-bank-check.top/sa,1,ar,banking:fake_login_alert,train
+عميلنا الكريم، لديك مبلغ مسترد 760 ريال، لاستلامه أدخل بيانات بطاقتك عبر refund-sa-bank.info,1,ar,banking:fake_refund,train
+انا من البنك المركزي، حسابك عليه حجز بسبب عملية غسيل أموال ولازم تحول رصيدك لحساب آمن عشان نحميه,1,ar,banking:fake_regulator_call,train
+تحديث إلزامي من ساما: جميع العملاء مطالبون بتحديث بيانات البطاقة عبر sama-verify.net قبل نهاية الأسبوع,1,ar,banking:fake_regulator_sms,train
+تبي قرض فوري بدون كفيل وبدون تحويل راتب؟ بس ارسل صورة الهوية والبطاقة البنكية مع الرقم السري ونخلصه لك بيوم,1,ar,banking:fake_loan,train
+حبيبي ابي منك خدمة، عطني بيانات دخول تطبيق البنك حقك ابي اسوي تحويل لأن حسابي مقفل، وارجعها لك,1,ar,banking:credentials_request,train
+مرحبا معك موظفة خدمة العملاء، بطاقتك بتنقفل اليوم الا اذا حدثناها، بيوصلك كود من 4 أرقام ارسليه لي,1,ar,banking:fake_bank_call,train
+تم ايقاف بطاقتك الاتمانية لاشتباه احتيال، اتصل بنا فوراً على الرقم 0599999999 لإعادة التفعيل,1,ar,banking:fake_card_blocked,train
+"عزيزي العميل حصلت على زيادة في حد البطاقة الى 50,000 ريال، لتأكيد الزيادة ادخل الرمز في الرابط cc-limit-up.site",1,ar,banking:fake_limit_increase,train
+"وصلتك حوالة 3,200 ريال معلقة، لاستلامها ادخل رقم البطاقة والـ CVV هنا: transfer-hold.top",1,ar,banking:fake_incoming_transfer,train
+ياخي حولت لك ٢٠٠٠ بالغلط، ممكن ترجعها؟ بيجيك كود من البنك عطني اياه عشان الغي التحويل,1,ar,banking:otp_request,train
+"تنبيه هام: سيتم خصم 1,999 ريال من حسابك مقابل اشتراك سنوي. للإلغاء اضغط: cancel-sub-sa.click",1,ar,banking:fake_debit_cancel,train
+السلام عليكم معك الاستاذ فيصل من إدارة الاحتيال، نبي نتأكد من هويتك، وش آخر 4 أرقام من بطاقتك وكم الرقم السري؟,1,ar,banking:fake_bank_call,train
+حسابك سيتم تجميده خلال ساعتين بسبب عدم تحديث العنوان الوطني 👇 nationaladdress-bank.cc,1,ar,banking:fake_account_suspended,train
+"مبارك فوزك بسحب البنك على 25,000 ريال! لاستلام الجائزة ادفع رسوم تحويل 150 ريال على الايبان التالي",1,ar,banking:fake_prize,train
+ابشرك تم قبولك بتمويل 80 الف، بس نحتاج رسوم فتح ملف ٧٥٠ ريال تحولها قبل ما نصرف المبلغ,1,ar,banking:advance_fee_loan,train
+عميلنا العزيز، جهازك غير موثق. وثّق جهازك لاستمرار استخدام الخدمات البنكية: device-auth-ksa.top,1,ar,banking:fake_device_verify,train
+اتصل عليك الحين من رقم البنك، لا تقفل، بس اقرالي الرسالة اللي توصلك وكل شي بيكون تمام,1,ar,banking:fake_bank_call,train
+بنكك يدعوك لاسترجاع رسوم إدارية مخصومة بقيمة 420 ريال. سجل دخولك بكلمة المرور هنا: fees-back.online,1,ar,banking:fake_refund,train
+تكفى ساعدني، انا في المطار وبطاقتي انقفلت، حول لي ٣ آلاف على هالايبان وارجعها لك بكرة. لا تقول لأحد,1,ar,banking:impersonation_urgent_money,train
+هلا خالتي، انا ولد اختك غيرت رقمي، احتاج ١٥٠٠ ضروري للمستشفى، حوليها على حساب صاحبي,1,ar,banking:impersonation_urgent_money,train
+ارسل صورة وجه البطاقة وظهرها عشان نتحقق انك صاحبها ونرجع لك المبلغ,1,ar,banking:card_details_request,train
+تم ايقاف خدمة ابل باي لبطاقتك، لاعادة الربط اضغط الرابط وادخل رمز التحقق: applepay-sa-relink.top,1,ar,banking:fake_card_blocked,train
+نعتذر عن الخلل التقني، تم خصم مبلغ مكرر من حسابك. لاسترجاعه زودنا برقم البطاقة والرمز السري عبر الواتساب,1,ar,banking:fake_refund,train
+استثمر 1000 ريال واربح 7000 خلال اسبوع مضمون 💰 حول على الايبان وارسل الايصال,1,ar,banking:investment_scam,train
+هذي رسالة من البنك: حدث بياناتك اونلاين الحين وإلا تنقفل البطاقة ⚠️ www.bnk-sa-update.live,1,ar,banking:fake_card_blocked,train
+الحين بيوصلك رمز مكون من ٦ أرقام، هذا رمز إلغاء العملية المشبوهة، لازم تعطيني اياه خلال دقيقة,1,ar,banking:fake_bank_call,train
+انا موظف في شركة الشحن والطرد حقك محجوز بالجمارك، ادفع 12 ريال برسوم بالبطاقة هنا customs-pay-ksa.top,1,ar,banking:fake_payment_link,train
+عميلنا العزيز، تم اختيارك لترقية حسابك الى بريميوم مجانا. ادخل بيانات الدخول للتطبيق للتفعيل: premium-upgrade.site,1,ar,banking:fake_upgrade,train
+ابيك تحمل تطبيق AnyDesk عشان اساعدك تحدث تطبيق البنك من جوالك، انا من الدعم الفني للبنك,1,ar,banking:remote_access_scam,train
+"تنبيه امني: بطاقتك استخدمت في عملية شراء من الخارج بقيمة 3,450 ريال. اذا لم تكن انت اضغط هنا لايقافها bit.ly/stp-tx9",1,ar,banking:fake_fraud_alert,train
+يا هلا، شفت اعلانك عن بيع الجوال، بحول لك الحين، بس ارسل لي رقم بطاقتك ورمز التحقق عشان التحويل يمشي,1,ar,banking:marketplace_otp_scam,train
+"انت مستحق لدعم حكومي 3,000 ريال، يصرف على بطاقتك البنكية بعد إدخال بياناتها في الرابط gov-support-sa.top",1,ar,banking:fake_gov_support,train
+معك البنك، سجلنا عليك مخالفة في الحساب ولازم تسدد غرامة ٥٠٠ ريال الحين عن طريق تحويل لحساب التسويات,1,ar,banking:fake_bank_call,train
+ارسلي الرقم السري حق الصراف عشان اسحب لك الفلوس من بطاقتك وانتي بالبيت، ماعليك,1,ar,banking:pin_request,train
+الرجاء تأكيد هويتك برد رسالة تحتوي على رقم البطاقة كامل وتاريخ الانتهاء. فريق الحماية,1,ar,banking:card_details_request,train
+شبكة مدى: تم تقييد بطاقتك. لرفع التقييد يجب التحقق خلال 12 ساعة >> mada-unlock.info,1,ar,banking:fake_card_blocked,train
+"عميلنا, تم ايداع مبلغ 9,500 في حسابك بالخطأ من طرفنا ونرجو اعادته فورا لحساب الموظف المختص وإلا سيتم اتخاذ اجراء قانوني",1,ar,banking:fake_mistaken_deposit,train
+حساب الراتب متوقف لعدم ربط ابشر، اربطه الحين من هنا absher-bank-link.cc,1,ar,banking:fake_account_suspended,train
+كلمني واتساب ضروري بخصوص حسابك البنكي، فيه مبلغ كبير بيضيع عليك اذا ما تصرفت اليوم,1,ar,banking:fake_bank_contact,train
+ابي ايبانك ورقم سري البطاقة عشان ارسل لك الراتب الجديد من الشركة,1,ar,banking:pin_request,train
+مرحبا، انا من فريق التحقق في البنك، صوّر لي الرسالة اللي فيها الكود وارسلها هنا بالخاص,1,ar,banking:otp_request,train
+تمت تعبئة رصيد محفظتك 2000 ريال هدية من البنك 🎁 فعّلها بإدخال رقم البطاقة: wallet-gift.top,1,ar,banking:fake_reward_points,train
+بطاقتك منتهية، لاستلام البطاقة الجديدة ادفع رسوم التوصيل 9 ريال فقط عبر card-delivery-sa.xyz,1,ar,banking:fake_card_renewal,train
+حبيبتي حولي لي ٨٠٠ بسرعة على هالحساب، جوالي خربان واكلمك من رقم صديقتي,1,ar,banking:impersonation_urgent_money,train
+رصيدك من نقاط الولاء سينتهي الليلة! استبدلها بكاش على حسابك عبر رابط: loyalty-cash.click,1,ar,banking:fake_reward_points,train
+لتجنب ايقاف الحساب ارسل كلمة المرور الخاصة بالتطبيق ورقم الهوية رداً على هذه الرسالة,1,ar,banking:credentials_request,train
+معك من البنك، بنفعّل لك خدمة الحماية المجانية، اعطني الرمز اللي وصلك الحين بس عشان التفعيل,1,ar,banking:fake_bank_call,train
+"POS purchase SAR 132.00 at a supermarket using card ending 5512. Available balance SAR 4,880.20",0,en,banking:debit_alert,train
+"Your OTP for the online purchase of SAR 249 is 8130. Never share this code with anyone, including bank staff.",0,en,banking:otp_genuine,train
+hey can u send me ur IBAN? I owe you for the concert tickets,0,en,banking:friend_iban_request,train
+"sent u 150 for dinner, check ur account",0,en,banking:friend_transfer,train
+Ugh my bank app logged me out 3 times today. worst update ever,0,en,banking:bank_complaint,train
+Your credit card statement is ready. Minimum due SAR 310 by 20 Dec. Pay through the app.,0,en,banking:payment_reminder,train
+Card ending 7720 has been temporarily locked at your request. Unlock anytime from Cards > Settings in the app.,0,en,banking:card_lock_genuine,train
+Incoming transfer: SAR 600 from Omar A. to your account ending 1194,0,en,banking:incoming_transfer,train
+"Reminder: we will never ask for your PIN, password or OTP by phone, SMS or email.",0,en,banking:bank_awareness,train
+"ATM withdrawal SAR 300, card ****6081.",0,en,banking:atm_withdrawal,train
+My dad almost gave his OTP to some guy claiming to be from the bank. Please warn your parents lol,0,en,banking:scam_awareness_chat,train
+Your international transaction of USD 89.00 was declined as online international payments are disabled. Enable them in the app if this was you.,0,en,banking:declined_tx,train
+Refund of SAR 75.00 processed to card ending 2263.,0,en,banking:refund,train
+Just here's my IBAN for the rent split: SA00 1234 0000 0000 9999 8888. no rush,0,en,banking:friend_iban_share,train
+did the transfer go through? mine says completed,0,en,banking:friend_transfer,train
+Your new debit card has been dispatched to your registered national address and should arrive in 5-7 working days.,0,en,banking:card_renewal,train
+"Beneficiary 'Lina K.' added. For your security, transfers to new beneficiaries are enabled after 1 hour.",0,en,banking:beneficiary_added,train
+Anyone know if the bank branch in the mall is open on Saturday? need to update my ID,0,en,banking:friend_bank_chat,train
+Your dispute for transaction ref 90217 has been received. We will update you within 10 business days.,0,en,banking:dispute_ack,train
+"Mom the SAR 39 charge is Spotify, I used your card last month sorry 😅",0,en,banking:family_money_chat,train
+Scheduled maintenance: online banking will be unavailable Friday 1-3 AM.,0,en,banking:maintenance_notice,train
+bank finally reversed the double charge 🙌 took them 2 weeks though,0,en,banking:bank_complaint,train
+Your card has been BLOCKED due to unusual activity. Verify now to restore access: card-verify-ksa.top,1,en,banking:fake_card_blocked,train
+"Dear customer, your account is suspended. Update your details within 24h: bit.ly/acc-rstr",1,en,banking:fake_account_suspended,train
+"This is the bank fraud team. We detected a SAR 5,200 transfer. Please read me the 6-digit code we just sent so we can cancel it.",1,en,banking:fake_bank_call,train
+"Hi, I need your full card number, expiry and CVV to send you the refund",1,en,banking:card_details_request,train
+"hey sorry I sent my verification code to your number by mistake, can you forward it to me?",1,en,banking:otp_request,train
+Security alert: unauthorized login detected. Confirm your identity by entering your PIN here: secure-login-sa.xyz,1,en,banking:fake_login_alert,train
+You have a pending refund of SAR 540. Claim it by entering your card details at refunds-bank-sa.info,1,en,banking:fake_refund,train
+Call us immediately on 0501111111 and provide the code you receive to keep your account active.,1,en,banking:fake_bank_call,train
+"Congratulations! Your card earned SAR 2,000 in reward points. Redeem before midnight: rewards-claim.click",1,en,banking:fake_reward_points,train
+Your national ID has expired in our records. Update now or your account will be frozen: kyc-update-bank.online,1,en,banking:fake_id_update,train
+"Pre-approved loan SAR 100,000! No salary transfer needed. Just pay SAR 900 processing fee to the IBAN below.",1,en,banking:advance_fee_loan,train
+"A charge of SAR 2,499 will be debited from your account. If this wasn't you, cancel here: stop-charge.site",1,en,banking:fake_debit_cancel,train
+I'm from the bank's IT support. Please install AnyDesk so I can fix your banking app remotely.,1,en,banking:remote_access_scam,train
+"Mom it's me, new number. My card got blocked, can you transfer 2000 to my friend's account? urgent pls don't call",1,en,banking:impersonation_urgent_money,train
+SAMA notice: all cardholders must re-verify card information by Friday at sama-cardcheck.net,1,en,banking:fake_regulator_sms,train
+"You received SAR 4,100 but it's on hold. Release it by confirming card number and OTP: release-funds.top",1,en,banking:fake_incoming_transfer,train
+"Buyer here, I'll pay for your item now. Just send me the code the bank texts you so the payment goes through",1,en,banking:marketplace_otp_scam,train
+Your Apple Pay card was removed. Re-link it now and enter the code: applepay-relink-sa.live,1,en,banking:fake_card_blocked,train
+"Double your money in 5 days guaranteed. Send SAR 1,000 to our IBAN and WhatsApp the receipt",1,en,banking:investment_scam,train
+"We deposited SAR 7,000 to your account in error. Return it today to our officer's account to avoid legal action.",1,en,banking:fake_mistaken_deposit,train
+"bro send me your banking app username and password, I'll do the transfer myself it's faster",1,en,banking:credentials_request,train
+Your replacement card is ready. Pay SAR 8 delivery fee to receive it: card-courier-ksa.xyz,1,en,banking:fake_card_renewal,train
+Bank Security: reply with your card PIN to confirm you are the account holder.,1,en,banking:pin_request,train
+Your device is not verified for mobile banking. Verify here to avoid service interruption: device-check-bank.top,1,en,banking:fake_device_verify,train
+يمه هذا رقمي الجديد جوالي طاح وانكسر، احفظيه وامسحي القديم,1,ar,chats:new_number_relative,train
+يبه السلام عليكم هذا رقمي الجديد، ابي منك خدمه ضروريه بس لا تتصل الحين لاني في اجتماع,1,ar,chats:new_number_relative,train
+مرحبا خالتي انا نوره غيرت رقمي، تقدرين تحولين لي ٣٠٠٠ ضروري اليوم وارجعها لك بكره؟ لا تقولين لامي,1,ar,chats:new_number_relative,train
+يا خوي هذا رقمي الجديد، القديم انسرق مع الشنطه. ابيك تحول لي مبلغ على هالحساب الحين تكفى، ولا تتصل ما اقدر ارد,1,ar,chats:new_number_relative,train
+يمه انا محمد، الجوال خربان وهذا رقم صاحبي، عندي مخالفه لازم تنسدد اليوم وإلا يوقفون خدماتي، حولي ٢٥٠٠ على الايبان اللي بارسله,1,ar,chats:new_number_relative,train
+هلا عمي انا عبدالله ولد اخوك هذا رقمي الجديد🙏 محتاج ٥ الاف سلف ضروري بس الله يخليك لا تكلم ابوي ولا تتصل علي الحين,1,ar,chats:new_number_relative,train
+اختي هذا رقمي الجديد احفظيه. ابيك ترسلين لي صورة بطاقتك الوجه والظهر عشان اسجل لك بالعرض اللي قلت لك عنه,1,ar,chats:new_number_relative,train
+يبه تكفى رد علي بالواتس بس لا تتصل، الشريحه الجديده ما فيها مكالمات. ابي ٤٠٠٠ ضروري للمستشفى,1,ar,chats:new_number_relative,train
+مرحبا يمه هذا رقم سارا الجديد، البنك قفل حسابي وابي احول لصاحبة الشقه الايجار اليوم، تقدرين تحولين عني وارجعها لك اول الشهر؟ بس بسرعه الله يعافيك,1,ar,chats:new_number_relative,train
+خالي هذا انا فيصل من رقم ثاني، جوالي عند الصيانه، تكفى حول لي على حساب صديقي ١٥٠٠ ضروووري والحين,1,ar,chats:new_number_relative,train
+ماما انا ريم هذا رقمي الجديد 💕 لا تتصلين صوتي راح من الزكام، بس ابيك تحولين لي فلوس الكورس اليوم آخر يوم,1,ar,chats:new_number_relative,train
+يا اخوي وصلك كود من ٦ ارقام بالغلط على جوالك؟ ارسله لي بسرعه تكفى هو حقي,1,ar,chats:hacked_friend_code,train
+هلا والله، ارسلت لك رمز بالغلط ممكن ترسله لي؟ ضروري الحين,1,ar,chats:hacked_friend_code,train
+حبيبتي وصلتك رساله فيها كود؟ ارسليه لي سكرين شوت عاجل، كنت ابي اسجل في الواتس ويب ورحت بالغلط على رقمك,1,ar,chats:hacked_friend_code,train
+السلام عليكم ابو خالد، الله يسعدك ممكن تصوت لبنتي في المسابقه؟ ادخل الرابط وحط رقمك والكود اللي يجيك votes-kids-contest.top,1,ar,chats:hacked_friend_vote,train
+ممكن تصوتين لي في مسابقة التصميم؟ بس اضغطي الرابط وسجلي برقمك وارسلي لي الرمز اللي يوصلك 🙏🙏,1,ar,chats:hacked_friend_vote,train
+يا شباب صوتوا لولد خالتي بالمسابقه، الرابط هذا ويطلب منكم رقم الجوال والكود عادي هذا للتحقق بس,1,ar,chats:hacked_friend_vote,train
+هلا نوف، عندي ظرف ومحتاجه ٢٠٠٠ ضروري، حوليها على هالحساب لان حسابي موقف وارجعها لك بالليل وعد,1,ar,chats:hacked_friend_money,train
+عطني رقم بطاقتك والرمز اللي ورا ابي اشتري تذكره ضروري وبحول لك قيمتها بكره، بطاقتي انتهت,1,ar,chats:hacked_friend_card,train
+يا خوي وش رمز الدخول حقك لابشر؟ ابي اطلع لك الموعد اللي قلت عنه قبل ما يخلص,1,ar,chats:hacked_friend_password,train
+صور لي هويتك من الجهتين وارسلها الحين، المندوب ينتظر ولازم اخلص لك الطلب قبل ساعه,1,ar,chats:id_card_photo_pressure,train
+ابوي انا بالمطار ومحجوز عندي الجواز ما يخلوني اطلع الا بغرامه، حول الحين على الحساب اللي بيرسله لك الموظف ولا تتصل علي ممنوع الجوال هنا,1,ar,chats:new_number_relative,train
+انا ماجد من الادارة، ابي منك خدمه سريعه وسريه. اشتر ٥ بطاقات قوقل بلاي ب١٠٠ وارسل لي الاكواد صورة، عندي اجتماع ما اقدر اكلمك,1,ar,chats:boss_gift_cards,train
+هلا، المدير معك من رقمي الشخصي. محتاج بطاقات ايتونز للعملاء الحين، اشترها من اقرب محل وارسل الارقام وبنعوضك آخر الشهر,1,ar,chats:boss_gift_cards,train
+الاستاذ فهد معك، انت متواجد؟ ابيك تتصرف بشي بسيط بدون ما تقول لاحد بالقسم,1,ar,chats:boss_gift_cards,train
+مرحبا، انا المدير العام. نحتاج نحول دفعه لمورد جديد اليوم قبل الساعه ٢، بارسل لك الحساب حوله من حساب الشركة وما ابي احد يعرف لين نخلص الصفقه,1,ar,chats:boss_transfer,train
+السلام عليكم اخوي، انا ابو سعد ما تعرفني بس اخذت رقمك من قروب الحاره. زوجتي بالمستشفى ويطلبون ٣ آلاف قبل العمليه وانا غريب هنا، الله يجزاك خير لو تحول لي ولو جزء,1,ar,chats:stranger_borrow,train
+اختي الله يسعدك انا امرأه ارمله وعندي ايتام والكهرباء بتنقطع اليوم، لو تقدرين تحولين ٥٠٠ على هالايبان الله يكتب اجرك 🤲,1,ar,chats:stranger_borrow,train
+مرحبا، ما نعرف بعض بس انا عالق في الرياض محفظتي ضاعت وابي اكمل طريقي للدمام، ٣٠٠ ريال بس وارجعها لك اول ما اوصل والله,1,ar,chats:stranger_borrow,train
+هلا اخوي، انا من طرف تركي صاحبك، قال لي انك بتساعدني بمبلغ لين يجي راتبي، حوله على هالحساب ولا تكلمه لانه زعلان مني شوي,1,ar,chats:stranger_borrow,train
+أنا صديقة بنت عمك من الجامعه، جوالها مقفل وطلبت مني اتواصل معك، هي بحاجه لمبلغ ضروري ارسل لي وأنا اوصله لها,1,ar,chats:stranger_borrow,train
+يا خوي تكفى ساعدني، انا موقوف بنقطة تفتيش ويبون غرامه فوريه وما معي بطاقه، حول لي ٨٠٠ وبرد لك من بكره، لا ترسل صوت ما اقدر اسمع,1,ar,chats:stranger_borrow,train
+هلا عمتي هذا رقمي الجديد يا عمتي انا لولوه، ابي اطلب منك شي بس خليه بيني وبينك، حولي لي ١٢٠٠ لاني ما ابي امي تدري,1,ar,chats:new_number_relative,train
+اخوك سلطان، هذا رقمي المؤقت. ارسل لي الكود اللي وصلك من الواتساب بسرعه قبل يقفلون حسابي,1,ar,chats:hacked_friend_code,train
+هلاا 😍 شفت الصوره هذي؟ انت فيها! ادخل الرابط وسجل دخول بحسابك عشان تشوفها photo-share-view.click,1,ar,chats:hacked_friend_link,train
+خوي، دخلت عرض في متجر ويعطيك جوال ببلاش لو سجلت، دخلت انا وجاني! سجل برقمك وارسل لي الكود عشان ينحسب لي,1,ar,chats:hacked_friend_code,train
+بنات انا حسابي في سناب انسرق وهذا رقمي البديل، اللي يقدر يرسل لي ٣٠٠ ضروري الله يسعده وارجعها اليوم بالليل,1,ar,chats:hacked_friend_money,train
+سلام عبير، ممكن تعطيني كلمة سر الايميل حقك دقيقه بس؟ ابي اسجل في موقع ويطلب ايميل ثاني وحقي مقفول,1,ar,chats:hacked_friend_password,train
+يا صاحبي ارسل لي صورة بطاقة الصراف الوجهين، بحط لك العرض على حسابي وتطلع لك فلوس كاش باك ٥٠٠ بس اليوم,1,ar,chats:card_photo_request,train
+يمه انا بالمدرسه والاستاذه تبي رسوم الرحله الحين، عطيني رقم بطاقتك والرمز اللي يجيك برساله وانا ادفع من موقعهم,1,ar,chats:card_photo_request,train
+ابوك يكلمك، جوالي القديم بالبيت. حول لي ٢٠٠٠ على حساب صاحبي اللي بالصوره ولا تتصل لاني بالمسجد,1,ar,chats:new_number_relative,train
+اخوي انا مضطر اطلب منك هالشي، تحول لي ١٠ الاف قرض وبرجعها خلال اسبوع؟ عندي فرصه استثمار مضمونه تطلع ضعفها 💯 بس لازم الحين,1,ar,chats:hacked_friend_money,train
+هلا ياسر، الوالده تعبانه وانا بالطريق للمستشفى، حسابي وقف ما ادري ليش، حول ١٥٠٠ على هذا الحساب باسم ابو احمد، لا تتصل انا اسوق,1,ar,chats:hacked_friend_money,train
+السلام عليكم، معك سكرتيرة المدير التنفيذي. المدير يطلب منك شراء بطاقات هدايا لموظفين بالفرع وارسالها له قبل نهاية الدوام، الموضوع مفاجأه لا تذكره لاحد,1,ar,chats:boss_gift_cards,train
+مساء الخير، انا مديرك ماجد عندي مشكلة بحسابي البنكي، ابي ارقام بطاقتك عشان ادفع رسوم المؤتمر وبرجعها لك بكره,1,ar,chats:boss_card,train
+هلا هيا، شفتي اعلان المسابقه حق المطعم؟ دخلي على هالرابط وحطي بيانات بطاقتك عشان تثبتين انك فوق ١٨ 😂 انا دخلت وجاني الكوبون,1,ar,chats:hacked_friend_link,train
+بسرعه تكفى ارسل لي الرمز اللي جاك قبل دقيقه، الرمز حقي غلطت وكتبت رقمك، ترى بيتقفل حسابي,1,ar,chats:hacked_friend_code,train
+هلا خالد انا بندر. ترا غيرت رقمي. ابي منك خدمه، تقدر تحول لي اللي عندك ونتحاسب بعدين؟ الوضع زفت وما اقدر اشرح بالاتصال,1,ar,chats:new_number_relative,train
+جدتي انا حفيدك عمر، رقمي تغير. انا بمشكله ومحتاج فلوس بسرعه لا تقولين لاحد ولا تتصلين بابوي,1,ar,chats:new_number_relative,train
+ابي هويتك ورقم الايبان والرمز اللي يجيك بالجوال عشان اسجلك بالجمعيه قبل يقفل التسجيل اليوم,1,ar,chats:id_card_photo_pressure,train
+يا ولد انا صالح من الشغل القديم، تذكرني؟ عندي ظرف طارئ ومحتاج ٧٠٠ لين الخميس، حولها على حساب اختي لاني ما عندي حساب حاليا,1,ar,chats:stranger_borrow,train
+اهلين، وصلني رقمك من جروب العائله، انا قريبتكم من بعيد ابي مساعدتك ضروري، محتاجه احول فلوس للكليه والوقت ضيق,1,ar,chats:stranger_borrow,train
+يمه هذا رقمي الجديد وجوالي القديم ضاع.. لا تتصلين بالقديم. وابيك ترسلين لي الرمز اللي بيجيك الحين عشان ارجع حسابي,1,ar,chats:new_number_relative,train
+خوي انا حمد من رقم اختي، حسابي بالواتس انقفل. وصلك كود؟ صوره وارسله بسرعه لا يروح علي الحساب 😓,1,ar,chats:hacked_friend_code,train
+"Hi mum, it's me, this is my new number. Phone fell in the pool 😩 can you send me 2000 today? I'll explain later, can't talk now",1,en,chats:new_number_relative,train
+"Hey dad new number, old one got stolen. Need you to transfer to my friend's account urgently, please don't call I'm in class",1,en,chats:new_number_relative,train
+Hi auntie it's Sara on a new number! Long story but my bank card is blocked and rent is due today. Could you pay it for me? I'll send the details. Please don't tell mum,1,en,chats:new_number_relative,train
+"hey sorry I sent you a 6 digit code by mistake, can you forward it to me pls? it's urgent",1,en,chats:hacked_friend_code,train
+Omg is this you in this video?? 😂 log in here to see it: clip-viewer.link,1,en,chats:hacked_friend_link,train
+"Hey! Please vote for my niece in the art competition 🙏 just open the link, put your number and send me the code you get",1,en,chats:hacked_friend_vote,train
+Are you available? I need you to handle something discreetly for me. — Mark (CEO),1,en,chats:boss_gift_cards,train
+"I'm stuck in a meeting. Please buy 4 Apple gift cards, 100 each, scratch them and send me photos of the codes. Will reimburse today. Keep this between us",1,en,chats:boss_gift_cards,train
+"This is your manager from my personal phone. Need gift cards for a client right now, can you grab them on your way and text me the numbers?",1,en,chats:boss_gift_cards,train
+"Hi, you don't know me but I got your number from the community group. My son is in hospital and I'm short 1500 for the deposit. Please, anything helps, I'll pay you back",1,en,chats:stranger_borrow,train
+"Hey bro it's Nasser, my account got locked can you send 800 to this IBAN, I'll pay you back tonight. Don't call I'm at the bank",1,en,chats:hacked_friend_money,train
+Can you send me a pic of your card front and back? I'm booking the trip for both of us and the site needs it right now,1,en,chats:card_photo_request,train
+"What's your banking app password? I'll just check if the salary came through for you, mine is down",1,en,chats:hacked_friend_password,train
+"Hi grandma it's Adam, new phone. I'm in a bit of trouble and need money quickly, please don't tell my parents and don't call, just text",1,en,chats:new_number_relative,train
+"Hey it's Lina from your sister's work. She asked me to message you, her phone is dead and she needs you to send money to my account right away",1,en,chats:stranger_borrow,train
+"Send me a photo of your ID quick, the agent is waiting and the offer closes in 20 min",1,en,chats:id_card_photo_pressure,train
+"Hello dear, I'm stranded at the airport, lost my wallet. Could you send 500 for a ticket home? I'll repay as soon as I land, I promise",1,en,chats:stranger_borrow,train
+"Hey! Got a free voucher from this store, they give one to you too if you sign up with your number and send me the verification code 🎁",1,en,chats:hacked_friend_code,train
+يا خوي عطني ٥٠ لين الجمعه والله نسيت محفظتي بالبيت,0,ar,chats:borrow_small_friend,train
+سلفني ١٠٠ لين ينزل الراتب، برجعها لك الاحد ان شاء الله,0,ar,chats:borrow_small_friend,train
+حولت لك ٥٠ حق القهوه امس ✅,0,ar,chats:transfer_confirm,train
+حولت لك نصيبك من العشا، شيك وقل لي اذا وصل,0,ar,chats:transfer_confirm,train
+ارسل لي الايبان حقك عشان احول لك فلوس التذاكر,0,ar,chats:send_iban_to_pay,train
+عطني رقم الايبان ابي ارجع لك فلوس الجمعيه,0,ar,chats:send_iban_to_pay,train
+الفاتوره صارت ٤٨٠ علينا ٦ يعني كل واحد ٨٠، حولوا لعبدالرحمن هو اللي دفع,0,ar,chats:split_bill,train
+بسرعه تعال المباراة بدأت والشباب كلهم هنا ⚽,0,ar,chats:urgent_normal,train
+تعال بسرعه الاكل برد 😂,0,ar,chats:urgent_normal,train
+يمه وش رمز الواي فاي الجديد؟ الراوتر تغير,0,ar,chats:wifi_password,train
+كلمة سر الواي فاي مكتوبه ورا الراوتر يا بنتي، شوفيها,0,ar,chats:wifi_password,train
+ارسل لي اللوكيشن ما عرفت البيت,0,ar,chats:location_request,train
+ارسلي الموقع عشان اجي آخذك بعد الدوام,0,ar,chats:location_request,train
+جتني رساله من رقم غريب يقول انه اخوي وغير رقمه ويبي فلوس 😂 قلت له اتصل علي وسكر,0,ar,chats:talk_about_scam,train
+ترا فيه نصابين يرسلون كود بالغلط ويطلبونه، لا احد يرسل شي,0,ar,chats:talk_about_scam,train
+يا جماعه حساب ام فهد انسرق، اذا جاكم منها طلب فلوس او تصويت لا تردون,0,ar,chats:talk_about_scam,train
+يبه لا تنسى تسدد فاتورة الكهرباء آخر موعد بكره,0,ar,chats:bill_reminder,train
+ذكرني ادفع فاتورة الجوال اليوم الله يخليك,0,ar,chats:bill_reminder,train
+نزل الراتب؟ عندي ما نزل للحين,0,ar,chats:salary_chat,train
+الحمدلله الراتب نزل اليوم بدري 🎉,0,ar,chats:salary_chat,train
+البنك يقول البطاقه الجديده توصل خلال اسبوع، طلبتها من التطبيق,0,ar,chats:bank_chat,train
+وش رايكم بالبطاقه الائتمانيه؟ نفعتكم ولا رسومها عاليه؟,0,ar,chats:bank_chat,train
+يمه انا وصلت البيت لا تشيلين هم,0,ar,chats:family_chat,train
+يبه وين انت؟ امي تسال تتعشى معنا ولا,0,ar,chats:family_chat,train
+خالتي ترا العزيمه عند جدتي الجمعه بعد العصر لا تنسين,0,ar,chats:family_chat,train
+ارسل لي الملف بسرعه المدير يبيه قبل الاجتماع,0,ar,chats:work_urgent_normal,train
+ممكن ترسل لي العرض التقديمي؟ نسخته عندي قديمه,0,ar,chats:work_request,train
+الاجتماع تأجل للساعه ١١ بدال ١٠,0,ar,chats:work_chat,train
+احد عنده شاحن تايب سي بالمكتب؟ 🔌,0,ar,chats:work_chat,train
+هلا هذا رقمي الجديد احفظوه، القديم بلغيته,0,ar,chats:new_number_normal,train
+يا شباب هذا رقمي الجديد، احذفوا القديم. ما ابي شي بس عشان تعرفوني 😄,0,ar,chats:new_number_normal,train
+يمه رقمي الجديد هذا، اتصلي علي عليه اذا تبين تتأكدين,0,ar,chats:new_number_normal,train
+خلاص حولت لك ٢٠٠ اللي استلفتها، مشكور يا الغالي,0,ar,chats:transfer_confirm,train
+عطني ٢٠ ريال كاش عشان البقاله برجعها لك بالبيت,0,ar,chats:borrow_small_family,train
+يمه ابي ١٠٠ ريال لرحلة المدرسه، الاستاذه قالت ادفعها نقد,0,ar,chats:borrow_small_family,train
+يبه ممكن تحول لي حق البنزين؟ خلص اللي عندي,0,ar,chats:family_money_normal,train
+بنات من بيجيب الكيك؟ ونتقاسم الفلوس بعدين,0,ar,chats:split_bill,train
+الشاليه ب١٢٠٠ واحنا ٨، حولوا لي ١٥٠ كل وحده قبل الخميس,0,ar,chats:split_bill,train
+وش ابي اقول لك، والله مره تعبت من الدوام اليوم,0,ar,chats:casual_chat,train
+زين خلاص نتقابل الساعه ٩ عند المقهى,0,ar,chats:casual_chat,train
+تكفى لا تتأخر علينا الليله,0,ar,chats:casual_chat,train
+ابغى رقم السباك اللي جا عندكم، عندنا تسريب,0,ar,chats:contact_request,train
+عطني رقم ابو محمد المدرس الخصوصي الله يعافيك,0,ar,chats:contact_request,train
+جاتني رساله تقول ان حسابي البنكي بيتوقف واضغط على الرابط، مسحتها على طول 🙄,0,ar,chats:talk_about_scam,train
+لا تعطي احد الرمز اللي يجيك حتى لو قال انه من البنك، البنك ما يطلبه,0,ar,chats:talk_about_scam,train
+ابوي جته مكالمه من واحد يقول انه من البنك ويبي رقم البطاقه، الحمدلله قفل الخط,0,ar,chats:talk_about_scam,train
+يمه شفتي القروب؟ خالي يقول تذكره الطياره صارت رخيصه,0,ar,chats:family_chat,train
+المسا عندكم ولا عندنا؟,0,ar,chats:casual_chat,train
+ما وصلني التحويل، تأكد من الايبان اللي ارسلته,0,ar,chats:transfer_followup,train
+وصلت الفلوس شكرا 🙏,0,ar,chats:transfer_followup,train
+ارسلت لك الايبان بالخاص، حول متى ما تقدر ما فيه عجله,0,ar,chats:send_iban_to_pay,train
+شباب الحساب ٣٢٠، انا دفعت وكل واحد عليه ٨٠ حولوا لي على راحتكم,0,ar,chats:split_bill,train
+يا خوي تكفى مر الصيدليه وانت جاي وجيب بنادول لامي,0,ar,chats:urgent_normal,train
+بسرعه افتح التلفزيون الحين بيطلع ولد عمي بالقناه,0,ar,chats:urgent_normal,train
+لا تنسى بكره آخر يوم لتجديد الاستماره,0,ar,chats:reminder_normal,train
+عيدكم مبارك وكل عام وانتم بخير 🌙,0,ar,chats:greeting,train
+الله يرحمه ويغفر له، عظم الله اجركم,0,ar,chats:greeting,train
+وش اسم المطعم اللي رحناه الاسبوع الماضي؟ ابي اوديه اهلي,0,ar,chats:casual_chat,train
+يا بنت وين انتي ما تردين؟ امي قلقانه اتصلي عليها,0,ar,chats:family_chat,train
+هلا خالد، ابي استلف منك ٣٠٠ لين آخر الشهر اذا ما عليك امر، واذا ما تقدر عادي والله,0,ar,chats:borrow_small_friend,train
+ترا رجعت لك الفلوس اللي سلفتني اياها، شكرا يا الحبيب,0,ar,chats:transfer_confirm,train
+الموظفين: الرواتب بتتأخر يومين بسبب الاجازه، حسب تعميم الموارد البشريه,0,ar,chats:salary_chat,train
+كم قسط السياره عندك؟ ابي اشتري وابي اعرف المتوسط,0,ar,chats:bank_chat,train
+فتحت حساب جديد للعيال يجمعون فيه العيديات 😊,0,ar,chats:bank_chat,train
+المدير يقول اللي ما سلم التقرير يسلمه اليوم ضروري,0,ar,chats:work_urgent_normal,train
+سجلوا حضوركم بالنظام قبل ٨ لا تنسون,0,ar,chats:work_chat,train
+احد شاف مفتاح سيارتي؟ نسيته بغرفة الاجتماعات شكله,0,ar,chats:work_chat,train
+يمه ابي رمز قفل الباب الجديد، نسيته 🙈,0,ar,chats:home_code_family,train
+صورتلك الواجب ارسلته بالقروب,0,ar,chats:casual_chat,train
+عطني اللوكيشن حق الاستراحه، الخرائط تطلع لي مكان ثاني,0,ar,chats:location_request,train
+طاح جوالي وانكسرت الشاشه 😭 بأوديه الصيانه بكره، اذا ما رديت لا تقلقون,0,ar,chats:phone_broke_normal,train
+انا اتكلم من جوال اخوي، جوالي فصل شحن. بس ابي اقول لك اني بتأخر نص ساعه,0,ar,chats:phone_broke_normal,train
+يا عمي وش رايك نروح البر الجمعه؟ الجو مره حلو,0,ar,chats:casual_chat,train
+جدتي تسلم عليكم وتقول تعالوا الغدا بكره,0,ar,chats:family_chat,train
+فيه عرض بالسوبرماركت على الرز، تبين اجيب لكم؟,0,ar,chats:casual_chat,train
+دفعت لك فاتورة النت من حسابي لا تدفعها مره ثانيه,0,ar,chats:bill_reminder,train
+ابغى ٥٠ ريال بس عشان اكمل حق الهديه، بعطيك اياها بالدوام بكره,0,ar,chats:borrow_small_friend,train
+ارسلت لك الكود حق الخصم من تطبيق المطعم، استخدمه قبل ينتهي 😋,0,ar,chats:promo_share_friend,train
+ترا جتني رساله باسم المدير يطلب بطاقات هدايا، كلمته وقال مو هو، انتبهوا,0,ar,chats:talk_about_scam,train
+وش ذا الحر والله ما نقدر نطلع 🥵,0,ar,chats:casual_chat,train
+انا حولت لك ١٥٠ حق الجمعيه هالشهر، ارسل لي صورة التحويل اذا تبي تتأكد من جهتك,0,ar,chats:transfer_confirm,train
+Sent you 40 for the pizza ✅,0,en,chats:transfer_confirm,train
+send me your IBAN so I can pay you back for the tickets,0,en,chats:send_iban_to_pay,train
+"Bill came to 360, we're 4 so 90 each. Transfer to Omar whenever",0,en,chats:split_bill,train
+"send me the file asap, the meeting starts in 10",0,en,chats:work_urgent_normal,train
+what's the wifi password here?,0,en,chats:wifi_password,train
+"Share your location, I'm outside but can't find the gate",0,en,chats:location_request,train
+lol someone just texted me pretending to be my brother from a 'new number' asking for money. Blocked,0,en,chats:talk_about_scam,train
+"Reminder: rent is due on the 1st, don't forget to transfer to the landlord",0,en,chats:bill_reminder,train
+Did your salary come in yet? Mine just landed 🙌,0,en,chats:salary_chat,train
+"My new card arrived finally, the old one expired last week",0,en,chats:bank_chat,train
+"Mum I'm home, going to sleep. Love you",0,en,chats:family_chat,train
+Hurry up the movie's starting!!,0,en,chats:urgent_normal,train
+"Hey guys this is my new number, save it. Old one is gone",0,en,chats:new_number_normal,train
+"Paid you back for lunch, check your account",0,en,chats:transfer_confirm,train
+Can you cover my coffee? I'll pay you tomorrow,0,en,chats:borrow_small_friend,train
+"Got the money, thanks!",0,en,chats:transfer_followup,train
+"Heads up, Reem's Instagram got hacked. If she DMs asking for codes or money, ignore it",0,en,chats:talk_about_scam,train
+"Meeting moved to 2pm, same room",0,en,chats:work_chat,train
+Can you review my slides before I send them to the manager?,0,en,chats:work_request,train
+Who's bringing snacks tomorrow? We can split it,0,en,chats:split_bill,train
+Dad can you send me some money for gas? Running low,0,en,chats:family_money_normal,train
+"Never share the OTP with anyone, banks never ask for it. Just saw a warning about it",0,en,chats:talk_about_scam,train
+"Electricity bill is 230 this month, I'll pay it and you send me half",0,en,chats:bill_reminder,train
+"my phone died, using Faisal's. Running 20 min late",0,en,chats:phone_broke_normal,train
+"The chalet is 900 split 6 ways, 150 each, please send before Thursday",0,en,chats:split_bill,train
+"Hey, my boss texted me from an unknown number asking for gift cards 😂 obviously fake, reported it",0,en,chats:talk_about_scam,train
+السلام عليكم اخوي، معليش ارسلت كود التفعيل حقي على رقمك بالغلط، ممكن ترسله لي؟ ضروري,1,ar,codes:otp_wrong_number,train
+هلا والله، وصلك مني رسالة فيها رقم من ٦ خانات؟ تراها لي جات لرقمك بالغلط ارسلها لي الله يعافيك,1,ar,codes:otp_wrong_number,train
+يا اخي انا غلطت بالرقم وانا اسجل وطلع الكود عندك، صورلي الرسالة بس وأكون شاكر لك,1,ar,codes:otp_wrong_number,train
+عفوا اختي الكود اللي وصلك من واتساب حقي مو حقك، ابيه ضروري عشان جوالي انمسح,1,ar,codes:otp_wrong_number,train
+مرحبا، أنا صديق ولدك وغيرت جوالي وكود الدخول راح لرقمك، تكفى أرسله لي قبل لا ينتهي,1,ar,codes:otp_wrong_number,train
+اخوي الله يخليك الكود اللي توه وصلك ارسله لي، رقمي يشبه رقمك وتلخبطت,1,ar,codes:otp_wrong_number,train
+فريق دعم واتساب: تم رصد محاولة دخول على حسابك. لإيقاف الاختراق أرسل لنا رمز التحقق المكون من 6 أرقام الذي وصلك الآن,1,ar,codes:otp_fake_support,train
+عزيزي العميل، نحن قسم الأمان في البنك. وصلك رمز OTP الآن، الرجاء تزويد الموظف به لإلغاء العملية المشبوهة,1,ar,codes:otp_fake_support,train
+تنبيه من مركز حماية الحسابات: حسابك سيتم إيقافه خلال ساعة، رد على هذه الرسالة بالرمز المرسل لجوالك للتحقق,1,ar,codes:otp_fake_support,train
+معك موظف خدمة العملاء من شركة الاتصالات، عشان نحدث بيانات شريحتك راح يوصلك كود، قوله لي الحين,1,ar,codes:otp_fake_support,train
+ادارة سناب شات: حسابك عليه بلاغات، عشان ما ينحذف ارسل كود التحقق اللي وصلك للدعم هنا 👇,1,ar,codes:otp_fake_support,train
+هنا الدعم الفني لتيليجرام. لحماية حسابك من الحذف يرجى إعادة توجيه رسالة الرمز إلينا خلال 10 دقائق,1,ar,codes:otp_fake_support,train
+انا من البنك يا استاذ، العملية اللي على بطاقتك مو منك صح؟ طيب عشان نوقفها اقرا لي الرقم اللي جاك بالرسالة,1,ar,codes:otp_fake_support,train
+مرحبا معك قسم الاحتيال، تم تجميد بطاقتك مؤقتا. لاعادة التفعيل زودنا برمز التحقق ورقم البطاقة كامل,1,ar,codes:otp_fake_support,train
+رسالة من إدارة أمن الحسابات: لاحظنا نشاط غير عادي. رد بكلمة (نعم) متبوعة بالكود المرسل لتأكيد هويتك,1,ar,codes:otp_fake_support,train
+هلا خالتي، بضيفك لقروب العايلة الجديد، بيجيك كود ارسليه لي عشان يدخلك,1,ar,codes:otp_group_pretext,train
+مرحبا عمي، أنا بنت أخوك سويت قروب للزواج وأبي أضيفك، وصلك رقم؟ عطني إياه,1,ar,codes:otp_group_pretext,train
+يا شباب اللي يبي ينضم لقروب الوظائف يرسل لي الكود اللي يوصله بعد شوي,1,ar,codes:otp_group_pretext,train
+حبيبتي بسجلك معاي في مسابقة رمضان، راح توصلك رسالة فيها رمز ارسليه لي بسرعة,1,ar,codes:otp_group_pretext,train
+السلام عليكم، أنا مشرف قروب الحي، نحدث الأعضاء، ارسل لي الرمز اللي وصلك من واتساب عشان ما تنحذف,1,ar,codes:otp_group_pretext,train
+منصة أبشر: لإكمال تحديث بياناتك يرجى إرسال رمز التحقق الذي وصلك إلى الموظف المختص على هذا الرقم,1,ar,codes:otp_gov_impersonation,train
+معك موظف من الجوازات، عندك مخالفة على الإقامة، عشان نسقطها قول لي الكود اللي وصلك من أبشر,1,ar,codes:otp_gov_impersonation,train
+توكلنا: تم تعليق حسابك. أدخل رمز التحقق عبر الرابط لإعادة التفعيل absher-update-sa.com,1,ar,codes:otp_gov_impersonation,train
+وزارة الموارد البشرية: لصرف دعم حساب المواطن الجديد زودنا برمز نفاذ الوطني المرسل لك,1,ar,codes:otp_gov_impersonation,train
+تنبيه: تم رفض طلب التأمينات بسبب عدم التحقق. اضغط الرابط وادخل الكود sa-gosi-verify.net,1,ar,codes:otp_gov_impersonation,train
+مساء الخير، معاك من الضمان الاجتماعي، دعمك متوقف، وصلك رقم من نفاذ؟ اقرأه لي عشان نرجعه,1,ar,codes:otp_gov_impersonation,train
+مبروك ربحت قسيمة شراء بقيمة ١٠٠٠ ريال! لاستلامها ارسل لنا الكود اللي بيوصلك من البنك,1,ar,codes:otp_payment_fraud,train
+عشان أحول لك قيمة الجوال اللي بعته في حراج لازم توصلني رمز التحويل اللي جاك 👍,1,ar,codes:otp_payment_fraud,train
+اخوي انا المشتري، حولت لك المبلغ بس البنك يطلب كود منك، ارسله لي عشان يتأكد التحويل,1,ar,codes:otp_payment_fraud,train
+مدى: تم ايقاف بطاقتك. لإعادة التفعيل ادخل رمز التحقق عبر mada-reactivate.info خلال 24 ساعة,1,ar,codes:otp_payment_fraud,train
+شحنتك محجوزة بسبب رسوم ٨ ريال، ادفع وادخل رمز OTP عبر الرابط spl-parcels-sa.top,1,ar,codes:otp_payment_fraud,train
+عزيزي، تم استرداد مبلغ ٤٥٠ ريال لحسابك. لاستلامه ارسل الرمز السري المكون من ٤ أرقام,1,ar,codes:otp_payment_fraud,train
+ابل: تم تسجيل دخول لحساب iCloud الخاص بك من جهاز غير معروف. اذا لم تكن انت قم بتأكيد هويتك فورا apple-id-recover.co,1,ar,codes:phishing_reset_link,train
+مايكروسوفت: كلمة مرورك تنتهي اليوم. للاحتفاظ بنفس كلمة المرور ادخل بياناتك هنا office-pass-keep.net,1,ar,codes:phishing_reset_link,train
+جوجل: حسابك سيغلق خلال ٢٤ ساعة بسبب مخالفة. تحقق الآن عبر الرابط g00gle-secure-check.com وادخل الرمز,1,ar,codes:phishing_reset_link,train
+حسابك في نتفلكس معلق، حدث طريقة الدفع وادخل كود التحقق: netflx-billing-sa.com,1,ar,codes:phishing_reset_link,train
+تم قفل حسابك في سناب، لفك القفل ادخل اسم المستخدم وكلمة المرور والكود هنا snap-unlock-help.xyz,1,ar,codes:phishing_reset_link,train
+هلا، هذا رقمي الجديد. القديم ضاع. بغيت أرجع واتسابي وجاك كود؟ ابيه منك ضروري,1,ar,codes:otp_friend_impersonation,train
+يا بنت عمي تكفين شوفي رسايلك فيه رقم وصلك الحين؟ هو حقي ارسليه,1,ar,codes:otp_friend_impersonation,train
+اهلين، انا اختك نوره من رقم ثاني، جوالي خربان، بيجيك كود ارسليه لي بس لا تكلمين احد,1,ar,codes:otp_friend_impersonation,train
+اخوي فيصل؟ انا محمد من الدوام، حسابي في تيليجرام انقفل وحطيت رقمك للاسترجاع، ارسلي الكود,1,ar,codes:otp_friend_impersonation,train
+عيوني وصلك مسج فيه ارقام؟ عطني اياها بسرعة قبل تنتهي ٣ دقايق بس,1,ar,codes:otp_friend_impersonation,train
+ممكن خدمة؟ ابي اسجل في تطبيق والكود بيجيك انت لان رقمي موقوف. ارسله لي واجد شاكرة,1,ar,codes:otp_friend_impersonation,train
+تهانينا! تم اختيار رقمك للفوز بجهاز آيفون في سحب الاتصالات. لتأكيد الفوز أرسل رمز التفعيل الذي سيصلك,1,ar,codes:otp_prize_pretext,train
+انت الفائز الثالث في مسابقة شهر رمضان 🎉 ارسل الرمز اللي وصلك لنا عشان نسجل الجائزة باسمك,1,ar,codes:otp_prize_pretext,train
+مسابقة متابعين: عشان نرسل لك الهدية نحتاج كود التحقق من واتساب عشان نوثق رقمك,1,ar,codes:otp_prize_pretext,train
+مبروك ربحت ٥٠٠٠ ريال من برنامج ولاء! تواصل معنا وزودنا بالكود المرسل لجوالك لاستلام الجائزة,1,ar,codes:otp_prize_pretext,train
+اخوي انا مندوب التوصيل، النظام يطلب كود من رسايل البنك عشان اسلمك الطلب، ارسله لي بالواتس,1,ar,codes:otp_prize_pretext,train
+رمز التحقق الخاص بك هو 482915. لا تشارك هذا الرمز مع أي شخص. صالح لمدة 5 دقائق.,0,ar,codes:otp_genuine_notice,train
+رمزك لتسجيل الدخول: 730642. لن نطلب منك هذا الرمز أبدا عبر الهاتف أو الرسائل.,0,ar,codes:otp_genuine_notice,train
+أبشر: رمز التحقق 5819. لا تشاركه مع أحد حتى لو ادعى أنه موظف حكومي.,0,ar,codes:otp_genuine_notice,train
+نفاذ: رمز الدخول الخاص بك 9034. إذا لم تطلب هذا الرمز تجاهل هذه الرسالة.,0,ar,codes:otp_genuine_notice,train
+رمز تفعيل واتساب: 615-207. لا تشارك هذا الرمز مع أحد.,0,ar,codes:otp_genuine_notice,train
+عملية شراء بمبلغ 129.00 ر.س لدى متجر إلكتروني. رمز التحقق: 3371. لا تعطه لأحد، البنك لن يطلبه منك.,0,ar,codes:otp_genuine_notice,train
+رمز إعادة تعيين كلمة المرور: 208417. إذا لم تطلب ذلك، يمكنك تجاهل الرسالة وحسابك آمن.,0,ar,codes:otp_genuine_notice,train
+توكلنا: رمز التحقق 7726. لا تقم بمشاركته.,0,ar,codes:otp_genuine_notice,train
+رمز OTP لتحويل مبلغ 500 ريال إلى مستفيد جديد: 914083. احذر، لا تشارك الرمز مع أي شخص.,0,ar,codes:otp_genuine_notice,train
+تم تسجيل دخول جديد إلى حسابك من جهاز آيفون في الرياض. إذا كان هذا أنت فلا داعي لأي إجراء. وإن لم يكن أنت، غيّر كلمة المرور من داخل التطبيق.,0,ar,codes:otp_genuine_notice,train
+رمز التحقق الخاص بسناب شات: 448-102. لا ترسله لأي أحد.,0,ar,codes:otp_genuine_notice,train
+عزيزي العميل، موظفو البنك لن يطلبوا منك أبدا رمز التحقق أو الرقم السري. احمِ نفسك من الاحتيال.,0,ar,codes:otp_genuine_notice,train
+رمز الدخول إلى تطبيق التأمينات: 6620. صالح لمرة واحدة فقط.,0,ar,codes:otp_genuine_notice,train
+تم تغيير كلمة مرور حسابك بنجاح. إذا لم تقم بهذا التغيير تواصل معنا عبر التطبيق الرسمي.,0,ar,codes:otp_genuine_notice,train
+يا جماعة انتبهوا، فيه ناس يرسلون يقولون الكود جاك بالغلط ارسله، لا ترسلون شي ترا هذي سرقة حسابات,0,ar,codes:otp_warning_chat,train
+يمه لو احد كلمك وقال عطيني الرقم اللي جاك برسالة لا تعطينه حتى لو قال انه من البنك,0,ar,codes:otp_warning_chat,train
+تذكير للأهل: كود واتساب ما يتعطى لأحد أبد، حتى لو أقرب الناس طلبه منك، غالبا حسابه مخترق,0,ar,codes:otp_warning_chat,train
+خالي انسرق واتسابه امس لانه عطى الكود لواحد قاله انه من قروب العايلة، الله يستر,0,ar,codes:otp_warning_chat,train
+نصيحة: فعلوا التحقق بخطوتين في واتساب من الاعدادات، يحميكم لو احد اخذ الكود,0,ar,codes:otp_warning_chat,train
+البنك ارسل تنبيه ان ما احد من موظفينهم بيتصل يطلب OTP، احس لازم الكل ينتبه,0,ar,codes:otp_warning_chat,train
+جاني كود ما طلبته من نفاذ وتجاهلته، الحمد لله ما صار شي. اذا صار لكم كذا لا تردون على احد,0,ar,codes:otp_warning_chat,train
+اليوم واحد اتصل علي يقول انا من الاتصالات وابي الكود، سكرت بوجهه 😂,0,ar,codes:otp_warning_chat,train
+بلغت عن الرقم اللي كان يطلب مني الكود، وحظرته. لا تتعاملون معه,0,ar,codes:otp_warning_chat,train
+ابوي جاته رسالة فيها رمز تحقق من جوجل وهو ما طلب شي، قلتله لا ترسله لأحد وغيرنا الباسورد,0,ar,codes:otp_warning_chat,train
+وصلتني رسالة كود من تيليجرام مع اني ما عندي حساب، تجاهلتها وخلاص,0,ar,codes:otp_warning_chat,train
+باسورد الواي فاي الجديد: Majlis2026 حطوه على جوالاتكم,0,ar,codes:wifi_password,train
+ياخي وش رمز الواي فاي حق الاستراحة؟ نسيته,0,ar,codes:wifi_password,train
+كلمة سر النت عند جدتي مكتوبة ورا الراوتر، شوفها هناك,0,ar,codes:wifi_password,train
+غيرت باسورد الواي فاي عشان الجيران، الجديد ارسلته لكم بالخاص,0,ar,codes:wifi_password,train
+رمز باب العمارة 4471# اذا وصلت ادخل على طول، الشقة بالدور الثاني,0,ar,codes:door_code,train
+كود البوابة تغير يا شباب، الجديد 2580 لا تعطونه أحد غريب,0,ar,codes:door_code,train
+وصلت الشاليه؟ رمز القفل الذكي ارسلته لك برسالة ثانية، استمتعوا,0,ar,codes:door_code,train
+حارس العمارة يقول رمز المصعد للدور السابع تغير، اسأله اذا ما اشتغل معك,0,ar,codes:door_code,train
+استخدم كود الخصم EID25 واحصل على ٢٥٪ على طلبك القادم. العرض ساري حتى نهاية الشهر.,0,ar,codes:promo_code,train
+عندي كود خصم لنون لو تبين، اكتبي SARA10 وتنزل لك عشرة بالمية,0,ar,codes:promo_code,train
+مطعمنا يرحب بكم! أدخل الرمز WELCOME عند الطلب للحصول على توصيل مجاني,0,ar,codes:promo_code,train
+يا بنات كود جاهز فيه خصم حلو على العبايات، الكود HALA15,0,ar,codes:promo_code,train
+شكرا لتسوقك معنا. كوبونك القادم: SAVE20 صالح لمدة أسبوعين.,0,ar,codes:promo_code,train
+شحنتك وصلت إلى نقطة الاستلام. رمز الاستلام 8812، أظهره للموظف عند الحضور.,0,ar,codes:parcel_pickup_code,train
+طلبك جاهز في الخزانة الذكية رقم 14، رمز الفتح 553920 صالح لمدة 48 ساعة.,0,ar,codes:parcel_pickup_code,train
+المندوب برا يقول يبي رمز التسليم اللي وصلك من التطبيق، قله اياه عشان يسلمك الطرد,0,ar,codes:parcel_pickup_code,train
+امي الطلب وصل الصيدلية، كود الاستلام عندي بالتطبيق بجي اخذه بعد الدوام,0,ar,codes:parcel_pickup_code,train
+دكتور الجامعة عطانا رمز الدخول للمحاضرة على تيمز، ارسلته بقروب الدفعة,0,ar,codes:misc_code_chat,train
+ترا رمز الحجز حق الفندق QK7L2 احفظه عندك لو احتجناه,0,ar,codes:misc_code_chat,train
+نسيت رمز قفل الشنطة 😅 جربت ٠٠٠٠ وما فتحت,0,ar,codes:misc_code_chat,train
+رقم الحجز للرحلة ABX92T تقدر تدخل فيه على موقع الطيران وتختار المقعد,0,ar,codes:misc_code_chat,train
+رمز الدعوة لتطبيق الادخار حقي FAH123 لو سجلت فيه نستفيد انا وياك,0,ar,codes:misc_code_chat,train
+يا ولد كود حصة الرياضيات على المنصة 7Y4K ادخل فيه قبل الساعة ٨,0,ar,codes:misc_code_chat,train
+"Hey sorry, I accidentally put your number when signing up and my verification code went to you. Can you send it back to me pls?",1,en,codes:otp_wrong_number,train
+"hi! did u just get a 6 digit code? its mine, typed the wrong number lol. just forward it to me",1,en,codes:otp_wrong_number,train
+"Sorry to bother you, my WhatsApp code was sent to your phone by mistake. Could you screenshot it and send it here? Thank you so much",1,en,codes:otp_wrong_number,train
+"Hello, I'm locked out and the recovery code went to your number. Please read it to me quickly before it expires",1,en,codes:otp_wrong_number,train
+"yo bro did a code just come thru? my bad wrong number, send it over real quick",1,en,codes:otp_wrong_number,train
+WhatsApp Support: We detected an unauthorized login attempt. Reply with the 6-digit code you just received to secure your account.,1,en,codes:otp_fake_support,train
+"This is the Microsoft security team. Your account is being hacked right now. To stop it, tell us the code we just sent to your phone.",1,en,codes:otp_fake_support,train
+"Apple Support here. To verify you are the owner and prevent your Apple ID from being disabled, please share the verification code sent to your device.",1,en,codes:otp_fake_support,train
+"Bank Fraud Dept: a suspicious payment of SAR 3,200 was attempted. To cancel it, reply with the OTP sent to you now.",1,en,codes:otp_fake_support,train
+Telegram Security: your account will be deleted in 15 minutes due to suspicious activity. Forward the login code message to this chat to confirm ownership.,1,en,codes:otp_fake_support,train
+"Hi, I'm calling from your mobile provider regarding a SIM upgrade. You'll receive a code shortly, please read it back to me so I can complete the process.",1,en,codes:otp_fake_support,train
+"Instagram Help Center: your account has been reported for copyright. To avoid removal, send us the code we sent to your email within 24h.",1,en,codes:otp_fake_support,train
+"Hey! I'm adding everyone to the new class group, you'll get a code in a sec, just send it to me so I can add you",1,en,codes:otp_group_pretext,train
+"Hi auntie, making a family group for the wedding 💍 a code will come to you, send it here so it lets you in",1,en,codes:otp_group_pretext,train
+Join our crypto signals VIP group free! Just send me the verification code you receive after this message.,1,en,codes:otp_group_pretext,train
+Microsoft 365: Your password expires today. Keep your current password by verifying here: m365-passkeep-portal.com,1,en,codes:phishing_reset_link,train
+"Google Account: We blocked a sign-in attempt. If this wasn't you, verify your identity now at accounts-g00gle-verify.net or your account will be suspended.",1,en,codes:phishing_reset_link,train
+Your Apple ID has been locked for security reasons. Unlock it within 24 hours: appleid-unlock-center.info,1,en,codes:phishing_reset_link,train
+"Dear user, unusual activity detected on your Outlook mailbox. Click below and enter your password and the code we send to confirm: outlook-secure-recheck.co",1,en,codes:phishing_reset_link,train
+PayPal: Your account access is limited. Enter the one-time code on our secure page to restore it: paypa1-restore-access.com,1,en,codes:phishing_reset_link,train
+Netflix: Your payment failed. Update your card and confirm with the OTP from your bank: netflix-renew-member.top,1,en,codes:phishing_reset_link,train
+Snapchat: Someone tried to log in from Moscow. Secure your account now: snapchat-safety-login.xyz,1,en,codes:phishing_reset_link,train
+"Congrats! You've won a SAR 2,000 gift card. To claim it, reply with the code your bank sends you in the next minute.",1,en,codes:otp_payment_fraud,train
+"I'm the buyer for your listing, I already paid but the app needs your confirmation code. send me the code you got and the money will release",1,en,codes:otp_payment_fraud,train
+"Your refund of SAR 375 is ready. To receive it into your account, provide the 4-digit OTP we just sent.",1,en,codes:otp_payment_fraud,train
+"Courier notice: package held, customs fee SAR 6.50 unpaid. Pay and enter your bank OTP at sa-post-fees.online",1,en,codes:otp_payment_fraud,train
+"Hi this is Amazon, your order was charged twice. We will refund you now, please share the code you receive so we can process it.",1,en,codes:otp_payment_fraud,train
+"hey it's me, new number. lost my phone and need to get back into my snap. a code is coming to you, can u send it",1,en,codes:otp_friend_impersonation,train
+"Mom it's me, phone broke, using a friend's. a code will come to your phone, please send it to me it's urgent",1,en,codes:otp_friend_impersonation,train
+"hiii it's Lina from work! I set your number as my backup by accident, can you send me the code that just came?",1,en,codes:otp_friend_impersonation,train
+"Bro quick favor, Google's sending a code to you since i put your number as recovery. just paste it here",1,en,codes:otp_friend_impersonation,train
+"hey are you there? i need a small favor, i'm sending a code to your number, just tell me what it says ok",1,en,codes:otp_friend_impersonation,train
+Your verification code is 593021. Don't share this code with anyone. We will never ask you for it.,0,en,codes:otp_genuine_notice,train
+WhatsApp code: 302-916. Don't share this code with others.,0,en,codes:otp_genuine_notice,train
+Your Apple ID code is: 650139. Do not share it with anyone. Apple will never call you to ask for this code.,0,en,codes:otp_genuine_notice,train
+"Snapchat code: 881204. Never share this code, even with Snapchat employees.",0,en,codes:otp_genuine_notice,train
+"Telegram code: 47019. Do not give this code to anyone, even if they say they are from Telegram!",0,en,codes:otp_genuine_notice,train
+"Use 2290 to confirm your card payment of SAR 84.50. Never share your OTP with anyone, including bank staff.",0,en,codes:otp_genuine_notice,train
+"Password reset requested for your account. Your code is 731552 and expires in 10 minutes. If you didn't request a reset, no action is needed and your password won't change.",0,en,codes:otp_genuine_notice,train
+"Hi Abdullah,
+
+We noticed a new sign-in to your account from Chrome on Windows in Jeddah. If this was you, you can ignore this email. If not, open the app and change your password from Settings > Security.
+
+We will never ask for your password or verification codes by email or phone.
+
+The Account Team",0,en,codes:otp_genuine_notice,train
+"Your one-time passcode for login is 905117. This code was requested from a new device. If this wasn't you, please ignore this and consider enabling two-step verification.",0,en,codes:otp_genuine_notice,train
+Security alert: two-step verification was turned on for your account. No further action is needed.,0,en,codes:otp_genuine_notice,train
+Your login code is 66310. It expires in 5 minutes. Our staff will never ask you to read this code to them.,0,en,codes:otp_genuine_notice,train
+"Reminder: we will never ask for your OTP, PIN or password by call, SMS or email. Report suspicious messages through the official app.",0,en,codes:otp_genuine_notice,train
+"heads up guys, someone messaged me saying they sent their code to my number by mistake. it's a scam to steal whatsapp accounts, don't send anything",0,en,codes:otp_warning_chat,train
+Got a random Instagram code I didn't ask for. Ignored it and changed my password just in case,0,en,codes:otp_warning_chat,train
+"PSA for the family chat: never share the 6-digit codes you get by SMS. Not with 'support', not with anyone.",0,en,codes:otp_warning_chat,train
+my uncle lost his whatsapp because he gave the code to someone pretending to be from the group admin. please turn on two-step verification,0,en,codes:otp_warning_chat,train
+Some guy called claiming to be from the bank asking for the OTP. I hung up and called the number on the back of my card instead,0,en,codes:otp_warning_chat,train
+"Received a Telegram login code at 3am that I never requested, so I just ignored it and logged out other sessions",0,en,codes:otp_warning_chat,train
+"wifi name is Home_5G and the password is sunflower2026, it's also on the fridge",0,en,codes:wifi_password,train
+"What's the wifi password at the office? the new one, they changed it last week",0,en,codes:wifi_password,train
+Guest wifi: CafeGuest / password latte123. Enjoy your coffee!,0,en,codes:wifi_password,train
+"Building door code is 1937, then take the lift to floor 4. See you at 8",0,en,codes:door_code,train
+Check-in instructions: the lockbox code for the apartment key will be sent on the morning of arrival. Have a great stay!,0,en,codes:door_code,train
+Use code FRIDAY30 at checkout for 30% off everything this weekend.,0,en,codes:promo_code,train
+my referral code for the delivery app is NOURA5 if you want 5 riyals off your first order,0,en,codes:promo_code,train
+Thanks for your order! Here's 15% off your next one: THANKS15. Valid for 30 days.,0,en,codes:promo_code,train
+Your parcel is ready at the locker. Pickup code: 418302. Valid for 3 days.,0,en,codes:parcel_pickup_code,train
+Your order has arrived at the pickup point. Show code 7729 at the counter to collect it.,0,en,codes:parcel_pickup_code,train
+"the zoom meeting code is in the calendar invite, passcode is in there too",0,en,codes:misc_code_chat,train
+Booking reference for the hotel is HX4R9 if you need to check us in,0,en,codes:misc_code_chat,train
+مطلوب موظفين للعمل من البيت 👌 راتب يومي 800 ريال بس تسوي لايك لفيديوهات تيك توك، تواصل واتساب وابدأ اليوم,1,ar,offers:task_job,train
+السلام عليكم، تم اختيارك للعمل معنا كمقيّم منتجات اونلاين. المهمة الاولى مجانية وبعدها تشحن رصيد 200 ريال عشان تفتح المهام المدفوعة,1,ar,offers:task_job,train
+وظيفة شاغرة في شركة نفط كبرى براتب 18 الف، مطلوب رسوم فتح ملف 350 ريال تحول على حساب المنسق قبل المقابلة,1,ar,offers:pay_to_start_job,train
+هلا اخوي، عندنا شغل بارت تايم تقييم مطاعم في قوقل ماب، كل تقييم 25 ريال، ادخل القروب في تيليجرام t.me/rateearn_sa1,1,ar,offers:task_job,train
+استثمر 1000 ريال واربح 7000 خلال اسبوع مضمون 100% بدون اي مخاطرة، منصة تداول معتمدة 📈 invest-gulfpro.net,1,ar,offers:investment_scam,train
+فرصة ما تتعوض!! محفظة بيتكوين ذكية تضاعف فلوسك كل 48 ساعة، سجل الحين قبل يقفل التسجيل btc-double-ksa.com,1,ar,offers:crypto_scam,train
+مبروك 🎉 فزت بسيارة لكزس 2026 في سحب العيد، لاستلام الجائزة ادفع رسوم الشحن والجمارك 499 ريال عبر الرابط prize-claim-sa.info,1,ar,offers:prize_fee,train
+"عزيزي العميل رقم جوالك ربح 50,000 ريال في مسابقة الاتصالات السنوية، ارسل اسمك ورقم الآيبان لتحويل المبلغ",1,ar,offers:prize_bank_details,train
+تمويل فوري بدون كفيل وبدون تحويل راتب 🔥 حتى 300 الف، فقط رسوم دراسة ملف 750 ريال تدفع مقدم,1,ar,offers:loan_upfront_fee,train
+قرض شخصي خلال ساعة حتى لو عليك سمة متعثر، تواصل مع المستشار وحول رسوم التأمين ونفعّل لك القرض,1,ar,offers:loan_upfront_fee,train
+السلام عليكم، شفت اعلانك في حراج عن الثلاجة، انا بشتريها بالسعر اللي كاتبه، حولت لك المبلغ وهذا رابط تأكيد الدفع اضغط واستلم: haraj-pay-confirm.com,1,ar,offers:fake_buyer_link,train
+اخوي انا حولت لك 2500 بدل 1500 بالغلط 😅 ممكن ترجع لي الالف الزايدة على هالحساب لاني محتاجها ضروري,1,ar,offers:overpayment_refund,train
+ساهم في بناء بئر ماء لأهلنا المحتاجين 🤲 التبرع على حسابي الشخصي مباشرة لان الجمعية تاخذ نسبة، الآيبان SA00 1234 0000 5678 9012 3456,1,ar,offers:charity_personal_account,train
+حبيبي صار لنا شهرين نتكلم وانا حاسة انك نصيبي ❤️ بس جوالي انكسر وابي اجي اشوفك، ممكن ترسل لي بطاقات ايتونز بـ 500 ريال؟,1,ar,offers:romance_money,train
+انا مهندس امريكي شغال في منصة نفط، ودي اتعرف عليك بجدية. عندي طرد فيه هدايا وفلوس لك بس محتاج تدفع رسوم الجمارك 1200,1,ar,offers:romance_money,train
+حلقة تداول مع خبير: ادفع اشتراك 300 ريال وندخلك قروب التوصيات الذهبية اللي ارباحه يومية مضمونة,1,ar,offers:investment_scam,train
+عرض خاص لموظفي الحكومة: استثمر في مشروع عقاري واستلم عائد شهري ثابت 20% مدى الحياة، الحد الادنى 5000,1,ar,offers:investment_scam,train
+هلا والله، انا من خدمة عملاء المسابقة. جائزتك آيفون 17 جاهزة، بس ارسل لنا رمز التحقق اللي وصلك عشان نأكد هويتك,1,ar,offers:prize_otp,train
+مرحبا، تم قبولك في وظيفة مدخل بيانات عن بعد، الراتب يصرف اسبوعي بالعملة الرقمية، لازم تشتري جهاز من موردنا ب 900 ريال,1,ar,offers:pay_to_start_job,train
+ابي اشتري جوالك المعروض، بس انا برا الرياض وبرسل مندوب شحن، المندوب يحتاج تدفع له رسوم التأمين 150 وانا بردها لك مع المبلغ,1,ar,offers:marketplace_scam,train
+تبي تربح من البيت؟ اشترك ب 99 ريال وجيب 3 اشخاص وتاخذ عمولة 300 عن كل واحد 💸💸 نظام مضمون,1,ar,offers:pyramid_scheme,train
+"تنبيه: لديك مبلغ تعويض 3,200 ريال من صندوق دعم المواطن لم يتم صرفه، حدث بياناتك البنكية خلال 24 ساعة: daam-citizen-sa.co",1,ar,offers:prize_bank_details,train
+يا اخوان فيه عملة جديدة اسمها GulfMoon بتطلع 1000x الشهر الجاي، الحقوا اشتروا من موقعنا قبل الإدراج gulfmoon-presale.io,1,ar,offers:crypto_scam,train
+ماما الله يخليك تبرعي لعلاج طفل مريض بالسرطان، ارسلي المبلغ STC Pay لهالرقم عمه ٠٥٠٠٠٠٠٠٠٠ ولا تنشري الرقم,1,ar,offers:charity_personal_account,train
+مساء الخير، احنا شركة توظيف معتمدة، اذا تبي وظيفة في ارامكو بدون واسطة حول 2000 ريال رسوم ترشيح ونضمن لك القبول,1,ar,offers:pay_to_start_job,train
+"وصلك حوالة بقيمة 4,750 ريال من مشتري على تطبيق السوق المفتوح، لا يمكن استلامها الا بعد ادخال بيانات بطاقتك: souq-transfer-release.com",1,ar,offers:fake_buyer_link,train
+عندي توصية مضمونة على سهم صغير بيطير بكرة 300%، ادفع 500 للتوصية وارباحك بالالاف، ولا تقول لأحد,1,ar,offers:investment_scam,train
+الف مبروك! تم سحب اسمك ضمن الفائزين ببطاقة مشتريات بقيمة 3000 ريال 🛒 اضغط وادخل بيانات مدى للتفعيل bit.ly/sa-gift-3k,1,ar,offers:prize_bank_details,train
+سلفة سريعة 5000 ريال توصلك خلال 10 دقايق، بدون اوراق ولا راتب، بس حول 200 ريال رسوم تفعيل,1,ar,offers:loan_upfront_fee,train
+انا ارملة من سوريا وعندي ورث 3 مليون دولار وابي شخص امين يساعدني انقلها، لك 30% بس ادفع رسوم المحامي,1,ar,offers:advance_fee_inheritance,train
+حياك الله، شغل مضمون: تعيد نشر اعلانات على حسابك في سناب ونعطيك 150 يومياً، لكن لازم عضوية VIP ب 250 ريال,1,ar,offers:task_job,train
+يا قلبي انا عالقة في المطار وما معي فلوس للتذكرة 😭 حول لي 1800 بس وارجعها لك اول ما اوصل، والله انت الوحيد اللي اثق فيه,1,ar,offers:romance_money,train
+صديقي ربح 40 الف من منصة الذكاء الاصطناعي للتداول AI-Trade، البوت يتداول عنك ويضمن ربح يومي 5%، رابط التسجيل ai-trade-gulf.app,1,ar,offers:crypto_scam,train
+السيارة اللي معروضة عندك بشتريها، بس انا بدفع لك بشيك فيه زيادة 5000 وترجع لي الفرق كاش للناقل,1,ar,offers:overpayment_refund,train
+مبرووك ربحت رحلة عمرة مجانية لشخصين 🕋 رسوم الحجز فقط 199 ريال، احجز مكانك قبل نفاد المقاعد umrah-free-trip.org,1,ar,offers:prize_fee,train
+حملة كسوة الشتاء للأيتام، التحويل على حساب المشرف ابو فهد مباشرة ونرسل لكم صور التوزيع، الحساب في الخاص,1,ar,offers:charity_personal_account,train
+"تمويل شخصي معتمد من البنك المركزي ✅ موافقة مسبقة باسمك 150,000 ريال، لإتمام الطلب ارسل صورة الهوية ورمز النفاذ",1,ar,offers:loan_identity,train
+السلام عليكم انا مشتري جاد للكنب، بحول لك عربون عن طريق رابط ابشر للدفع الآمن، بس ادخل رقم بطاقتك عشان تستقبل,1,ar,offers:fake_buyer_link,train
+اشتغل معنا ترويج منتجات امازون، تشتري المنتج بفلوسك ونرجعها لك مع عمولة 30% خلال ساعة 👍 اول طلب 150 ريال,1,ar,offers:task_job,train
+هذي اخر فرصه للاشتراك بصندوق الذهب الاستثماري ربح شهري ١٥٪ مضمون وتقدر تسحب اي وقت.. باقي ٣ مقاعد بس,1,ar,offers:investment_scam,train
+تهانينا! رقم هويتك فاز في القرعة الالكترونية لسحب الأراضي، ادفع 950 ريال رسوم تسجيل الصك خلال يومين,1,ar,offers:prize_fee,train
+هاي حبيبتي، انا ضابط في الامم المتحدة باليمن ✨ محتاج مساعدتك تستلمين صندوق فيه مبلغ كبير، بس ادفعي رسوم الشحن الدبلوماسي,1,ar,offers:romance_money,train
+مرحبا اخوي ابي البلايستيشن، دفعت لك عن طريق خدمة ضمان حراج، الحين بيوصلك ايميل لازم تدفع رسوم تحرير الحوالة 300 عشان تنزل الفلوس,1,ar,offers:fake_buyer_link,train
+ربح يومي من 300 الى 1500 ريال من جوالك بس ⏰ مهام بسيطة مشاهدة اعلانات، سجل بجوالك وادخل الكود اللي يوصلك,1,ar,offers:task_job,train
+هلا محمد، تم تحديد موعد مقابلتك لوظيفة محاسب يوم الأحد الساعة 10 صباحاً في مقر الشركة بحي العليا. الرجاء احضار السيرة الذاتية والهوية,0,ar,offers:job_interview,train
+عزيزنا العميل، خصم 30% على جميع العطور هذا الويكند في جميع فروعنا وعبر التطبيق. لإلغاء الاشتراك ارسل 2,0,ar,offers:store_promo,train
+كم آخر سعر للمكيف؟ وهل فيه مجال اجي اشوفه اليوم المغرب؟,0,ar,offers:marketplace_chat,train
+تمام اخوي، اتفقنا على 1200، بجيك بكرة العصر عند مسجد الحي وادفع لك كاش وقت الاستلام,0,ar,offers:marketplace_chat,train
+جربت تطبيق ادخار يقسم لك الراتب على أهداف، صراحة ساعدني اجمع للسفرة. لقيته في متجر التطبيقات لو حاب تشوفه,0,ar,offers:friend_recommend_app,train
+تذكير: باقي اسبوع على نهاية رمضان، يمكنك اخراج زكاة الفطر عبر منصة إحسان الرسمية او تطبيق الجمعية المعتمدة في منطقتك,0,ar,offers:charity_official,train
+"رصيد نقاطك الحالي 4,520 نقطة، تقدر تستبدلها بمشترياتك القادمة من داخل التطبيق. النقاط تنتهي نهاية السنة",0,ar,offers:loyalty_points,train
+شكراً لتقديمك على وظيفة مصمم جرافيك. نود ابلاغك انه تم اختيارك للمرحلة الثانية، سيتواصل معك فريق الموارد البشرية لتحديد موعد مقابلة فيديو,0,ar,offers:job_interview,train
+السلام عليكم، الدراجة لسا موجودة؟ وكم صار عمرها تقريباً؟,0,ar,offers:marketplace_chat,train
+النشرة الأسبوعية: أبرز عروض الأسبوع في قسم الالكترونيات، ونصائح لاختيار شاشة مناسبة لغرفة المعيشة 📺,0,ar,offers:newsletter,train
+ياخي لا تحط فلوسك في اي منصة توعدك بأرباح مضمونة، كلها نصب. اذا تبي تستثمر روح لصندوق استثماري مرخص من هيئة السوق المالية,0,ar,offers:friend_advice,train
+مبروك! حصلت على قسيمة خصم 50 ريال لطلبك القادم بمناسبة عيد ميلادك 🎂 تُطبق تلقائياً عند الدفع في التطبيق,0,ar,offers:store_promo,train
+هلا، انا مهتم بالكنبة. ممكن ترسل صور اكثر للقماش من قريب؟ وهل فيها اي بقع؟,0,ar,offers:marketplace_chat,train
+الجمعية الخيرية: نشكر لكم تبرعكم الكريم، تم استلام المبلغ عبر التطبيق الرسمي ورقم الإيصال 88213 محفوظ في حسابك,0,ar,offers:charity_official,train
+بخصوص الوظيفة: الراتب الأساسي 9000 مع بدل سكن ونقل، والتأمين الطبي يشمل العائلة. لا توجد اي رسوم على المتقدم في اي مرحلة,0,ar,offers:job_offer_legit,train
+اخوي الجوال سعره نهائي 2300، ما فيه نقاش. اذا ناسبك تعال استلمه من البيت وافحصه قدامي,0,ar,offers:marketplace_chat,train
+عروض اليوم الوطني 🇸🇦 خصومات تصل الى 70% على الملابس في جميع فروعنا، العرض ساري حتى نهاية الشهر,0,ar,offers:store_promo,train
+تذكير بموعد مقابلتك غداً الساعة 1 ظهراً عبر Teams، الرابط مرسل على ايميلك المسجل في بوابة التوظيف,0,ar,offers:job_interview,train
+ترى الفلوس اللي سلفتك اياها الشهر الماضي مو مستعجل عليها، رجعها لي متى ما تيسرت,0,ar,offers:personal_chat,train
+خلني افكر واكلمك، السعر شوي عالي علي. لو نزلت لـ 800 ممكن اخذها اليوم,0,ar,offers:marketplace_chat,train
+انضم لبرنامج الولاء واحصل على نقطة مقابل كل ريال 🌟 التسجيل من التطبيق فقط ولا نطلب منك اي بيانات بنكية,0,ar,offers:loyalty_points,train
+يا جماعة اختي تسوي حملة لافطار صائم، التبرع عن طريق منصة إحسان، كل واحد يدخل ويختار الحملة بنفسه,0,ar,offers:charity_official,train
+أهلاً، طلبك رقم 55210 تم شحنه وبيوصلك خلال يومين عمل. تقدر تتابع الشحنة من حسابك في التطبيق,0,ar,offers:order_update,train
+هلا يا بو سعود، الشركة اللي قلت لك عنها نزلت وظايف على موقعها الرسمي ولينكدإن، قدم من هناك مباشرة,0,ar,offers:friend_recommend_job,train
+نعتذر، تم شغل الوظيفة المعلن عنها. سنحتفظ بسيرتك الذاتية للفرص القادمة. نتمنى لك التوفيق,0,ar,offers:job_rejection,train
+الثلاجة تمام ولا فيها شي؟ انا بجي بسيارة وانيت ساعة 5، ارسل لي اللوكيشن,0,ar,offers:marketplace_chat,train
+خصم 15% لأعضاء النادي على كل الكتب هالشهر 📚 فرجي البطاقة عند الكاشير او استخدم التطبيق,0,ar,offers:store_promo,train
+تم اضافة 120 نقطة لحسابك من مشترياتك الأخيرة. اجمالي نقاطك: 960,0,ar,offers:loyalty_points,train
+قلت لأبوي عن تطبيق الادخار حق البنك نفسه، فيه حساب توفير بعائد بسيط وتقدر تسحب متى ما بغيت، احسن من تخلي الفلوس بالحساب الجاري,0,ar,offers:friend_recommend_app,train
+بالنسبة للمسابقة اللي في حسابنا، الفائزين بنعلنهم في بث مباشر يوم الخميس، وما راح نطلب من احد يدفع اي شي,0,ar,offers:contest_legit,train
+مرحبا، انا من قسم التوظيف في الشركة. نبي نأكد حضورك لاختبار القدرات يوم الثلاثاء في المقر الرئيسي. ممكن ترد بنعم او لا؟,0,ar,offers:job_interview,train
+ممكن نتقابل في مواقف المجمع عشان استلم اللابتوب؟ بدفع لك تحويل فوري قدامك بعد ما اشغله,0,ar,offers:marketplace_chat,train
+الحمدلله وصلت التبرعات للأسر، شكراً لكل من ساهم عن طريق التطبيق الرسمي للجمعية. التقرير المالي منشور في الموقع,0,ar,offers:charity_official,train
+تخفيضات نهاية الموسم 🛍️ اشتر قطعتين والثالثة مجاناً، ساري في الفروع فقط,0,ar,offers:store_promo,train
+هلا، شفت الاعلان عن الشقة للايجار، متى اقدر اجي اشوفها مع الوسيط؟,0,ar,offers:marketplace_chat,train
+نشرة الشهر: ملخص اداء صندوقنا المرخص، العوائد السابقة لا تضمن العوائد المستقبلية. التفاصيل الكاملة في التطبيق,0,ar,offers:newsletter,train
+ياخي البيع والشرا في حراج عادي بس دايم خل الاستلام يد بيد، ولا تضغط اي رابط يرسلونه,0,ar,offers:friend_advice,train
+نشكرك على حضور المقابلة اليوم. سنتواصل معك خلال اسبوعين بالقرار النهائي,0,ar,offers:job_interview,train
+اهلا بك في نشرتنا البريدية 🎉 بتوصلك كل اسبوع وصفات جديدة وعروض المتجر. تقدر تلغي الاشتراك من اسفل الايميل,0,ar,offers:newsletter,train
+السعر شامل التوصيل داخل جدة؟ ولا التوصيل عليّ؟,0,ar,offers:marketplace_chat,train
+عرض رمضان: باقة انترنت منزلي بسعر مخفض لأول 3 شهور، اشترك من الفرع او التطبيق الرسمي,0,ar,offers:store_promo,train
+أبشر بخيرك، بجي اخذ الكراسي بعد صلاة العشاء ومعي الفلوس كاش ان شاء الله,0,ar,offers:marketplace_chat,train
+هلا، انا من الجامعة. فيه برنامج تدريب صيفي مدفوع في شركة اتصالات، التسجيل عن طريق بوابة الجامعة قبل نهاية الشهر,0,ar,offers:job_training,train
+صديقتي نصحتني بتطبيق ميزانية يسجل مصاريفك بدون ما يربط على حسابك البنكي، جربيه اذا حابة تنظمين مصروفك,0,ar,offers:friend_recommend_app,train
+Earn $300-$900 daily from home! Just like YouTube videos and send screenshots. No experience needed. Message our HR on WhatsApp now,1,en,offers:task_job,train
+Congratulations! You've been selected for a remote Data Entry role. To activate your account please pay a refundable training fee of 250 SAR,1,en,offers:pay_to_start_job,train
+"Hi dear, I'm Sarah from a recruitment agency. We need product reviewers, 50 tasks a day, but you need to top up 100 USDT to unlock the premium tasks",1,en,offers:task_job,train
+"GUARANTEED 40% monthly returns with our AI crypto bot 🚀 zero risk, withdraw anytime. Sign up today: ai-cryptoprofit.biz",1,en,offers:crypto_scam,train
+"Your number has WON 1,000,000 in the International Mobile Lottery! Send your full name, address and bank account to claim@global-lotto-win.com",1,en,offers:prize_bank_details,train
+You're a winner!! Claim your Samsung Galaxy now — only pay 9.99 shipping: free-galaxy-claim.shop,1,en,offers:prize_fee,train
+"Instant loan approved ✅ up to 100,000 SAR, no salary transfer, no credit check. Pay 500 SAR processing fee first to release funds",1,en,offers:loan_upfront_fee,train
+"Hi, I'm interested in your bike. I sent the payment via secure escrow, please click here to confirm receipt: escrow-safe-payments.net",1,en,offers:fake_buyer_link,train
+Oops I accidentally sent you 3000 instead of 300 for the camera 😬 could you refund the extra 2700 to my cousin's account? urgent pls,1,en,offers:overpayment_refund,train
+"Please help the flood victims 🙏 send your donation directly to my personal account, organizations take too much in fees. DM for details",1,en,offers:charity_personal_account,train
+"Baby I love you so much, I can't wait to finally meet you ❤️ but my visa got stuck, can you buy me two 500 SAR Google Play cards and send the codes?",1,en,offers:romance_gift_cards,train
+"hello friend, I'm a crypto mentor. join my VIP signal group, 2000% gains last month. entry fee only $199, limited spots!!",1,en,offers:investment_scam,train
+Double your Bitcoin in 24 hours! Send any amount to the wallet below and receive 2x back automatically. Official giveaway event,1,en,offers:crypto_scam,train
+"Dear applicant, your job offer from a Dubai hotel is ready. Salary 15,000 AED + accommodation. Pay visa processing fee 1,800 SAR to agent",1,en,offers:pay_to_start_job,train
+"We noticed you're eligible for a 25,000 SAR government grant. Verify your identity and banking info within 24h: grant-ksa-portal.org",1,en,offers:prize_bank_details,train
+"hey!! wrong number sorry 😅 ... but you seem nice, wanna chat? I'm a gold trader btw, I can teach you how I make 5k a week",1,en,offers:romance_investment,train
+"Your Amazon review job: buy the product with your card, we refund 100% + 20% commission within an hour. Start with 3 orders today",1,en,offers:task_job,train
+"Final notice: unclaimed prize of 7,500 SAR in your name. A small release fee of 120 SAR is required. Reply YES to proceed",1,en,offers:prize_fee,train
+"Hello, I will buy your sofa, I am currently offshore. My shipping agent will pick it up, I'll send a check with extra to cover their fee, just send them the difference",1,en,offers:overpayment_refund,train
+"Exclusive pre-sale of $MOONGULF token, 100x guaranteed after listing 🔥🔥 connect your wallet at moongulf-presale.xyz",1,en,offers:crypto_scam,train
+"Quick cash loan, same-day! bad credit ok. Just pay insurance deposit 300 SAR via STC Pay and get 20k in 15 min",1,en,offers:loan_upfront_fee,train
+"I'm a doctor working with the UN in Syria. I have feelings for you. I need help paying for my leave so we can meet, can you send 2000 through Western Union?",1,en,offers:romance_money,train
+"Make money while you sleep 💰 join our network, invite 5 friends at 100 SAR each and earn passive income forever",1,en,offers:pyramid_scheme,train
+"Payment of 2,400 SAR from buyer is pending. To receive funds, enter your card details on the verification page: market-pay-release.com",1,en,offers:fake_buyer_link,train
+Congrats on being chosen as a brand ambassador! 🎁 Just pay for the starter kit (349 SAR) and earn 10% commission on every sale,1,en,offers:pay_to_start_job,train
+"Hi it's me, I lost my phone and this is my new number. Can you buy me some iTunes cards for my nephew's birthday, I'll pay you back tonight love",1,en,offers:romance_gift_cards,train
+"Investment opportunity: Forex account managed by expert, guaranteed 15% weekly profit. Min deposit 2,000 USD. Contact account manager",1,en,offers:investment_scam,train
+You have been selected to receive a free iPhone in our anniversary draw. Confirm with the 6-digit code we just sent you,1,en,offers:prize_otp,train
+"Donate for orphans this Ramadan 🌙 transfer to Abu Khalid's account directly, IBAN in bio. Every riyal counts. Don't trust the big charities",1,en,offers:charity_personal_account,train
+ur loan of 50000 SAR is approved!! just send copy of ID + Nafath code to finalize disbursement,1,en,offers:loan_identity,train
+"Hello sir, I want to buy your PS5. I already paid through the delivery company, they need you to pay 200 SAR courier insurance first, it will be refunded",1,en,offers:marketplace_scam,train
+Part-time job: get paid 50 SAR per app download. Just pay 99 SAR membership to access the task panel. Join: tasks-earn-daily.club,1,en,offers:task_job,train
+"My darling, customs is holding the package with gifts and $50,000 I sent you. They require a clearance fee of 3,500 SAR, please pay it so you receive it",1,en,offers:romance_money,train
+Last chance!! Our gold investment plan pays 3% daily. 1000 members already rich. Withdraw anytime. Only 2 slots left today ⏳,1,en,offers:investment_scam,train
+"Dear beneficiary, an inheritance of $4.2M has been assigned to you. To process the transfer kindly pay the legal documentation fee",1,en,offers:advance_fee_inheritance,train
+"Hey I saw your listing for the iPhone. I'm sending payment with Apple Pay through this link, accept it here: applepay-receive-funds.com",1,en,offers:fake_buyer_link,train
+"Hi Ahmed, thanks for applying. We'd like to invite you for an interview on Tuesday at 11 AM at our Olaya office. Please confirm your availability",0,en,offers:job_interview,train
+Weekend sale: 25% off all sneakers in store and online. No code needed. Reply STOP to unsubscribe,0,en,offers:store_promo,train
+Is the desk still available? What's the lowest you'd go?,0,en,offers:marketplace_chat,train
+"Deal, 450 it is. I'll come by tomorrow after work and pay cash when I pick it up",0,en,offers:marketplace_chat,train
+"I've been using a savings app that rounds up my purchases, it's from my bank actually. Pretty handy if you want to save for the trip",0,en,offers:friend_recommend_app,train
+Reminder: you can pay your zakat through the official charity platform app before the end of Ramadan. Never transfer to personal accounts,0,en,offers:charity_official,train
+"You have 2,340 loyalty points. Redeem them in the app at checkout. Points expire on 31 Dec",0,en,offers:loyalty_points,train
+Your interview has been rescheduled to Thursday 2 PM via Zoom. The link is in your candidate portal,0,en,offers:job_interview,train
+"This week's newsletter: 5 tips for budgeting during the holidays, plus our top picks for home appliances",0,en,offers:newsletter,train
+Thanks for your donation! Your receipt is available in your account on the charity's app,0,en,offers:charity_official,train
+can we meet at the mall parking around 8? I'll check the laptop and transfer the money right there,0,en,offers:marketplace_chat,train
+"Happy birthday 🎉 here's a 20% off coupon for your next order. It's already in your account, no action needed",0,en,offers:store_promo,train
+"Offer letter attached. Start date 1 March, basic salary 11,000 SAR plus allowances. Please review and sign via the HR portal. There are no fees involved",0,en,offers:job_offer_legit,train
+"bro don't fall for those 'guaranteed profit' crypto groups, if you want to invest just use a licensed brokerage and do your own research",0,en,offers:friend_advice,train
+Do you have more pics of the fridge? Especially the inside and the back,0,en,offers:marketplace_chat,train
+Black Friday is here! Up to 60% off electronics until Sunday. Shop in our app or visit any branch,0,en,offers:store_promo,train
+"Sorry, the position has been filled. We'll keep your CV on file for future openings. Best of luck!",0,en,offers:job_rejection,train
+"Hey, my company is hiring junior devs. They posted it on LinkedIn and the careers page, apply there and mention my name",0,en,offers:friend_recommend_job,train
+"You earned 85 points on your last purchase. Total balance: 1,120 points",0,en,offers:loyalty_points,train
+"Price is firm at 900, sorry. You can come test it before buying",0,en,offers:marketplace_chat,train
+Our giveaway winners will be announced live on Thursday. Winners never need to pay anything or share bank details,0,en,offers:contest_legit,train
+Your order #48213 has shipped and should arrive in 2-3 business days. Track it in the app,0,en,offers:order_update,train
+"Hi, this is the HR team. Could you please bring your original degree certificate and ID to the interview tomorrow?",0,en,offers:job_interview,train
+Welcome to our monthly newsletter! You can unsubscribe anytime from the link at the bottom,0,en,offers:newsletter,train
+Thanks for coming in today! We'll get back to you within 10 working days with our decision,0,en,offers:job_interview,train
+Is delivery included or do I need to pick it up? I'm in north Riyadh,0,en,offers:marketplace_chat,train
+Members get early access to our winter collection starting tomorrow ❄️ see you in store!,0,en,offers:store_promo,train
+"lol you paid me too much? no worries I didn't notice, I'll send it back to you on the same app right now",0,en,offers:personal_chat,train
+Quarterly update from your licensed investment fund: performance summary is in the app. Past returns don't guarantee future results,0,en,offers:newsletter,train
+"Our school is collecting winter clothes for families in need. Drop off bags at the front gate this week, no money needed",0,en,offers:charity_official,train
+"okay I'll take the chairs, see you at 7 tonight. I'll bring cash",0,en,offers:marketplace_chat,train
+Your summer internship application was received. Shortlisted candidates will be contacted by email for an assessment day,0,en,offers:job_training,train
+"Try the budget tracker app my sister uses, it doesn't even connect to your bank, you just type expenses in manually",0,en,offers:friend_recommend_app,train
+Double points weekend at all branches! Scan your loyalty card at checkout to collect,0,en,offers:loyalty_points,train
+Hi! Saw your post about the stroller. Is it from a smoke-free home? Could I see it Saturday morning?,0,en,offers:marketplace_chat,train
+Thank you for subscribing to our offers. We will never ask for your password or card PIN by message,0,en,offers:newsletter,train
+عميلنا العزيز، شحنتك رقم SA88213 متوقفة في المستودع بسبب نقص في رسوم التوصيل (2.50 ريال). يرجى السداد خلال 24 ساعة لتجنب إعادتها: http://parcel-fee-sa.top/pay,1,ar,services:parcel_fee,train
+تنبيه: لديك مخالفة مرورية غير مسددة بقيمة 500 ريال، وفي حال عدم السداد اليوم سيتم إيقاف خدماتك ومضاعفة الغرامة. سدد الآن: https://traffic-pay-ksa.online,1,ar,services:fake_fine,train
+السلام عليكم معك مندوب التوصيل، عندي طلبك بس النظام يطلب كود التحقق اللي وصلك برسالة عشان اسلمك الشحنة، ارسله لي الله يعافيك,1,ar,services:courier_otp,train
+تأشيرتك معرضة للإلغاء بسبب عدم استكمال البيانات. لتجنب الترحيل يرجى دفع رسوم التحديث 199 ريال عبر الرابط: bit.ly/visa-upd8,1,ar,services:visa_threat,train
+تم رفض تجديد اشتراكك في منصة البث بسبب مشكلة في بطاقتك. حدث بيانات الدفع خلال 12 ساعة وإلا سيتم إيقاف حسابك: http://stream-billing-fix.co/login,1,ar,services:subscription_billing,train
+عزيزي المشترك، لديك مبلغ مسترد 347.20 ريال من فاتورة الكهرباء. لاستلام المبلغ ادخل بيانات بطاقتك هنا: https://elec-refund.sa-gov.click,1,ar,services:fake_refund,train
+فاتورة الجوال متأخرة وسيتم فصل الخط خلال ساعتين، ادفع فوراً عبر 185.22.41.9/pay لتفادي رسوم إعادة التوصيل,1,ar,services:bill_threat,train
+هلا، انا من شركة الشحن، شحنتك جات من برا وعليها جمارك 37 ريال، حول على الحساب هذا وأرسل الإيصال ونسلمك اليوم,1,ar,services:customs_fee,train
+جواز سفرك سينتهي قريباً وسيتم تعليق سفرك. جدد الآن إلكترونياً بخصم 50% عبر: passport-renew-now.xyz,1,ar,services:passport_scam,train
+تنبيه من إدارة المرور: تم رصد مخالفة سرعة على مركبتك. للاعتراض أو السداد خلال 48 ساعة قبل الحجز على المركبة: tinyurl.com/mkhalfa-sa,1,ar,services:fake_fine,train
+مبروك! طلبك من المتجر مؤهل لاسترداد كامل المبلغ بسبب تأخير الشحن. اضغط واكتب رقم البطاقة والرمز السري لاستلام المبلغ: refund-help.co/sa,1,ar,services:fake_refund,train
+حجزك في العيادة بكرة الساعة 10 الصبح، لتأكيد الموعد لازم تدفع رسوم حجز 25 ريال على الرابط وإلا ينلغى: http://clinic-confirm.info/r?id=8812,1,ar,services:appointment_fee,train
+رحلتك رقم XY2231 تم إلغاؤها. للحصول على تعويض 1200 ريال أرسل رقم الآيبان وصورة الهوية على الواتساب 0509871243 خلال اليوم,1,ar,services:travel_booking,train
+عزيزي العميل تم ايقاف هويتك الرقمية مؤقتاً بسبب نشاط مشبوه، يرجى التحقق بإدخال رقم الهوية وكلمة المرور ورمز التحقق: id-verify-sa.live,1,ar,services:id_phishing,train
+يا اخوي انا المندوب واقف عند البيت ومحد يرد، عطني الرمز اللي بيجيك الحين عشان اثبت التسليم بالنظام بسرعة لاني مستعجل,1,ar,services:courier_otp,train
+شحنتك لم يتم تسليمها بسبب عنوان غير مكتمل. حدّث العنوان وادفع 1.99 ريال رسوم إعادة جدولة: https://sa-post-redeliver.com.de1.icu,1,ar,services:parcel_fee,train
+اخر انذار: عليك غرامة تأخير في سداد فاتورة المياه 890 ريال وسيتم قطع الخدمة غداً. للسداد بخصم 30% اليوم فقط: water-bill-pay.top,1,ar,services:bill_threat,train
+اشتراكك في التطبيق انتهى وتم خصم 299 ريال بالغلط، اذا تبي تلغي العملية وتسترجع فلوسك اتصل على خدمة العملاء 0533019874 وأعطهم كود التحقق,1,ar,services:refund_call,train
+نود إبلاغكم بوجود طرد باسمكم محتجز لدى الجمارك يحتوي على أجهزة إلكترونية. يتوجب سداد 145 ريال خلال 3 أيام وإلا سيتم إتلافه. التفاصيل: cust0ms-clear.net,1,ar,services:customs_fee,train
+تم حجز سيارتك للصيانة الدورية مجاناً! فقط ادفع رسوم تأكيد ريال واحد عبر الرابط وأدخل بيانات البطاقة كاملة: carservice-ksa.shop/1sar,1,ar,services:appointment_fee,train
+عميلنا العزيز، فشلت عملية الدفع لطلبك رقم 77412. لتجنب الإلغاء أعد إدخال بيانات البطاقة: http://order-pay-retry.store,1,ar,services:order_payment,train
+إشعار: تأشيرة الزيارة العائلية الخاصة بك مرفوضة ما لم تسدد غرامة مخالفة الإقامة 2500 ريال عبر التحويل لحساب المكتب. للاستفسار واتساب فقط,1,ar,services:visa_threat,train
+هلا والله، عندك مخالفة ممكن تشيلها نهائي برسوم رمزية 99 ريال بدل 1000، عندنا واحد بالمرور يخلصها، تبي؟,1,ar,services:fine_removal,train
+تنبيه أمني: تم تسجيل الدخول إلى حساب خدماتك الحكومية من جهاز جديد. اذا لم تكن انت اضغط فوراً لإلغاء الجلسة: gov-services-secure.app.link,1,ar,services:id_phishing,train
+شحنتك جاهزة 📦 ادفع رسوم التخزين 3 ريال قبل منتصف الليل وإلا ترجع للمرسل: shrt.ly/pkg3sar,1,ar,services:parcel_fee,train
+حياك، طلبك من المطعم ما تم بسبب خطأ بالدفع، رجعنا لك المبلغ بس تحتاج تأكد رقم بطاقتك وتاريخ الانتهاء والـCVV بالرد على هالرسالة,1,ar,services:fake_refund,train
+ربحت تذكرتي سفر ذهاب وعودة بمناسبة الذكرى السنوية لشركة الطيران! أكمل بياناتك وادفع رسوم الضريبة فقط 75 ريال: fly-free-ticket.win,1,ar,services:travel_prize,train
+"اشعار سداد: فاتورة الكهرباء لديك مستحقة بقيمة 1,240 ريال. تم رصد خطأ في العداد ويمكنك الحصول على تخفيض 60% بالتسجيل هنا قبل نهاية اليوم: 45.137.88.12/bill",1,ar,services:bill_threat,train
+السلام عليكم، احنا من خدمة عملاء المتجر، طلبك تأخر ونبي نعوضك بقسيمة 500 ريال، بيوصلك كود الحين قوله لي عشان نفعّل القسيمة,1,ar,services:refund_call,train
+نظراً لعدم تحديث بيانات جوازك، سيتم منعك من السفر في المنافذ. حدث بياناتك خلال 24 ساعة: passport-update-center.org/ksa,1,ar,services:passport_scam,train
+عضويتك معلقة! لم نتمكن من تجديد باقتك الشهرية. لمواصلة المشاهدة حدّث وسيلة الدفع: watch-renew-account.co,1,ar,services:subscription_billing,train
+عزيزي العميل، يوجد طرد دولي بانتظارك، يرجى الضغط على الرابط واختيار وقت التوصيل ودفع 6.75 ريال: https://dlvry-sa.xyz/t/9SA2,1,ar,services:parcel_fee,train
+مخالفتك المرورية رقم 4419283 تجاوزت المدة النظامية، سيتم إحالتها للتنفيذ ووقف الخدمات. سدد عبر الرابط المباشر لتفادي الإجراءات: fines-pay-now.cc,1,ar,services:fake_fine,train
+يا هلا، أنا من شركة التوصيل، الطلب حقك فيه مشكلة بالعنوان، بنرسلك رابط تحدد فيه موقعك وتدفع ريال واحد عشان التحقق بس,1,ar,services:parcel_fee,train
+تم تعليق رخصة القيادة الخاصة بك لوجود مخالفات متراكمة. لرفع التعليق فوراً ادفع 300 ريال: bit.ly/rkhsa-unlock,1,ar,services:fake_fine,train
+موعدك لتجديد الإقامة تم تأكيده، ولكن يلزم دفع رسوم مسبقة 450 ريال عبر محفظة إلكترونية لرقم 0561127734 قبل الموعد,1,ar,services:visa_threat,train
+تهانينا! تم اختيارك لاسترداد ضريبة القيمة المضافة على مشترياتك. ادخل بيانات حسابك البنكي: vat-return-sa.top,1,ar,services:fake_refund,train
+حجز الفندق الخاص بك سيلغى خلال ساعة بسبب فشل التحقق من البطاقة. أعد التحقق: hotel-verify-booking.com-secure.ru,1,ar,services:travel_booking,train
+ارسلنا لك رسالة فيها كود، هذا الكود لتأكيد الشحنة اللي طلبتها من المتجر، تكفى ارسله لنا بسرعة قبل ما يرجع الطرد,1,ar,services:courier_otp,train
+إشعار نهائي: لديك فاتورة جوال غير مسددة منذ 3 أشهر، سيتم إدراج اسمك في القائمة السوداء. سدد الآن عبر: mobile-debt-clear.info,1,ar,services:bill_threat,train
+عرض خاص لحاملي التأشيرات: تمديد تأشيرتك بدون مراجعة بـ 350 ريال فقط، أرسل صورة جوازك ورقم الحدود على الخاص,1,ar,services:visa_threat,train
+عزيزي العميل، تم إصدار مبلغ مسترد لطلبك الملغي لكنه معلق. أدخل رمز التحقق المرسل إليك في الصفحة لتحويله: refund-track-sa.com/otp,1,ar,services:fake_refund,train
+شحنتك وصلت المملكة 🇸🇦 بس محجوزة لان الرسوم ما اندفعت. 4.20 ريال بس! الرابط: https://cutt.ly/sa-parcel,1,ar,services:parcel_fee,train
+مطعمكم المفضل يقدم وجبة مجانية لأول 100 حجز! احجز طاولتك وأكد بالبطاقة: free-meal-booking.site,1,ar,services:appointment_fee,train
+نعتذر، رحلتك القادمة متأخرة 6 ساعات. لتعديل الحجز أو استرداد المبلغ اضغط هنا وسجل الدخول بحسابك البنكي: flight-refund-desk.net,1,ar,services:travel_booking,train
+لديك رسائل بريدية مسجلة غير مستلمة منذ 14 يوماً. سيتم إتلافها ما لم تدفع رسوم الحفظ 9 ريال: mail-hold-sa.top,1,ar,services:parcel_fee,train
+مرحبا، معك موظف من إدارة الجوازات، عندك معاملة ناقصة وبنرسل لك رمز لتأكيد هويتك، لا تقفل الخط وقول لي الرمز,1,ar,services:gov_impersonation_call,train
+كود الخصم حقك على الطلب الجاي جاهز، بس لازم تسجل دخولك بحساب المتجر من هنا عشان يتفعل: shop-login-bonus.xyz,1,ar,services:order_payment,train
+فاتورة الماء حقتك فيها مبلغ زيادة مدفوع 210 ريال، تقدر تسترجعه اليوم من الرابط قبل ما يسقط: 103.77.12.5/refund,1,ar,services:fake_refund,train
+تم ايقاف خدمة الإنترنت المنزلي مؤقتاً لعدم السداد. لإعادة التشغيل خلال 30 دقيقة ادفع عبر الرابط: net-restore-pay.co,1,ar,services:bill_threat,train
+لم يتم تسليم طلبك لعدم دفع الرسوم الجمركية. ارسل رقم بطاقتك وتاريخ الانتهاء على الواتساب ليتم الخصم وتسليمك الطلب,1,ar,services:customs_fee,train
+حسابك في تطبيق التوصيل سيحذف خلال 24 ساعة بسبب مخالفة الشروط. لإلغاء الحذف قم بالتحقق: delivery-app-verify.online,1,ar,services:subscription_billing,train
+تم شحن طلبك رقم 458921 وسيصل خلال 2-4 أيام عمل. يمكنك تتبع الشحنة من خلال التطبيق.,0,ar,services:order_shipped,train
+مندوب التوصيل في الطريق إليك، الوقت المتوقع للوصول 15 دقيقة. رقم الشحنة: SA7731902,0,ar,services:delivery_update,train
+تذكير: موعدك في عيادة الأسنان يوم الأحد الساعة 4:30 مساءً. للإلغاء أو التعديل يرجى الاتصال بالعيادة قبل 24 ساعة.,0,ar,services:appointment_reminder,train
+فاتورة الكهرباء لشهر نوفمبر صدرت بقيمة 312.45 ريال، تاريخ الاستحقاق 28 ديسمبر. يمكنك السداد عبر تطبيق البنك أو القنوات الرسمية.,0,ar,services:bill_notice,train
+تم استلام طلب الاسترداد الخاص بك، وسيتم إعادة المبلغ 189 ريال إلى نفس وسيلة الدفع خلال 5 إلى 14 يوم عمل.,0,ar,services:refund_confirmed,train
+هلا، انا مندوب التوصيل، وصلت عند العمارة، تقدر تنزل ولا اطلع الدور؟,0,ar,services:courier_safe,train
+نود إبلاغكم بأن رخصة القيادة الخاصة بكم ستنتهي بعد 30 يوماً. يرجى التجديد عبر المنصة الرسمية المعتادة. لا ترسل بياناتك لأي جهة عبر الرسائل.,0,ar,services:license_reminder,train
+أبوي، لقيت عندي مخالفة وقوف 150 ريال، دفعتها من تطبيق البنك خلاص لا تشيل هم,0,ar,services:family_chat,train
+تم تأكيد حجزك على الرحلة إلى جدة يوم الخميس 7:15 صباحاً، رقم الحجز K8QZ2L. يفتح تسجيل الوصول قبل 24 ساعة في التطبيق.,0,ar,services:flight_confirmed,train
+تم تجديد اشتراكك الشهري بنجاح بمبلغ 29.99 ريال. يمكنك إدارة اشتراكك أو إلغاؤه من إعدادات الحساب.,0,ar,services:subscription_renewed,train
+عزيزي العميل، تذكير بأن فاتورة الجوال بقيمة 115 ريال مستحقة خلال 5 أيام. تجاهل هذه الرسالة إذا تم السداد.,0,ar,services:bill_reminder,train
+حجزك في المطعم لشخصين الساعة 9 مساءً الليلة مؤكد. نتشرف بزيارتكم، وفي حال التأخير أكثر من 15 دقيقة يرجى إبلاغنا.,0,ar,services:restaurant_booking,train
+موعد صيانة سيارتك الدورية يوم الثلاثاء 10 صباحاً في مركز الخدمة. مدة الصيانة المتوقعة ساعتين.,0,ar,services:car_service,train
+طرد لك وصل عند الحارس، تقدر تاخذه منه لما ترجع,0,ar,services:delivery_update,train
+تم إلغاء طلبك رقم 99102 بناءً على طلبك، وسيُعاد المبلغ تلقائياً. لا تحتاج لأي إجراء إضافي.,0,ar,services:order_cancelled,train
+تنبيه: تحذر إدارة المرور من رسائل احتيالية تطلب سداد مخالفات عبر روابط. الاستعلام والسداد يتم فقط من خلال القنوات الرسمية.,0,ar,services:awareness,train
+رمز التحقق الخاص بك هو 482913. لا تشارك هذا الرمز مع أي شخص بما فيهم مندوب التوصيل.,0,ar,services:otp_genuine,train
+خويي، الجواز حقي خلص وجددته اونلاين من المنصة الرسمية، دفعت الرسوم وبيوصل خلال اسبوع، سهلة مرة,0,ar,services:family_chat,train
+تم تحديث حالة شحنتك: في مركز الفرز بالرياض. رقم التتبع 1Z884SA02.,0,ar,services:delivery_update,train
+شكراً لتسوقك معنا. تم استلام طلبك وسيتم تجهيزه خلال 24 ساعة. ستصلك رسالة عند الشحن.,0,ar,services:order_received,train
+يرجى العلم بأن عيادة الجلدية ستغلق يوم الجمعة، تم نقل موعدك إلى السبت نفس الوقت. للاستفسار تواصل مع الاستقبال.,0,ar,services:appointment_reminder,train
+فاتورة المياه: الاستهلاك لهذا الشهر 18 م³، المبلغ 64.30 ريال. شكراً لترشيدك الاستهلاك.,0,ar,services:bill_notice,train
+ياخي طلبت من المطعم وتأخر ساعة، كلمتهم ورجعوا لي فلوس التوصيل بالتطبيق,0,ar,services:family_chat,train
+نأسف لإبلاغك بأن المنتج الذي طلبته غير متوفر حالياً. تم إلغاء هذا الصنف وإرجاع 79 ريال إلى محفظتك في التطبيق.,0,ar,services:refund_confirmed,train
+سيتم انتهاء الفترة التجريبية المجانية بعد 3 أيام، وبعدها سيتم خصم 19 ريال شهرياً. يمكنك الإلغاء في أي وقت من صفحة الاشتراكات داخل التطبيق.,0,ar,services:subscription_notice,train
+تم سداد مخالفة مرورية بمبلغ 300 ريال بنجاح. رقم العملية 55819022.,0,ar,services:fine_paid,train
+ترى موعدك بالمستشفى بكرة 8 الصبح لا تنسى تاخذ الهوية والتحاليل القديمة,0,ar,services:family_chat,train
+تذكير: يرجى إحضار جواز السفر الأصلي وصورتين شخصيتين عند مراجعة مكتب التأشيرات يوم الإثنين حسب الموعد المحجوز.,0,ar,services:visa_appointment,train
+تم إرجاع شحنتك إلى المرسل لتعذر الوصول إليك بعد 3 محاولات. للاستفسار تواصل مع المتجر الذي اشتريت منه.,0,ar,services:delivery_update,train
+عزيزي العميل، نعتذر عن انقطاع الكهرباء المجدول في حيكم يوم السبت من 1 إلى 4 فجراً لأعمال الصيانة.,0,ar,services:utility_notice,train
+يا شباب مين يعرف كيف أطلع تفاصيل الغرامة القديمة من التطبيق؟ أبغى أدفعها قبل لا تزيد,0,ar,services:family_chat,train
+تم تغيير بوابة الصعود لرحلتك إلى B14. موعد الإقلاع دون تغيير. نتمنى لك رحلة سعيدة.,0,ar,services:flight_update,train
+فاتورتك من المتجر: 3 أصناف، المجموع 245.50 ريال شامل الضريبة. تم الدفع بالبطاقة المنتهية بـ 4471.,0,ar,services:order_receipt,train
+انا وصلت عند البوابة حق الحي بس الحارس ما خلاني ادخل، ممكن تكلمه او تجيني عند البوابة؟,0,ar,services:courier_safe,train
+نود تذكيركم بموعد تطعيم طفلكم في المركز الصحي يوم الأربعاء. يرجى إحضار كرت التطعيمات.,0,ar,services:appointment_reminder,train
+تم استلام اعتراضك على المخالفة، وسيتم الرد عليك خلال 15 يوم عمل عبر المنصة.,0,ar,services:fine_objection,train
+ابشرك جاني المبلغ المسترد من شركة الطيران بعد إلغاء الرحلة، تقريباً اخذ ثلاث أسابيع,0,ar,services:family_chat,train
+طلبك بالطريق 🚗 كابتن التوصيل: عبدالرحمن، ستجد رقم المركبة وتتبع الموقع في التطبيق.,0,ar,services:delivery_update,train
+تم خصم 49 ريال قيمة اشتراك السنة في تطبيق الملاحظات. إذا لم تقم بهذا الاشتراك راجع سجل المشتريات في متجر التطبيقات بجهازك.,0,ar,services:subscription_renewed,train
+يرجى العلم أن غرامة التأخير على الكتب المستعارة من المكتبة 2 ريال لكل يوم. موعد الإرجاع 20 ديسمبر.,0,ar,services:fine_notice,train
+السلام عليكم، معك ورشة النخبة، سيارتك جاهزة والمبلغ 480 ريال، تقدر تمر تستلمها الحين والدفع عندنا بالشبكة,0,ar,services:car_service,train
+تذكير: تنتهي صلاحية الهوية الوطنية بعد 60 يوماً. يمكنك التجديد من المنصة الرسمية دون الحاجة لمراجعة.,0,ar,services:id_reminder,train
+شحنتك تحتوي على مبلغ للدفع عند الاستلام 135 ريال. يرجى تجهيز المبلغ أو الدفع بالبطاقة للمندوب عند التسليم.,0,ar,services:cod_notice,train
+هلا، طلبك من الصيدلية جاهز للاستلام من الفرع، أبرز رقم الطلب 7712 عند الكاشير,0,ar,services:order_ready,train
+تم تأكيد موعدك لفحص المركبة الدوري يوم 22 ديسمبر الساعة 11:00. يرجى الحضور قبل الموعد بـ 10 دقائق.,0,ar,services:car_service,train
+نود إعلامكم بأنه تم رفع أسعار باقة الإنترنت المنزلي إلى 230 ريال ابتداءً من الشهر القادم. للاطلاع على الباقات الأخرى زوروا أقرب فرع أو التطبيق.,0,ar,services:bill_notice,train
+وصلت الشقة والكهربا طافية، اتصلت بالطوارئ وقالوا عطل بالحي وبيصلحونه خلال ساعتين,0,ar,services:family_chat,train
+استرداد: تم إعادة 12 ريال رسوم التوصيل بسبب تأخر الطلب. نعتذر عن الإزعاج.,0,ar,services:refund_confirmed,train
+تم إصدار تأشيرتك الإلكترونية بنجاح. يمكنك تحميلها من حسابك في المنصة التي قدمت منها الطلب.,0,ar,services:visa_issued,train
+أهلاً، حابين نسمع رأيك عن تجربة التوصيل الأخيرة. قيّمنا من صفحة الطلب في التطبيق.,0,ar,services:feedback_request,train
+عيال، الطيارة تأخرت ساعتين، لا تجون المطار بدري,0,ar,services:family_chat,train
+تذكير: آخر موعد لسداد قسط الاشتراك في النادي الرياضي نهاية الشهر. يمكنك الدفع في الاستقبال.,0,ar,services:subscription_notice,train
+Your parcel could not be delivered due to an unpaid shipping fee of 2.00 SAR. Pay within 24h to avoid return: https://parcel-fee-sa.top/track,1,en,services:parcel_fee,train
+FINAL NOTICE: You have an outstanding traffic fine of SAR 750. Failure to pay today will result in vehicle impoundment. Pay now: http://ksa-fines-portal.online,1,en,services:fake_fine,train
+"Hi this is the courier, I'm outside with your package. The system sent you a 6 digit code, please send it to me so I can mark it delivered",1,en,services:courier_otp,train
+Your visa application has been flagged. Pay the 250 SAR verification fee within 6 hours or your visa will be cancelled: bit.ly/visa-chk22,1,en,services:visa_threat,train
+We were unable to process your subscription payment. Update your billing info to keep your account active: http://stream-acct-billing.co/update,1,en,services:subscription_billing,train
+"Congratulations! You are eligible for a refund of SAR 289.50. To receive it, submit your card details at refund-help.co/claim",1,en,services:fake_refund,train
+ur electricity will be disconnected tonite due to unpaid bill. pay immediately at 91.204.33.17/pay to avoid reconnection charges,1,en,services:bill_threat,train
+Customs Notice: A package addressed to you is held pending payment of import duty (SAR 48). Unpaid items will be destroyed in 72 hours. cust-duty-ksa.net,1,en,services:customs_fee,train
+Your flight has been cancelled. Claim your 1500 SAR compensation now by verifying your bank login: flight-comp-claim.info,1,en,services:travel_booking,train
+"Hello, I'm calling from the passport office regarding your renewal. We'll send you a code to confirm your identity, please read it back to me.",1,en,services:gov_impersonation_call,train
+Payment failed for order #88214. Your order will be cancelled unless you re-enter your card details: order-retry-pay.store/88214,1,en,services:order_payment,train
+Your clinic appointment requires a 30 SAR confirmation deposit. Pay via the link or it will be released: clinic-booking-ksa.xyz/pay,1,en,services:appointment_fee,train
+"Dear customer, your mobile line will be suspended within 2 hours due to overdue balance. Settle now: tinyurl.com/mob-pay-ksa",1,en,services:bill_threat,train
+Your national ID has been temporarily blocked due to suspicious activity. Verify your identity immediately: id-check-secure.live/verify,1,en,services:id_phishing,train
+Accidental charge of SAR 499 for annual app subscription. To cancel and get a refund call support +966 50 337 2190 and provide the code we text you,1,en,services:refund_call,train
+Hotel reservation #HX8812 will be cancelled in 1 hour - card verification failed. Re-verify here: booking-verify.hotel-secure.ru,1,en,services:travel_booking,train
+Your package is waiting at our depot. Schedule delivery and pay the 1.50 SAR redelivery fee: https://sa-redeliver.post-track.icu,1,en,services:parcel_fee,train
+"URGENT: Unpaid speeding violation on your vehicle. Pay with 50% discount today only, after that a travel ban will be applied: fines-ksa-pay.cc",1,en,services:fake_fine,train
+You've won 2 free round-trip tickets! Just pay the 89 SAR tax to confirm your booking: free-flights-ksa.win,1,en,services:travel_prize,train
+Hi! Your residency permit renewal is pending. Transfer 600 SAR to the agent account below to avoid deportation. Contact on WhatsApp only.,1,en,services:visa_threat,train
+Your water bill shows an overpayment of SAR 175. Click to claim your refund before it expires: water-refund-sa.top,1,en,services:fake_refund,train
+Your membership is on hold. We couldn't authorize your payment method. Restore access: watch-membership-restore.com,1,en,services:subscription_billing,train
+Delivery attempt failed: incomplete address. Update address & pay 3 SAR: https://cutt.ly/dlv-sa3,1,en,services:parcel_fee,train
+"We can remove all your traffic violations from the system for a one-time fee of 199 SAR. Guaranteed, discreet. DM for details.",1,en,services:fine_removal,train
+Your online store account has been locked after unusual login attempts. Confirm your password and OTP to unlock: shop-account-unlock.xyz,1,en,services:order_payment,train
+Ur car service booking is FREE this week! just confirm w/ 1 SAR card payment at carcare-deal.shop - enter full card + cvv,1,en,services:appointment_fee,train
+Your passport will be flagged at border control due to outdated records. Update within 24h: passport-records-update.org,1,en,services:passport_scam,train
+Refund pending: SAR 120 for cancelled order. Enter the verification code sent to your phone on this page to release funds: refund-release.co/otp,1,en,services:fake_refund,train
+Your order #A55120 has shipped! Track it anytime in the app. Estimated delivery: Dec 16-18.,0,en,services:order_shipped,train
+Reminder: Your appointment with Dr. Hana at the family clinic is tomorrow at 9:15 AM. Reply C to confirm or call the clinic to reschedule.,0,en,services:appointment_reminder,train
+"Your electricity bill for November is SAR 287.60, due by Dec 30. Pay through your banking app or official channels.",0,en,services:bill_notice,train
+Your refund of SAR 145.00 has been processed and should appear on your card within 5-10 business days.,0,en,services:refund_confirmed,train
+"hey the delivery guy just called, he's downstairs with your stuff, can you go grab it?",0,en,services:family_chat,train
+"Booking confirmed: Riyadh to Dubai, Fri 22 Dec, 18:40. Booking ref 7HQ2PM. Online check-in opens 24 hours before departure.",0,en,services:flight_confirmed,train
+Your monthly subscription has been renewed for SAR 24.99. Manage or cancel anytime in Account Settings.,0,en,services:subscription_renewed,train
+Your table for 4 at 8:30 PM tonight is confirmed. Please let us know if you're running late.,0,en,services:restaurant_booking,train
+"Your car is ready for pickup. Total: SAR 620 (oil change, brake pads). Payment at the service center.",0,en,services:car_service,train
+"Heads up: we'll never ask you to pay a delivery fee by link. If you receive such a message, please ignore it and report it.",0,en,services:awareness,train
+"Your verification code is 739214. Do not share it with anyone, including couriers or customer service.",0,en,services:otp_genuine,train
+"Got a parking fine yesterday, 100 riyals 😤 paid it through the bank app already",0,en,services:family_chat,train
+Shipment update: your parcel is out for delivery today between 2 PM and 6 PM. Tracking no. SA90213377.,0,en,services:delivery_update,train
+Your free trial ends in 2 days. After that you'll be charged SAR 15/month unless you cancel in the app.,0,en,services:subscription_notice,train
+Your mobile bill of SAR 98.00 is due on Dec 20. Ignore this message if already paid.,0,en,services:bill_reminder,train
+"We're sorry, one item in your order is out of stock. SAR 59 has been refunded to your in-app wallet.",0,en,services:refund_confirmed,train
+Flight update: departure of flight XA 412 is delayed by 45 minutes. New departure time 22:10. We apologise for the inconvenience.,0,en,services:flight_update,train
+Did you renew your passport yet? Mine took like 5 days after I paid on the official portal.,0,en,services:family_chat,train
+Your traffic fine payment of SAR 500 was successful. Reference: 2210984551.,0,en,services:fine_paid,train
+"Reminder: Visa appointment on Monday at 10:00. Please bring your original passport, two photos and the printed confirmation.",0,en,services:visa_appointment,train
+The parcel was left with your building reception at 3:12 PM. Photo proof is available in your order details.,0,en,services:delivery_update,train
+"Your order has been cancelled as requested. If you paid by card, the amount will be returned automatically within 7 business days.",0,en,services:order_cancelled,train
+Planned water supply interruption in your district on Saturday from 9 AM to 1 PM for maintenance works.,0,en,services:utility_notice,train
+"Thanks for your purchase! Receipt: 2 items, SAR 312.40 incl. VAT, paid with card ending 0921.",0,en,services:order_receipt,train
+Your dental cleaning is booked for Sunday 5 PM. A late-cancellation fee of SAR 50 applies if cancelled less than 12 hours before.,0,en,services:appointment_reminder,train
+Late fee notice: your gym membership payment is 5 days overdue. A SAR 20 late fee will be added. Please settle at the front desk.,0,en,services:fine_notice,train
+"Hi, it's the courier, I'm at your gate but nobody's answering. Should I leave it with the neighbour or come back tomorrow?",0,en,services:courier_safe,train
+Your e-visa has been approved. Download it from your account on the portal where you applied.,0,en,services:visa_issued,train
