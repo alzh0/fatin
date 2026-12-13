@@ -48,11 +48,15 @@ def report(name, rows, verdicts):
     return out, misses
 
 
+CLF = ROOT / "model/artifacts/fatin_clf.joblib"
+TXDIR = None
+
+
 def tfidf_verdicts(rows):
     import joblib
     from model.scoring import combine
     from rules.engine import analyze
-    bundle = joblib.load(ROOT / "model/artifacts/fatin_clf.joblib")
+    bundle = joblib.load(CLF)
     pipe, params = bundle["pipeline"], bundle["params"]
     probs = pipe.predict_proba([r["text"] for r in rows])[:, 1]
     return [combine(float(p), analyze(r["text"])["hits"], params)["verdict"] for r, p in zip(rows, probs)]
@@ -60,7 +64,7 @@ def tfidf_verdicts(rows):
 
 def tx_verdicts(rows):
     from model.tx_infer import TxScorer
-    s = TxScorer()
+    s = TxScorer(TXDIR)
     return [s.verdict(r["text"]) for r in rows]
 
 
@@ -70,19 +74,23 @@ def mix_verdicts(rows):
     from model.scoring import combine
     from model.tx_infer import TxScorer
     from rules.engine import analyze
-    pipe = joblib.load(ROOT / "model/artifacts/fatin_clf.joblib")["pipeline"]
-    tx = TxScorer()
+    pipe = joblib.load(CLF)["pipeline"]
+    tx = TxScorer(TXDIR)
     texts = [r["text"] for r in rows]
     pw = pipe.predict_proba(texts)[:, 1]
     return [combine((float(a) + tx.prob(t)) / 2, analyze(t)["hits"], tx.params)["verdict"] for t, a in zip(texts, pw)]
 
 
 def main():
+    global CLF, TXDIR
     ap = argparse.ArgumentParser()
     ap.add_argument("--engine", default="tfidf", choices=["tfidf", "tx", "mix", "both", "all"])
     ap.add_argument("--show-misses", action="store_true")
     ap.add_argument("--set", default=str(EVAL), help="CSV to score (context_eval_2.csv is a second, fresh set)")
+    ap.add_argument("--clf", default=str(CLF), help="word model joblib")
+    ap.add_argument("--tx", default=None, help="context model folder (default model/tx)")
     a = ap.parse_args()
+    CLF, TXDIR = Path(a.clf), a.tx
     rows = load_rows(Path(a.set))
     engines = {"both": ["tfidf", "tx"], "all": ["tfidf", "tx", "mix"]}.get(a.engine, [a.engine])
     for e in engines:
