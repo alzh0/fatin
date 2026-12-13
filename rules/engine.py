@@ -1,0 +1,301 @@
+"""فَطِن rules and link engine (Python reference implementation).
+
+The same rule file (rules/fatin_rules.json) is interpreted by the JavaScript
+engine in app/static/js/rules.js, which runs on the phone. Keep the two in sync:
+tests/test_parity.py checks that both engines fire the same rules.
+"""
+from __future__ import annotations
+
+import ipaddress
+import json
+import re
+import unicodedata
+from dataclasses import dataclass, field, asdict
+from pathlib import Path
+
+RULES_PATH = Path(__file__).with_name("fatin_rules.json")
+
+# --------------------------------------------------------------------------
+# Normalization
+# --------------------------------------------------------------------------
+_LETTER_MAP = {
+    "أ": "ا", "إ": "ا", "آ": "ا", "ٱ": "ا",
+    "ى": "ي", "ئ": "ي", "ؤ": "و", "ة": "ه",
+    "’": "'", "‘": "'", "ʼ": "'",
+}
+for _i, _d in enumerate("٠١٢٣٤٥٦٧٨٩"):
+    _LETTER_MAP[_d] = str(_i)
+for _i, _d in enumerate("۰۱۲۳۴۵۶۷۸۹"):
+    _LETTER_MAP[_d] = str(_i)
+
+# Arabic diacritics (tashkeel), superscript alef, tatweel, zero-width chars
+_DROP = set(chr(c) for c in range(0x064B, 0x0653)) | {"ٰ", "ـ", "‌", "‍", "‎", "‏", "؜", "﻿"}
+
+
+def normalize_with_map(text: str) -> tuple[str, list[int]]:
+    """Normalize text for matching and return (normalized, index_map).
+
+    index_map[i] is the index in the ORIGINAL string of normalized char i,
+    so spans found in the normalized text can be highlighted in the original.
+    """
+    out: list[str] = []
+    idx: list[int] = []
+    for i, ch in enumerate(text):
+        if ch in _DROP:
+            continue
+        piece = unicodedata.normalize("NFKC", ch)
+        for c in piece:
+            if c in _DROP:
+                continue
+            c = _LETTER_MAP.get(c, c).lower()
+            for cc in c:
+                out.append(cc)
+                idx.append(i)
+    return "".join(out), idx
+
+
+def normalize(text: str) -> str:
+    return normalize_with_map(text)[0]
+
+
+def normalize_pattern(pattern: str) -> str:
+    """Normalize Arabic letters inside a regex pattern (no lower-casing)."""
+    return "".join(_LETTER_MAP.get(c, c) for c in pattern if c not in _DROP)
+
+
+# --------------------------------------------------------------------------
+# Pattern compilation (portable subset shared with JavaScript)
+# --------------------------------------------------------------------------
+_ASCII_B = r"(?:(?<![a-z0-9_])(?=[a-z0-9_])|(?<=[a-z0-9_])(?![a-z0-9_]))"
+_AR_START = r"(?<![؀-ۿa-z0-9])(?:وال|بال|فال|لل|ال|و|ب|ل|ف)?"
+_AR_END = r"(?![؀-ۿ])"
+
+
+def compile_pattern(p: str) -> re.Pattern:
+    p = normalize_pattern(p)
+    p = p.replace(r"\b", _ASCII_B).replace("⟨", _AR_START).replace("⟩", _AR_END)
+    return re.compile(p)
+
+
+# --------------------------------------------------------------------------
+# Data classes
+# --------------------------------------------------------------------------
+@dataclass
+class Hit:
+    rule_id: str
+    category: str
+    weight: float
+    severity: str
+    reason: str
+    spans: list[tuple[int, int]] = field(default_factory=list)  # original-text spans
+    matches: list[str] = field(default_factory=list)
+
+    def to_dict(self) -> dict:
+        d = asdict(self)
+        d["spans"] = [list(s) for s in self.spans]
+        return d
+
+
+@dataclass
+class UrlInfo:
+    raw: str
+    host: str
+    registered_domain: str
+    span: tuple[int, int]
+    flags: list[str]
+
+
+# --------------------------------------------------------------------------
+# Engine
+# --------------------------------------------------------------------------
+_TLD_HINT = r"(?:com|net|org|sa|info|me|cc|xyz|top|co|io|ly|gd|at|gl|ee|id|to|ws|pw|tk|ml|ga|cf|gq|link|site|online|shop|live|click|icu|buzz|vip|work|support|cfd|sbs|rest|fun|app|store|life|lol|best|today|services|help|center|ae|kw|qa|bh|om|eg|jo|uk|us|biz|cyou|monster|quest|tech|xn--[a-z0-9-]+)"
+_URL_RE = re.compile(
+    r"(?:https?://|www\.)[^\s<>\"'،]+"
+    r"|(?<![a-z0-9@._-])(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+" + _TLD_HINT + r"(?![a-z0-9-])(?:[/?#][^\s<>\"'،]*)?"
+)
+_TRAIL = ".,;:!?)]}>،؟»\"'*"
+
+
+def _levenshtein(a: str, b: str) -> int:
+    if a == b:
+        return 0
+    prev = list(range(len(b) + 1))
+    for i, ca in enumerate(a, 1):
+        cur = [i]
+        for j, cb in enumerate(b, 1):
+            cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
+        prev = cur
+    return prev[-1]
+
+
+class RulesEngine:
+    def __init__(self, path: Path | str = RULES_PATH):
+        self.data = json.loads(Path(path).read_text(encoding="utf-8"))
+        self.categories = self.data["categories"]
+        self.rules = []
+        for r in self.data["rules"]:
+            self.rules.append({**r, "_compiled": [compile_pattern(p) for p in r["patterns"]]})
+        self.url_rules = self.data["url_rules"]
+        self.combo_rules = self.data["combo_rules"]
+        ud = self.data["url_data"]
+        self.shorteners = set(ud["shorteners"])
+        self.suspicious_tlds = set(ud["suspicious_tlds"])
+        self.multi_suffixes = set(ud["multi_part_suffixes"])
+        self.official_suffixes = tuple(ud["official_suffixes"])
+        self.official_domains = set(ud["official_domains"])
+        self.brands = ud["brands"]
+        self.official_labels = {d.split(".")[0] for d in self.official_domains}
+
+    # ---------------- URL analysis ----------------
+    def registered_domain(self, host: str) -> str:
+        parts = host.split(".")
+        if len(parts) >= 3 and ".".join(parts[-2:]) in self.multi_suffixes:
+            return ".".join(parts[-3:])
+        return ".".join(parts[-2:])
+
+    def is_official(self, host: str) -> bool:
+        reg = self.registered_domain(host)
+        if reg in self.official_domains or host in self.official_domains:
+            return True
+        return any(host == s or host.endswith("." + s) for s in self.official_suffixes)
+
+    def _brand_hit(self, host: str, reg: str) -> str | None:
+        tokens = re.split(r"[.\-_]", host)
+        for brand, kws in self.brands.items():
+            for kw in kws:
+                if len(kw) <= 4:
+                    if any(t == kw or t.startswith(kw) or t.endswith(kw) for t in tokens):
+                        return brand
+                elif kw in host:
+                    return brand
+        # typo-squatting: registered label close to an official label
+        label = reg.split(".")[0]
+        if len(label) >= 5:
+            for off in self.official_labels:
+                if len(off) >= 5 and label != off and _levenshtein(label, off) <= 2:
+                    return off
+        return None
+
+    def analyze_url(self, raw: str) -> tuple[str, str, list[str]]:
+        s = raw
+        has_scheme = s.startswith(("http://", "https://"))
+        flags: list[str] = ["url_present"]
+        if s.startswith("http://"):
+            flags.append("url_no_https")
+        s = re.sub(r"^https?://", "", s)
+        host = re.split(r"[/?#]", s, maxsplit=1)[0]
+        host = host.split("@")[-1].split(":")[0].strip(".")
+        if host.startswith("www."):
+            host = host[4:]
+        reg = self.registered_domain(host)
+        try:
+            ipaddress.ip_address(host)
+            flags.append("url_ip_host")
+            return host, host, flags
+        except ValueError:
+            pass
+        if self.is_official(host):
+            flags.append("url_official")
+            return host, reg, flags
+        if host in self.shorteners or reg in self.shorteners:
+            flags.append("url_shortener")
+            return host, reg, flags
+        if "xn--" in host:
+            flags.append("url_punycode")
+        if self._brand_hit(host, reg):
+            flags.append("url_lookalike")
+        tld = host.rsplit(".", 1)[-1]
+        if tld in self.suspicious_tlds:
+            flags.append("url_suspicious_tld")
+        if host.count(".") >= 3 or host.count("-") >= 2:
+            flags.append("url_many_subdomains")
+        _ = has_scheme
+        return host, reg, flags
+
+    def extract_urls(self, norm: str, idx: list[int]) -> list[UrlInfo]:
+        urls = []
+        for m in _URL_RE.finditer(norm):
+            raw = m.group(0)
+            end = m.end()
+            while raw and raw[-1] in _TRAIL:
+                raw = raw[:-1]
+                end -= 1
+            if not raw or "." not in raw:
+                continue
+            host, reg, flags = self.analyze_url(raw)
+            span = (idx[m.start()], idx[end - 1] + 1)
+            urls.append(UrlInfo(raw, host, reg, span, flags))
+        return urls
+
+    # ---------------- main entry ----------------
+    def analyze(self, text: str) -> dict:
+        norm, idx = normalize_with_map(text)
+        hits: dict[str, Hit] = {}
+
+        def add(rule_id, meta, span, matched):
+            h = hits.get(rule_id)
+            if h is None:
+                h = hits[rule_id] = Hit(rule_id, meta["category"], meta["weight"], meta["severity"], meta["reason"])
+            if span and span not in h.spans:
+                h.spans.append(span)
+                h.matches.append(matched)
+
+        for r in self.rules:
+            for rx in r["_compiled"]:
+                for m in rx.finditer(norm):
+                    if m.end() <= m.start():
+                        continue
+                    span = (idx[m.start()], idx[m.end() - 1] + 1)
+                    add(r["id"], r, span, text[span[0]:span[1]])
+
+        urls = self.extract_urls(norm, idx)
+        for u in urls:
+            for f in u.flags:
+                add(f, self.url_rules[f], u.span, text[u.span[0]:u.span[1]])
+
+        fired = set(hits)
+        for c in self.combo_rules:
+            if all(any(r in fired for r in group) for group in c["all_of"]) and not any(r in fired for r in c.get("none_of", [])):
+                add(c["id"], c, None, "")
+
+        ordered = sorted(hits.values(), key=lambda h: -h.weight)
+        return {
+            "normalized": norm,
+            "hits": [h.to_dict() for h in ordered],
+            "urls": [{"raw": u.raw, "host": u.host, "registered_domain": u.registered_domain, "span": list(u.span), "flags": u.flags} for u in urls],
+        }
+
+
+_ENGINE: RulesEngine | None = None
+
+
+def get_engine() -> RulesEngine:
+    global _ENGINE
+    if _ENGINE is None:
+        _ENGINE = RulesEngine()
+    return _ENGINE
+
+
+def analyze(text: str) -> dict:
+    return get_engine().analyze(text)
+
+
+def rule_score(hits: list[dict]) -> float:
+    """Combine rule weights into 0..100 using noisy-OR for positive weights,
+    then subtract safe signals."""
+    keep = 1.0
+    neg = 0.0
+    for h in hits:
+        w = h["weight"]
+        if w > 0:
+            keep *= 1 - min(w, 95) / 100.0
+        else:
+            neg += -w
+    return max(0.0, min(100.0, (1 - keep) * 100 - neg))
+
+
+if __name__ == "__main__":
+    import sys
+    msg = " ".join(sys.argv[1:]) or "عاجل: حسابك في بنك البلاد بيتجمد! ارسل رمز التحقق اللي وصلك"
+    res = analyze(msg)
+    print(json.dumps({"rule_score": rule_score(res["hits"]), **res}, ensure_ascii=False, indent=2))

@@ -1,0 +1,707 @@
+{
+  "version": 1,
+  "notes": "Single source of truth for the فَطِن rules engine. Loaded by rules/engine.py (Python: tests, training, evaluation) and app/static/js/rules.js (phone app). Patterns run on NORMALIZED, lower-cased text. Arabic letters in patterns are normalized at load time, so they can be written naturally. Use \\b for an ASCII word boundary; it is rewritten to a portable lookaround in both engines.",
+  "categories": {
+    "otp_request": {
+      "title": "Asks for a verification code (OTP)",
+      "explanation": "The message asks you to send or share a one-time code. Banks, Absher and Nafath never ask for these codes. Whoever has the code can log in or approve payments as you.",
+      "tip": "Never share a verification code with anyone, even someone who claims to be from your bank or a government agency."
+    },
+    "credentials": {
+      "title": "Asks for passwords or card details",
+      "explanation": "The message asks for sensitive data such as your card number, CVV, PIN, password, IBAN or national ID. Real organizations do not collect this by SMS, WhatsApp or a link.",
+      "tip": "Do not type card details or passwords on any page you reached from a message. Open the official app yourself instead."
+    },
+    "data_update": {
+      "title": "Fake \"update your data\" request",
+      "explanation": "Asking you to 'update' or 'verify' your account through a link is the most common Saudi smishing trick. Official services ask you to do this inside their app or official website only.",
+      "tip": "If you think your data really needs updating, open the official app (Absher, your bank app) directly. Do not use the link."
+    },
+    "urgency": {
+      "title": "Creates false urgency",
+      "explanation": "Phrases like 'urgent', 'within 24 hours' or 'last chance' are meant to make you act before you think.",
+      "tip": "Slow down. Real organizations give you time and multiple official channels."
+    },
+    "threat": {
+      "title": "Threatens you",
+      "explanation": "The message threatens to suspend, block or freeze your account or service, or to add fines. Scammers use fear to rush you.",
+      "tip": "Check your account status in the official app or by calling the official number printed on your card."
+    },
+    "prize": {
+      "title": "Too-good-to-be-true prize",
+      "explanation": "You are told you have won a prize, gift or draw you never entered. This is a classic lure to collect fees or personal details.",
+      "tip": "You cannot win a contest you never joined. Ignore and delete the message."
+    },
+    "fee_request": {
+      "title": "Asks you to pay a small fee",
+      "explanation": "Fake delivery, customs or 'release' fees are used to steal card details. The amount is kept small so you don't hesitate.",
+      "tip": "Track parcels only on the courier's official app or website by typing the address yourself."
+    },
+    "job_scam": {
+      "title": "Suspicious job offer",
+      "explanation": "Easy jobs with high daily pay, no experience and contact only via WhatsApp or Telegram are typical job scams. They often end with 'registration fees' or money laundering.",
+      "tip": "Apply for jobs only through official platforms (e.g. Jadarat, the company website). Never pay to get a job."
+    },
+    "investment": {
+      "title": "Get-rich-quick investment",
+      "explanation": "Guaranteed or very high daily profits, crypto or trading 'opportunities' are signs of investment fraud.",
+      "tip": "No real investment guarantees profit. Use only licensed platforms regulated by the Capital Market Authority (CMA)."
+    },
+    "impersonation": {
+      "title": "Uses the name of a trusted organization",
+      "explanation": "The message uses the name of a bank, government service or delivery company. On its own this is normal, but together with a link or a request for data it is a strong scam sign.",
+      "tip": "Contact the organization only through its official app, website or verified phone number."
+    },
+    "link": {
+      "title": "Risky link",
+      "explanation": "The link is shortened, hides its real destination, uses a fake look-alike domain, or uses a cheap domain type popular with scammers.",
+      "tip": "Do not open the link. Type the official website address yourself if you need to check something."
+    },
+    "contact_redirect": {
+      "title": "Moves you to a private chat or phone number",
+      "explanation": "Asking you to continue on WhatsApp, Telegram or a personal mobile number is a way to avoid official channels.",
+      "tip": "Official organizations contact you from verified senders. Do not move to private chats."
+    },
+    "generic_greeting": {
+      "title": "Generic greeting",
+      "explanation": "Mass scam messages use generic greetings like 'Dear customer' because they don't know your name.",
+      "tip": "Be extra careful with generic messages that ask you to act."
+    },
+    "combo": {
+      "title": "Dangerous combination",
+      "explanation": "Several warning signs appear together, such as a trusted name plus a fake link, or a link plus a request for sensitive data.",
+      "tip": "Treat this message as a scam. Do not click, reply or call."
+    },
+    "safe_signal": {
+      "title": "Reassuring sign",
+      "explanation": "The message contains signs typical of genuine notices, such as an official domain or a warning not to share your code.",
+      "tip": "Even genuine-looking messages can be faked. If in doubt, check in the official app."
+    },
+    "money_request": {
+      "title": "Asks you to send money",
+      "explanation": "Someone urgently asks for a transfer, often claiming to be a relative or friend with a new number or a broken phone. This is a common WhatsApp scam.",
+      "tip": "Call the person on their old, known number before sending anything."
+    }
+  },
+  "rules": [
+    {
+      "id": "otp_share_request",
+      "category": "otp_request",
+      "weight": 60,
+      "severity": "critical",
+      "reason": "Asks you to send or share a verification code.",
+      "patterns": [
+        "(?<!لا )(?<!لا ت)(ارسل|ابعت|ابعتلي|ارسلي|ارسله|ابعث|ابعثه|دز|زودنا|زودني|شارك|شاركنا|عطني|عطنا|اعطني|اعطنا|ادخل|اكتب|رد ب|ارسال)[\\s\\S]{0,30}(رمز|الرمز|كود|الكود|otp|الرقم السري المؤقت)",
+        "(رمز|الرمز|كود|الكود|otp)[\\s\\S]{0,40}(اللي وصلك|الذي وصلك|المرسل لك|الي جاك|اللي جاك|اللي بيوصلك)",
+        "(رمز|الرمز|كود|الكود|otp)[\\s\\S]{0,40}(عطني|عطنا|اعطني|ارسله|ارسلي|ابعته|ابعتهولي|ابعثه|ارسلها|عطني اياه|عطنا اياه)",
+        "(ارسل|ابعت|عطني|اعطني|اكتب)[\\s\\S]{0,10}(الرقم الظاهر|الرقم اللي يظهر|الرقم الذي يظهر|الارقام الظاهره)",
+        "(?<!not )(?<!never )(?<!n't )\\b(send|share|give|tell|forward|provide|reply with|read out)\\b[\\s\\S]{0,30}\\b(code|otp|pin|passcode|verification)\\b",
+        "\\b(code|otp)\\b[\\s\\S]{0,30}\\b(we|you) (just )?(sent|received)\\b"
+      ]
+    },
+    {
+      "id": "credential_request",
+      "category": "credentials",
+      "weight": 55,
+      "severity": "critical",
+      "reason": "Asks for card details, PIN, password, IBAN or ID number.",
+      "patterns": [
+        "(ادخل|ادخال|ارسل|زودنا|زودني|اكتب|حدث|تحديث|تأكيد|اكد|اكمل|عبي|املأ)[\\s\\S]{0,40}(رقم البطاقه|بيانات البطاقه|بيانات بطاقتك|بطاقتك البنكيه|الرقم السري|رقم سري|كلمه المرور|كلمه السر|رمز cvv|cvv|الايبان|ايبان|رقم الحساب|رقم الهويه|رقم هويتك|بياناتك البنكيه|البيانات البنكيه)",
+        "\\b(enter|confirm|update|verify|provide|send|submit|reply with|share)\\b[\\s\\S]{0,40}\\b(card number|card details|cvv|cvc|pin|password|iban|account number|bank details|login details|national id|id number)\\b",
+        "(ارسال|ارسل|بارسال|ابعت|صور)[\\s\\S]{0,15}(صوره|صور) ?(الهويه|هويتك|الجواز|جوازك|البطاقه|بطاقتك|الاقامه)"
+      ]
+    },
+    {
+      "id": "sensitive_term",
+      "category": "credentials",
+      "weight": 15,
+      "severity": "medium",
+      "reason": "Mentions very sensitive data (CVV, PIN, password).",
+      "patterns": [
+        "\\b(cvv|cvc)\\b",
+        "(الرقم السري|كلمه المرور|تاريخ انتهاء البطاقه)",
+        "\\b(password|expiry date)\\b"
+      ]
+    },
+    {
+      "id": "data_update_request",
+      "category": "data_update",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Asks you to update or verify your data or account.",
+      "patterns": [
+        "(حدث|حدّث|تحديث|حدثي|وثق|توثيق|وثقي|تأكيد|اكد|تفعيل|فعل|استكمال|اكمال)[\\s\\S]{0,15}(بيانات|بياناتك|حسابك|الحساب|معلوماتك|هويتك|شريحتك|بطاقتك|عنوانك|العنوان)",
+        "(بياناتك|حسابك|هويتك)[\\s\\S]{0,25}(غير محدثه|منتهيه|ناقصه|تحتاج تحديث|بحاجه الى تحديث)",
+        "\\b(update|verify|confirm|validate|reactivate|unlock)\\b[\\s\\S]{0,20}\\b(your )?(account|information|details|data|identity|address|profile)\\b"
+      ]
+    },
+    {
+      "id": "urgency_phrase",
+      "category": "urgency",
+      "weight": 15,
+      "severity": "medium",
+      "reason": "Pushes you to act immediately.",
+      "patterns": [
+        "(عاجل|فورا|باسرع وقت|خلال \\d+ (ساعه|ساعات|دقيقه|دقائق|ايام|يوم)|خلال ساعتين|خلال 24|اليوم فقط|اخر فرصه|قبل فوات|قبل انتهاء|ينتهي اليوم|لفتره محدوده|لا تتاخر)",
+        "\\b(urgent|urgently|immediately|right away|asap|act now|last chance|final notice|final warning|expires? today|within \\d+ (hours?|minutes?|days?)|limited time|don't delay)\\b"
+      ]
+    },
+    {
+      "id": "threat_phrase",
+      "category": "threat",
+      "weight": 25,
+      "severity": "high",
+      "reason": "Threatens suspension, blocking or penalties.",
+      "patterns": [
+        "(سيتم|راح يتم|بيتم|سوف يتم)[\\s\\S]{0,15}(ايقاف|إيقاف|تعليق|تجميد|حظر|الغاء|إلغاء|قفل|اغلاق|إغلاق|فصل)",
+        "(بيتوقف|بيتجمد|بينقفل|بتنقطع|بيتقفل|بينحظر|بتتوقف|يتجمد|يتعلق)",
+        "(ايقاف|تعليق|تجميد|حظر|قفل|اغلاق)[\\s\\S]{0,12}(حسابك|بطاقتك|خدماتك|شريحتك|رقمك|هويتك)",
+        "(غرامه|رفع اسمك|سمه|مخالفه|مضاعفه المبلغ|مضاعفه الغرامه|اجراء قانوني|إجراءات قانونيه|ملاحقه قانونيه)",
+        "\\b(suspended|suspend|blocked|locked|deactivated|frozen|terminated|disabled|legal action|penalty|fine of)\\b"
+      ]
+    },
+    {
+      "id": "prize_lure",
+      "category": "prize",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Claims you won a prize, gift or draw.",
+      "patterns": [
+        "(مبروك|مبارك|الف مبروك|تهانينا)[\\s\\S]{0,40}(ربحت|فزت|كسبت|جائزه|سحب|اختيارك|اختيار رقمك|هديه)",
+        "(ربحت|فزت|كسبت|تم اختيارك|تم اختيار رقمك|رقمك فاز|الرابح|الفائز)",
+        "(جائزه|جوائز|هديه مجانيه|سحب على|قسيمه شرائيه|سبيكه ذهب|ايفون مجاني)",
+        "\\b(congratulations|congrats|you('ve| have)? won|winner|you were selected|you('ve| have) been selected|claim your (prize|reward|gift)|free (iphone|gift)|gift card|lucky draw)\\b"
+      ]
+    },
+    {
+      "id": "fee_payment",
+      "category": "fee_request",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Asks for a delivery, customs or release fee.",
+      "patterns": [
+        "(رسوم|رسم)[\\s\\S]{0,15}(توصيل|التوصيل|جمركيه|الجمارك|شحن|الشحن|اعاده التوصيل|تخزين|تسجيل|الإفراج|الافراج|تفعيل)",
+        "(شحنتك|طردك|الشحنه|الطرد|طلبك)[\\s\\S]{0,30}(معلقه|متوقفه|محتجزه|تعذر|لم يتم|بانتظار الدفع|بانتظار السداد|موقوفه)",
+        "(سداد|ادفع|دفع|تسديد)[\\s\\S]{0,20}(\\d+([.,]\\d+)? ?(ريال|ر\\.س|sar|درهم|دينار))",
+        "\\b(customs (fee|duty|charge)|delivery fee|shipping fee|redelivery|re-delivery|release fee|unpaid (fee|duty))\\b",
+        "\\b(package|parcel|shipment)\\b[\\s\\S]{0,30}\\b(on hold|held|could not be delivered|undeliverable|pending payment|suspended)\\b"
+      ]
+    },
+    {
+      "id": "job_offer",
+      "category": "job_scam",
+      "weight": 30,
+      "severity": "high",
+      "reason": "Easy job with high daily pay or no experience.",
+      "patterns": [
+        "(دخل يومي|ربح يومي|راتب يومي|عمولة يومية|تربح يوميا|ربح من \\d+|دخل من \\d+|بدون خبره|بدون شهادات|من البيت|من المنزل|من جوالك|دوام جزئي|عمل جزئي|ساعه يوميا|ساعتين يوميا)",
+        "(وظيفه|وظائف|فرصه عمل|مطلوب موظفين|مطلوب موظف)[\\s\\S]{0,60}(واتس|واتساب|تليجرام|تلقرام|راتب|ريال يوميا|يوميا)",
+        "\\b(part[- ]time|work from home|no experience|daily (income|salary|pay|profit)|earn \\$?\\d+|per day|a day from home)\\b"
+      ]
+    },
+    {
+      "id": "investment_lure",
+      "category": "investment",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Promises guaranteed or very high profits.",
+      "patterns": [
+        "(ارباح مضمونه|ربح مضمون|عائد يومي|عوائد يوميه|ارباح يوميه|ضاعف (فلوسك|مبلغك|راس مالك)|مضاعفه راس المال|استثمار مضمون|تداول (العملات|الذهب|الفوركس)|بيتكوين|عملات رقميه|كريبتو|فوركس|منصه استثماريه)",
+        "\\b(guaranteed (profit|return)s?|double your money|crypto|bitcoin|forex|investment opportunity|high returns?|passive income)\\b"
+      ]
+    },
+    {
+      "id": "money_transfer_request",
+      "category": "money_request",
+      "weight": 30,
+      "severity": "high",
+      "reason": "Asks you to transfer money, often pretending to be a friend or relative.",
+      "patterns": [
+        "(حول لي|حولي لي|حوللي|حول على|سلفني|ارسل لي مبلغ|ارسلي مبلغ|حط لي رصيد|اشحن لي)[\\s\\S]{0,30}(ريال|حساب|الحساب|رصيد|مبلغ|جنيه|درهم)",
+        "\\b(send me|transfer|wire)\\b[\\s\\S]{0,25}\\b(money|sar|aed|\\$|to this account|gift cards?)\\b"
+      ]
+    },
+    {
+      "id": "new_number_story",
+      "category": "money_request",
+      "weight": 25,
+      "severity": "high",
+      "reason": "Classic 'new number / broken phone / stuck abroad' story.",
+      "patterns": [
+        "(جوالي خربان|جوالي انكسر|جوالي ضاع|هذا رقمي الجديد|رقمي الجديد|عالق في المطار|عالق بالمطار|انسرقت محفظتي)",
+        "\\b(my phone (broke|is broken|died)|this is my new number|new number|stuck at the airport|lost my wallet)\\b"
+      ]
+    },
+    {
+      "id": "refund_lure",
+      "category": "prize",
+      "weight": 30,
+      "severity": "high",
+      "reason": "Offers a refund or money back to collect your data.",
+      "patterns": [
+        "(مبلغ مسترد|استرداد|مستحقات|تعويض|مبلغ مستحق|كاش باك)[\\s\\S]{0,50}(بيانات|ادخل|الرابط|اضغط|لاستلام|لاسترداد)",
+        "\\b(refund|tax rebate|cashback|compensation)\\b[\\s\\S]{0,40}\\b(click|link|claim|enter|details)\\b"
+      ]
+    },
+    {
+      "id": "org_mention",
+      "category": "impersonation",
+      "weight": 8,
+      "severity": "low",
+      "reason": "Uses the name of a bank, government service or courier.",
+      "patterns": [
+        "(ابشر|توكلنا|نفاذ|ناجز|⟨قوى⟩|مساند|حساب المواطن|وزاره الداخليه|الامن العام|الاداره العامه للمرور|⟨ساهر⟩|هيئه الزكاه|الزكاه والضريبه|وزاره الصحه|صحتي|التامينات الاجتماعيه|منصه ايجار)",
+        "(مصرف الراجحي|الراجحي|البنك الاهلي|بنك الرياض|⟨ساب⟩|البنك السعودي الفرنسي|بنك الانماء|مصرف الانماء|⟨الانماء⟩|بنك البلاد|بنك الجزيره|العربي الوطني|stc pay|اس تي سي|موبايلي|(شركه|شريحه|شريحتك|عملاء|عميل|خدمه|باقه|فاتوره|رصيد) زين|زين السعوديه|⟨مدى⟩|⟨ساما⟩|البنك المركزي)",
+        "(البريد السعودي|⟨سبل⟩ ?(اكسبرس|البريد)|ارامكس|سمسا|⟨ناقل⟩|دي اتش ال|فيديكس|⟨زاجل⟩|⟨امازون⟩)",
+        "\\b(absher|tawakkalna|nafath|najiz|qiwa|zatca|saher|al ?rajhi|alahli|snb|riyad ?bank|sabb?|alinma|albilad|bank albilad|stc|stc ?pay|mobily|zain|mada|sama|saudi post|spl|aramex|smsa|naqel|dhl|fedex|amazon|noon|paypal|netflix|apple id|microsoft)\\b"
+      ]
+    },
+    {
+      "id": "contact_redirect",
+      "category": "contact_redirect",
+      "weight": 20,
+      "severity": "medium",
+      "reason": "Moves you to WhatsApp, Telegram or a private number.",
+      "patterns": [
+        "(تواصل|راسل|راسلنا|كلمنا|اتصل|كلم|ارسل)[\\s\\S]{0,20}(واتس|واتساب|الواتس|تليجرام|تلقرام|تيليجرام|على 05|ع 05|على \\+?9665|الرقم 05|رقم 05)",
+        "(واتساب|واتس|تليجرام)[\\s\\S]{0,15}(05\\d{8}|\\+?9665\\d{8})",
+        "wa\\.me/|t\\.me/|chat\\.whatsapp\\.com",
+        "\\b(contact|message|text|call|reach)\\b[\\s\\S]{0,20}\\b(whatsapp|telegram|this number)\\b"
+      ]
+    },
+    {
+      "id": "generic_greeting",
+      "category": "generic_greeting",
+      "weight": 6,
+      "severity": "low",
+      "reason": "Generic greeting like 'Dear customer'.",
+      "patterns": [
+        "(عميلنا العزيز|عزيزي العميل|عزيزتي العميله|عميلنا الكريم|عزيزي المستخدم|المواطن الكريم|عزيزي المشترك|عميل مصرف)",
+        "\\b(dear (customer|user|client|member|valued customer|account holder|sir/madam))\\b"
+      ]
+    },
+    {
+      "id": "otp_safety_warning",
+      "category": "safe_signal",
+      "weight": -15,
+      "severity": "safe",
+      "reason": "Warns you not to share the code (typical of genuine OTP messages).",
+      "patterns": [
+        "(لا تشارك|لا تعطي|لا تفصح|يحذر من مشاركه|لاتشارك|لا ترسل الرمز|لا تعطه)",
+        "\\b(do not share|don't share|never share|do not disclose|never disclose)\\b"
+      ]
+    },
+    {
+      "id": "info_only_notice",
+      "category": "safe_signal",
+      "weight": -8,
+      "severity": "safe",
+      "reason": "Reads like an information-only notice (no action requested).",
+      "patterns": [
+        "(بنجاح|تمت عمليه|تم خصم|تم ايداع|تم إيداع|تمت اضافه|تم استلام|تم توصيل|تم شحن طلبك|في الطريق اليك|موعدك|نتمنى لك)",
+        "\\b(has been delivered|was delivered|successfully|your order has shipped|is on its way|thank you for)\\b"
+      ]
+    }
+  ],
+  "url_rules": {
+    "url_present": {
+      "category": "link",
+      "weight": 8,
+      "severity": "low",
+      "reason": "Contains a link."
+    },
+    "url_shortener": {
+      "category": "link",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Shortened link hides the real destination."
+    },
+    "url_ip_host": {
+      "category": "link",
+      "weight": 45,
+      "severity": "high",
+      "reason": "Link points to a raw IP address instead of a domain."
+    },
+    "url_punycode": {
+      "category": "link",
+      "weight": 45,
+      "severity": "high",
+      "reason": "Link uses look-alike (punycode) characters."
+    },
+    "url_lookalike": {
+      "category": "link",
+      "weight": 60,
+      "severity": "critical",
+      "reason": "Look-alike domain imitating a trusted brand."
+    },
+    "url_suspicious_tld": {
+      "category": "link",
+      "weight": 25,
+      "severity": "medium",
+      "reason": "Uses a cheap domain ending popular with scammers."
+    },
+    "url_no_https": {
+      "category": "link",
+      "weight": 8,
+      "severity": "low",
+      "reason": "Link is not secure (http, not https)."
+    },
+    "url_many_subdomains": {
+      "category": "link",
+      "weight": 15,
+      "severity": "medium",
+      "reason": "Domain has many parts or hyphens to look official."
+    },
+    "url_official": {
+      "category": "safe_signal",
+      "weight": -20,
+      "severity": "safe",
+      "reason": "Link goes to a known official domain."
+    }
+  },
+  "combo_rules": [
+    {
+      "id": "combo_brand_fake_link",
+      "category": "combo",
+      "weight": 45,
+      "severity": "critical",
+      "reason": "Trusted name used together with a risky link.",
+      "all_of": [
+        [
+          "org_mention"
+        ],
+        [
+          "url_shortener",
+          "url_ip_host",
+          "url_punycode",
+          "url_lookalike",
+          "url_suspicious_tld",
+          "url_many_subdomains"
+        ]
+      ]
+    },
+    {
+      "id": "combo_link_sensitive",
+      "category": "combo",
+      "weight": 40,
+      "severity": "critical",
+      "reason": "A link combined with a request for data, codes or payment.",
+      "all_of": [
+        [
+          "url_present"
+        ],
+        [
+          "credential_request",
+          "data_update_request",
+          "otp_share_request",
+          "fee_payment",
+          "refund_lure"
+        ]
+      ],
+      "none_of": [
+        "url_official"
+      ]
+    },
+    {
+      "id": "combo_pressure",
+      "category": "combo",
+      "weight": 20,
+      "severity": "high",
+      "reason": "Pressure (urgency or threat) combined with a request to act.",
+      "all_of": [
+        [
+          "urgency_phrase",
+          "threat_phrase"
+        ],
+        [
+          "url_present",
+          "credential_request",
+          "data_update_request",
+          "otp_share_request",
+          "fee_payment",
+          "contact_redirect"
+        ]
+      ]
+    }
+  ],
+  "url_data": {
+    "shorteners": [
+      "bit.ly",
+      "t.ly",
+      "tinyurl.com",
+      "cutt.ly",
+      "is.gd",
+      "rb.gy",
+      "shorturl.at",
+      "goo.gl",
+      "ow.ly",
+      "t.co",
+      "rebrand.ly",
+      "tiny.cc",
+      "s.id",
+      "v.gd",
+      "buff.ly",
+      "shorte.st",
+      "bl.ink",
+      "lnkd.in",
+      "tiny.one",
+      "u.to",
+      "x.co",
+      "qr.ae",
+      "surl.li",
+      "linktr.ee",
+      "bit.do",
+      "urlz.fr",
+      "short.gy",
+      "gg.gg"
+    ],
+    "suspicious_tlds": [
+      "xyz",
+      "top",
+      "cc",
+      "me",
+      "info",
+      "click",
+      "live",
+      "online",
+      "site",
+      "shop",
+      "icu",
+      "buzz",
+      "vip",
+      "work",
+      "support",
+      "cfd",
+      "sbs",
+      "rest",
+      "fun",
+      "monster",
+      "cyou",
+      "tk",
+      "ml",
+      "ga",
+      "cf",
+      "gq",
+      "pw",
+      "ws",
+      "link",
+      "best",
+      "today",
+      "services",
+      "help",
+      "center",
+      "app",
+      "co",
+      "store",
+      "life",
+      "lol",
+      "quest"
+    ],
+    "multi_part_suffixes": [
+      "com.sa",
+      "gov.sa",
+      "edu.sa",
+      "net.sa",
+      "org.sa",
+      "med.sa",
+      "sch.sa",
+      "co.uk",
+      "org.uk",
+      "com.eg",
+      "gov.eg",
+      "com.kw",
+      "gov.kw",
+      "gov.ae",
+      "co.ae",
+      "com.qa",
+      "gov.qa",
+      "com.bh",
+      "gov.bh",
+      "com.om",
+      "gov.om",
+      "com.jo",
+      "gov.jo"
+    ],
+    "official_suffixes": [
+      "gov.sa",
+      "edu.sa",
+      "gov.ae",
+      "gov.kw",
+      "gov.qa",
+      "gov.bh",
+      "gov.om"
+    ],
+    "official_domains": [
+      "absher.sa",
+      "my.gov.sa",
+      "nafath.sa",
+      "najiz.sa",
+      "qiwa.sa",
+      "mudad.com.sa",
+      "spl.com.sa",
+      "splonline.com.sa",
+      "aramex.com",
+      "smsaexpress.com",
+      "naqelexpress.com",
+      "dhl.com",
+      "fedex.com",
+      "alrajhibank.com.sa",
+      "alrajhi.com.sa",
+      "alahli.com",
+      "snb.com",
+      "riyadbank.com",
+      "sab.com",
+      "alinma.com",
+      "bankalbilad.com",
+      "alfransi.com.sa",
+      "bankaljazira.com",
+      "anb.com.sa",
+      "stc.com.sa",
+      "stcpay.com.sa",
+      "mobily.com.sa",
+      "zain.com",
+      "sa.zain.com",
+      "mada.com.sa",
+      "sama.gov.sa",
+      "noon.com",
+      "amazon.sa",
+      "amazon.com",
+      "jarir.com",
+      "namshi.com",
+      "extra.com",
+      "hungerstation.com",
+      "jahez.net",
+      "paypal.com",
+      "apple.com",
+      "microsoft.com",
+      "google.com",
+      "netflix.com",
+      "tabby.ai",
+      "tamara.co",
+      "jadarat.sa",
+      "sehhaty.sa",
+      "tawakkalna.sa",
+      "ehsan.sa"
+    ],
+    "brands": {
+      "absher": [
+        "absher",
+        "abshr",
+        "absheer"
+      ],
+      "nafath": [
+        "nafath",
+        "nafaz",
+        "nafat"
+      ],
+      "tawakkalna": [
+        "tawakkalna",
+        "tawakalna"
+      ],
+      "najiz": [
+        "najiz"
+      ],
+      "qiwa": [
+        "qiwa"
+      ],
+      "moi": [
+        "moi"
+      ],
+      "saher": [
+        "saher",
+        "sahir"
+      ],
+      "zatca": [
+        "zatca",
+        "zakat"
+      ],
+      "spl": [
+        "spl",
+        "splonline",
+        "saudipost",
+        "saudi-post",
+        "sp-post"
+      ],
+      "aramex": [
+        "aramex",
+        "aramx",
+        "armex"
+      ],
+      "smsa": [
+        "smsa",
+        "smsaexpress"
+      ],
+      "naqel": [
+        "naqel"
+      ],
+      "dhl": [
+        "dhl"
+      ],
+      "alrajhi": [
+        "alrajhi",
+        "rajhi",
+        "alrajhibank"
+      ],
+      "alahli": [
+        "alahli",
+        "ahli",
+        "snb"
+      ],
+      "riyadbank": [
+        "riyadbank",
+        "riyad"
+      ],
+      "sab": [
+        "sabb",
+        "sab"
+      ],
+      "alinma": [
+        "alinma",
+        "inma"
+      ],
+      "albilad": [
+        "albilad",
+        "bankalbilad",
+        "bilad"
+      ],
+      "alfransi": [
+        "alfransi",
+        "fransi"
+      ],
+      "stc": [
+        "stc",
+        "stcpay",
+        "mystc"
+      ],
+      "mobily": [
+        "mobily"
+      ],
+      "zain": [
+        "zain"
+      ],
+      "mada": [
+        "mada"
+      ],
+      "paypal": [
+        "paypal"
+      ],
+      "apple": [
+        "apple",
+        "icloud",
+        "appleid"
+      ],
+      "amazon": [
+        "amazon"
+      ],
+      "netflix": [
+        "netflix"
+      ],
+      "tamara": [
+        "tamara"
+      ],
+      "tabby": [
+        "tabby"
+      ]
+    }
+  }
+}
