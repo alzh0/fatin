@@ -30,7 +30,7 @@ message ─► normalize (Arabic letters, digits, tashkeel, tatweel, zero-width 
         ├─► rules + link engine ──► rule score + highlighted spans + reasons
         └─► AI text classifier ───► scam probability + strongest cues
                      ▼
-        risk score = 0.7 × classifier + 0.3 × rules, then safety floors
+        risk score = 0.55 × classifier + 0.45 × rules, then safety floors
         (a critical sign such as an OTP request ⇒ at least 70; only official links ⇒ at most 30)
                      ▼
         verdict: < 35 safe · 35–64 suspicious · ≥ 65 scam   +  Arabic explanation and tips
@@ -50,18 +50,42 @@ background alerts). Parity tests check all three give the same results.
 
 ## Results
 
-Held-out test set: **1,102 messages** never used in training (train: 4,161).
+Held-out test set: **1,118 messages** never used in training (train: 5,770).
 
 | | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|---|
-| Rules only | 86.8% | 91.4% | 72.4% | 80.8% |
-| Classifier only | 91.2% | 87.1% | 90.6% | 88.8% |
-| **«فَطِن» (combined)** | **97.2%** | **94.4%** | **98.6%** | **96.4%** |
+| Rules only | 86.9% | 91.5% | 72.6% | 81.0% |
+| Classifier only | 92.7% | 85.5% | 97.5% | 91.1% |
+| **«فَطِن» (combined)** | **97.0%** | **94.8%** | **97.5%** | **96.1%** |
 
-Combined, by source: Saudi smishing 97.4% accuracy (100% of scams caught), our Gulf/Saudi hand-written set 96.5%
-(100% caught), English UCI SMS 97.0%. Out of 424 scams, 418 were flagged; out of 678 safe messages, 25 were flagged.
+Combined, by source: Saudi smishing 97.4%, our Gulf/Saudi hand-written set 97.3%, English UCI SMS 96.4%.
+Out of 431 scams, 420 were flagged; out of 687 safe messages, 23 were flagged.
 
 ![Confusion matrix](docs/confusion_matrix.png)
+
+### Context tests (does it understand the situation, not just the words?)
+
+The public datasets are mostly SMS with links, so we also test the hard cases: a real sign-in code email that says
+"never share this code" vs. a friend asking you to forward a code, "send your IBAN so I can pay you back" vs.
+"send your card PIN, quickly", normal chats about banks and passwords vs. "new number" relatives and fake officials.
+We wrote ~1,600 made-up training messages in pairs like these (`data/handwritten/build_context_train.py` and
+`data/handwritten/extra/`), and three separate test sets in `data/context_eval/` that are never trained on.
+Training messages too close to any test message are dropped automatically.
+
+| Test set | Before the context work | Now |
+|---|---|---|
+| Set 1 (96 messages) | 82.3% (37/44 scams, 10/52 false alarms) | 97.9% (44/44, 2/52) |
+| Set 2 (39 messages) | 87.2% (17/20, 2/19) | 94.9% (20/20, 2/19) |
+| **Set 3 (90 messages, written last by a separate writer, only scored once)** | – | **98.9% (44/45, 0/45)** |
+
+Honesty notes: sets 1 and 2 were looked at while fixing mistakes, so set 3 is the clean number. All three sets are
+made up, so real messages may be harder.
+
+**We also tried a small on-device AI language model** (multilingual MiniLM, cut to a 40k-word Arabic/English
+vocabulary, fine-tuned, int8 ONNX, 36 MB; `model/train_tx.py`, Android code in `TxModel.java` / `TxTokenizer.java`).
+On set 3 it scored 90.0% (44/45 scams, but 8/45 false alarms, mostly normal chats), and averaging it with the word
+model scored 97.8%. The word model was more accurate and 36 MB smaller, so the app ships the word model. The AI
+model stays in the repo as an option (`gradlew assembleDebug -PcontextModel`) for when we have more real data.
 
 **Messy messages** ([docs/robustness.md](docs/robustness.md)): scams with typos, emoji, stretched letters,
 diacritics, zero-width characters, Arabic digits, `hxxp://bit[.]ly` style links or mixed case are still
@@ -119,7 +143,8 @@ scripts/    asset sync and logo generation
 
 | Source | What | License |
 |---|---|---|
-| Hand-written set (`data/handwritten`) | 172 Saudi/Gulf Arabic and English messages written by us, based on scams publicly reported in Saudi Arabia | ours |
+| Hand-written set (`data/handwritten`) | 220 Saudi/Gulf Arabic and English messages written by us, based on scams publicly reported in Saudi Arabia | ours |
+| Context training set (`data/handwritten/build_context_train.py`, `extra/`) | ~1,600 made-up messages in "same words, opposite situation" pairs | ours |
 | [Saudi Arabic smishing dataset](https://github.com/mahaalqahtani1/Smishing-Detection-for-Saudi-Arabic-SMS) | synthetic Saudi Arabic SMS (smishing + legitimate) | no license stated: cited, used for research only |
 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) | English SMS spam/ham | CC BY 4.0 |
 

@@ -31,33 +31,45 @@ public final class FatinApp {
         return engine;
     }
 
-    private static volatile TxModel txModel;
+    private static volatile FatinEngine.ProbSource txModel;
     private static volatile String txParams;
 
     /** Loads the on-device context model in the background (about a second). Until it is ready,
      *  or if this phone can't run it, the word model is used, so checks never wait or fail. */
     private static void loadContextModel(Context app, FatinEngine eng) {
-        new Thread(() -> {
+        // Only builds made with -PcontextModel ship the model (and ONNX Runtime).
+        try (InputStream probe = app.getAssets().open("tx/fatin_tx_params.json")) {
+            // present
+        } catch (Exception notShipped) {
+            return;
+        }
+        new Thread(() -> TxLoader.load(app, eng), "fatin-tx-load").start();
+    }
+
+    /** Kept in its own class so builds without ONNX Runtime never load it. */
+    private static final class TxLoader {
+        static void load(Context app, FatinEngine eng) {
             try (InputStream vocab = app.getAssets().open("tx/fatin_vocab.txt")) {
                 long t0 = System.currentTimeMillis();
                 TxModel m = new TxModel(readBytes(app, "tx/fatin_tx.int8.onnx"), vocab);
                 String prm = readAsset(app, "tx/fatin_tx_params.json");
                 m.prob("warm up");
-                txModel = m;
+                FatinEngine.ProbSource src = m::prob;
                 txParams = prm;
-                eng.setContextModel(m::prob, prm);
+                txModel = src;
+                eng.setContextModel(src, prm);
                 android.util.Log.d("Fatin", "context model ready in " + (System.currentTimeMillis() - t0) + " ms");
             } catch (Throwable e) {
                 android.util.Log.w("Fatin", "context model unavailable, using word model", e);
             }
-        }, "fatin-tx-load").start();
+        }
     }
 
     /** Scam probability from the context model, or -1 if it isn't loaded. */
     static float txProb(String text) {
-        TxModel m = txModel;
+        FatinEngine.ProbSource m = txModel;
         if (m == null) return -1f;
-        try { return m.prob(text); } catch (Exception e) { return -1f; }
+        try { return (float) m.prob(text); } catch (Exception e) { return -1f; }
     }
 
     static String txParams() { return txModel == null ? "" : txParams; }

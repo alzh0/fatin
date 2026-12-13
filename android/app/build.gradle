@@ -39,16 +39,22 @@ tasks.register('syncWebAssets', Copy) {
     }
     into("${projectDir}/src/main/assets/www")
 }
-// The on-device context model (model/train_tx.py) goes into assets/tx.
+// Optional on-device context model (model/train_tx.py). On our held-out tests the word model
+// was more accurate, so it is OFF by default. Build with:  gradlew assembleDebug -PcontextModel
+def withContextModel = project.hasProperty('contextModel')
 tasks.register('syncContextModel', Copy) {
     from("${rootDir}/../model/tx") {
         include 'fatin_tx.int8.onnx', 'fatin_vocab.txt', 'fatin_tx_params.json'
     }
     into("${projectDir}/src/main/assets/tx")
 }
-preBuild.dependsOn syncWebAssets, syncContextModel
+tasks.register('dropContextModel', Delete) {
+    delete "${projectDir}/src/main/assets/tx"
+}
+preBuild.dependsOn syncWebAssets, (withContextModel ? syncContextModel : dropContextModel)
 
 dependencies {
     // ONNX Runtime runs the context model on the phone's CPU, offline (MIT licence).
-    implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0'
+    if (withContextModel) implementation 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0'
+    else compileOnly 'com.microsoft.onnxruntime:onnxruntime-android:1.22.0'
 }
