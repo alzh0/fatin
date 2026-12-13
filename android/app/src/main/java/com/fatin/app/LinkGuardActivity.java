@@ -135,6 +135,23 @@ public class LinkGuardActivity extends Activity {
     }
 
     /** Hands the link to a real browser (never back to us). */
+    private static final String[] KNOWN_BROWSERS = {
+            "com.android.chrome", "com.sec.android.app.sbrowser", "org.mozilla.firefox",
+            "com.microsoft.emmx", "com.brave.browser", "com.opera.browser"};
+
+    /** Last resort: open the link directly in the first installed well-known browser. */
+    private void openKnownBrowser() {
+        for (String pkg : KNOWN_BROWSERS) {
+            try {
+                Intent v = new Intent(Intent.ACTION_VIEW, uri).addCategory(Intent.CATEGORY_BROWSABLE)
+                        .setPackage(pkg).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+                startActivity(v);
+                return;
+            } catch (Exception ignored) { }
+        }
+        android.util.Log.e("Fatin", "no browser installed for " + uri);
+    }
+
     private void openInBrowser() {
         Intent view = new Intent(Intent.ACTION_VIEW, uri).addCategory(Intent.CATEGORY_BROWSABLE);
         PackageManager pm = getPackageManager();
@@ -142,7 +159,9 @@ public class LinkGuardActivity extends Activity {
         List<ResolveInfo> browsers = new ArrayList<>();
         for (ResolveInfo ri : all) if (!getPackageName().equals(ri.activityInfo.packageName)) browsers.add(ri);
         try {
-            if (browsers.size() == 1 || hasPreferred(browsers)) {
+            if (browsers.isEmpty()) {
+                openKnownBrowser();
+            } else if (browsers.size() == 1 || hasPreferred(browsers)) {
                 ResolveInfo pick = hasPreferred(browsers) ? preferred(browsers) : browsers.get(0);
                 view.setComponent(new ComponentName(pick.activityInfo.packageName, pick.activityInfo.name));
                 view.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
@@ -155,7 +174,8 @@ public class LinkGuardActivity extends Activity {
                 startActivity(chooser);
             }
         } catch (Exception e) {
-            android.util.Log.e("Fatin", "no browser", e);
+            android.util.Log.e("Fatin", "browser hand-off failed, trying known browsers", e);
+            openKnownBrowser();
         }
         finish();
     }

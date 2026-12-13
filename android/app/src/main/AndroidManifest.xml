@@ -6,6 +6,27 @@
     <!-- Read incoming SMS on the device to check them (demo build; see SmsReceiver for Play limits). -->
     <uses-permission android:name="android.permission.RECEIVE_SMS" />
 
+    <!-- Android 11+ hides other apps unless declared. The link guard needs to see the real browsers
+         to hand a link on; without this it found none and showed an empty "open with" sheet. -->
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="https" />
+        </intent>
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <category android:name="android.intent.category.BROWSABLE" />
+            <data android:scheme="http" />
+        </intent>
+        <package android:name="com.android.chrome" />
+        <package android:name="com.sec.android.app.sbrowser" />
+        <package android:name="org.mozilla.firefox" />
+        <package android:name="com.microsoft.emmx" />
+        <package android:name="com.brave.browser" />
+        <package android:name="com.opera.browser" />
+    </queries>
+
     <application
         android:allowBackup="false"
         android:icon="@mipmap/ic_launcher"
