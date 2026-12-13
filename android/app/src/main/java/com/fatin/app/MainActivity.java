@@ -136,6 +136,9 @@ public class MainActivity extends Activity {
     }
 
     /** window.FatinAndroid.* — called from js/app.js */
+    private static final java.util.regex.Pattern LINK = java.util.regex.Pattern.compile(
+            "(https?://|www\\.|\\b[a-z0-9-]+\\.(com|net|org|sa|info|top|xyz|link|ly|me|io|co)\\b)", java.util.regex.Pattern.CASE_INSENSITIVE);
+
     private class Bridge {
         /** The page picked light or dark: match the status and navigation bars to it. */
         @JavascriptInterface
@@ -179,29 +182,18 @@ public class MainActivity extends Activity {
             simulateFrom("رسائل (تجربة)", text);
         }
 
-        /** Opens Default apps so the user can pick «فَطِن» as browser (link guard). */
+        /** The text on the clipboard if it holds a link, else "". Read only while «فَطِن» is open. */
         @JavascriptInterface
-        public boolean isLinkGuardOn() {
-            int st = getPackageManager().getComponentEnabledSetting(new ComponentName(MainActivity.this, LinkGuardActivity.class));
-            return st == PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
-        }
-
-        /** The link guard only handles links after the user turns it on here; off by default. */
-        @JavascriptInterface
-        public void setLinkGuard(boolean on) {
-            getPackageManager().setComponentEnabledSetting(
-                    new ComponentName(MainActivity.this, LinkGuardActivity.class),
-                    on ? PackageManager.COMPONENT_ENABLED_STATE_ENABLED : PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
-                    PackageManager.DONT_KILL_APP);
-            if (on) runOnUiThread(this::openLinkGuardSettings);
-        }
-
-        @JavascriptInterface
-        public void openLinkGuardSettings() {
+        public String getClipboardLink() {
             try {
-                startActivity(new Intent(Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS));
+                android.content.ClipboardManager cm = (android.content.ClipboardManager) getSystemService(CLIPBOARD_SERVICE);
+                if (cm == null || !cm.hasPrimaryClip() || cm.getPrimaryClip().getItemCount() == 0) return "";
+                CharSequence t = cm.getPrimaryClip().getItemAt(0).coerceToText(MainActivity.this);
+                if (t == null) return "";
+                String s = t.toString().trim();
+                return s.length() < 2000 && LINK.matcher(s).find() ? s : "";
             } catch (Exception e) {
-                startActivity(new Intent(Settings.ACTION_SETTINGS));
+                return "";
             }
         }
 

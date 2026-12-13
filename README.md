@@ -17,8 +17,8 @@ warning signs, explains each one in plain Arabic, and says what to do now.
 |---|---|
 | Paste a message and check it, with highlights, explanation and tips | Android app and web app |
 | **Automatic alerts**: reads incoming SMS, WhatsApp and email (Gmail, Outlook, …) notifications on the device and shows a heads-up warning on scams | Android app |
-| Share a message to «فَطِن», or select text and pick «فَطِن» from the menu | Android app |
-| **Link guard**: set «فَطِن» as the default browser and every tapped link is checked first; risky links get a warning in Arabic, safe ones open straight away | Android app |
+| Share a message or a link to «فَطِن», or select text and pick «فَطِن» from the menu | Android app |
+| **Copied link check**: copy a link anywhere, open «فَطِن», and it offers to check it | Android app |
 | On-device stats: messages checked, scams caught, latest alerts | Android app and web app |
 | Arabic interface (RTL) with an English toggle; light and dark mode that follow the phone | Both |
 | Works in airplane mode; the message never leaves the phone | Both |

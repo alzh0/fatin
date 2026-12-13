@@ -160,9 +160,10 @@ textarea::placeholder { color: var(--muted); }
 .segmented button { padding: 0 8px; font-size: 16px; background: var(--raised); border-color: transparent; }
 .segmented button:hover { background: var(--hover); }
 .sent-note { margin-top: 8px; font-size: 14px; color: var(--accent); }
-.row-link { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
-.row-link .hint { flex: 1; }
-.row-link button { flex: none; }
+.clip { display: flex; align-items: center; gap: 16px; padding-block: 16px; border-color: var(--accent); background: var(--accent-soft); }
+.clip-text { flex: 1; min-width: 0; }
+.clip-link { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; unicode-bidi: plaintext; text-align: start; }
+.clip button { flex: none; }
 
 /* Demo messages */
 .demos { margin-top: 16px; }
