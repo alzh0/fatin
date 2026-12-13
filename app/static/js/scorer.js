@@ -23,19 +23,41 @@
   }
 
   const VERDICT_TEXT = {
-    scam: { label: "Scam", summary: "This message shows strong signs of a scam. Do not click, reply, call or share anything." },
-    suspicious: { label: "Suspicious", summary: "This message has some warning signs. Verify it through the official app or number before you act." },
-    safe: { label: "Looks safe", summary: "No strong warning signs found. Stay careful: never share codes or passwords, even with people you trust." },
+    en: {
+      scam: { label: "Scam", summary: "This message shows strong signs of a scam. Do not click, reply, call or share anything." },
+      suspicious: { label: "Suspicious", summary: "This message has some warning signs. Verify it through the official app or number before you act." },
+      safe: { label: "Looks safe", summary: "No strong warning signs found. Stay careful: never share codes or passwords, even with people you trust." },
+    },
+    ar: {
+      scam: { label: "احتيال", summary: "هذه الرسالة فيها علامات احتيال قوية. لا تضغط على أي رابط، ولا ترد، ولا تتصل، ولا تشارك أي شيء." },
+      suspicious: { label: "مشبوهة", summary: "هذه الرسالة فيها بعض علامات الخطر. تحقق منها عبر التطبيق أو الرقم الرسمي قبل أن تتصرف." },
+      safe: { label: "تبدو آمنة", summary: "لم نجد علامات خطر قوية. ومع ذلك: لا تشارك الرموز أو كلمات المرور مع أي أحد، حتى لو كان شخصاً تثق فيه." },
+    },
   };
 
   const GENERAL_TIPS = {
-    scam: ["Do not open the link or call the number in the message.", "Block the sender and delete the message.", "If you already shared a code or card details, call your bank immediately and report it to the bank's fraud line."],
-    suspicious: ["Do not use the link in the message; open the official app or website yourself.", "Call the organization on its official number to confirm."],
-    safe: ["Never share one-time codes, passwords or card details with anyone."],
+    en: {
+      scam: ["Do not open the link or call the number in the message.", "Block the sender and delete the message.", "If you already shared a code or card details, call your bank immediately and report it to the bank's fraud line."],
+      suspicious: ["Do not use the link in the message; open the official app or website yourself.", "Call the organization on its official number to confirm."],
+      safe: ["Never share one-time codes, passwords or card details with anyone."],
+    },
+    ar: {
+      scam: ["لا تفتح الرابط ولا تتصل بالرقم الموجود في الرسالة.", "احظر المرسل واحذف الرسالة.", "إذا شاركت رمزاً أو بيانات بطاقتك، اتصل ببنكك فوراً وبلّغ عن عملية احتيال."],
+      suspicious: ["لا تستخدم الرابط الموجود في الرسالة، وافتح التطبيق أو الموقع الرسمي بنفسك.", "اتصل بالجهة على رقمها الرسمي للتأكد."],
+      safe: ["لا تشارك رموز التحقق أو كلمات المرور أو بيانات البطاقة مع أي أحد."],
+    },
   };
 
+  function localizeCat(cat, lang) {
+    if (!cat) return {};
+    if (lang !== "ar") return { title: cat.title, explanation: cat.explanation, tip: cat.tip };
+    return { title: cat.title_ar || cat.title, explanation: cat.explanation_ar || cat.explanation, tip: cat.tip_ar || cat.tip };
+  }
+
   /** Build the full report shown in the UI. */
-  function buildReport(text, ruleResult, clf, params, categories) {
+  function buildReport(text, ruleResult, clf, params, categories, lang) {
+    lang = lang === "en" ? "en" : "ar";
+    const reasonOf = (h) => (lang === "ar" && h.reason_ar) || h.reason;
     const hits = ruleResult.hits;
     const res = combine(clf.prob, hits, params);
     // group hits by category -> one warning card per category (most severe first)
@@ -45,20 +67,20 @@
       if (!byCat.has(h.category)) byCat.set(h.category, { category: h.category, weight: 0, reasons: [], spans: [] });
       const g = byCat.get(h.category);
       g.weight = Math.max(g.weight, h.weight);
-      if (!g.reasons.includes(h.reason)) g.reasons.push(h.reason);
+      if (!g.reasons.includes(reasonOf(h))) g.reasons.push(reasonOf(h));
       g.spans.push(...h.spans);
     }
     const warnings = [...byCat.values()]
       .filter((g) => g.category !== "safe_signal")
       .sort((a, b) => b.weight - a.weight)
-      .map((g) => Object.assign(g, categories[g.category]));
-    const reassurances = byCat.has("safe_signal") ? [Object.assign(byCat.get("safe_signal"), categories.safe_signal)] : [];
+      .map((g) => Object.assign(g, localizeCat(categories[g.category], lang)));
+    const reassurances = byCat.has("safe_signal") ? [Object.assign(byCat.get("safe_signal"), localizeCat(categories.safe_signal, lang))] : [];
 
     // highlight spans (merge overlaps, keep the strongest category per span)
     const spans = [];
     for (const h of hits) {
       if (h.weight <= 0) continue;
-      for (const [s, e] of h.spans) spans.push({ s, e, category: h.category, reason: h.reason, weight: h.weight });
+      for (const [s, e] of h.spans) spans.push({ s, e, category: h.category, reason: reasonOf(h), weight: h.weight });
     }
     spans.sort((a, b) => a.s - b.s || b.e - a.e);
     const merged = [];
@@ -73,11 +95,12 @@
 
     const tips = [];
     for (const w of warnings.slice(0, 3)) if (w.tip && !tips.includes(w.tip)) tips.push(w.tip);
-    for (const t of GENERAL_TIPS[res.verdict]) if (!tips.includes(t)) tips.push(t);
+    for (const t of GENERAL_TIPS[lang][res.verdict]) if (!tips.includes(t)) tips.push(t);
 
     return Object.assign(res, {
-      label: VERDICT_TEXT[res.verdict].label,
-      summary: VERDICT_TEXT[res.verdict].summary,
+      lang,
+      label: VERDICT_TEXT[lang][res.verdict].label,
+      summary: VERDICT_TEXT[lang][res.verdict].summary,
       warnings,
       reassurances,
       highlights: merged,
@@ -87,7 +110,7 @@
     });
   }
 
-  const api = { combine, buildReport };
+  const api = { combine, buildReport, VERDICT_TEXT };
   root.FatinScorer = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof self !== "undefined" ? self : this);

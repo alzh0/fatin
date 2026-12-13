@@ -1,0 +1,242 @@
+/* فَطِن phone web app: UI glue. All analysis runs locally in the browser. */
+(function () {
+  "use strict";
+  const $ = (id) => document.getElementById(id);
+  const state = { engine: null, clf: null, categories: null };
+
+  const I18N = {
+    ar: {
+      tagline: "كاشف رسائل الاحتيال", badge: "على جهازك · خاص", badgeTitle: "كل التحليل يتم على هذا الجهاز. لا يتم رفع أي شيء.",
+      inputLabel: "الصق الرسالة (SMS أو واتساب أو بريد). عربي أو إنجليزي.", placeholder: "الصق الرسالة هنا…",
+      check: "افحص الرسالة", paste: "لصق", clear: "مسح", demos: "جرّب رسالة تجريبية",
+      hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
+      hTips: "ماذا تفعل الآن؟", hTech: "كيف قرر «فَطِن»؟", hHow: "كيف يعمل؟",
+      how1: "<b>محرك القواعد والروابط</b> يكتشف طلب رموز التحقق، وطلب البطاقة أو كلمة المرور، والاستعجال، والتهديد، والجوائز، والرسوم المزيفة، واحتيال الوظائف، والروابط المختصرة أو المقلدة.",
+      how2: "<b>مصنّف نصوص بالذكاء الاصطناعي</b> (TF-IDF + Logistic Regression) مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً.",
+      how3: "يتم دمجهما في <b>درجة خطر</b> واحدة. كل شيء يعمل داخل التطبيق، حتى في وضع الطيران.",
+      footer: "رسالتك لا تغادر جهازك أبداً. «فَطِن» أداة مساعدة وليست ضماناً. إذا شككت، تواصل مع الجهة عبر تطبيقها الرسمي.",
+      timing: (ms) => `درجة الخطر · تم التحليل على جهازك خلال ${ms} ملي ثانية`,
+      noWarnTitle: "لم نجد علامات خطر", noWarnBody: "محرك القواعد لم يجد أنماط احتيال معروفة في هذه الرسالة.",
+      tClf: "احتمال الاحتيال حسب المصنّف", tRules: "درجة محرك القواعد", tFinal: "الدرجة النهائية",
+      tFinalHow: (w) => `${w}% مصنّف + ${100 - w}% قواعد (+ حدود أمان)`, tCues: "أقوى مؤشرات المصنّف", tLink: "الرابط", tChecks: "الفحوصات", tNoLinks: "لا توجد روابط",
+      loadErr: "تعذر تحميل الكاشف: ",
+    },
+    en: {
+      tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.",
+      inputLabel: "Paste a message (SMS, WhatsApp, email). Arabic or English.", placeholder: "Paste the message here…",
+      check: "Check message", paste: "Paste", clear: "Clear", demos: "Try a demo message",
+      hMessage: "Message", hint: "Highlighted parts are warning signs. Tap one to see why.", hWhy: "Why", hReassure: "Reassuring signs",
+      hTips: "What to do now", hTech: "How «فَطِن» decided", hHow: "How it works",
+      how1: "<b>Rules &amp; link engine</b> spots OTP requests, card/password requests, urgency, threats, prizes, fake fees, job scams and look-alike or shortened links.",
+      how2: "<b>AI text classifier</b> (TF-IDF + Logistic Regression, trained on Saudi/Gulf Arabic and English messages) estimates the scam probability.",
+      how3: "Both are combined into one <b>risk score</b>. Everything runs inside this app, even in airplane mode.",
+      footer: "Your message never leaves this device. «فَطِن» is a decision aid, not a guarantee. When in doubt, contact the organization through its official app.",
+      timing: (ms) => `Risk score · analyzed on this device in ${ms} ms`,
+      noWarnTitle: "No warning signs found", noWarnBody: "The rules engine did not find known scam patterns in this message.",
+      tClf: "AI classifier scam probability", tRules: "Rules engine score", tFinal: "Final score",
+      tFinalHow: (w) => `${w}% classifier + ${100 - w}% rules (+ safety floors)`, tCues: "Strongest AI cues", tLink: "Link", tChecks: "Checks", tNoLinks: "No links found",
+      loadErr: "Could not load the detector: ",
+    },
+  };
+  let lang = localStorage.getItem("fatin-lang") || "ar";
+  const T = (k) => I18N[lang][k];
+  let lastDemos = [];
+  let lastText = null;
+
+  function applyLang() {
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+    document.querySelectorAll("[data-i18n]").forEach((el) => (el.textContent = T(el.dataset.i18n)));
+    document.querySelectorAll("[data-i18n-html]").forEach((el) => (el.innerHTML = T(el.dataset.i18nHtml)));
+    document.querySelectorAll("[data-i18n-placeholder]").forEach((el) => (el.placeholder = T(el.dataset.i18nPlaceholder)));
+    document.querySelectorAll("[data-i18n-title]").forEach((el) => (el.title = T(el.dataset.i18nTitle)));
+    $("langBtn").textContent = lang === "ar" ? "EN" : "عربي";
+    if (lastDemos.length) renderDemos(lastDemos);
+    if (lastText && !$("result").classList.contains("hidden")) render(lastText, analyze(lastText));
+  }
+
+  function sevFromWeight(w) {
+    return w >= 45 ? "critical" : w >= 25 ? "high" : w >= 12 ? "medium" : "low";
+  }
+
+  async function loadJSON(url) {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error("Failed to load " + url);
+    return r.json();
+  }
+
+  async function init() {
+    try {
+      const [rules, model, demos] = await Promise.all([loadJSON("rules/fatin_rules.json"), loadJSON("model/fatin_model.json"), loadJSON("demo/demo_messages.json")]);
+      state.engine = new FatinRules.RulesEngine(rules);
+      state.clf = new FatinClassifier.Classifier(model);
+      state.categories = rules.categories;
+      $("modelInfo").textContent = `Model ${model.format} · ${Object.keys(model.features).length.toLocaleString()} features · trained ${model.created} · rules v${rules.version}`;
+      renderDemos(demos);
+      $("checkBtn").disabled = !$("msg").value.trim();
+      window.fatinAnalyze = analyze; // used by the Android wrapper
+      const shared = new URLSearchParams(location.search).get("text");
+      if (shared) {
+        $("msg").value = shared;
+        run();
+      }
+    } catch (e) {
+      console.error(e);
+      $("modelInfo").textContent = T("loadErr") + e.message;
+    }
+  }
+
+  function analyze(text) {
+    const t0 = performance.now();
+    const ruleResult = state.engine.analyze(text);
+    const clf = state.clf.predict(text);
+    const report = FatinScorer.buildReport(text, ruleResult, clf, state.clf.params, state.categories, lang);
+    report.ms = performance.now() - t0;
+    return report;
+  }
+
+  function renderDemos(demos) {
+    lastDemos = demos;
+    const list = $("demoList");
+    list.innerHTML = "";
+    for (const d of demos) {
+      const b = document.createElement("button");
+      b.type = "button";
+      b.innerHTML = `${escapeHtml(lang === "ar" ? d.title_ar || d.title : d.title)}<small dir="auto">${escapeHtml(d.text.slice(0, 48))}…</small>`;
+      b.addEventListener("click", () => {
+        $("msg").value = d.text;
+        $("checkBtn").disabled = false;
+        run();
+      });
+      list.appendChild(b);
+    }
+  }
+
+  function escapeHtml(s) {
+    return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+  }
+
+  function run() {
+    const text = $("msg").value;
+    if (!text.trim() || !state.engine) return;
+    render(text, analyze(text));
+  }
+
+  function render(text, rep) {
+    lastText = text;
+    const res = $("result");
+    res.classList.remove("hidden", "v-safe", "v-suspicious", "v-scam");
+    res.classList.add("v-" + rep.verdict);
+    $("verdictPill").textContent = rep.label;
+    $("summary").textContent = rep.summary;
+    $("timing").textContent = T("timing")(rep.ms < 1 ? "<1" : Math.round(rep.ms));
+    animateScore(rep.score);
+
+    // highlighted message
+    let html = "";
+    let pos = 0;
+    rep.highlights.forEach((h, i) => {
+      html += escapeHtml(text.slice(pos, h.s));
+      html += `<mark class="sev-${sevFromWeight(h.weight)}" data-i="${i}" tabindex="0">${escapeHtml(text.slice(h.s, h.e))}</mark>`;
+      pos = h.e;
+    });
+    html += escapeHtml(text.slice(pos));
+    const box = $("highlighted");
+    box.innerHTML = html;
+    $("spanReason").classList.add("hidden");
+    box.querySelectorAll("mark").forEach((m) => {
+      const show = () => {
+        const h = rep.highlights[+m.dataset.i];
+        const r = $("spanReason");
+        r.textContent = h.reasons.join(" ");
+        r.classList.remove("hidden");
+      };
+      m.addEventListener("click", show);
+      m.addEventListener("keydown", (e) => e.key === "Enter" && show());
+    });
+
+    // warning cards
+    const wrap = $("warnings");
+    wrap.innerHTML = "";
+    if (!rep.warnings.length) wrap.innerHTML = `<div class="warn safe"><h3>${T("noWarnTitle")}</h3><p>${T("noWarnBody")}</p></div>`;
+    for (const w of rep.warnings) {
+      const div = document.createElement("div");
+      div.className = "warn sev-" + sevFromWeight(w.weight);
+      div.innerHTML = `<h3>${escapeHtml(w.title)}</h3><p>${escapeHtml(w.explanation)}</p><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`;
+      wrap.appendChild(div);
+    }
+    const rb = $("reassureBlock");
+    if (rep.reassurances.length && rep.verdict !== "scam") {
+      rb.classList.remove("hidden");
+      $("reassure").innerHTML = rep.reassurances.map((w) => `<div class="warn safe"><h3>${escapeHtml(w.title)}</h3><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul></div>`).join("");
+    } else rb.classList.add("hidden");
+
+    $("tips").innerHTML = rep.tips.map((t) => `<li>${escapeHtml(t)}</li>`).join("");
+
+    // technical details
+    const urls = rep.urls.length ? rep.urls.map((u) => `<tr><td dir="ltr"><code>${escapeHtml(u.host)}</code></td><td dir="ltr">${u.flags.filter((f) => f !== "url_present").join(", ") || "—"}</td></tr>`).join("") : `<tr><td colspan="2">${T("tNoLinks")}</td></tr>`;
+    const top = rep.classifier_top.filter((t) => t[1] > 0).slice(0, 6).map((t) => `<code>${escapeHtml(t[0].slice(2))}</code>`).join(" · ") || "—";
+    const w = Math.round(state.clf.params.w_classifier * 100);
+    $("techBody").innerHTML = `
+      <table>
+        <tr><td>${T("tClf")}</td><td dir="ltr"><b>${(rep.classifier_prob * 100).toFixed(1)}%</b></td></tr>
+        <tr><td>${T("tRules")}</td><td dir="ltr"><b>${rep.rule_score.toFixed(1)}</b> / 100</td></tr>
+        <tr><td>${T("tFinal")}</td><td><b>${rep.score}</b> = ${T("tFinalHow")(w)}</td></tr>
+        <tr><td>${T("tCues")}</td><td dir="auto">${top}</td></tr>
+      </table>
+      <table><tr><td><b>${T("tLink")}</b></td><td><b>${T("tChecks")}</b></td></tr>${urls}</table>`;
+
+    res.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  function animateScore(target) {
+    const arc = $("gaugeArc");
+    const C = 2 * Math.PI * 52;
+    arc.style.strokeDasharray = C;
+    arc.style.strokeDashoffset = C * (1 - target / 100);
+    const num = $("scoreNum");
+    const start = performance.now();
+    const step = (t) => {
+      const k = Math.min(1, (t - start) / 700);
+      num.textContent = Math.round(target * (1 - Math.pow(1 - k, 3)));
+      if (k < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  }
+
+  $("msg").addEventListener("input", () => ($("checkBtn").disabled = !$("msg").value.trim()));
+  $("checkBtn").addEventListener("click", run);
+  $("clearBtn").addEventListener("click", () => {
+    $("msg").value = "";
+    $("checkBtn").disabled = true;
+    $("result").classList.add("hidden");
+    $("msg").focus();
+  });
+  $("pasteBtn").addEventListener("click", async () => {
+    try {
+      const t = await navigator.clipboard.readText();
+      if (t) {
+        $("msg").value = t;
+        $("checkBtn").disabled = false;
+        run();
+      }
+    } catch (e) {
+      $("msg").focus();
+    }
+  });
+  $("msg").addEventListener("keydown", (e) => {
+    if (e.key === "Enter" && (e.ctrlKey || e.metaKey)) run();
+  });
+
+  $("langBtn").addEventListener("click", () => {
+    lang = lang === "ar" ? "en" : "ar";
+    localStorage.setItem("fatin-lang", lang);
+    applyLang();
+  });
+
+  if ("serviceWorker" in navigator && location.protocol !== "file:") {
+    navigator.serviceWorker.register("sw.js").catch((e) => console.warn("SW failed", e));
+  }
+  applyLang();
+  init();
+})();

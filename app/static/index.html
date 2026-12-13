@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>فَطِن – كاشف رسائل الاحتيال</title>
+  <meta name="description" content="Offline scam and phishing message checker for Arabic and English. Runs 100% on your device.">
+  <meta name="theme-color" content="#0b1020">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- All visible strings come from the I18N table in js/app.js (Arabic by default, English toggle). -->
+  <header class="top">
+    <div class="brand">
+      <img src="icons/icon.svg" alt="" class="logo">
+      <div>
+        <h1 lang="ar">فَطِن</h1>
+        <p class="tagline" data-i18n="tagline">كاشف رسائل الاحتيال</p>
+      </div>
+    </div>
+    <div class="top-right">
+      <span class="badge" id="offlineBadge" data-i18n-title="badgeTitle" title="">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V5l-8-3Zm-1 14-4-4 1.4-1.4L11 13.2l4.6-4.6L17 10l-6 6Z"/></svg>
+        <span data-i18n="badge">على جهازك · خاص</span>
+      </span>
+      <button id="langBtn" class="ghost lang-btn" type="button">EN</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="card input-card">
+      <label for="msg" class="label" data-i18n="inputLabel">الصق الرسالة (SMS أو واتساب أو بريد). عربي أو إنجليزي.</label>
+      <textarea id="msg" dir="auto" rows="6" data-i18n-placeholder="placeholder"></textarea>
+      <div class="actions">
+        <button id="checkBtn" class="primary" disabled data-i18n="check">افحص الرسالة</button>
+        <button id="pasteBtn" class="ghost" type="button" data-i18n="paste">لصق</button>
+        <button id="clearBtn" class="ghost" type="button" data-i18n="clear">مسح</button>
+      </div>
+      <details class="demos">
+        <summary data-i18n="demos">جرّب رسالة تجريبية</summary>
+        <div id="demoList" class="demo-list"></div>
+      </details>
+    </section>
+
+    <section id="result" class="card result hidden" aria-live="polite">
+      <div class="verdict-row">
+        <div class="gauge" id="gauge" dir="ltr">
+          <svg viewBox="0 0 120 120" aria-hidden="true">
+            <circle cx="60" cy="60" r="52" class="gauge-bg"/>
+            <circle cx="60" cy="60" r="52" class="gauge-fg" id="gaugeArc"/>
+          </svg>
+          <div class="gauge-num"><span id="scoreNum">0</span><small>/100</small></div>
+        </div>
+        <div class="verdict-text">
+          <span class="pill" id="verdictPill"></span>
+          <p id="summary"></p>
+          <p class="meta" id="timing"></p>
+        </div>
+      </div>
+
+      <h2 data-i18n="hMessage">الرسالة</h2>
+      <p class="hint" data-i18n="hint">الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.</p>
+      <div id="highlighted" class="highlighted" dir="auto"></div>
+      <div id="spanReason" class="span-reason hidden"></div>
+
+      <div id="warningsBlock">
+        <h2 data-i18n="hWhy">لماذا؟</h2>
+        <div id="warnings" class="warnings"></div>
+      </div>
+      <div id="reassureBlock" class="hidden">
+        <h2 data-i18n="hReassure">علامات مطمئنة</h2>
+        <div id="reassure" class="warnings"></div>
+      </div>
+
+      <h2 data-i18n="hTips">ماذا تفعل الآن؟</h2>
+      <ul id="tips" class="tips"></ul>
+
+      <details class="tech">
+        <summary data-i18n="hTech">كيف قرر «فَطِن»؟</summary>
+        <div id="techBody"></div>
+      </details>
+    </section>
+
+    <section class="card about">
+      <h2 data-i18n="hHow">كيف يعمل؟</h2>
+      <ol>
+        <li data-i18n-html="how1"></li>
+        <li data-i18n-html="how2"></li>
+        <li data-i18n-html="how3"></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer>
+    <p data-i18n="footer"></p>
+    <p class="small" id="modelInfo" dir="ltr"></p>
+  </footer>
+
+  <script src="js/rules.js"></script>
+  <script src="js/classifier.js"></script>
+  <script src="js/scorer.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

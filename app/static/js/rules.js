@@ -186,7 +186,7 @@
       const add = (id, meta, span) => {
         let h = hits.get(id);
         if (!h) {
-          h = { rule_id: id, category: meta.category, weight: meta.weight, severity: meta.severity, reason: meta.reason, spans: [], matches: [] };
+          h = { rule_id: id, category: meta.category, weight: meta.weight, severity: meta.severity, reason: meta.reason, reason_ar: meta.reason_ar || "", spans: [], matches: [] };
           hits.set(id, h);
         }
         if (span && !h.spans.some((x) => x[0] === span[0] && x[1] === span[1])) {

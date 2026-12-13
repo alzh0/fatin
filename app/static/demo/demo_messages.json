@@ -1,0 +1,12 @@
+[
+  {"id": 1, "title": "Fake bank alert (Gulf Arabic)", "title_ar": "تنبيه بنكي مزيف", "expected": "scam", "text": "مصرف الراجحي: عميلنا العزيز، حسابك بيتجمد خلال 24 ساعة بسبب عدم تحديث بياناتك. حدّث بياناتك الحين من هنا: http://alrajhi-update.top/login"},
+  {"id": 2, "title": "OTP theft call-back (Gulf Arabic)", "title_ar": "سرقة رمز التحقق بالاتصال", "expected": "scam", "text": "هلا، معك موظف خدمة العملاء في بنك الرياض. بيوصلك الحين رمز تحقق من البنك، عطني اياه عشان نلغي العملية المشبوهة على حسابك"},
+  {"id": 3, "title": "Genuine bank OTP", "title_ar": "رمز تحقق بنكي حقيقي", "expected": "safe", "text": "رمز التحقق الخاص بك هو 482916 لعملية شراء بقيمة 230 ريال لدى جرير. لا تشارك هذا الرمز مع أي شخص. مصرف الراجحي"},
+  {"id": 4, "title": "Fake Saudi Post delivery fee", "title_ar": "رسوم توصيل مزيفة من البريد السعودي", "expected": "scam", "text": "البريد السعودي: شحنتك معلقة بسبب عنوان غير مكتمل. ادفع 9 ريال رسوم إعادة التوصيل خلال ساعتين وإلا سيتم إرجاع الشحنة: https://bit.ly/spl-pay"},
+  {"id": 5, "title": "Genuine delivery update (English)", "title_ar": "تحديث شحنة حقيقي (إنجليزي)", "expected": "safe", "text": "SPL: Your shipment RR123456789SA is out for delivery today. Track it in the SPL app."},
+  {"id": 6, "title": "Fake Absher renewal (English)", "title_ar": "تجديد أبشر مزيف (إنجليزي)", "expected": "scam", "text": "Absher: Your iqama will expire in 2 days. Renew now to avoid a SAR 1000 penalty: http://absher-renew.xyz"},
+  {"id": 7, "title": "WhatsApp prize scam (Arabic)", "title_ar": "احتيال جائزة واتساب", "expected": "scam", "text": "مبروك! رقمك فاز بسحب موسم الرياض بجائزة 50,000 ريال 🎉 لاستلام الجائزة ارسل اسمك ورقم الآيبان على الواتساب 0533001122"},
+  {"id": 8, "title": "Family chat (Gulf Arabic)", "title_ar": "محادثة عائلية", "expected": "safe", "text": "يمه بكرة بمر عليكم الصبح، تبين شي من السوق؟ وقولي لأبوي إني بجيب له الدوا"},
+  {"id": 9, "title": "Job scam (English + WhatsApp)", "title_ar": "احتيال وظيفة (إنجليزي + واتساب)", "expected": "scam", "text": "Part-time job: earn 400 SAR per day from home by liking videos. No experience needed! Contact HR on WhatsApp: wa.me/966500001111"},
+  {"id": 10, "title": "'New number' money request (Arabic)", "title_ar": "طلب تحويل «رقمي الجديد»", "expected": "scam", "text": "السلام عليكم أخوي، هذا رقمي الجديد جوالي خربان. أنا عالق بالمطار، حول لي 2000 ريال على هالحساب ضروري وأرجعها لك بكرة"}
+]

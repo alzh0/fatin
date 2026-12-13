@@ -1,86 +1,134 @@
 {
   "version": 1,
-  "notes": "Single source of truth for the فَطِن rules engine. Loaded by rules/engine.py (Python: tests, training, evaluation) and app/static/js/rules.js (phone app). Patterns run on NORMALIZED, lower-cased text. Arabic letters in patterns are normalized at load time, so they can be written naturally. Use \\b for an ASCII word boundary; it is rewritten to a portable lookaround in both engines.",
+  "notes": "Single source of truth for the فَطِن rules engine. Loaded by rules/engine.py (Python: tests, training, evaluation) and app/static/js/rules.js (phone app). Patterns run on NORMALIZED, lower-cased text. Arabic letters in patterns are normalized at load time, so they can be written naturally. Use \\b for an ASCII word boundary; it is rewritten to a portable lookaround in both engines. Each user-facing text has an English field and an Arabic *_ar field; the app shows Arabic by default.",
   "categories": {
     "otp_request": {
       "title": "Asks for a verification code (OTP)",
       "explanation": "The message asks you to send or share a one-time code. Banks, Absher and Nafath never ask for these codes. Whoever has the code can log in or approve payments as you.",
-      "tip": "Never share a verification code with anyone, even someone who claims to be from your bank or a government agency."
+      "tip": "Never share a verification code with anyone, even someone who claims to be from your bank or a government agency.",
+      "title_ar": "يطلب رمز التحقق (OTP)",
+      "explanation_ar": "الرسالة تطلب منك إرسال أو مشاركة رمز التحقق. البنوك وأبشر ونفاذ لا تطلب هذه الرموز أبداً، ومن يحصل على الرمز يستطيع الدخول لحسابك أو اعتماد عمليات باسمك.",
+      "tip_ar": "لا تشارك رمز التحقق مع أي أحد، حتى لو قال إنه من البنك أو من جهة حكومية."
     },
     "credentials": {
       "title": "Asks for passwords or card details",
       "explanation": "The message asks for sensitive data such as your card number, CVV, PIN, password, IBAN or national ID. Real organizations do not collect this by SMS, WhatsApp or a link.",
-      "tip": "Do not type card details or passwords on any page you reached from a message. Open the official app yourself instead."
+      "tip": "Do not type card details or passwords on any page you reached from a message. Open the official app yourself instead.",
+      "title_ar": "يطلب كلمة المرور أو بيانات البطاقة",
+      "explanation_ar": "الرسالة تطلب بيانات حساسة مثل رقم البطاقة أو رمز CVV أو الرقم السري أو كلمة المرور أو الآيبان أو رقم الهوية. الجهات الرسمية لا تطلب هذه البيانات عبر رسالة أو واتساب أو رابط.",
+      "tip_ar": "لا تكتب بيانات بطاقتك أو كلمة المرور في أي صفحة وصلت لها من رسالة. افتح التطبيق الرسمي بنفسك."
     },
     "data_update": {
       "title": "Fake \"update your data\" request",
       "explanation": "Asking you to 'update' or 'verify' your account through a link is the most common Saudi smishing trick. Official services ask you to do this inside their app or official website only.",
-      "tip": "If you think your data really needs updating, open the official app (Absher, your bank app) directly. Do not use the link."
+      "tip": "If you think your data really needs updating, open the official app (Absher, your bank app) directly. Do not use the link.",
+      "title_ar": "طلب «تحديث بيانات» مزيف",
+      "explanation_ar": "طلب تحديث أو توثيق حسابك عبر رابط هو أشهر أسلوب احتيال في السعودية. الجهات الرسمية تطلب ذلك من داخل تطبيقها أو موقعها الرسمي فقط.",
+      "tip_ar": "إذا كنت تعتقد أن بياناتك تحتاج تحديث فعلاً، افتح التطبيق الرسمي (أبشر أو تطبيق البنك) مباشرة ولا تستخدم الرابط."
     },
     "urgency": {
       "title": "Creates false urgency",
       "explanation": "Phrases like 'urgent', 'within 24 hours' or 'last chance' are meant to make you act before you think.",
-      "tip": "Slow down. Real organizations give you time and multiple official channels."
+      "tip": "Slow down. Real organizations give you time and multiple official channels.",
+      "title_ar": "استعجال مصطنع",
+      "explanation_ar": "عبارات مثل «عاجل» أو «خلال 24 ساعة» أو «آخر فرصة» هدفها أن تتصرف قبل أن تفكر.",
+      "tip_ar": "تمهّل. الجهات الحقيقية تعطيك وقتاً وقنوات رسمية متعددة."
     },
     "threat": {
       "title": "Threatens you",
       "explanation": "The message threatens to suspend, block or freeze your account or service, or to add fines. Scammers use fear to rush you.",
-      "tip": "Check your account status in the official app or by calling the official number printed on your card."
+      "tip": "Check your account status in the official app or by calling the official number printed on your card.",
+      "title_ar": "تهديد",
+      "explanation_ar": "الرسالة تهدد بإيقاف أو تجميد حسابك أو خدمتك أو بفرض غرامات. المحتالون يستخدمون الخوف لاستعجالك.",
+      "tip_ar": "تأكد من حالة حسابك من التطبيق الرسمي أو بالاتصال على الرقم الرسمي المكتوب على بطاقتك."
     },
     "prize": {
       "title": "Too-good-to-be-true prize",
       "explanation": "You are told you have won a prize, gift or draw you never entered. This is a classic lure to collect fees or personal details.",
-      "tip": "You cannot win a contest you never joined. Ignore and delete the message."
+      "tip": "You cannot win a contest you never joined. Ignore and delete the message.",
+      "title_ar": "جائزة أجمل من أن تكون حقيقية",
+      "explanation_ar": "تقول الرسالة إنك ربحت جائزة أو سحباً لم تشارك فيه أصلاً. هذا طُعم معروف لأخذ رسوم أو بيانات شخصية.",
+      "tip_ar": "لا يمكن أن تربح مسابقة لم تشترك فيها. تجاهل الرسالة واحذفها."
     },
     "fee_request": {
       "title": "Asks you to pay a small fee",
       "explanation": "Fake delivery, customs or 'release' fees are used to steal card details. The amount is kept small so you don't hesitate.",
-      "tip": "Track parcels only on the courier's official app or website by typing the address yourself."
+      "tip": "Track parcels only on the courier's official app or website by typing the address yourself.",
+      "title_ar": "يطلب دفع رسوم بسيطة",
+      "explanation_ar": "رسوم التوصيل أو الجمارك أو «الإفراج» المزيفة تُستخدم لسرقة بيانات البطاقة، ويكون المبلغ صغيراً حتى لا تتردد.",
+      "tip_ar": "تتبّع شحناتك فقط من تطبيق أو موقع شركة الشحن الرسمي بكتابة العنوان بنفسك."
     },
     "job_scam": {
       "title": "Suspicious job offer",
       "explanation": "Easy jobs with high daily pay, no experience and contact only via WhatsApp or Telegram are typical job scams. They often end with 'registration fees' or money laundering.",
-      "tip": "Apply for jobs only through official platforms (e.g. Jadarat, the company website). Never pay to get a job."
+      "tip": "Apply for jobs only through official platforms (e.g. Jadarat, the company website). Never pay to get a job.",
+      "title_ar": "عرض وظيفة مشبوه",
+      "explanation_ar": "وظائف سهلة براتب يومي عالي وبدون خبرة، والتواصل فقط عبر واتساب أو تليجرام، هي علامات احتيال الوظائف. وغالباً تنتهي بـ«رسوم تسجيل» أو استغلال حسابك في غسيل الأموال.",
+      "tip_ar": "قدّم على الوظائف فقط عبر المنصات الرسمية مثل جدارات أو موقع الشركة. لا تدفع أبداً مقابل وظيفة."
     },
     "investment": {
       "title": "Get-rich-quick investment",
       "explanation": "Guaranteed or very high daily profits, crypto or trading 'opportunities' are signs of investment fraud.",
-      "tip": "No real investment guarantees profit. Use only licensed platforms regulated by the Capital Market Authority (CMA)."
+      "tip": "No real investment guarantees profit. Use only licensed platforms regulated by the Capital Market Authority (CMA).",
+      "title_ar": "استثمار للثراء السريع",
+      "explanation_ar": "الأرباح المضمونة أو اليومية العالية، وفرص العملات الرقمية والتداول، علامات احتيال استثماري.",
+      "tip_ar": "لا يوجد استثمار حقيقي بربح مضمون. استخدم فقط المنصات المرخصة من هيئة السوق المالية."
     },
     "impersonation": {
       "title": "Uses the name of a trusted organization",
       "explanation": "The message uses the name of a bank, government service or delivery company. On its own this is normal, but together with a link or a request for data it is a strong scam sign.",
-      "tip": "Contact the organization only through its official app, website or verified phone number."
+      "tip": "Contact the organization only through its official app, website or verified phone number.",
+      "title_ar": "يستخدم اسم جهة موثوقة",
+      "explanation_ar": "الرسالة تستخدم اسم بنك أو جهة حكومية أو شركة شحن. هذا وحده طبيعي، لكن مع رابط أو طلب بيانات يصبح علامة احتيال قوية.",
+      "tip_ar": "تواصل مع الجهة فقط عبر تطبيقها أو موقعها الرسمي أو رقمها الموثق."
     },
     "link": {
       "title": "Risky link",
       "explanation": "The link is shortened, hides its real destination, uses a fake look-alike domain, or uses a cheap domain type popular with scammers.",
-      "tip": "Do not open the link. Type the official website address yourself if you need to check something."
+      "tip": "Do not open the link. Type the official website address yourself if you need to check something.",
+      "title_ar": "رابط خطير",
+      "explanation_ar": "الرابط مختصر ويخفي وجهته الحقيقية، أو يستخدم نطاقاً مقلداً يشبه اسم جهة معروفة، أو نطاقاً رخيصاً يفضله المحتالون.",
+      "tip_ar": "لا تفتح الرابط. اكتب عنوان الموقع الرسمي بنفسك إذا أردت التحقق من شيء."
     },
     "contact_redirect": {
       "title": "Moves you to a private chat or phone number",
       "explanation": "Asking you to continue on WhatsApp, Telegram or a personal mobile number is a way to avoid official channels.",
-      "tip": "Official organizations contact you from verified senders. Do not move to private chats."
+      "tip": "Official organizations contact you from verified senders. Do not move to private chats.",
+      "title_ar": "ينقلك لمحادثة خاصة أو رقم جوال",
+      "explanation_ar": "طلب إكمال التواصل عبر واتساب أو تليجرام أو رقم جوال شخصي طريقة لتجنب القنوات الرسمية.",
+      "tip_ar": "الجهات الرسمية تتواصل معك من مرسلين موثقين. لا تنتقل لمحادثات خاصة."
     },
     "generic_greeting": {
       "title": "Generic greeting",
       "explanation": "Mass scam messages use generic greetings like 'Dear customer' because they don't know your name.",
-      "tip": "Be extra careful with generic messages that ask you to act."
+      "tip": "Be extra careful with generic messages that ask you to act.",
+      "title_ar": "تحية عامة",
+      "explanation_ar": "رسائل الاحتيال الجماعية تستخدم تحيات عامة مثل «عميلنا العزيز» لأنها لا تعرف اسمك.",
+      "tip_ar": "كن أكثر حذراً مع الرسائل العامة التي تطلب منك القيام بشيء."
     },
     "combo": {
       "title": "Dangerous combination",
       "explanation": "Several warning signs appear together, such as a trusted name plus a fake link, or a link plus a request for sensitive data.",
-      "tip": "Treat this message as a scam. Do not click, reply or call."
+      "tip": "Treat this message as a scam. Do not click, reply or call.",
+      "title_ar": "اجتماع أكثر من علامة خطر",
+      "explanation_ar": "ظهرت عدة علامات خطر معاً، مثل اسم جهة موثوقة مع رابط مزيف، أو رابط مع طلب بيانات حساسة.",
+      "tip_ar": "تعامل مع الرسالة على أنها احتيال: لا تضغط ولا ترد ولا تتصل."
     },
     "safe_signal": {
       "title": "Reassuring sign",
       "explanation": "The message contains signs typical of genuine notices, such as an official domain or a warning not to share your code.",
-      "tip": "Even genuine-looking messages can be faked. If in doubt, check in the official app."
+      "tip": "Even genuine-looking messages can be faked. If in doubt, check in the official app.",
+      "title_ar": "علامة مطمئنة",
+      "explanation_ar": "الرسالة فيها علامات توجد عادة في الرسائل الحقيقية، مثل رابط لنطاق رسمي أو تحذير من مشاركة الرمز.",
+      "tip_ar": "حتى الرسائل التي تبدو حقيقية يمكن تزويرها. إذا شككت، تحقق من التطبيق الرسمي."
     },
     "money_request": {
       "title": "Asks you to send money",
       "explanation": "Someone urgently asks for a transfer, often claiming to be a relative or friend with a new number or a broken phone. This is a common WhatsApp scam.",
-      "tip": "Call the person on their old, known number before sending anything."
+      "tip": "Call the person on their old, known number before sending anything.",
+      "title_ar": "يطلب منك تحويل مبلغ",
+      "explanation_ar": "شخص يطلب تحويلاً عاجلاً، وغالباً يدّعي أنه قريب أو صديق غيّر رقمه أو تعطل جواله. هذا احتيال منتشر في واتساب.",
+      "tip_ar": "اتصل بالشخص على رقمه القديم المعروف قبل أن ترسل أي شيء."
     }
   },
   "rules": [
@@ -97,7 +145,8 @@
         "(ارسل|ابعت|عطني|اعطني|اكتب)[\\s\\S]{0,10}(الرقم الظاهر|الرقم اللي يظهر|الرقم الذي يظهر|الارقام الظاهره)",
         "(?<!not )(?<!never )(?<!n't )\\b(send|share|give|tell|forward|provide|reply with|read out)\\b[\\s\\S]{0,30}\\b(code|otp|pin|passcode|verification)\\b",
         "\\b(code|otp)\\b[\\s\\S]{0,30}\\b(we|you) (just )?(sent|received)\\b"
-      ]
+      ],
+      "reason_ar": "يطلب منك إرسال أو مشاركة رمز التحقق."
     },
     {
       "id": "credential_request",
@@ -109,7 +158,8 @@
         "(ادخل|ادخال|ارسل|زودنا|زودني|اكتب|حدث|تحديث|تأكيد|اكد|اكمل|عبي|املأ)[\\s\\S]{0,40}(رقم البطاقه|بيانات البطاقه|بيانات بطاقتك|بطاقتك البنكيه|الرقم السري|رقم سري|كلمه المرور|كلمه السر|رمز cvv|cvv|الايبان|ايبان|رقم الحساب|رقم الهويه|رقم هويتك|بياناتك البنكيه|البيانات البنكيه)",
         "\\b(enter|confirm|update|verify|provide|send|submit|reply with|share)\\b[\\s\\S]{0,40}\\b(card number|card details|cvv|cvc|pin|password|iban|account number|bank details|login details|national id|id number)\\b",
         "(ارسال|ارسل|بارسال|ابعت|صور)[\\s\\S]{0,15}(صوره|صور) ?(الهويه|هويتك|الجواز|جوازك|البطاقه|بطاقتك|الاقامه)"
-      ]
+      ],
+      "reason_ar": "يطلب بيانات البطاقة أو الرقم السري أو كلمة المرور أو الآيبان أو رقم الهوية."
     },
     {
       "id": "sensitive_term",
@@ -121,7 +171,8 @@
         "\\b(cvv|cvc)\\b",
         "(الرقم السري|كلمه المرور|تاريخ انتهاء البطاقه)",
         "\\b(password|expiry date)\\b"
-      ]
+      ],
+      "reason_ar": "يذكر بيانات حساسة جداً (CVV، الرقم السري، كلمة المرور)."
     },
     {
       "id": "data_update_request",
@@ -133,7 +184,8 @@
         "(حدث|حدّث|تحديث|حدثي|وثق|توثيق|وثقي|تأكيد|اكد|تفعيل|فعل|استكمال|اكمال)[\\s\\S]{0,15}(بيانات|بياناتك|حسابك|الحساب|معلوماتك|هويتك|شريحتك|بطاقتك|عنوانك|العنوان)",
         "(بياناتك|حسابك|هويتك)[\\s\\S]{0,25}(غير محدثه|منتهيه|ناقصه|تحتاج تحديث|بحاجه الى تحديث)",
         "\\b(update|verify|confirm|validate|reactivate|unlock)\\b[\\s\\S]{0,20}\\b(your )?(account|information|details|data|identity|address|profile)\\b"
-      ]
+      ],
+      "reason_ar": "يطلب تحديث أو توثيق بياناتك أو حسابك."
     },
     {
       "id": "urgency_phrase",
@@ -144,7 +196,8 @@
       "patterns": [
         "(عاجل|فورا|باسرع وقت|خلال \\d+ (ساعه|ساعات|دقيقه|دقائق|ايام|يوم)|خلال ساعتين|خلال 24|اليوم فقط|اخر فرصه|قبل فوات|قبل انتهاء|ينتهي اليوم|لفتره محدوده|لا تتاخر)",
         "\\b(urgent|urgently|immediately|right away|asap|act now|last chance|final notice|final warning|expires? today|within \\d+ (hours?|minutes?|days?)|limited time|don't delay)\\b"
-      ]
+      ],
+      "reason_ar": "يستعجلك للتصرف فوراً."
     },
     {
       "id": "threat_phrase",
@@ -158,7 +211,8 @@
         "(ايقاف|تعليق|تجميد|حظر|قفل|اغلاق)[\\s\\S]{0,12}(حسابك|بطاقتك|خدماتك|شريحتك|رقمك|هويتك)",
         "(غرامه|رفع اسمك|سمه|مخالفه|مضاعفه المبلغ|مضاعفه الغرامه|اجراء قانوني|إجراءات قانونيه|ملاحقه قانونيه)",
         "\\b(suspended|suspend|blocked|locked|deactivated|frozen|terminated|disabled|legal action|penalty|fine of)\\b"
-      ]
+      ],
+      "reason_ar": "يهدد بالإيقاف أو الحظر أو الغرامات."
     },
     {
       "id": "prize_lure",
@@ -171,7 +225,8 @@
         "(ربحت|فزت|كسبت|تم اختيارك|تم اختيار رقمك|رقمك فاز|الرابح|الفائز)",
         "(جائزه|جوائز|هديه مجانيه|سحب على|قسيمه شرائيه|سبيكه ذهب|ايفون مجاني)",
         "\\b(congratulations|congrats|you('ve| have)? won|winner|you were selected|you('ve| have) been selected|claim your (prize|reward|gift)|free (iphone|gift)|gift card|lucky draw)\\b"
-      ]
+      ],
+      "reason_ar": "يدّعي أنك ربحت جائزة أو هدية أو سحباً."
     },
     {
       "id": "fee_payment",
@@ -185,7 +240,8 @@
         "(سداد|ادفع|دفع|تسديد)[\\s\\S]{0,20}(\\d+([.,]\\d+)? ?(ريال|ر\\.س|sar|درهم|دينار))",
         "\\b(customs (fee|duty|charge)|delivery fee|shipping fee|redelivery|re-delivery|release fee|unpaid (fee|duty))\\b",
         "\\b(package|parcel|shipment)\\b[\\s\\S]{0,30}\\b(on hold|held|could not be delivered|undeliverable|pending payment|suspended)\\b"
-      ]
+      ],
+      "reason_ar": "يطلب رسوم توصيل أو جمارك أو إفراج."
     },
     {
       "id": "job_offer",
@@ -197,7 +253,8 @@
         "(دخل يومي|ربح يومي|راتب يومي|عمولة يومية|تربح يوميا|ربح من \\d+|دخل من \\d+|بدون خبره|بدون شهادات|من البيت|من المنزل|من جوالك|دوام جزئي|عمل جزئي|ساعه يوميا|ساعتين يوميا)",
         "(وظيفه|وظائف|فرصه عمل|مطلوب موظفين|مطلوب موظف)[\\s\\S]{0,60}(واتس|واتساب|تليجرام|تلقرام|راتب|ريال يوميا|يوميا)",
         "\\b(part[- ]time|work from home|no experience|daily (income|salary|pay|profit)|earn \\$?\\d+|per day|a day from home)\\b"
-      ]
+      ],
+      "reason_ar": "وظيفة سهلة براتب يومي عالي أو بدون خبرة."
     },
     {
       "id": "investment_lure",
@@ -208,7 +265,8 @@
       "patterns": [
         "(ارباح مضمونه|ربح مضمون|عائد يومي|عوائد يوميه|ارباح يوميه|ضاعف (فلوسك|مبلغك|راس مالك)|مضاعفه راس المال|استثمار مضمون|تداول (العملات|الذهب|الفوركس)|بيتكوين|عملات رقميه|كريبتو|فوركس|منصه استثماريه)",
         "\\b(guaranteed (profit|return)s?|double your money|crypto|bitcoin|forex|investment opportunity|high returns?|passive income)\\b"
-      ]
+      ],
+      "reason_ar": "يعد بأرباح مضمونة أو عالية جداً."
     },
     {
       "id": "money_transfer_request",
@@ -219,7 +277,8 @@
       "patterns": [
         "(حول لي|حولي لي|حوللي|حول على|سلفني|ارسل لي مبلغ|ارسلي مبلغ|حط لي رصيد|اشحن لي)[\\s\\S]{0,30}(ريال|حساب|الحساب|رصيد|مبلغ|جنيه|درهم)",
         "\\b(send me|transfer|wire)\\b[\\s\\S]{0,25}\\b(money|sar|aed|\\$|to this account|gift cards?)\\b"
-      ]
+      ],
+      "reason_ar": "يطلب تحويل مبلغ، وغالباً يتظاهر بأنه صديق أو قريب."
     },
     {
       "id": "new_number_story",
@@ -230,7 +289,8 @@
       "patterns": [
         "(جوالي خربان|جوالي انكسر|جوالي ضاع|هذا رقمي الجديد|رقمي الجديد|عالق في المطار|عالق بالمطار|انسرقت محفظتي)",
         "\\b(my phone (broke|is broken|died)|this is my new number|new number|stuck at the airport|lost my wallet)\\b"
-      ]
+      ],
+      "reason_ar": "قصة معروفة: «رقمي الجديد / جوالي خربان / عالق بالمطار»."
     },
     {
       "id": "refund_lure",
@@ -241,7 +301,8 @@
       "patterns": [
         "(مبلغ مسترد|استرداد|مستحقات|تعويض|مبلغ مستحق|كاش باك)[\\s\\S]{0,50}(بيانات|ادخل|الرابط|اضغط|لاستلام|لاسترداد)",
         "\\b(refund|tax rebate|cashback|compensation)\\b[\\s\\S]{0,40}\\b(click|link|claim|enter|details)\\b"
-      ]
+      ],
+      "reason_ar": "يعرض استرداد مبلغ لأخذ بياناتك."
     },
     {
       "id": "org_mention",
@@ -254,7 +315,8 @@
         "(مصرف الراجحي|الراجحي|البنك الاهلي|بنك الرياض|⟨ساب⟩|البنك السعودي الفرنسي|بنك الانماء|مصرف الانماء|⟨الانماء⟩|بنك البلاد|بنك الجزيره|العربي الوطني|stc pay|اس تي سي|موبايلي|(شركه|شريحه|شريحتك|عملاء|عميل|خدمه|باقه|فاتوره|رصيد) زين|زين السعوديه|⟨مدى⟩|⟨ساما⟩|البنك المركزي)",
         "(البريد السعودي|⟨سبل⟩ ?(اكسبرس|البريد)|ارامكس|سمسا|⟨ناقل⟩|دي اتش ال|فيديكس|⟨زاجل⟩|⟨امازون⟩)",
         "\\b(absher|tawakkalna|nafath|najiz|qiwa|zatca|saher|al ?rajhi|alahli|snb|riyad ?bank|sabb?|alinma|albilad|bank albilad|stc|stc ?pay|mobily|zain|mada|sama|saudi post|spl|aramex|smsa|naqel|dhl|fedex|amazon|noon|paypal|netflix|apple id|microsoft)\\b"
-      ]
+      ],
+      "reason_ar": "يستخدم اسم بنك أو جهة حكومية أو شركة شحن."
     },
     {
       "id": "contact_redirect",
@@ -267,7 +329,8 @@
         "(واتساب|واتس|تليجرام)[\\s\\S]{0,15}(05\\d{8}|\\+?9665\\d{8})",
         "wa\\.me/|t\\.me/|chat\\.whatsapp\\.com",
         "\\b(contact|message|text|call|reach)\\b[\\s\\S]{0,20}\\b(whatsapp|telegram|this number)\\b"
-      ]
+      ],
+      "reason_ar": "ينقلك إلى واتساب أو تليجرام أو رقم جوال خاص."
     },
     {
       "id": "generic_greeting",
@@ -278,7 +341,8 @@
       "patterns": [
         "(عميلنا العزيز|عزيزي العميل|عزيزتي العميله|عميلنا الكريم|عزيزي المستخدم|المواطن الكريم|عزيزي المشترك|عميل مصرف)",
         "\\b(dear (customer|user|client|member|valued customer|account holder|sir/madam))\\b"
-      ]
+      ],
+      "reason_ar": "تحية عامة مثل «عميلنا العزيز»."
     },
     {
       "id": "otp_safety_warning",
@@ -289,7 +353,8 @@
       "patterns": [
         "(لا تشارك|لا تعطي|لا تفصح|يحذر من مشاركه|لاتشارك|لا ترسل الرمز|لا تعطه)",
         "\\b(do not share|don't share|never share|do not disclose|never disclose)\\b"
-      ]
+      ],
+      "reason_ar": "يحذرك من مشاركة الرمز (معتاد في رسائل التحقق الحقيقية)."
     },
     {
       "id": "info_only_notice",
@@ -300,7 +365,8 @@
       "patterns": [
         "(بنجاح|تمت عمليه|تم خصم|تم ايداع|تم إيداع|تمت اضافه|تم استلام|تم توصيل|تم شحن طلبك|في الطريق اليك|موعدك|نتمنى لك)",
         "\\b(has been delivered|was delivered|successfully|your order has shipped|is on its way|thank you for)\\b"
-      ]
+      ],
+      "reason_ar": "يبدو إشعاراً للمعلومية فقط (لا يطلب منك شيئاً)."
     }
   ],
   "url_rules": {
@@ -308,55 +374,64 @@
       "category": "link",
       "weight": 8,
       "severity": "low",
-      "reason": "Contains a link."
+      "reason": "Contains a link.",
+      "reason_ar": "يحتوي على رابط."
     },
     "url_shortener": {
       "category": "link",
       "weight": 35,
       "severity": "high",
-      "reason": "Shortened link hides the real destination."
+      "reason": "Shortened link hides the real destination.",
+      "reason_ar": "رابط مختصر يخفي وجهته الحقيقية."
     },
     "url_ip_host": {
       "category": "link",
       "weight": 45,
       "severity": "high",
-      "reason": "Link points to a raw IP address instead of a domain."
+      "reason": "Link points to a raw IP address instead of a domain.",
+      "reason_ar": "الرابط يشير لعنوان IP بدلاً من اسم موقع."
     },
     "url_punycode": {
       "category": "link",
       "weight": 45,
       "severity": "high",
-      "reason": "Link uses look-alike (punycode) characters."
+      "reason": "Link uses look-alike (punycode) characters.",
+      "reason_ar": "الرابط يستخدم حروفاً مقلدة (Punycode)."
     },
     "url_lookalike": {
       "category": "link",
       "weight": 60,
       "severity": "critical",
-      "reason": "Look-alike domain imitating a trusted brand."
+      "reason": "Look-alike domain imitating a trusted brand.",
+      "reason_ar": "نطاق مقلد يشبه اسم جهة موثوقة."
     },
     "url_suspicious_tld": {
       "category": "link",
       "weight": 25,
       "severity": "medium",
-      "reason": "Uses a cheap domain ending popular with scammers."
+      "reason": "Uses a cheap domain ending popular with scammers.",
+      "reason_ar": "يستخدم امتداد نطاق رخيص يفضله المحتالون."
     },
     "url_no_https": {
       "category": "link",
       "weight": 8,
       "severity": "low",
-      "reason": "Link is not secure (http, not https)."
+      "reason": "Link is not secure (http, not https).",
+      "reason_ar": "الرابط غير آمن (http وليس https)."
     },
     "url_many_subdomains": {
       "category": "link",
       "weight": 15,
       "severity": "medium",
-      "reason": "Domain has many parts or hyphens to look official."
+      "reason": "Domain has many parts or hyphens to look official.",
+      "reason_ar": "النطاق فيه أجزاء أو شرطات كثيرة ليبدو رسمياً."
     },
     "url_official": {
       "category": "safe_signal",
       "weight": -20,
       "severity": "safe",
-      "reason": "Link goes to a known official domain."
+      "reason": "Link goes to a known official domain.",
+      "reason_ar": "الرابط يذهب لنطاق رسمي معروف."
     }
   },
   "combo_rules": [
@@ -377,7 +452,8 @@
           "url_suspicious_tld",
           "url_many_subdomains"
         ]
-      ]
+      ],
+      "reason_ar": "اسم جهة موثوقة مع رابط خطير."
     },
     {
       "id": "combo_brand_short_link",
@@ -392,7 +468,8 @@
         [
           "url_shortener"
         ]
-      ]
+      ],
+      "reason_ar": "اسم جهة موثوقة مع رابط مختصر يخفي وجهته."
     },
     {
       "id": "combo_link_sensitive",
@@ -414,7 +491,8 @@
       ],
       "none_of": [
         "url_official"
-      ]
+      ],
+      "reason_ar": "رابط مع طلب بيانات أو رموز أو دفع."
     },
     {
       "id": "combo_pressure",
@@ -435,7 +513,8 @@
           "fee_payment",
           "contact_redirect"
         ]
-      ]
+      ],
+      "reason_ar": "ضغط (استعجال أو تهديد) مع طلب منك القيام بشيء."
     }
   ],
   "url_data": {

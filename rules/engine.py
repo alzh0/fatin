@@ -87,6 +87,7 @@ class Hit:
     weight: float
     severity: str
     reason: str
+    reason_ar: str = ""
     spans: list[tuple[int, int]] = field(default_factory=list)  # original-text spans
     matches: list[str] = field(default_factory=list)
 
@@ -235,7 +236,7 @@ class RulesEngine:
         def add(rule_id, meta, span, matched):
             h = hits.get(rule_id)
             if h is None:
-                h = hits[rule_id] = Hit(rule_id, meta["category"], meta["weight"], meta["severity"], meta["reason"])
+                h = hits[rule_id] = Hit(rule_id, meta["category"], meta["weight"], meta["severity"], meta["reason"], meta.get("reason_ar", ""))
             if span and span not in h.spans:
                 h.spans.append(span)
                 h.matches.append(matched)
