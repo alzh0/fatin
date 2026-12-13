@@ -64,16 +64,29 @@ def tx_verdicts(rows):
     return [s.verdict(r["text"]) for r in rows]
 
 
+def mix_verdicts(rows):
+    """Average of the word model and the context model, blended with the rules like the context model."""
+    import joblib
+    from model.scoring import combine
+    from model.tx_infer import TxScorer
+    from rules.engine import analyze
+    pipe = joblib.load(ROOT / "model/artifacts/fatin_clf.joblib")["pipeline"]
+    tx = TxScorer()
+    texts = [r["text"] for r in rows]
+    pw = pipe.predict_proba(texts)[:, 1]
+    return [combine((float(a) + tx.prob(t)) / 2, analyze(t)["hits"], tx.params)["verdict"] for t, a in zip(texts, pw)]
+
+
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--engine", default="tfidf", choices=["tfidf", "tx", "both"])
+    ap.add_argument("--engine", default="tfidf", choices=["tfidf", "tx", "mix", "both", "all"])
     ap.add_argument("--show-misses", action="store_true")
     ap.add_argument("--set", default=str(EVAL), help="CSV to score (context_eval_2.csv is a second, fresh set)")
     a = ap.parse_args()
     rows = load_rows(Path(a.set))
-    engines = ["tfidf", "tx"] if a.engine == "both" else [a.engine]
+    engines = {"both": ["tfidf", "tx"], "all": ["tfidf", "tx", "mix"]}.get(a.engine, [a.engine])
     for e in engines:
-        v = tfidf_verdicts(rows) if e == "tfidf" else tx_verdicts(rows)
+        v = {"tfidf": tfidf_verdicts, "tx": tx_verdicts, "mix": mix_verdicts}[e](rows)
         out, misses = report(e, rows, v)
         print(json.dumps(out, ensure_ascii=False, indent=1))
         if a.show_misses:
