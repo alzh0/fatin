@@ -194,4 +194,3 @@ html[dir="ltr"] :root, html[dir="ltr"] body { line-height: 1.6; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
-.motto { margin-top: 12px; font-size: 15px; font-weight: 500; color: var(--accent); }
