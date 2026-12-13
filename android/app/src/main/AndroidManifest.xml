@@ -71,6 +71,7 @@
         <!-- Link guard: pick «فَطِن» as default browser; links are checked, then opened in the real browser. -->
         <activity
             android:name=".LinkGuardActivity"
+            android:enabled="false"
             android:exported="true"
             android:excludeFromRecents="true"
             android:noHistory="true"

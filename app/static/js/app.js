@@ -24,7 +24,7 @@
       pBody: "يقرأ رسائل SMS وواتساب والبريد على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
       pEnable: "تفعيل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
       simSms: "SMS", simWa: "واتساب", simMail: "بريد",
-      lgTitle: "فحص الروابط", lgBody: "اختر «فَطِن» متصفحاً افتراضياً ليفحص كل رابط قبل فتحه", lgBtn: "تفعيل",
+      lgTitle: "فحص الروابط", lgBody: "اختر «فَطِن» متصفحاً افتراضياً ليفحص كل رابط قبل فتحه", lgBtn: "تفعيل", lgBtnOff: "إيقاف", lgOn: "يعمل: يُفحص كل رابط تضغطه قبل فتحه. يمكنك إيقافه في أي وقت.",
       sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
       sNone: "لا توجد تنبيهات بعد.", sPrivate: "هذه الأرقام محفوظة على جهازك فقط.", sReset: "تصفير",
       vScam: "احتيال", vSuspicious: "مشبوهة", sAuto: "تلقائي", sManual: "يدوي",
@@ -48,7 +48,7 @@
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
       pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
       simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
-      lgTitle: "Link guard", lgBody: "Set «فَطِن» as the default browser to check every link before it opens", lgBtn: "Set up",
+      lgTitle: "Link guard", lgBody: "Set «فَطِن» as the default browser to check every link before it opens", lgBtn: "Turn on", lgBtnOff: "Turn off", lgOn: "On: every link you tap is checked before it opens. You can turn it off any time.",
       sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
       sNone: "No alerts yet.", sPrivate: "These numbers are stored on this phone only.", sReset: "Reset",
       vScam: "Scam", vSuspicious: "Suspicious", sAuto: "automatic", sManual: "manual",
@@ -68,6 +68,7 @@
     document.querySelectorAll("[data-i18n-title]").forEach((el) => (el.title = T(el.dataset.i18nTitle)));
     $("langBtn").textContent = lang === "ar" ? "EN" : "عربي";
     if (lastDemos.length) renderDemos(lastDemos);
+    if (typeof refreshLinkGuard === "function") refreshLinkGuard();
     refreshProtection();
     renderStats();
     if (lastText && !$("result").classList.contains("hidden")) render(lastText, analyze(lastText));
@@ -342,7 +343,17 @@
   };
   if (native) {
     $("protectBtn").addEventListener("click", () => native.openProtectionSettings());
-    $("linkGuardBtn").addEventListener("click", () => native.openLinkGuardSettings && native.openLinkGuardSettings());
+    function refreshLinkGuard() {
+    if (!native || !native.isLinkGuardOn) return;
+    const on = native.isLinkGuardOn();
+    $("linkGuardBtn").textContent = T(on ? "lgBtnOff" : "lgBtn");
+    $("linkGuardBody").textContent = T(on ? "lgOn" : "lgBody");
+  }
+  $("linkGuardBtn").addEventListener("click", () => {
+    if (native && native.setLinkGuard) { native.setLinkGuard(!native.isLinkGuardOn()); refreshLinkGuard(); }
+    else if (native && native.openLinkGuardSettings) native.openLinkGuardSettings();
+  });
+  document.addEventListener("visibilitychange", () => { if (!document.hidden) refreshLinkGuard(); });
     document.querySelectorAll("[data-sim]").forEach((b) =>
       b.addEventListener("click", () => {
         const [src, text] = SIM[b.dataset.sim];

@@ -181,6 +181,22 @@ public class MainActivity extends Activity {
 
         /** Opens Default apps so the user can pick «فَطِن» as browser (link guard). */
         @JavascriptInterface
+        public boolean isLinkGuardOn() {
+            int st = getPackageManager().getComponentEnabledSetting(new ComponentName(MainActivity.this, LinkGuardActivity.class));
+            return st == PackageManager.COMPONENT_ENABLED_STATE_ENABLED;
+        }
+
+        /** The link guard only handles links after the user turns it on here; off by default. */
+        @JavascriptInterface
+        public void setLinkGuard(boolean on) {
+            getPackageManager().setComponentEnabledSetting(
+                    new ComponentName(MainActivity.this, LinkGuardActivity.class),
+                    on ? PackageManager.COMPONENT_ENABLED_STATE_ENABLED : PackageManager.COMPONENT_ENABLED_STATE_DISABLED,
+                    PackageManager.DONT_KILL_APP);
+            if (on) runOnUiThread(this::openLinkGuardSettings);
+        }
+
+        @JavascriptInterface
         public void openLinkGuardSettings() {
             try {
                 startActivity(new Intent(Settings.ACTION_MANAGE_DEFAULT_APPS_SETTINGS));

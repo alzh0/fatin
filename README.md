@@ -95,7 +95,7 @@ Requires JDK 17 and the Android SDK (platform 34). From `android/`:
 
 ```bash
 ./gradlew assembleDebug             # Windows: .\gradlew.bat assembleDebug
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+adb install -r --user 0 app/build/outputs/apk/debug/app-debug.apk   # --user 0: main profile only, no Samsung Dual Messenger copy
 ```
 
 In the app, tap **فعّل الحماية** and allow notification access for «فَطِن». Then use the SMS / WhatsApp / email
