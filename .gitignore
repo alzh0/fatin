@@ -15,3 +15,6 @@ model/errors_test.csv
 model/tx/*.fp32.onnx
 model/tx_runs/
 *_temp.onnx
+
+# API keys (never commit)
+.env

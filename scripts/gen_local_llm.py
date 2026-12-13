@@ -4,6 +4,8 @@ Each request asks for a batch of messages of ONE known kind (scam or safe, topic
 comes from the request, not from the model's judgement. Output: data/handwritten/extra_llm/<topic>.csv.
 build_context_train.py drops anything too close to the held-out test sets.
 Run (Ollama running, model pulled):  python scripts/gen_local_llm.py --model qwen2.5:14b --rounds 20
+Or through OpenRouter (one key, many models; key in .env as OPENROUTER_API_KEY):
+     python scripts/gen_local_llm.py --model "openrouter:<model id ending in :free>" --rounds 5
 """
 import argparse
 import csv
@@ -34,7 +36,29 @@ KINDS = [
 STYLES = ["Saudi/Gulf dialect Arabic (وش، ابي، الحين، تكفى، يا خوي)", "formal Modern Standard Arabic", "casual English as written by people in Saudi Arabia", "mixed Arabic with some English words"]
 
 
+def load_key():
+    """OPENROUTER_API_KEY from the environment or the repo's .env (gitignored). Never printed."""
+    import os
+    k = os.environ.get("OPENROUTER_API_KEY")
+    env = ROOT / ".env"
+    if not k and env.exists():
+        for line in env.read_text(encoding="utf-8").splitlines():
+            if line.strip().startswith("OPENROUTER_API_KEY="):
+                k = line.split("=", 1)[1].strip().strip('"')
+    return k
+
+
+def ask_openrouter(model, prompt, key):
+    body = json.dumps({"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 1.0}).encode()
+    req = urllib.request.Request("https://openrouter.ai/api/v1/chat/completions", body,
+                                 {"Content-Type": "application/json", "Authorization": "Bearer " + key, "X-Title": "fatin-data"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        return json.loads(r.read())["choices"][0]["message"]["content"]
+
+
 def ask(model, prompt, url):
+    if model.startswith("openrouter:"):
+        return ask_openrouter(model.split(":", 1)[1], prompt, load_key())
     body = json.dumps({"model": model, "prompt": prompt, "stream": False, "options": {"temperature": 1.0, "top_p": 0.95}}).encode()
     req = urllib.request.Request(url + "/api/generate", body, {"Content-Type": "application/json"})
     with urllib.request.urlopen(req, timeout=600) as r:
@@ -65,7 +89,7 @@ def main():
                 txt = ask(a.model, prompt, a.url)
                 arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
             except Exception as e:
-                print(topic, i, "skip:", str(e)[:80], flush=True)
+                print(topic, i, "skip:", type(e).__name__, flush=True)  # never echo responses that could hold the key
                 continue
             for t in arr:
                 if not isinstance(t, str):
