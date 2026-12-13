@@ -111,8 +111,8 @@ textarea::placeholder { color: var(--muted); }
 .gauge circle { fill: none; stroke-width: 9; }
 .gauge-bg { stroke: rgba(20, 36, 29, 0.08); }
 .gauge-fg { stroke: var(--safe); stroke-linecap: round; stroke-dasharray: 326.7; stroke-dashoffset: 326.7; transition: stroke-dashoffset 600ms var(--ease); }
-.gauge-num { position: absolute; inset: 0; display: flex; align-items: baseline; justify-content: center; padding-top: 28px; font-size: 40px; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; }
-.gauge-num small { font-size: 13px; color: var(--muted); margin-inline-start: 2px; font-weight: 400; }
+.gauge-num { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 34px; line-height: 1; font-weight: 600; font-variant-numeric: tabular-nums; }
+.gauge-num small { font-size: 13px; line-height: 1.2; color: var(--muted); margin-top: 2px; font-weight: 400; }
 .v-safe .gauge-fg { stroke: var(--safe); }
 .v-suspicious .gauge-fg { stroke: var(--warn); }
 .v-scam .gauge-fg { stroke: var(--scam); }
@@ -188,7 +188,7 @@ html[dir="ltr"] :root, html[dir="ltr"] body { line-height: 1.6; }
   .badge span { display: none; }
   .result-head { gap: 16px; }
   .gauge { width: 88px; height: 88px; }
-  .gauge-num { font-size: 32px; padding-top: 24px; }
+  .gauge-num { font-size: 28px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
