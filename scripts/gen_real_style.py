@@ -102,6 +102,12 @@ KINDS = [
     ("rs_account_notice", 0, "genuine account notices: 'you logged in to the app from a new device', trusted device added, payment received with "
      "a reference number, BNPL split-payment confirmation (Store, Order amount, Date), refund processed to card ending 1234, delivery updates "
      "from Aramex, SMSA, SPL with tracking numbers. Links only to the company's official domain or none."),
+    ("rs_security_notice", 0, "genuine account-security emails and SMS from big companies (Google, Microsoft, Apple, NVIDIA, Steam, Amazon, "
+     "Snapchat, banks): 'your password was changed', 'new sign-in from Windows', 'if this wasn't you, reset your password', with a "
+     "'Reset My Password' button text, privacy-policy footer and company address. Any link is to the company's real domain or not shown."),
+    ("rs_security_phish", 1, "phishing copies of account-security emails: 'unusual sign-in, your account will be closed in 24 hours', "
+     "'verify your password now', with a look-alike link (micros0ft-support.com, apple-id-verify.net, steam-communlty.ru, nvidia-account.info) "
+     "or a request to reply with the password or code."),
     ("rs_fake_bill", 1, "scam SMS copying telecom or utility bills: overdue bill, line will be cut today, pay now through a look-alike link "
      "(e.g. stc-billpay.com, mystc-sa.net, sec-bill.info), or 'you won 50GB / a gift, claim at' a look-alike link."),
     ("rs_fake_gov", 1, "scam SMS copying government notices: unpaid traffic fine 'pay within 24 hours to avoid seizure' with a look-alike link "
