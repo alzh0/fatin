@@ -159,6 +159,14 @@ textarea::placeholder { color: var(--muted); }
 .segmented { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 8px; }
 .segmented button { padding: 0 8px; font-size: 16px; background: var(--raised); border-color: transparent; }
 .segmented button:hover { background: var(--hover); }
+.steps { list-style: none; margin: 12px 0 0; padding: 0; display: grid; gap: 8px; }
+.step { display: flex; align-items: center; gap: 12px; padding: 12px; border-radius: 12px; background: var(--raised); }
+.step-mark { width: 24px; height: 24px; border-radius: 50%; flex: none; border: 2px solid var(--warn); }
+.step.done .step-mark { border-color: var(--safe); background: var(--safe); box-shadow: inset 0 0 0 4px var(--raised); }
+.step-text { flex: 1; display: grid; gap: 2px; font-size: 15px; line-height: 1.5; }
+.step-state, .step-hint { font-size: 13px; color: var(--text-2); }
+.step.done .step-state { color: var(--safe); }
+.step button { flex: none; min-width: 72px; }
 .sent-note { margin-top: 8px; font-size: 14px; color: var(--accent); }
 .clip { display: flex; align-items: center; gap: 16px; padding-block: 16px; border-color: var(--accent); background: var(--accent-soft); }
 .clip-text { flex: 1; min-width: 0; }

@@ -201,6 +201,29 @@ public class MainActivity extends Activity {
         }
 
         @JavascriptInterface
+        public boolean isSamsung() { return "samsung".equalsIgnoreCase(Build.MANUFACTURER); }
+
+        /** Samsung's "Background usage limits" page (sleeping apps lists); falls back to فَطِن's app page. */
+        @JavascriptInterface
+        public void openSleepingApps() {
+            runOnUiThread(() -> {
+                String[][] targets = {
+                        {"com.samsung.android.lool", "com.samsung.android.sm.battery.ui.usage.CheckableAppListActivity"},
+                        {"com.samsung.android.lool", "com.samsung.android.sm.ui.battery.BatteryActivity"},
+                        {"com.samsung.android.lool", "com.samsung.android.sm.battery.ui.BatteryActivity"},
+                        {"com.samsung.android.sm", "com.samsung.android.sm.ui.battery.BatteryActivity"},
+                };
+                for (String[] t : targets) {
+                    try {
+                        startActivity(new Intent().setComponent(new ComponentName(t[0], t[1])));
+                        return;
+                    } catch (Exception ignored) { }
+                }
+                startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName())));
+            });
+        }
+
+        @JavascriptInterface
         public boolean isSmsOn() { return checkSelfPermission(Manifest.permission.RECEIVE_SMS) == PackageManager.PERMISSION_GRANTED; }
 
         @JavascriptInterface

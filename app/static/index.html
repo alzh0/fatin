@@ -46,9 +46,23 @@
       <p class="hint" data-i18n="pBody"></p>
       <div class="actions">
         <button id="protectBtn" class="primary" type="button" data-i18n="pEnable">فعّل الحماية</button>
-        <button id="batteryBtn" class="primary hidden" type="button" data-i18n="pBattery">اسمح بالعمل في الخلفية</button>
       </div>
-      <p id="batteryHint" class="hint hidden" data-i18n="pBatteryHint"></p>
+      <div class="sub hidden" id="keepAlive">
+        <p class="sub-title" data-i18n="kaTitle">لتصلك التنبيهات دائماً</p>
+        <p class="hint" data-i18n="kaBody"></p>
+        <ol class="steps">
+          <li class="step" id="kaStep1">
+            <span class="step-mark" aria-hidden="true"></span>
+            <span class="step-text"><b data-i18n="ka1">اسمح لفَطِن بالعمل في الخلفية</b><span class="step-state" id="kaState1"></span></span>
+            <button id="kaBtn1" class="primary" type="button" data-i18n="kaAllow">سماح</button>
+          </li>
+          <li class="step hidden" id="kaStep2">
+            <span class="step-mark" aria-hidden="true"></span>
+            <span class="step-text"><b data-i18n="ka2">أبعد فَطِن عن «التطبيقات النائمة»</b><span class="step-hint" data-i18n="ka2Hint"></span></span>
+            <button id="kaBtn2" class="ghost" type="button" data-i18n="kaOpen">فتح</button>
+          </li>
+        </ol>
+      </div>
       <div class="sub">
         <p class="sub-title" data-i18n="pTest">جرّب تنبيهاً تجريبياً</p>
         <div class="segmented">

@@ -22,7 +22,7 @@
       loadErr: "تعذر تحميل الكاشف: ",
       pTitle: "الحماية التلقائية", pOn: "«فَطِن» يفحص الرسائل الواردة وينبهك فور وصول رسالة مشبوهة", pOff: "فعّلها ليفحص «فَطِن» رسائلك الواردة تلقائياً", pChipOn: "مفعّلة", pChipOff: "غير مفعّلة",
       pBody: "يقرأ رسائل SMS وواتساب والبريد على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
-      pEnable: "تفعيل الحماية", pBattery: "اسمح بالعمل في الخلفية", pBatteryHint: "بدون هذا قد يوقف الجوال فَطِن وهو غير موصول بالشاحن، فلا تصلك التنبيهات.", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
+      pEnable: "تفعيل الحماية", kaTitle: "لتصلك التنبيهات دائماً", kaBody: "بعض الجوالات توقف التطبيقات في الخلفية وهي غير موصولة بالشاحن. خطوة أو خطوتان وتنتهي.", ka1: "اسمح لفَطِن بالعمل في الخلفية", ka2: "أبعد فَطِن عن «التطبيقات النائمة»", ka2Hint: "في جوالات سامسونج: البطارية ← حدود الاستخدام في الخلفية ← أضف فَطِن إلى «التطبيقات التي لا تنام أبداً».", kaAllow: "سماح", kaOpen: "فتح", kaDone: "تم ✓", kaTodo: "مطلوب", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
       simSms: "SMS", simWa: "واتساب", simMail: "بريد",
       clipTitle: "نسخت رابطاً. هل تريد فحصه؟", clipBtn: "افحصه",
       sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
@@ -46,7 +46,7 @@
       loadErr: "Could not load the detector: ",
       pTitle: "Automatic protection", pOn: "«فَطِن» checks incoming messages and alerts you when one looks risky", pOff: "Turn it on so «فَطِن» checks incoming messages for you", pChipOn: "On", pChipOff: "Off",
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
-      pEnable: "Turn on protection", pBattery: "Allow background use", pBatteryHint: "Without this, the phone may pause فَطِن when it is unplugged and alerts won't arrive.", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
+      pEnable: "Turn on protection", kaTitle: "Keep alerts coming", kaBody: "Some phones pause apps in the background when unplugged. One or two steps and you're done.", ka1: "Let فَطِن run in the background", ka2: "Keep فَطِن out of \"Sleeping apps\"", ka2Hint: "On Samsung: Battery > Background usage limits > add فَطِن to \"Never sleeping apps\".", kaAllow: "Allow", kaOpen: "Open", kaDone: "Done ✓", kaTodo: "Needed", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
       simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
       clipTitle: "You copied a link. Check it?", clipBtn: "Check",
       sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
@@ -353,9 +353,15 @@
     $("protectBtn").classList.toggle("primary", !on);
     $("protectBtn").classList.toggle("ghost", on);
     $("protectBtn").parentElement.classList.toggle("hidden", false);
-    const needBattery = on && native.isBatteryFree && !native.isBatteryFree();
-    $("batteryBtn").classList.toggle("hidden", !needBattery);
-    $("batteryHint").classList.toggle("hidden", !needBattery);
+    const canCheck = !!native.isBatteryFree;
+    $("keepAlive").classList.toggle("hidden", !on || !canCheck);
+    if (on && canCheck) {
+      const free = native.isBatteryFree();
+      $("kaStep1").classList.toggle("done", free);
+      $("kaState1").textContent = free ? T("kaDone") : T("kaTodo");
+      $("kaBtn1").classList.toggle("hidden", free);
+      $("kaStep2").classList.toggle("hidden", !(native.isSamsung && native.isSamsung()));
+    }
   }
   window.fatinNativeChanged = () => { refreshProtection(); renderStats(); };
   const SIM = {
@@ -365,7 +371,8 @@
   };
   if (native) {
     $("protectBtn").addEventListener("click", () => native.openProtectionSettings());
-    $("batteryBtn").addEventListener("click", () => native.openBatterySettings && native.openBatterySettings());
+    $("kaBtn1").addEventListener("click", () => native.openBatterySettings && native.openBatterySettings());
+    $("kaBtn2").addEventListener("click", () => native.openSleepingApps && native.openSleepingApps());
     // Copied a link? Offer to check it (read only while the app is open; nothing is stored).
   let clipSeen = "";
   function checkClipboard() {
