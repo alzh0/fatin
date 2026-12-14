@@ -6,6 +6,7 @@ cut-off (--calibrate), so the judge is checked by a person, not trusted blindly.
 
   python scripts/judge_generated.py --use gemini=gemini-2.5-pro          # grade rows not graded yet
   python scripts/judge_generated.py --sample 30                          # random rows for a person to check
+  python scripts/judge_generated.py --recheck 60                         # same rows, other judge, reverse order: drift check
   python scripts/judge_generated.py --calibrate marks.csv                # compare the judge with a person's marks
   python scripts/judge_generated.py --apply --min-real 3                 # move failed rows out of training
 
@@ -44,6 +45,7 @@ For each item answer:
   1 = clearly machine-written, broken Arabic, wrong brands, impossible details, placeholder text).
 - clear: true if a careful person could tell its label from the text alone; false if it could honestly be either.
 - note: at most 8 words, only when label_ok is false or real <= 2.
+Grade each item on its own, never against the other items. Length does not matter: a one-line message can be a 5.
 Return ONLY a JSON array: [{"i": 0, "label_ok": true, "real": 4, "clear": true, "note": ""}, ...] with one object per item."""
 
 
@@ -84,8 +86,10 @@ def grade(a):
     for r in todo:
         by_src.setdefault(provider(r.get("source")), []).append(r)
     batches = [(src, b[i:i + a.batch]) for src, b in by_src.items() for i in range(0, len(b), a.batch)]
-    random.Random(7).shuffle(batches)
+    rng = random.Random(7)
+    rng.shuffle(batches)
     for src, batch in batches[: a.max_requests]:
+        rng.shuffle(batch)  # mixed order inside a batch, so place in the list does not line up with kind or label
         live = [e for e in eps if e[0] not in dead and provider(e[0]) != src]
         if not live:
             print("no judge left for rows from", src or "unknown")
@@ -121,6 +125,40 @@ def grade(a):
     out.close()
 
 
+def recheck(a):
+    """Drift and position check: grade N graded rows again, in reverse order, with a different judge, and compare."""
+    eps = endpoints([m for m in (a.model or "").split(",") if m], load_key(), dict(x.split("=", 1) for x in a.use.split(",") if "=" in x))
+    grades = load_grades()
+    by_id = {rid(r["text"]): r for _, r in rows()}
+    ids = [i for i in grades if i in by_id]
+    pick = random.Random(a.seed).sample(ids, min(a.recheck, len(ids)))[::-1]
+    same_label = close_real = n = 0
+    for i in range(0, len(pick), a.batch):
+        chunk = pick[i:i + a.batch]
+        first = {grades[x]["judge"] for x in chunk}
+        live = [e for e in eps if e[0] not in first and provider(e[0]) != provider(by_id[chunk[0]].get("source"))] or eps
+        name, base, key, mid = live[0]
+        items = "\n".join(json.dumps({"i": k, "label": "SCAM" if by_id[x]["label"] == "1" else "GENUINE", "message": by_id[x]["text"]},
+                                     ensure_ascii=False) for k, x in enumerate(chunk))
+        try:
+            res = api("/chat/completions", key, {"model": mid, "temperature": 0,
+                                                 "messages": [{"role": "system", "content": RUBRIC}, {"role": "user", "content": items}]}, base)
+            arr = json.loads(re.search(r"\[.*\]", res["choices"][0]["message"]["content"], re.S).group(0))
+        except Exception as e:
+            print(name, "skip:", getattr(e, "code", type(e).__name__))
+            continue
+        for g in arr:
+            try:
+                old = grades[chunk[int(g["i"])]]
+                same_label += (str(bool(g["label_ok"])) == old["label_ok"])
+                close_real += abs(int(g["real"]) - int(old["real"])) <= 1
+                n += 1
+            except Exception:
+                continue
+        time.sleep(3)
+    print(f"rechecked {n}: same label verdict {same_label}/{n}, realism within 1 point {close_real}/{n}")
+
+
 def passes(g, min_real):
     return g["label_ok"] == "True" and int(g["real"]) >= min_real
 
@@ -145,12 +183,12 @@ def calibrate(a):
     samp = {r["n"]: r for r in csv.DictReader(open(JUDGE / "sample_for_review.csv", encoding="utf-8"))}
     marks = [(samp[m["n"]]["id"], m["person_ok"] == "1") for m in csv.DictReader(open(a.calibrate, encoding="utf-8")) if m["n"] in samp]
     marks = [(i, ok) for i, ok in marks if i in grades]
-    print("marked and graded:", len(marks))
+    print("marked and graded:", len(marks), "| person says wrong:", sum(not ok for _, ok in marks))
     for t in range(1, 6):
         agree = sum(passes(grades[i], t) == ok for i, ok in marks)
         bad_kept = sum(passes(grades[i], t) and not ok for i, ok in marks)
         good_lost = sum(not passes(grades[i], t) and ok for i, ok in marks)
-        print(f"min real {t}: agrees {agree}/{len(marks)}, bad rows kept {bad_kept}, good rows dropped {good_lost}")
+        print(f"min real {t}: judge agrees with the person on {agree}/{len(marks)} ({100 * agree / max(1, len(marks)):.0f}%), bad rows kept {bad_kept}, good rows dropped {good_lost}")
 
 
 def apply(a):
@@ -190,12 +228,15 @@ def main():
     ap.add_argument("--sample", type=int)
     ap.add_argument("--seed", type=int, default=30)
     ap.add_argument("--calibrate")
+    ap.add_argument("--recheck", type=int, help="grade N rows again with another judge, reverse order; prints agreement")
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--min-real", type=int, default=3)
     ap.add_argument("--strict", action="store_true", help="with --apply, also move out rows no judge graded")
     a = ap.parse_args()
     if a.sample:
         sample(a)
+    elif a.recheck:
+        recheck(a)
     elif a.calibrate:
         calibrate(a)
     elif a.apply:
