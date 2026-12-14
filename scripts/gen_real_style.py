@@ -81,6 +81,7 @@ def endpoints(openrouter_models, key, overrides=None):
     return out
 
 OUT = ROOT / "data/handwritten/extra_llm"
+FIELDS = ["text", "label", "lang", "category", "source"]
 PRIVATE = ROOT / "data/private"
 
 COMMON = (
@@ -274,7 +275,7 @@ def main():
                     mine.append(g)
                     keep.append({**r, "lang": lang_of(r["text"])})
             with open(path, "w", encoding="utf-8", newline="") as f:
-                w = csv.DictWriter(f, fieldnames=["text", "label", "lang", "category"], extrasaction="ignore")
+                w = csv.DictWriter(f, fieldnames=FIELDS, extrasaction="ignore")
                 w.writeheader()
                 w.writerows(keep)
             print(path.name, len(rows), "->", len(keep))
@@ -374,14 +375,15 @@ def main():
                 continue
             seen.add(t)
             mine.append(g)
-            new.append({"text": t, "label": lab, "lang": lang_of(t), "category": f"{cat}|{tag}"})
+            new.append({"text": t, "label": lab, "lang": lang_of(t), "category": f"{cat}|{tag}", "source": model})
         if a.pilot:
             print(f"=== pilot {model} ({name}): {len(new)} usable of {len(rows)}; langs {sorted({r['lang'] for r in new})}")
             for r in new[:3]:
                 print("---", r["label"], r["lang"], r["text"])
             continue
+        head = next(csv.reader(open(path, encoding="utf-8")), None) if path.exists() else None
         with open(path, "a", encoding="utf-8", newline="") as f:
-            w = csv.DictWriter(f, fieldnames=["text", "label", "lang", "category"])
+            w = csv.DictWriter(f, fieldnames=head or FIELDS, extrasaction="ignore")  # old files keep their columns until --clean
             if f.tell() == 0:
                 w.writeheader()
             w.writerows(new)
