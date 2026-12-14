@@ -30,29 +30,45 @@ public class FatinNotificationListener extends NotificationListenerService {
         @Override protected boolean removeEldestEntry(Map.Entry<String, Long> e) { return size() > 100; }
     };
 
-    @Override
-    public void onListenerConnected() {
-        thread = new HandlerThread("fatin-detector");
-        thread.start();
-        worker = new Handler(thread.getLooper());
-        worker.post(() -> FatinApp.engine(this)); // warm up (loads rules + model once)
+    private synchronized Handler worker() {
+        if (worker == null) {
+            thread = new HandlerThread("fatin-detector");
+            thread.start();
+            worker = new Handler(thread.getLooper());
+        }
+        return worker;
     }
 
     @Override
-    public void onListenerDisconnected() {
+    public void onListenerConnected() {
+        worker().post(() -> FatinApp.engine(this)); // warm up (loads rules + model once)
+    }
+
+    @Override
+    public synchronized void onListenerDisconnected() {
+        // The system can unbind us (battery saving, app sleeping). Drop the dead thread and ask to come back.
         if (thread != null) thread.quitSafely();
+        thread = null;
+        worker = null;
+        try {
+            requestRebind(new android.content.ComponentName(this, FatinNotificationListener.class));
+        } catch (Exception e) {
+            Log.w(TAG, "rebind request failed", e);
+        }
     }
 
     @Override
     public void onNotificationPosted(StatusBarNotification sbn) {
-        if (worker == null || sbn == null) return;
+        if (sbn == null) return;
         if (getPackageName().equals(sbn.getPackageName())) return; // our own alerts
         Notification n = sbn.getNotification();
         if (n == null || (n.flags & Notification.FLAG_GROUP_SUMMARY) != 0 || sbn.isOngoing()) return;
 
         final String text = extractText(n, sbn.getPackageName());
         if (text == null || text.trim().length() < MIN_LEN) return;
-        String key = sbn.getPackageName() + "|" + text;
+        // Same text AND same message time = the same message re-posted. A new message with the same words
+        // (someone sends it again) has a new time, so it is checked again.
+        String key = sbn.getPackageName() + "|" + messageTime(n) + "|" + text;
         long now = System.currentTimeMillis();
         synchronized (recent) {
             Long seen = recent.get(key);
@@ -60,13 +76,24 @@ public class FatinNotificationListener extends NotificationListenerService {
             recent.put(key, now);
         }
         final String source = sourceLabel(sbn, n);
-        worker.post(() -> {
+        worker().post(() -> {
             try {
                 FatinApp.checkIncoming(this, source, text);
             } catch (Exception e) {
                 Log.e(TAG, "detector failed", e);
             }
         });
+    }
+
+    /** Time of the newest message in a chat notification, else the notification's own time. */
+    static long messageTime(Notification n) {
+        Bundle ex = n.extras;
+        Parcelable[] msgs = ex == null ? null : ex.getParcelableArray(Notification.EXTRA_MESSAGES);
+        if (msgs != null && msgs.length > 0 && msgs[msgs.length - 1] instanceof Bundle) {
+            long t = ((Bundle) msgs[msgs.length - 1]).getLong("time", 0);
+            if (t > 0) return t;
+        }
+        return n.when;
     }
 
     /** Email apps whose notifications carry a subject + preview rather than a chat message. */

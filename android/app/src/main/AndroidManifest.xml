@@ -5,6 +5,8 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     <!-- Read incoming SMS on the device to check them (demo build; see SmsReceiver for Play limits). -->
     <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <!-- Lets the app show Android's own "allow background use" dialog, so alerts keep working when unplugged. -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
 
 
     <application

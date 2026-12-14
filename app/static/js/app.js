@@ -22,7 +22,7 @@
       loadErr: "تعذر تحميل الكاشف: ",
       pTitle: "الحماية التلقائية", pOn: "«فَطِن» يفحص الرسائل الواردة وينبهك فور وصول رسالة مشبوهة", pOff: "فعّلها ليفحص «فَطِن» رسائلك الواردة تلقائياً", pChipOn: "مفعّلة", pChipOff: "غير مفعّلة",
       pBody: "يقرأ رسائل SMS وواتساب والبريد على جهازك فقط، ولا يحفظ أو يرسل أي رسالة.",
-      pEnable: "تفعيل الحماية", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
+      pEnable: "تفعيل الحماية", pBattery: "اسمح بالعمل في الخلفية", pBatteryHint: "بدون هذا قد يوقف الجوال فَطِن وهو غير موصول بالشاحن، فلا تصلك التنبيهات.", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
       simSms: "SMS", simWa: "واتساب", simMail: "بريد",
       clipTitle: "نسخت رابطاً. هل تريد فحصه؟", clipBtn: "افحصه",
       sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
@@ -46,7 +46,7 @@
       loadErr: "Could not load the detector: ",
       pTitle: "Automatic protection", pOn: "«فَطِن» checks incoming messages and alerts you when one looks risky", pOff: "Turn it on so «فَطِن» checks incoming messages for you", pChipOn: "On", pChipOff: "Off",
       pBody: "Checks message notifications (SMS, WhatsApp, email) on this phone only. No message is stored or sent anywhere.",
-      pEnable: "Turn on protection", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
+      pEnable: "Turn on protection", pBattery: "Allow background use", pBatteryHint: "Without this, the phone may pause فَطِن when it is unplugged and alerts won't arrive.", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
       simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
       clipTitle: "You copied a link. Check it?", clipBtn: "Check",
       sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
@@ -353,6 +353,9 @@
     $("protectBtn").classList.toggle("primary", !on);
     $("protectBtn").classList.toggle("ghost", on);
     $("protectBtn").parentElement.classList.toggle("hidden", false);
+    const needBattery = on && native.isBatteryFree && !native.isBatteryFree();
+    $("batteryBtn").classList.toggle("hidden", !needBattery);
+    $("batteryHint").classList.toggle("hidden", !needBattery);
   }
   window.fatinNativeChanged = () => { refreshProtection(); renderStats(); };
   const SIM = {
@@ -362,6 +365,7 @@
   };
   if (native) {
     $("protectBtn").addEventListener("click", () => native.openProtectionSettings());
+    $("batteryBtn").addEventListener("click", () => native.openBatterySettings && native.openBatterySettings());
     // Copied a link? Offer to check it (read only while the app is open; nothing is stored).
   let clipSeen = "";
   function checkClipboard() {

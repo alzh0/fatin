@@ -66,6 +66,7 @@ public class MainActivity extends Activity {
     @Override
     protected void onResume() {
         super.onResume();
+        keepProtectionAlive();
         if (web != null) web.evaluateJavascript("window.fatinNativeChanged && window.fatinNativeChanged()", null);
     }
 
@@ -93,6 +94,33 @@ public class MainActivity extends Activity {
             } catch (Exception ignored) { }
         }
         return u;
+    }
+
+    /**
+     * When unplugged, Android (and Samsung's "sleeping apps") can stop the notification listener.
+     * Once protection is on: ask Android to rebind it, and ask once to exempt فَطِن from battery
+     * optimization (the system's own dialog; the person can say no).
+     */
+    private void keepProtectionAlive() {
+        if (!listenerEnabled()) return;
+        try {
+            android.service.notification.NotificationListenerService.requestRebind(
+                    new ComponentName(this, FatinNotificationListener.class));
+        } catch (Exception ignored) { }
+        android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE);
+        if (pm == null || pm.isIgnoringBatteryOptimizations(getPackageName())) return;
+        android.content.SharedPreferences prefs = getSharedPreferences("fatin", MODE_PRIVATE);
+        if (prefs.getBoolean("askedBattery", false)) return;
+        prefs.edit().putBoolean("askedBattery", true).apply();
+        try {
+            startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
+                    Uri.parse("package:" + getPackageName())));
+        } catch (Exception ignored) { }
+    }
+
+    boolean isBatteryFree() {
+        android.os.PowerManager pm = (android.os.PowerManager) getSystemService(POWER_SERVICE);
+        return pm != null && pm.isIgnoringBatteryOptimizations(getPackageName());
     }
 
     boolean listenerEnabled() {
@@ -156,6 +184,21 @@ public class MainActivity extends Activity {
 
         @JavascriptInterface
         public boolean isProtectionOn() { return listenerEnabled(); }
+
+        @JavascriptInterface
+        public boolean isBatteryFree() { return MainActivity.this.isBatteryFree(); }
+
+        @JavascriptInterface
+        public void openBatterySettings() {
+            runOnUiThread(() -> {
+                try {
+                    startActivity(new Intent(Settings.ACTION_REQUEST_IGNORE_BATTERY_OPTIMIZATIONS,
+                            Uri.parse("package:" + getPackageName())));
+                } catch (Exception e) {
+                    startActivity(new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS));
+                }
+            });
+        }
 
         @JavascriptInterface
         public boolean isSmsOn() { return checkSelfPermission(Manifest.permission.RECEIVE_SMS) == PackageManager.PERMISSION_GRANTED; }
