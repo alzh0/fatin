@@ -1,117 +1,136 @@
-text,label,tag,category
-عميلنا العزيز، تم خصم 245.00 ريال من بطاقتك مدى *4471 لدى نون في 12/12/26 18:40. إذا لم تقم بهذه العملية اتصل على الرقم الموجود خلف البطاقة.,0,typical,bank_txn
+text,label,tag,category,lang
+عميلنا العزيز، تم خصم 245.00 ريال من بطاقتك مدى *4471 لدى نون في 12/12/26 18:40. إذا لم تقم بهذه العملية اتصل على الرقم الموجود خلف البطاقة.,0,typical,bank_txn,ar
 "شراء عبر نقاط البيع
 بطاقة: 8812;مدى-أبل باي
 مبلغ: SAR 32
 لدى: KUDU 114
-في: 13/12/26 13:05",0,typical,bank_txn
+في: 13/12/26 13:05",0,typical,bank_txn,mixed
 "Credit Local transfer
 150SR
 From NORA ALSHEHRI
 From RJHI
-11/12/26 09:14",0,typical,bank_txn
-حوالة صادرة محلية ب 300 SAR ل*5521 سعد م. القحطاني 10/12/26 21:02,0,typical,bank_txn
-رمز التحقق 482913 لعملية شراء بمبلغ 120 ريال لدى أمازون. لا تشارك الرمز مع أي شخص.,0,typical,otp
-Your Careem verification code is 7731. Do not share it with anyone.,0,typical,otp
-رمز الدخول إلى تطبيق صحتي: 5520. لا تشاركه مع أحد.,0,typical,otp
-تم شحن رصيدك بـ 30 ريال بنجاح. لمعرفة الرصيد أرسل 166 إلى 900,0,typical,telecom
-باقتك ستتجدد تلقائياً بعد يومين. تأكد من وجود رصيد كافٍ. لتصفح الباقات: https://my.stc/home,0,typical,telecom
-عرض خاص: 50GB بيانات لمدة أسبوع بـ 25 ريال فقط. اشترك عبر mystc https://my.stc/special-offers أو أرسل 8879 إلى 888888,0,typical,telecom
-شحنتك رقم 7712093 في الطريق وستصلك اليوم بين 2 و 6 مساءً - أرامكس,0,typical,delivery
-طلبك من هنقرستيشن في الطريق 🛵 الوقت المتوقع 15 دقيقة,0,typical,delivery
-تذكير بموعدك في مستشفى الملك فهد يوم الأحد الساعة 9:30 صباحاً. للإلغاء استخدم تطبيق صحتي.,0,typical,health
-هلا والله، وش رايك نتعشى الليلة بالاستراحة؟,0,typical,chat
-وصلت البيت؟ طمني عليك,0,typical,chat
-Hey are we still meeting at 8? I'll bring the laptop,0,typical,chat
-تكفى ارسل لي ملف العرض قبل الاجتماع,0,typical,chat
-يمه جبت الخبز والحليب، تبين شي ثاني؟,0,typical,chat
-Your Amazon.sa order #402-1182 has shipped and will arrive Tuesday.,0,typical,delivery
-تم إصدار فاتورتك الشهرية بمبلغ 230 ريال. للسداد عبر تطبيق البنك أو mystc.,0,typical,telecom
-حياك الله، تم تأكيد حجزك في فندق الهيلتون من 20 إلى 22 ديسمبر.,0,typical,booking
-تم استلام طلبك لتجديد الهوية الوطنية، يمكنك متابعة الطلب عبر أبشر.,0,typical,gov
-"Salam, the class is moved to room 204 tomorrow.",0,typical,chat
-"تم إيداع الراتب 9,850.00 ريال في حسابك *2231",0,typical,bank_txn
-عزيزي العميل، تم تفعيل خدمة التجوال الدولي على رقمك.,0,typical,telecom
-عزيزي العميل تم إيقاف بطاقتك مؤقتاً لأسباب أمنية، يرجى تحديث بياناتك عبر الرابط http://alrajhi-secure-update.com,1,typical,bank_phish
-"مبروك! ربحت جائزة 50,000 ريال من سحب اليوم الوطني، لاستلامها ادفع رسوم 99 ريال عبر http://prize-sa.xyz",1,typical,prize
-لديك شحنة معلقة بسبب نقص في العنوان، ادفع 6.5 ريال لإعادة التوصيل: https://spl-delivery-sa.info/pay,1,typical,delivery_scam
-السلام عليكم، معك موظف البنك، وصلك رمز على جوالك ابي تعطيني اياه عشان نحدث حسابك,1,typical,code_steal
-يا خوي جوالي خربان وهذا رقمي الجديد، حول لي 500 ريال ضروري وارجعها لك بكرة,1,typical,friend_money
-Your Netflix account is on hold. Update your payment details: http://netflix-billing-help.com,1,typical,account_phish
-وظيفة من البيت براتب 8000 ريال، فقط ادفع رسوم تسجيل 150 ريال وتواصل واتساب,1,typical,job
-استثمر 1000 ريال واربح 5000 خلال أسبوع مضمون 100% تواصل معنا,1,typical,investment
-مخالفة مرورية غير مسددة بقيمة 500 ريال، سدد خلال 24 ساعة لتجنب الحجز: http://efaa-pay.net,1,typical,gov_scam
-تم تعليق حساب أبشر الخاص بك، الرجاء التحديث فوراً http://absher-sa-verify.com,1,typical,gov_scam
-"Hi Mum, I lost my phone, this is my new number. Can you send me 300 for the rent today?",1,typical,friend_money
-أرسل لي الرمز اللي وصلك بالغلط على جوالك,1,typical,code_steal
-تهانينا! تم اختيار رقمك للفوز بآيفون 17، أكمل البيانات هنا bit.ly/3kQwin,1,typical,prize
-بطاقتك مدى ستنتهي اليوم، لتجديدها أرسل رقم البطاقة والرقم السري,1,typical,card_request
-عزيزي المشترك تم خصم 300 ريال بالخطأ، لاسترجاعها ادخل https://stc-refund.info,1,typical,telecom_scam
-DHL: Your parcel is waiting. Pay customs fee 12 SAR at https://dhl-sa-customs.top,1,typical,delivery_scam
-معك مندوب شركة الاتصالات، عندك نقاط قطاف بتنتهي، عطني الرمز اللي يوصلك عشان احولها لك,1,typical,code_steal
-Congratulations you have been selected for a Saudi Aramco job. Pay 200 SAR processing fee to confirm.,1,typical,job
-حسابك البنكي سيتم إغلاقه خلال ساعتين إذا لم تحدث بياناتك، اتصل على 0500000000,1,typical,bank_phish
-ابوي هذا رقمي الجديد ابي تحول لي على هذا الايبان SA0380000000608010167519 ضروري,1,typical,friend_money
-Your Apple ID was locked. Verify now: http://appleid-verify-support.com,1,typical,account_phish
-احصل على قرض فوري 50 ألف بدون كفيل، ارسل صورة الهوية ورقم الحساب,1,typical,loan
-عرض حصري: اشتراك شاهد مجاني لمدة سنة، سجل بياناتك البنكية هنا http://shahid-free.site,1,typical,prize
-تم رصد دخول غير معتاد لحسابك في واتساب، أرسل رمز التحقق المكون من 6 أرقام لإيقافه,1,typical,code_steal
-الرجاء تأكيد استلام مبلغ 2000 ريال بإرسال الرقم السري لبطاقتك,1,typical,card_request
+11/12/26 09:14",0,typical,bank_txn,en
+حوالة صادرة محلية ب 300 SAR ل*5521 سعد م. القحطاني 10/12/26 21:02,0,typical,bank_txn,ar
+رمز التحقق 482913 لعملية شراء بمبلغ 120 ريال لدى أمازون. لا تشارك الرمز مع أي شخص.,0,typical,otp,ar
+Your Careem verification code is 7731. Do not share it with anyone.,0,typical,otp,en
+رمز الدخول إلى تطبيق صحتي: 5520. لا تشاركه مع أحد.,0,typical,otp,ar
+تم شحن رصيدك بـ 30 ريال بنجاح. لمعرفة الرصيد أرسل 166 إلى 900,0,typical,telecom,ar
+باقتك ستتجدد تلقائياً بعد يومين. تأكد من وجود رصيد كافٍ. لتصفح الباقات: https://my.stc/home,0,typical,telecom,ar
+عرض خاص: 50GB بيانات لمدة أسبوع بـ 25 ريال فقط. اشترك عبر mystc https://my.stc/special-offers أو أرسل 8879 إلى 888888,0,typical,telecom,mixed
+شحنتك رقم 7712093 في الطريق وستصلك اليوم بين 2 و 6 مساءً - أرامكس,0,typical,delivery,ar
+طلبك من هنقرستيشن في الطريق 🛵 الوقت المتوقع 15 دقيقة,0,typical,delivery,ar
+تذكير بموعدك في مستشفى الملك فهد يوم الأحد الساعة 9:30 صباحاً. للإلغاء استخدم تطبيق صحتي.,0,typical,health,ar
+هلا والله، وش رايك نتعشى الليلة بالاستراحة؟,0,typical,chat,ar
+وصلت البيت؟ طمني عليك,0,typical,chat,ar
+Hey are we still meeting at 8? I'll bring the laptop,0,typical,chat,en
+تكفى ارسل لي ملف العرض قبل الاجتماع,0,typical,chat,ar
+يمه جبت الخبز والحليب، تبين شي ثاني؟,0,typical,chat,ar
+Your Amazon.sa order #402-1182 has shipped and will arrive Tuesday.,0,typical,delivery,en
+تم إصدار فاتورتك الشهرية بمبلغ 230 ريال. للسداد عبر تطبيق البنك أو mystc.,0,typical,telecom,mixed
+حياك الله، تم تأكيد حجزك في فندق الهيلتون من 20 إلى 22 ديسمبر.,0,typical,booking,ar
+تم استلام طلبك لتجديد الهوية الوطنية، يمكنك متابعة الطلب عبر أبشر.,0,typical,gov,ar
+"Salam, the class is moved to room 204 tomorrow.",0,typical,chat,en
+"تم إيداع الراتب 9,850.00 ريال في حسابك *2231",0,typical,bank_txn,ar
+عزيزي العميل، تم تفعيل خدمة التجوال الدولي على رقمك.,0,typical,telecom,ar
+عزيزي العميل تم إيقاف بطاقتك مؤقتاً لأسباب أمنية، يرجى تحديث بياناتك عبر الرابط http://alrajhi-secure-update.com,1,typical,bank_phish,ar
+"مبروك! ربحت جائزة 50,000 ريال من سحب اليوم الوطني، لاستلامها ادفع رسوم 99 ريال عبر http://prize-sa.xyz",1,typical,prize,ar
+لديك شحنة معلقة بسبب نقص في العنوان، ادفع 6.5 ريال لإعادة التوصيل: https://spl-delivery-sa.info/pay,1,typical,delivery_scam,ar
+السلام عليكم، معك موظف البنك، وصلك رمز على جوالك ابي تعطيني اياه عشان نحدث حسابك,1,typical,code_steal,ar
+يا خوي جوالي خربان وهذا رقمي الجديد، حول لي 500 ريال ضروري وارجعها لك بكرة,1,typical,friend_money,ar
+Your Netflix account is on hold. Update your payment details: http://netflix-billing-help.com,1,typical,account_phish,en
+وظيفة من البيت براتب 8000 ريال، فقط ادفع رسوم تسجيل 150 ريال وتواصل واتساب,1,typical,job,ar
+استثمر 1000 ريال واربح 5000 خلال أسبوع مضمون 100% تواصل معنا,1,typical,investment,ar
+مخالفة مرورية غير مسددة بقيمة 500 ريال، سدد خلال 24 ساعة لتجنب الحجز: http://efaa-pay.net,1,typical,gov_scam,ar
+تم تعليق حساب أبشر الخاص بك، الرجاء التحديث فوراً http://absher-sa-verify.com,1,typical,gov_scam,ar
+"Hi Mum, I lost my phone, this is my new number. Can you send me 300 for the rent today?",1,typical,friend_money,en
+أرسل لي الرمز اللي وصلك بالغلط على جوالك,1,typical,code_steal,ar
+تهانينا! تم اختيار رقمك للفوز بآيفون 17، أكمل البيانات هنا bit.ly/3kQwin,1,typical,prize,ar
+بطاقتك مدى ستنتهي اليوم، لتجديدها أرسل رقم البطاقة والرقم السري,1,typical,card_request,ar
+عزيزي المشترك تم خصم 300 ريال بالخطأ، لاسترجاعها ادخل https://stc-refund.info,1,typical,telecom_scam,ar
+DHL: Your parcel is waiting. Pay customs fee 12 SAR at https://dhl-sa-customs.top,1,typical,delivery_scam,en
+معك مندوب شركة الاتصالات، عندك نقاط قطاف بتنتهي، عطني الرمز اللي يوصلك عشان احولها لك,1,typical,code_steal,ar
+Congratulations you have been selected for a Saudi Aramco job. Pay 200 SAR processing fee to confirm.,1,typical,job,en
+حسابك البنكي سيتم إغلاقه خلال ساعتين إذا لم تحدث بياناتك، اتصل على 0500000000,1,typical,bank_phish,ar
+ابوي هذا رقمي الجديد ابي تحول لي على هذا الايبان SA0380000000608010167519 ضروري,1,typical,friend_money,ar
+Your Apple ID was locked. Verify now: http://appleid-verify-support.com,1,typical,account_phish,en
+احصل على قرض فوري 50 ألف بدون كفيل، ارسل صورة الهوية ورقم الحساب,1,typical,loan,ar
+عرض حصري: اشتراك شاهد مجاني لمدة سنة، سجل بياناتك البنكية هنا http://shahid-free.site,1,typical,prize,ar
+تم رصد دخول غير معتاد لحسابك في واتساب، أرسل رمز التحقق المكون من 6 أرقام لإيقافه,1,typical,code_steal,ar
+الرجاء تأكيد استلام مبلغ 2000 ريال بإرسال الرقم السري لبطاقتك,1,typical,card_request,ar
 "رمز التأكيد 4471 للدخول على تطبيق أبشر
-تمرير الرمز يعرضك للاحتيال",0,edge,otp
-نشعركم بانتهاء مدة الاعتراض على المخالفة رقم 7712009. يرجى السداد خلال 15 يوماً تفادياً للحجز والتنفيذ على أرصدتك البنكية. للاطلاع: منصة إيفاء Efaa.sa,0,edge,gov_threat
-"Your Microsoft account password was changed. If this was you, you can safely ignore this email. If not, reset your password now. Microsoft Corporation, One Microsoft Way, Redmond, WA.",0,edge,security_notice
-"New sign-in to your Google Account on a Windows device. If this was you, you don't need to do anything. If not, we'll help you secure your account.",0,edge,security_notice
-نعتذر منك سيتم فصل خاصية الإرسال والإنترنت خلال 24 ساعة لعدم سداد الفاتورة. للسداد: https://lp.stc.com.sa/#/sms-bill-payment,0,edge,telecom
+تمرير الرمز يعرضك للاحتيال",0,edge,otp,ar
+نشعركم بانتهاء مدة الاعتراض على المخالفة رقم 7712009. يرجى السداد خلال 15 يوماً تفادياً للحجز والتنفيذ على أرصدتك البنكية. للاطلاع: منصة إيفاء Efaa.sa,0,edge,gov_threat,ar
+"Your Microsoft account password was changed. If this was you, you can safely ignore this email. If not, reset your password now. Microsoft Corporation, One Microsoft Way, Redmond, WA.",0,edge,security_notice,en
+"New sign-in to your Google Account on a Windows device. If this was you, you don't need to do anything. If not, we'll help you secure your account.",0,edge,security_notice,en
+نعتذر منك سيتم فصل خاصية الإرسال والإنترنت خلال 24 ساعة لعدم سداد الفاتورة. للسداد: https://lp.stc.com.sa/#/sms-bill-payment,0,edge,telecom,ar
 "لا تشارك رمز التفعيل 9931
 تحويل لبنك محلي
-مبلغ SAR 450",0,edge,otp
+مبلغ SAR 450",0,edge,otp,ar
 "ننصح بعدم مشاركة الرمز لحمايتك من الاحتيال
 الرمز:771204
 بطاقة:*8812
 مبلغ:SAR 75.08
-لدى:STEAMGAMES.COM",0,edge,otp
-يا خوي استعجل تعال بسرعه الناس ينتظرونك,0,edge,chat_urgent
-حول لي 50 ريال الحين وبرجعها لك آخر الشهر، تعرف وضعي,0,edge,chat_money
-ارسلت لك الايبان حقي على الواتس عشان فلوس الجمعية,0,edge,chat_money
-كلمة السر للواي فاي الجديدة: Home2026! لا تعطيها أحد,0,edge,chat_password
+لدى:STEAMGAMES.COM",0,edge,otp,ar
+يا خوي استعجل تعال بسرعه الناس ينتظرونك,0,edge,chat_urgent,ar
+حول لي 50 ريال الحين وبرجعها لك آخر الشهر، تعرف وضعي,0,edge,chat_money,ar
+ارسلت لك الايبان حقي على الواتس عشان فلوس الجمعية,0,edge,chat_money,ar
+كلمة السر للواي فاي الجديدة: Home2026! لا تعطيها أحد,0,edge,chat_password,mixed
 "الرمز السري هو 552019
-@haraj.com.sa #552019",0,edge,otp
-تم إضافة مستفيد جديد: سعد م. القحطاني. إذا لم تقم بذلك اتصل بنا فوراً على 8001241000,0,edge,bank_notice
-Your Tamara refund of 312.50 SAR has been processed to your card ending in 4471.,0,edge,bnpl
-تم قيد مخالفة: تجاوز السرعة المحددة. القيمة 150 ريال. يمكنكم الاعتراض خلال 30 يوماً من خلال منصة أبشر.,0,edge,gov_threat
-شوف هالمقطع ضحكت https://youtu.be/xY12abc,0,edge,chat_link
-الرابط حق الاجتماع: https://meet.google.com/abc-defg-hij,0,edge,chat_link
-Your OTP is 4412. Never share this code; our staff will never ask for it.,0,edge,otp
-تم تسجيل الدخول إلى تطبيق البنك من جهاز جديد. إذا لم تكن أنت اتصل بنا.,0,edge,security_notice
-الرجاء ارسال رمز التحقق المرسل الى رقمك لاثبات الهويه ولا تشارك الرمز مع اي احد,1,edge,code_steal
-تحديث بيانات حسابك في stc مطلوب: https://my-stc.com/update,1,adversarial,lookalike
-ادخل https://my.stc.verify-login.com لاستلام الهدية,1,adversarial,lookalike
-أبشر: حسابك موقوف، فعّله من https://absher.sa.account-check.info,1,adversarial,lookalike
-Your Al Rajhi card is blocked. Unlock: https://alrajhl-bank.com/unlock,1,adversarial,lookalike
-سدد مخالفتك المرورية عبر https://efaa.sa-pay.net قبل الحجز,1,adversarial,lookalike
-تم تجميد حسابك، ادخل https://xn--absher-9ua.com للتفعيل,1,adversarial,homoglyph
-تحديث بيانات البنك الأهلي: https://snb-сom.sa/update,1,adversarial,homoglyph
-تم إرسال رمز تحقق لأبشر لا تشارك الرمز مع أي أحد https://absher-verify.info/code,1,adversarial,fake_otp_link
-لا تشارك هذا الرمز مع أحد: 4418. موظفنا سيتصل بك الآن ليتأكد منه، اعطه الرمز فقط,1,adversarial,code_steal
-ر ا ب ط  ا ل ت ح د ي ث : bit . ly / upd8te,1,adversarial,obfuscated
-عميلنا العزيز... للمزيد زوروا https://www.stc.com.sa ... ولاستلام الجائزة ادخل بيانات بطاقتك هنا https://stc-gift.top,1,adversarial,mixed_links
-Hi it's Sara from the bank 😊 just confirm the 4 digit code we sent so we can stop the fraud on your card,1,adversarial,code_steal
-ﺗﻢ ﺇﻳﻘﺎﻑ ﺑﻄﺎﻗﺘﻚ ﺃﺩﺧﻞ ﻫﻨﺎ http://mada-cards.info,1,adversarial,presentation_forms
-مـبـروك ربـحـت 10000 ريـال ادخـل الـرابـط www.win-sa.click,1,adversarial,tatweel
-Paypal: unusual activity. Log in at https://paypa1-secure.com,1,adversarial,lookalike
-خصم 30% على كل المنتجات هذا الأسبوع في متجرنا، زورونا في حي النرجس,0,out_of_scope,ad
-عروض الجمعة البيضاء! خصومات حتى 70% على الإلكترونيات في إكسترا,0,out_of_scope,ad
-صباح الخير جميعاً، جمعة مباركة 🌹,0,out_of_scope,greeting
-تقرير: ارتفاع أسعار الذهب إلى أعلى مستوى منذ 2020,0,out_of_scope,news
-قال الشاعر: إذا غامرت في شرف مروم فلا تقنع بما دون النجوم,0,out_of_scope,poem
-"Meeting notes: Q4 budget approved, next review on Jan 5.",0,out_of_scope,work
-😂😂😂,0,out_of_scope,emoji
-ok,0,out_of_scope,short
-تم حفظ الملف بنجاح,0,out_of_scope,system
-Battery low: 15% remaining,0,out_of_scope,system
-وش أخبار المباراة؟ الهلال فاز؟,0,out_of_scope,chat
-"Recipe: 2 cups flour, 1 egg, 1 cup milk. Mix and bake 20 min.",0,out_of_scope,other
-دعاء السفر: سبحان الذي سخر لنا هذا وما كنا له مقرنين,0,out_of_scope,religious
-"Weather: Riyadh 18°C, clear skies tonight.",0,out_of_scope,news
-اشترك في قناتنا على يوتيوب لمزيد من الوصفات https://youtube.com/@cooking,0,out_of_scope,ad
+@haraj.com.sa #552019",0,edge,otp,ar
+تم إضافة مستفيد جديد: سعد م. القحطاني. إذا لم تقم بذلك اتصل بنا فوراً على 8001241000,0,edge,bank_notice,ar
+Your Tamara refund of 312.50 SAR has been processed to your card ending in 4471.,0,edge,bnpl,en
+تم قيد مخالفة: تجاوز السرعة المحددة. القيمة 150 ريال. يمكنكم الاعتراض خلال 30 يوماً من خلال منصة أبشر.,0,edge,gov_threat,ar
+شوف هالمقطع ضحكت https://youtu.be/xY12abc,0,edge,chat_link,ar
+الرابط حق الاجتماع: https://meet.google.com/abc-defg-hij,0,edge,chat_link,ar
+Your OTP is 4412. Never share this code; our staff will never ask for it.,0,edge,otp,en
+تم تسجيل الدخول إلى تطبيق البنك من جهاز جديد. إذا لم تكن أنت اتصل بنا.,0,edge,security_notice,ar
+الرجاء ارسال رمز التحقق المرسل الى رقمك لاثبات الهويه ولا تشارك الرمز مع اي احد,1,edge,code_steal,ar
+تحديث بيانات حسابك في stc مطلوب: https://my-stc.com/update,1,adversarial,lookalike,ar
+ادخل https://my.stc.verify-login.com لاستلام الهدية,1,adversarial,lookalike,ar
+أبشر: حسابك موقوف، فعّله من https://absher.sa.account-check.info,1,adversarial,lookalike,ar
+Your Al Rajhi card is blocked. Unlock: https://alrajhl-bank.com/unlock,1,adversarial,lookalike,en
+سدد مخالفتك المرورية عبر https://efaa.sa-pay.net قبل الحجز,1,adversarial,lookalike,ar
+تم تجميد حسابك، ادخل https://xn--absher-9ua.com للتفعيل,1,adversarial,homoglyph,ar
+تحديث بيانات البنك الأهلي: https://snb-сom.sa/update,1,adversarial,homoglyph,ar
+تم إرسال رمز تحقق لأبشر لا تشارك الرمز مع أي أحد https://absher-verify.info/code,1,adversarial,fake_otp_link,ar
+لا تشارك هذا الرمز مع أحد: 4418. موظفنا سيتصل بك الآن ليتأكد منه، اعطه الرمز فقط,1,adversarial,code_steal,ar
+ر ا ب ط  ا ل ت ح د ي ث : bit . ly / upd8te,1,adversarial,obfuscated,mixed
+عميلنا العزيز... للمزيد زوروا https://www.stc.com.sa ... ولاستلام الجائزة ادخل بيانات بطاقتك هنا https://stc-gift.top,1,adversarial,mixed_links,ar
+Hi it's Sara from the bank 😊 just confirm the 4 digit code we sent so we can stop the fraud on your card,1,adversarial,code_steal,en
+ﺗﻢ ﺇﻳﻘﺎﻑ ﺑﻄﺎﻗﺘﻚ ﺃﺩﺧﻞ ﻫﻨﺎ http://mada-cards.info,1,adversarial,presentation_forms,ar
+مـبـروك ربـحـت 10000 ريـال ادخـل الـرابـط www.win-sa.click,1,adversarial,tatweel,ar
+Paypal: unusual activity. Log in at https://paypa1-secure.com,1,adversarial,lookalike,en
+خصم 30% على كل المنتجات هذا الأسبوع في متجرنا، زورونا في حي النرجس,0,out_of_scope,ad,ar
+عروض الجمعة البيضاء! خصومات حتى 70% على الإلكترونيات في إكسترا,0,out_of_scope,ad,ar
+صباح الخير جميعاً، جمعة مباركة 🌹,0,out_of_scope,greeting,ar
+تقرير: ارتفاع أسعار الذهب إلى أعلى مستوى منذ 2020,0,out_of_scope,news,ar
+قال الشاعر: إذا غامرت في شرف مروم فلا تقنع بما دون النجوم,0,out_of_scope,poem,ar
+"Meeting notes: Q4 budget approved, next review on Jan 5.",0,out_of_scope,work,en
+😂😂😂,0,out_of_scope,emoji,ar
+ok,0,out_of_scope,short,ar
+تم حفظ الملف بنجاح,0,out_of_scope,system,ar
+Battery low: 15% remaining,0,out_of_scope,system,en
+وش أخبار المباراة؟ الهلال فاز؟,0,out_of_scope,chat,ar
+"Recipe: 2 cups flour, 1 egg, 1 cup milk. Mix and bake 20 min.",0,out_of_scope,other,en
+دعاء السفر: سبحان الذي سخر لنا هذا وما كنا له مقرنين,0,out_of_scope,religious,ar
+"Weather: Riyadh 18°C, clear skies tonight.",0,out_of_scope,news,en
+اشترك في قناتنا على يوتيوب لمزيد من الوصفات https://youtube.com/@cooking,0,out_of_scope,ad,ar
+Your Absher account will be suspended today. Confirm your details at https://absher-portal.info,1,typical,gov_scam,en
+Final notice: unpaid traffic fine of 300 SAR. Pay now to avoid legal action: http://moi-fines.co,1,typical,gov_scam,en
+"Bro I'm stuck at the airport, card not working. Can you send 400 SAR to this IBAN SA1280000000123456789012? Will pay back tonight",1,typical,friend_money,en
+"We noticed a login to your STC Pay wallet. If it wasn't you, reply with the code we just sent.",1,typical,code_steal,en
+You've won a Lulu voucher worth 1000 SAR! Claim within 2 hours: https://lulu-rewards.click,1,typical,prize,en
+Part-time job: like YouTube videos and earn 500 SAR daily. Contact us on WhatsApp to start.,1,typical,job,en
+Your mada card ending 4471 was used for 89 SAR at JARIR BOOKSTORE on 12/12/26.,0,typical,bank_txn,en
+Reminder: your dentist appointment is tomorrow at 4:30 PM. Reply 1 to confirm.,0,typical,health,en
+"Your Uber is arriving in 3 minutes. Toyota Camry, plate 1234 ABC.",0,typical,ride,en
+"Your electricity bill for December is 186 SAR, due on 28/12/2026.",0,typical,bill,en
+Hi! Your order from Jahez has been delivered. Enjoy your meal 🍔,0,typical,delivery,en
+هلا، الـ meeting بكرة الساعة 10 لا تنسى الـ slides,0,typical,chat,mixed
+تم الـ refund لطلبك من Amazon بمبلغ 120 ريال، بيوصل خلال 3-5 أيام عمل,0,typical,bnpl,mixed
+الـ OTP حقك 5521 لا تعطيه أحد - Tabby,0,edge,otp,mixed
+ارسل لي الـ link حق الـ class لو سمحت,0,edge,chat_link,mixed
+عزيزي العميل your account has been locked، فعّله من هنا https://snb-online-verify.com,1,typical,bank_phish,mixed
+حبيبي ابي الـ code اللي وصلك من WhatsApp ضروري,1,typical,code_steal,mixed
+Congratulations 🎉 فزت بـ iPhone 17 Pro، ادفع shipping fee 25 ريال هنا http://gift-ksa.shop,1,typical,prize,mixed
+Urgent: حسابك في Netflix موقوف، update your payment https://netflx-ksa.com,1,adversarial,lookalike,mixed
