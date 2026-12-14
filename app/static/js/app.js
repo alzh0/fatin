@@ -12,8 +12,9 @@
       hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
       hTips: "ماذا تفعل الآن؟", hTech: "كيف قرر «فَطِن»؟", hHow: "كيف يعمل؟",
       how1: "<b>محرك القواعد والروابط</b> يكتشف طلب رموز التحقق، وطلب البطاقة أو كلمة المرور، والاستعجال، والتهديد، والجوائز، والرسوم المزيفة، واحتيال الوظائف، والروابط المختصرة أو المقلدة.",
-      how2: "<b>مصنّف نصوص بالذكاء الاصطناعي</b> <bdi dir='ltr' style='white-space:nowrap'>(TF-IDF + Logistic Regression)</bdi> مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً.",
-      how3: "يتم دمجهما في <b>درجة خطر</b> واحدة. كل شيء يعمل داخل التطبيق، حتى في وضع الطيران.",
+      how2: "<b>نموذج الكلمات</b> <bdi dir='ltr' style='white-space:nowrap'>(TF-IDF + Logistic Regression)</bdi> مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً من كلماتها.",
+      howAi: "<b>نموذج ذكاء اصطناعي يفهم السياق</b> <bdi dir='ltr' style='white-space:nowrap'>(multilingual e5-small)</bdi> يعمل داخل الهاتف، ويفرّق مثلاً بين رسالة رمز حقيقية تقول «لا تشارك الرمز» ورسالة تطلب منك إرسال الرمز.",
+      how3: "تُدمج كلها في <b>درجة خطر</b> واحدة مع شرح السبب. كل شيء يعمل داخل التطبيق، حتى في وضع الطيران.",
       footer: "رسالتك لا تغادر جهازك أبداً. «فَطِن» أداة مساعدة وليست ضماناً. إذا شككت، تواصل مع الجهات المختصة.",
       timing: (ms) => `درجة الخطر · تم التحليل على جهازك خلال ${ms} ملي ثانية`,
       noWarnTitle: "لم نجد علامات خطر", noWarnBody: "محرك القواعد لم يجد أنماط احتيال معروفة في هذه الرسالة.",
@@ -36,8 +37,9 @@
       hMessage: "Message", hint: "Highlighted parts are warning signs. Tap one to see why.", hWhy: "Why", hReassure: "Reassuring signs",
       hTips: "What to do now", hTech: "How «فَطِن» decided", hHow: "How it works",
       how1: "<b>Rules &amp; link engine</b> spots OTP requests, card/password requests, urgency, threats, prizes, fake fees, job scams and look-alike or shortened links.",
-      how2: "<b>AI text classifier</b> (TF-IDF + Logistic Regression, trained on Saudi/Gulf Arabic and English messages) estimates the scam probability.",
-      how3: "Both are combined into one <b>risk score</b>. Everything runs inside this app, even in airplane mode.",
+      how2: "<b>Word model</b> (TF-IDF + Logistic Regression, trained on Saudi/Gulf Arabic and English messages) estimates the scam probability from the words.",
+      howAi: "<b>Context-aware AI model</b> (multilingual e5-small) runs on the phone and tells, for example, a real code SMS that says “never share this code” from a message asking you to send the code.",
+      how3: "All of them are combined into one <b>risk score</b> with the reasons shown. Everything runs inside this app, even in airplane mode.",
       footer: "Your message never leaves this device. «فَطِن» is a decision aid, not a guarantee. When in doubt, contact the competent authorities.",
       timing: (ms) => `Risk score · analyzed on this device in ${ms} ms`,
       noWarnTitle: "No warning signs found", noWarnBody: "The rules engine did not find known scam patterns in this message.",
@@ -89,7 +91,10 @@
       state.engine = new FatinRules.RulesEngine(rules);
       state.clf = new FatinClassifier.Classifier(model);
       state.categories = rules.categories;
-      $("modelInfo").textContent = `Model ${model.format} · ${Object.keys(model.features).length.toLocaleString()} features · trained ${model.created} · rules v${rules.version}`;
+      const info = `Model ${model.format} · ${Object.keys(model.features).length.toLocaleString()} features · trained ${model.created} · rules v${rules.version}`;
+      const showInfo = () => ($("modelInfo").textContent = info + (contextModel() ? " · AI model e5-small on-device" : ""));
+      showInfo();
+      setTimeout(showInfo, 3000); // the on-device AI model finishes loading about a second after start
       renderDemos(demos);
       $("checkBtn").disabled = !$("msg").value.trim();
       window.fatinAnalyze = analyze; // used by the Android wrapper

@@ -173,6 +173,14 @@ textarea::placeholder { color: var(--muted); }
 .clip-link { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; unicode-bidi: plaintext; text-align: start; }
 .clip button { flex: none; }
 
+/* "How it works": folded by default, the title opens it */
+.how summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.how summary::-webkit-details-marker { display: none; }
+.how summary .card-title { margin: 0; }
+.how summary::after { content: ""; flex: none; width: 9px; height: 9px; border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); transition: transform 150ms var(--ease); }
+.how[open] summary::after { transform: rotate(225deg); }
+.how[open] ol { margin-top: 16px; }
+
 /* Demo messages */
 .demos { margin-top: 16px; }
 .demos summary { cursor: pointer; color: var(--accent); font-size: 16px; font-weight: 600; list-style: none; }
