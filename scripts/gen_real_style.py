@@ -13,7 +13,8 @@ look-alike addresses.
   python scripts/gen_real_style.py --model <id> --pilot   # one request, prints a sample
   python scripts/gen_real_style.py --model <id>,<id2> --max-requests 120  # rotates models
 Other free tiers are used too when their key is in .env (GROQ_API_KEY, CEREBRAS_API_KEY, GEMINI_API_KEY,
-MISTRAL_API_KEY, GITHUB_TOKEN, NVIDIA_API_KEY, SAMBANOVA_API_KEY, COHERE_API_KEY). Keys are never printed.
+MISTRAL_API_KEY, GITHUB_TOKEN, NVIDIA_API_KEY, SAMBANOVA_API_KEY, COHERE_API_KEY, CLOUDFLARE_API_TOKEN with
+CLOUDFLARE_ACCOUNT_ID, HF_TOKEN). Keys are never printed.
 Output: data/handwritten/extra_llm/rs_<kind>.csv (build_context_train.py picks these up).
 """
 import argparse
@@ -41,6 +42,9 @@ PROVIDERS = {
     "nvidia": ("https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY", "meta/llama-3.3-70b-instruct"),
     "sambanova": ("https://api.sambanova.ai/v1", "SAMBANOVA_API_KEY", "Meta-Llama-3.3-70B-Instruct"),
     "cohere": ("https://api.cohere.ai/compatibility/v1", "COHERE_API_KEY", "command-a-03-2025"),
+    "cloudflare": ("https://api.cloudflare.com/client/v4/accounts/{CLOUDFLARE_ACCOUNT_ID}/ai/v1", "CLOUDFLARE_API_TOKEN",
+                   "@cf/meta/llama-3.3-70b-instruct-fp8-fast"),
+    "hf": ("https://router.huggingface.co/v1", "HF_TOKEN", "meta-llama/Llama-3.3-70B-Instruct"),
 }
 
 
@@ -62,6 +66,10 @@ def endpoints(openrouter_models, key):
     env = env_values()
     for name, (url, var, model) in PROVIDERS.items():
         if env.get(var):
+            try:
+                url = url.format(**env)  # Cloudflare needs CLOUDFLARE_ACCOUNT_ID too
+            except KeyError:
+                continue
             m = env.get(name.upper() + "_MODEL", model)
             out.append((name + ":" + m, url, env[var], m))
     return out
