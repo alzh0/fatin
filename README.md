@@ -50,16 +50,17 @@ background alerts). Parity tests check all three give the same results.
 
 ## Results
 
-Held-out test set: **1,118 messages** never used in training (train: 5,770).
+Held-out test set: **1,118 messages** never used in training (train: 5,980).
 
 | | Accuracy | Precision | Recall | F1 |
 |---|---|---|---|---|
 | Rules only | 86.9% | 91.5% | 72.6% | 81.0% |
-| Classifier only | 92.7% | 85.5% | 97.5% | 91.1% |
-| **«فَطِن» (combined)** | **97.0%** | **94.8%** | **97.5%** | **96.1%** |
+| Word model only | 93.8% | 94.4% | 89.3% | 91.8% |
+| **Word model + rules** | **97.3%** | **95.3%** | **97.9%** | **96.6%** |
+| On-device AI model + rules | 97.8% | 97.4% | 96.8% | 97.1% |
 
-Combined, by source: Saudi smishing 97.4%, our Gulf/Saudi hand-written set 97.3%, English UCI SMS 96.4%.
-Out of 431 scams, 420 were flagged; out of 687 safe messages, 23 were flagged.
+Word model + rules, by source: Saudi smishing 97.9%, our Gulf/Saudi hand-written set 97.3%, English UCI SMS 96.6%.
+Out of 431 scams, 422 were flagged; out of 687 safe messages, 21 were flagged.
 
 ![Confusion matrix](docs/confusion_matrix.png)
 
@@ -68,24 +69,25 @@ Out of 431 scams, 420 were flagged; out of 687 safe messages, 23 were flagged.
 The public datasets are mostly SMS with links, so we also test the hard cases: a real sign-in code email that says
 "never share this code" vs. a friend asking you to forward a code, "send your IBAN so I can pay you back" vs.
 "send your card PIN, quickly", normal chats about banks and passwords vs. "new number" relatives and fake officials.
-We wrote ~1,600 made-up training messages in pairs like these (`data/handwritten/build_context_train.py` and
-`data/handwritten/extra/`), and three separate test sets in `data/context_eval/` that are never trained on.
-Training messages too close to any test message are dropped automatically.
+We wrote ~1,800 made-up training messages in pairs like these (`data/handwritten/build_context_train.py`,
+`data/handwritten/extra/` and the filtered AI-written `extra_llm/`), and four separate test sets in
+`data/context_eval/` that are never trained on. Training messages too close to any test message are dropped automatically.
 
-| Test set | Before the context work | Now |
+**The on-device AI model.** A small multilingual language model (intfloat/multilingual-e5-small, cut to a 60k-word
+Arabic/English vocabulary, fine-tuned, int8 ONNX, 45 MB; `model/train_tx.py`, Android code in `TxModel.java` /
+`TxTokenizer.java`) reads the whole sentence, so it can tell a friend's "hurry, come" from a scammer's "hurry, send
+your account". The app averages it 50/50 with the word model, then adds the rules. It runs fully on the phone
+(about half a second to load) on any 64-bit or 32-bit ARM Android phone from Android 7.
+
+| Test set (all made up, written by a separate writer) | Word model + rules | Word + AI model + rules (shipped) |
 |---|---|---|
-| Set 1 (96 messages) | 82.3% (37/44 scams, 10/52 false alarms) | 97.9% (44/44, 2/52) |
-| Set 2 (39 messages) | 87.2% (17/20, 2/19) | 94.9% (20/20, 2/19) |
-| **Set 3 (90 messages, written last by a separate writer, only scored once)** | – | **98.9% (44/45, 0/45)** |
+| Set 3 (90 messages) | 97.8% (44/45 scams, 1/45 false alarms) | 96.7% (43/45, 1/45) |
+| Set 4 (150 messages) | 93.3% (72/75, 7/75) | 95.3% (73/75, 5/75) |
+| **Both (240)** | **95.0%** | **95.8%** |
 
-Honesty notes: sets 1 and 2 were looked at while fixing mistakes, so set 3 is the clean number. All three sets are
-made up, so real messages may be harder.
-
-**We also tried a small on-device AI language model** (multilingual MiniLM, cut to a 40k-word Arabic/English
-vocabulary, fine-tuned, int8 ONNX, 36 MB; `model/train_tx.py`, Android code in `TxModel.java` / `TxTokenizer.java`).
-On set 3 it scored 90.0% (44/45 scams, but 8/45 false alarms, mostly normal chats), and averaging it with the word
-model scored 97.8%. The word model was more accurate and 36 MB smaller, so the app ships the word model. The AI
-model stays in the repo as an option (`gradlew assembleDebug -PcontextModel`) for when we have more real data.
+Honesty notes: sets 1 and 2 were used while fixing mistakes, so they are not reported. Sets 3 and 4 were used to
+choose between options, so these numbers are slightly optimistic, and the gap between the two columns is small
+(2 messages out of 240). All test messages are made up; real messages may be harder.
 
 **Messy messages** ([docs/robustness.md](docs/robustness.md)): scams with typos, emoji, stretched letters,
 diacritics, zero-width characters, Arabic digits, `hxxp://bit[.]ly` style links or mixed case are still
@@ -118,11 +120,13 @@ python -m pytest -q
 Requires JDK 17 and the Android SDK (platform 34). From `android/`:
 
 ```bash
-./gradlew assembleDebug             # Windows: .\gradlew.bat assembleDebug
+./gradlew assembleDebug -PcontextModel   # with the on-device AI model (~76 MB); Windows: .\gradlew.bat
+./gradlew assembleDebug                  # word model only (~1.5 MB)
 adb install -r --user 0 app/build/outputs/apk/debug/app-debug.apk   # --user 0: main profile only, no Samsung Dual Messenger copy
 ```
 
-In the app, tap **فعّل الحماية** and allow notification access for «فَطِن». Then use the SMS / WhatsApp / email
+In the app, tap **فعّل الحماية** and allow notification access for «فَطِن», then follow the
+**لتصلك التنبيهات دائماً** steps so the phone doesn't pause it when unplugged. Use the SMS / WhatsApp / email
 test buttons to see an alert.
 
 ## Project layout
@@ -144,7 +148,7 @@ scripts/    asset sync and logo generation
 | Source | What | License |
 |---|---|---|
 | Hand-written set (`data/handwritten`) | 220 Saudi/Gulf Arabic and English messages written by us, based on scams publicly reported in Saudi Arabia | ours |
-| Context training set (`data/handwritten/build_context_train.py`, `extra/`) | ~1,600 made-up messages in "same words, opposite situation" pairs | ours |
+| Context training set (`data/handwritten/build_context_train.py`, `extra/`) | ~1,600 hand-made messages in "same words, opposite situation" pairs | ours |
 | AI-generated practice messages (`data/handwritten/extra_llm/`) | Saudi/Gulf style scam and normal messages written by free AI models (NVIDIA Nemotron via OpenRouter) with fictional brands and fake numbers, filtered by us; training only, never in a test set | ours (MIT) |
 | [Saudi Arabic smishing dataset](https://github.com/mahaalqahtani1/Smishing-Detection-for-Saudi-Arabic-SMS) | synthetic Saudi Arabic SMS (smishing + legitimate) | no license stated: cited, used for research only |
 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) | English SMS spam/ham | CC BY 4.0 |
