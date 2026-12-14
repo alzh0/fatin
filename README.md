@@ -89,6 +89,18 @@ Honesty notes: sets 1 and 2 were used while fixing mistakes, so they are not rep
 choose between options, so these numbers are slightly optimistic, and the gap between the two columns is small
 (2 messages out of 240). All test messages are made up; real messages may be harder.
 
+### Real messages from public datasets (never trained on)
+
+| Dataset | Messages | Word + AI model + rules (shipped) | Word model + rules |
+|---|---|---|---|
+| [SMS Phishing Dataset](https://data.mendeley.com/datasets/f45bkkt8pr) (real English SMS), only the 854 not already in our training data | 464 normal, 251 smishing, 139 spam | **97.9%**: 251/251 smishing, 127/139 spam, 6/464 false alarms | 95.8%: 241/251, 125/139, 12/464 |
+| [Arabic Spam and Ham Tweets](https://data.mendeley.com/datasets/86x733xkb8) (real tweets) | 11,299 normal, 1,941 spam | 86.1%: 365/1,941 spam, 269/11,299 false alarms (2.4%) | 85.6%: 248/1,941, 213/11,299 |
+
+Most of the SMS dataset repeats the UCI collection we train on, so only the unseen part is scored here. The tweet
+"spam" is mostly ads and follower promotions, not attempts to steal codes, cards or money, so its low catch rate
+is expected; it mainly shows that everyday Arabic text rarely triggers a false alarm. We found no public set of
+real Saudi scam SMS. Both datasets are CC BY 4.0 and are not included in this repository.
+
 **Messy messages** ([docs/robustness.md](docs/robustness.md)): scams with typos, emoji, stretched letters,
 diacritics, zero-width characters, Arabic digits, `hxxp://bit[.]ly` style links or mixed case are still
 caught **100%** of the time (88% when all punctuation is removed), with 3–12% false alarms.
@@ -151,6 +163,7 @@ scripts/    asset sync and logo generation
 | Context training set (`data/handwritten/build_context_train.py`, `extra/`) | ~1,600 hand-made messages in "same words, opposite situation" pairs | ours |
 | AI-generated practice messages (`data/handwritten/extra_llm/`) | Saudi/Gulf style scam and normal messages written by free AI models (NVIDIA Nemotron via OpenRouter) with fictional brands and fake numbers, filtered by us; training only, never in a test set | ours (MIT) |
 | [Saudi Arabic smishing dataset](https://github.com/mahaalqahtani1/Smishing-Detection-for-Saudi-Arabic-SMS) | synthetic Saudi Arabic SMS (smishing + legitimate) | no license stated: cited, used for research only |
+| [SMS Phishing Dataset](https://data.mendeley.com/datasets/f45bkkt8pr) (Mishra & Soni) and [Arabic Spam and Ham Tweets](https://data.mendeley.com/datasets/86x733xkb8) (Kaddoura & Henno) | real messages, used only to test, never to train | CC BY 4.0 |
 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) | English SMS spam/ham | CC BY 4.0 |
 
 No real personal messages were collected.
