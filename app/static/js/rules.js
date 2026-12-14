@@ -111,6 +111,8 @@
     }
 
     isOfficial(host) {
+      // Letters from other alphabets (e.g. Cyrillic "у" for "y") are never an official address.
+      if (/[^\x00-\x7f]/.test(host)) return false;
       const reg = this.registeredDomain(host);
       if (this.officialDomains.has(reg) || this.officialDomains.has(host)) return true;
       return this.officialSuffixes.some((s) => host === s || host.endsWith("." + s));
@@ -155,7 +157,7 @@
         flags.push("url_shortener");
         return { host, reg, flags };
       }
-      if (host.includes("xn--")) flags.push("url_punycode");
+      if (host.includes("xn--") || /[^\x00-\x7f]/.test(host)) flags.push("url_punycode");
       if (this.brandHit(host, reg)) flags.push("url_lookalike");
       const tld = host.split(".").pop();
       if (this.suspiciousTlds.has(tld)) flags.push("url_suspicious_tld");

@@ -220,7 +220,14 @@ public final class FatinEngine {
         return host;
     }
 
+    private static boolean nonAscii(String s) {
+        for (int i = 0; i < s.length(); i++) if (s.charAt(i) > 127) return true;
+        return false;
+    }
+
     boolean isOfficial(String host) {
+        // Letters from other alphabets (e.g. Cyrillic "у" for "y") are never an official address.
+        if (nonAscii(host)) return false;
         String reg = registeredDomain(host);
         if (officialDomains.contains(reg) || officialDomains.contains(host)) return true;
         for (String s : officialSuffixes) if (host.equals(s) || host.endsWith("." + s)) return true;
@@ -276,7 +283,7 @@ public final class FatinEngine {
         }
         if (isOfficial(host)) { flags.add("url_official"); return flags; }
         if (shorteners.contains(host) || shorteners.contains(reg)) { flags.add("url_shortener"); return flags; }
-        if (host.contains("xn--")) flags.add("url_punycode");
+        if (host.contains("xn--") || nonAscii(host)) flags.add("url_punycode");
         if (brandHit(host, reg) != null) flags.add("url_lookalike");
         String tld = host.substring(host.lastIndexOf('.') + 1);
         if (suspiciousTlds.contains(tld)) flags.add("url_suspicious_tld");

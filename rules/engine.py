@@ -156,6 +156,9 @@ class RulesEngine:
         return ".".join(parts[-2:])
 
     def is_official(self, host: str) -> bool:
+        # Letters from other alphabets (e.g. Cyrillic "у" for "y") are never an official address.
+        if not host.isascii():
+            return False
         reg = self.registered_domain(host)
         if reg in self.official_domains or host in self.official_domains:
             return True
@@ -202,7 +205,7 @@ class RulesEngine:
         if host in self.shorteners or reg in self.shorteners:
             flags.append("url_shortener")
             return host, reg, flags
-        if "xn--" in host:
+        if "xn--" in host or not host.isascii():
             flags.append("url_punycode")
         if self._brand_hit(host, reg):
             flags.append("url_lookalike")
