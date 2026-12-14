@@ -164,12 +164,17 @@ public final class FatinApp {
 
     /** force=true skips the duplicate filter (used by the in-app "test an alert" buttons). */
     static void checkIncoming(Context ctx, String source, String text, boolean force) {
+        checkIncoming(ctx, source, text, force, null, null);
+    }
+
+    /** channel and sender (number or name) feed the sender checks, which can only raise the risk. */
+    static void checkIncoming(Context ctx, String source, String text, boolean force, String channel, String sender) {
         if (text == null) return;
         text = PINNED.matcher(text).replaceFirst("").trim();
         if (MEDIA_ONLY.matcher(text).matches()) return;
         if (text.length() < 12 && !FatinEngine.hasLink(text)) return;
         if (!force && !firstTime(text)) return;
-        FatinEngine.Result r = engine(ctx).analyze(text);
+        FatinEngine.Result r = engine(ctx).analyze(text, channel, sender);
         // Everyday chats: a "suspicious" score from wording alone, with no rule or link evidence,
         // is too weak to interrupt anyone. Count it as checked, but don't flag it.
         // Urgency on its own ("hurry, come quickly") is normal between friends, so it isn't evidence.

@@ -232,6 +232,7 @@ public final class FatinEngine {
     private final List<List<Pattern>> compiled = new ArrayList<>();
     private final Map<String, Object> urlRules;
     private final List<Map<String, Object>> comboRules;
+    private final List<Map<String, Object>> senderRules;
     private final Set<String> shorteners, suspiciousTlds, multiSuffixes, officialDomains, officialLabels = new HashSet<>();
     private final List<String> officialSuffixes;
     private final Map<String, Object> brands;
@@ -254,6 +255,8 @@ public final class FatinEngine {
             compiled.add(ps);
         }
         urlRules = (Map<String, Object>) d.get("url_rules");
+        senderRules = new ArrayList<>();
+        if (d.get("sender_rules") != null) for (Object o : (List<Object>) d.get("sender_rules")) senderRules.add((Map<String, Object>) o);
         comboRules = new ArrayList<>();
         for (Object o : (List<Object>) d.get("combo_rules")) comboRules.add((Map<String, Object>) o);
         Map<String, Object> ud = (Map<String, Object>) d.get("url_data");
@@ -394,7 +397,26 @@ public final class FatinEngine {
     }
 
     // ------------------------------------------------------------ rules
-    public List<Hit> analyzeRules(String text) {
+    public List<Hit> analyzeRules(String text) { return analyzeRules(text, null, null); }
+
+    private static final Pattern PHONE_STRIP = Pattern.compile("[\\s\\-().\u200e\u200f\u202a-\u202e\u2066-\u2069]");
+    private static final Pattern PHONE = Pattern.compile("\\+?[0-9]{7,15}");
+
+    /** A plain number (not a registered sender name like STC or AlRajhiBank, and not a saved contact's name). */
+    public static boolean isPhoneNumber(String sender) {
+        if (sender == null) return false;
+        String s = PHONE_STRIP.matcher(sender).replaceAll("");
+        StringBuilder b = new StringBuilder();
+        for (char c : s.toCharArray()) {
+            if (c >= '\u0660' && c <= '\u0669') b.append((char) ('0' + c - '\u0660'));
+            else if (c >= '\u06F0' && c <= '\u06F9') b.append((char) ('0' + c - '\u06F0'));
+            else b.append(c);
+        }
+        return PHONE.matcher(b).matches();
+    }
+
+    /** channel ("sms", "whatsapp", ...) and sender come from the background check; sender rules only ADD risk. */
+    public List<Hit> analyzeRules(String text, String channel, String sender) {
         Norm n = normalizeWithMap(text);
         LinkedHashMap<String, Hit> hits = new LinkedHashMap<>();
         for (int r = 0; r < rules.size(); r++) {
@@ -435,6 +457,14 @@ public final class FatinEngine {
             Object none = c.get("none_of");
             if (ok && none != null) for (String id : strList(none)) if (fired.contains(id)) { ok = false; break; }
             if (ok) add(hits, (String) c.get("id"), c, null, text);
+        }
+        if (channel != null && sender != null && senderRules != null) {
+            Set<String> fired2 = new HashSet<>(hits.keySet());
+            String kind = isPhoneNumber(sender) ? "phone_number" : "name";
+            for (Map<String, Object> s : senderRules) {
+                if (!strList(s.get("channels")).contains(channel) || !kind.equals(s.get("sender"))) continue;
+                for (String id : strList(s.get("any_of"))) if (fired2.contains(id)) { add(hits, (String) s.get("id"), s, null, text); break; }
+            }
         }
         List<Hit> out = new ArrayList<>(hits.values());
         out.sort((a, b) -> Double.compare(b.weight, a.weight));
@@ -526,9 +556,11 @@ public final class FatinEngine {
 
     private static double p(Map<String, Object> prm, String k) { return ((Number) prm.get(k)).doubleValue(); }
 
-    public Result analyze(String text) {
+    public Result analyze(String text) { return analyze(text, null, null); }
+
+    public Result analyze(String text, String channel, String sender) {
         Result r = new Result();
-        r.hits = analyzeRules(text);
+        r.hits = analyzeRules(text, channel, sender);
         Map<String, Object> prm = params;
         ProbSource ctx = context;
         r.prob = -1;

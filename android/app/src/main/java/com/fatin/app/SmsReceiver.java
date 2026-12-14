@@ -31,11 +31,12 @@ public class SmsReceiver extends BroadcastReceiver {
         }
         final String text = body.toString();
         final String source = "SMS" + (from == null ? "" : " (" + from + ")");
+        final String sender = from;
         final Context app = context.getApplicationContext();
         final PendingResult pending = goAsync();
         new Thread(() -> {
             try {
-                FatinApp.checkIncoming(app, source, text);
+                FatinApp.checkIncoming(app, source, text, false, "sms", sender);
             } catch (Exception e) {
                 Log.e("Fatin", "sms check failed", e);
             } finally {

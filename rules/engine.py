@@ -292,7 +292,9 @@ class RulesEngine:
         return urls
 
     # ---------------- main entry ----------------
-    def analyze(self, text: str) -> dict:
+    def analyze(self, text: str, channel: str | None = None, sender: str | None = None) -> dict:
+        """channel ("sms", "whatsapp", ...) and sender (number or sender name) come from the phone's background
+        check; sender rules can only ADD risk, because a sender name can be faked."""
         norm, idx = normalize_with_map(text)
         hits: dict[str, Hit] = {}
 
@@ -322,12 +324,29 @@ class RulesEngine:
             if all(any(r in fired for r in group) for group in c["all_of"]) and not any(r in fired for r in c.get("none_of", [])):
                 add(c["id"], c, None, "")
 
+        if channel and sender:
+            fired = set(hits)
+            kind = "phone_number" if is_phone_number(sender) else "name"
+            for s in self.data.get("sender_rules", []):
+                if channel in s["channels"] and s["sender"] == kind and any(r in fired for r in s["any_of"]):
+                    add(s["id"], s, None, "")
+
         ordered = sorted(hits.values(), key=lambda h: -h.weight)
         return {
             "normalized": norm,
             "hits": [h.to_dict() for h in ordered],
             "urls": [{"raw": u.raw, "host": u.host, "registered_domain": u.registered_domain, "span": list(u.span), "flags": u.flags} for u in urls],
         }
+
+
+_PHONE_STRIP = re.compile(r"[\s\-().\u200e\u200f\u202a-\u202e\u2066-\u2069]")
+_PHONE = re.compile(r"\+?[0-9]{7,15}")
+
+
+def is_phone_number(sender: str) -> bool:
+    """A plain number (not a registered sender name like STC or AlRajhiBank, and not a saved contact's name)."""
+    s = _PHONE_STRIP.sub("", sender).translate(str.maketrans("٠١٢٣٤٥٦٧٨٩۰۱۲۳۴۵۶۷۸۹", "01234567890123456789"))
+    return bool(_PHONE.fullmatch(s))
 
 
 _ENGINE: RulesEngine | None = None
@@ -340,8 +359,8 @@ def get_engine() -> RulesEngine:
     return _ENGINE
 
 
-def analyze(text: str) -> dict:
-    return get_engine().analyze(text)
+def analyze(text: str, channel: str | None = None, sender: str | None = None) -> dict:
+    return get_engine().analyze(text, channel, sender)
 
 
 def rule_score(hits: list[dict]) -> float:

@@ -114,6 +114,11 @@ them the same way in Python, the app and the phone's background check, so every 
 97.5% as the untouched messages (the one miss is the same message every time). A link with look-alike letters is never
 trusted, even when it spells an official address. Empty, invisible-only and 20,000-character inputs don't crash.
 
+**Who sent it** (phone background check): a message that claims to be a bank, a telecom or a government body but
+arrives by SMS from a personal phone number is flagged (in Saudi Arabia they send from registered names), and so is
+an unknown number in SMS or WhatsApp asking for money, a code or account details. A sender name can be faked, so
+the sender can only raise the risk, never lower it.
+
 **Run log** ([results/RUNS.md](results/RUNS.md)): every training and test run (date, commit, model, data, settings,
 test set, scores) is added to one table automatically.
 

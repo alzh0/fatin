@@ -76,9 +76,12 @@ public class FatinNotificationListener extends NotificationListenerService {
             recent.put(key, now);
         }
         final String source = sourceLabel(sbn, n);
+        final String channel = channelOf(sbn.getPackageName());
+        final CharSequence title = n.extras == null ? null : n.extras.getCharSequence(Notification.EXTRA_TITLE);
+        final String sender = title == null ? null : title.toString();
         worker().post(() -> {
             try {
-                FatinApp.checkIncoming(this, source, text);
+                FatinApp.checkIncoming(this, source, text, false, channel, sender);
             } catch (Exception e) {
                 Log.e(TAG, "detector failed", e);
             }
@@ -149,6 +152,15 @@ public class FatinNotificationListener extends NotificationListenerService {
     static boolean looksLikeSummary(String t) {
         String s = t.trim();
         return s.length() < 40 && s.matches("^[0-9\u0660-\u0669]+\\s*\\+?\\s*(new )?(messages?|emails?|رسائل|رسالة|رساله)( جديدة| جديده)?.*$");
+    }
+
+    /** Which kind of app a notification came from, for the sender checks (only ever raise the risk). */
+    static String channelOf(String pkg) {
+        if (pkg == null) return null;
+        if (pkg.equals("com.whatsapp") || pkg.equals("com.whatsapp.w4b")) return "whatsapp";
+        if (pkg.equals("com.samsung.android.messaging") || pkg.equals("com.google.android.apps.messaging")
+                || pkg.equals("com.android.mms") || pkg.equals("com.android.messaging")) return "sms";
+        return null;
     }
 
     private String sourceLabel(StatusBarNotification sbn, Notification n) {

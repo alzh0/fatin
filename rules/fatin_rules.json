@@ -923,5 +923,43 @@
         "tabby"
       ]
     }
-  }
+  },
+  "sender_rules": [
+    {
+      "id": "sender_brand_from_number",
+      "category": "impersonation",
+      "channels": [
+        "sms"
+      ],
+      "sender": "phone_number",
+      "any_of": [
+        "org_mention"
+      ],
+      "weight": 35,
+      "severity": "high",
+      "reason": "Claims to be a company or government body but came from a personal phone number. Banks, telecoms and government send SMS from a registered name.",
+      "reason_ar": "تدّعي أنها من جهة أو شركة لكنها وصلت من رقم جوال شخصي. البنوك والاتصالات والجهات الحكومية ترسل باسم مسجل وليس برقم."
+    },
+    {
+      "id": "sender_unknown_number_request",
+      "category": "money_request",
+      "channels": [
+        "sms",
+        "whatsapp"
+      ],
+      "sender": "phone_number",
+      "any_of": [
+        "money_transfer_request",
+        "iban_request",
+        "account_details_request",
+        "otp_share_request",
+        "credential_request",
+        "new_number_story"
+      ],
+      "weight": 25,
+      "severity": "high",
+      "reason": "A number that is not in your contacts asks for money, a code or account details.",
+      "reason_ar": "رقم غير محفوظ في جهاتك يطلب مالاً أو رمزاً أو بيانات حساب."
+    }
+  ]
 }
