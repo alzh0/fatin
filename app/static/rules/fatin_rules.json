@@ -715,7 +715,9 @@
       "gov.kw",
       "gov.qa",
       "gov.bh",
-      "gov.om"
+      "gov.om",
+      "stc",
+      "stcgroup"
     ],
     "official_domains": [
       "absher.sa",
@@ -767,7 +769,21 @@
       "jadarat.sa",
       "sehhaty.sa",
       "tawakkalna.sa",
-      "ehsan.sa"
+      "ehsan.sa",
+      "bsf.sa",
+      "saib.com.sa",
+      "stcbank.com.sa",
+      "virginmobile.sa",
+      "salam.sa",
+      "saudia.com",
+      "flynas.com",
+      "flyadeal.com",
+      "careem.com",
+      "uber.com",
+      "talabat.com",
+      "salla.sa",
+      "ejar.sa",
+      "sakani.sa"
     ],
     "brands": {
       "absher": [
