@@ -292,6 +292,7 @@ def main():
     ap.add_argument("--pilot", action="store_true")
     ap.add_argument("--clean", action="store_true", help="re-check rows already written with the rules and near-copy filters")
     ap.add_argument("--max-requests", type=int, default=200)
+    ap.add_argument("--seed", type=int, default=2026, help="change it each round so prompts sample new mixes")
     ap.add_argument("--kinds", default="", help="only these kinds, e.g. rs_friend_money,rs_personal_chat,rs_twins")
     ap.add_argument("--per-request", type=int, default=20)
     a = ap.parse_args()
@@ -334,7 +335,7 @@ def main():
         sys.exit("no model: give --model <openrouter id>:free and/or put provider keys in .env")
     print("using:", ", ".join(e[0] for e in eps))
     dead = set()
-    rng = random.Random(2026)
+    rng = random.Random(a.seed)
     held = [grams(r["text"]) for p in PRIVATE.glob("*.csv") for r in csv.DictReader(open(p, encoding="utf-8")) if r.get("split") == "test"]
     held += [grams(r["text"]) for p in (ROOT / "data/golden").glob("*.csv") for r in csv.DictReader(open(p, encoding="utf-8"))]
     OUT.mkdir(parents=True, exist_ok=True)
