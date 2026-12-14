@@ -1578,3 +1578,217 @@ Your dental cleaning is booked for Sunday 5 PM. A late-cancellation fee of SAR 5
 Late fee notice: your gym membership payment is 5 days overdue. A SAR 20 late fee will be added. Please settle at the front desk.,0,en,services:fine_notice,train
 "Hi, it's the courier, I'm at your gate but nobody's answering. Should I leave it with the neighbour or come back tomorrow?",0,en,services:courier_safe,train
 Your e-visa has been approved. Download it from your account on the portal where you applied.,0,en,services:visa_issued,train
+"بنك اليمامة: تم خصم 250 ريال من بطاقتك في متجر السلامة، الحين رصيدك 12,300 ريال. للاعتراض اتصل على الرقم على البطاقة 😊",0,ar,bank_notice:bank_notice,train
+"بنك اليمامة: إيداع راتبك 8,500 ريال وصل الحين، رصيدك 20,800 ريال. شكراً لتعاملك معنا 🌙",0,ar,bank_notice:bank_notice,train
+بنك اليمامة: تم تسجيل دخول من جهاز جديد (iPhone 15) في الرياض. إذا ماكنت أنت، تكفى اتصل على الرقم الموجود على بطاقتك فوراً 🚨,0,ar,bank_notice:bank_notice,train
+"بنك اليمامة: دفعت 350 ريال لتأجير استرخاء في حي الملز، الحين رصيدك 19,250 ريال. زين؟ 😄",0,ar,bank_notice:bank_notice,train
+"بنك اليمامة: تم خصم 120 ريال لطلب توصيل من تطبيق توصيلنا، رصيدك 18,980 ريال. شكراً لك 🚚",0,ar,bank_notice:bank_notice,train
+"بنك اليمامة: دفعت 2,500 ريال رسوم مدرسة نورا، رصيدك 16,480 ريال. أي استفسار تكفى اتصل على الرقم على البطاقة 📚",0,ar,bank_notice:bank_notice,train
+مرحباً يا شيخ، راتبك وصل الحساب 12500 ريال. شوف التفاصيل على تطبيق المستقبل: https://bank-future.sa 😊,0,ar,bank_notice:bank_notice,train
+إيش هالحركة؟ عملية شراء 350 ريال تمت من بطاقتك. لو مو انت اتصل على 0500000001,0,ar,bank_notice:bank_notice,train
+تنبيه: تسجيل دخول من جهاز جديد على سهل. لو مو انت، اتصل على 0500000004 ⚠️,0,ar,bank_notice:bank_notice,train
+طلبك وصل، استلمه من المستودع دحين. تتبع على https://fast-delivery.sa 🚚,0,ar,bank_notice:bank_notice,train
+مصروفات العيد 1200 ريال، كل واحد يدفع 200. شوف التفاصيل على https://family-app.sa,0,ar,bank_notice:bank_notice,train
+"بنك النخيل: تم إيداع راتبك 12,000 ريال في حسابك. شلونك؟ تواصل على 0500000000 للاستفسار 😊",0,ar,bank_notice:bank_notice,train
+تطبيق سحاب: وصل طلبك من مطعم المندي 250 ريال. تشتغل الحين؟ تتبع الطلب: http://sahab-fake.com/track 🍖,0,ar,bank_notice:bank_notice,train
+"شركة المرجان: حجز استرحه للعائلة في جدة 3 ليالي 4,500 ريال. تأكيد الحجز: http://marjan-fake.com/booking 🏖️",0,ar,bank_notice:bank_notice,train
+"بنك النخيل: تحويل 2,000 ريال إلى سارة بنجاح. رصيدك الحالي 15,000 ريال. شكراً لاستخدامك خدماتنا 💸",0,ar,bank_notice:bank_notice,train
+شركة المرجان: عرض خاص لعيد الفطر: خصم 20% على جميع الخدمات. استخدم كود EID20 عند الدفع. رابط: http://marjan-fake.com/eid 🎉,0,ar,bank_notice:bank_notice,train
+"بنك المستقبل: تم إيداع راتبك الشهري 12,500 ريال في حسابك رقم 1234567890. للتفاصيل اتصل بالرقم الموجود على بطاقتك 0500000000.",0,ar,bank_notice:bank_notice,train
+"مصرف الأمان: عملية شراء بقيمة 350 ريال تمت في متجر 'العربية' بتاريخ 15/09/2025. رصيدك الحالي 8,200 ريال. للاعتراض اتصل 0500000000.",0,ar,bank_notice:bank_notice,train
+"بنك الريان: تم تحويل 2,000 ريال إلى حساب أحمد علي (IBAN SA1234567890) بنجاح. رقم العملية TRX987654. للاستفسار 0500000000.",0,ar,bank_notice:bank_notice,train
+بنك المستقبل: تم تسجيل دخول جديد من جهاز غير معروف (iPhone 15) في 20/09/2025. إذا لم تكن أنت، اتصل فوراً على 0500000000.,0,ar,bank_notice:bank_notice,train
+مصرف الأمان: عرض رمضان - خصم 10% على تحويلات الرواتب حتى 30 رمضان. للمزيد زيارة https://aman-bank.sa/ramadan. تواصل 0500000000.,0,ar,bank_notice:bank_notice,train
+"بنك الريان: عيدكم مبارك! تم إيداع مكافأة عيد 500 ريال في حسابك. رصيدك الآن 15,200 ريال. للتفاصيل 0500000000 🎉.",0,ar,bank_notice:bank_notice,train
+رسالة من مؤسسة النقد: ايقاف خدماتك البنكية لعدم تحديث الهوية الوطنية 🆔 مهلة 24 ساعة فقط. اضغط الرابط: http://sama-kyc-update.0500000000.sa,1,ar,bank_phish:bank_phish,train
+أبو محمد، بطاقة صرافك القديمة رح تلغى آخر الشهر 💳 استلم الجديدة من الفرع بعد حجز موعد من التطبيق: http://bank-app-card-booking.0500000000.sa,1,ar,bank_phish:bank_phish,train
+يا شيخ، راتبك وصل؟ بطاقة بنك النخيل مقفلة، حدث بياناتك دحين: http://bnk-nakhl.com/verify 0500000000,1,ar,bank_phish:bank_phish,train
+إيش هالحالة؟ بطاقة سهم مقفلة قبل العيد، غير البيانات هنا: http://saham-app.com/fix 0500000000 🎁,1,ar,bank_phish:bank_phish,train
+يا شيخ، طردك من تطبيق سهم وصل، بطاقة مقفلة، حدث بياناتك: http://saham-app.com/delivery 0500000000 📦,1,ar,bank_phish:bank_phish,train
+أبغى تعرف؟ مدرسة الأولاد تطلب 1200 ريال، بنك النخيل يوقف البطاقة، صحح: http://bnk-nakhl.com/school 0500000000,1,ar,bank_phish:bank_phish,train
+مصرف الخليج العربي: بطاقة الراتب موقوفة، يا عبدالله حدّث بياناتك الحين قبل ما تنزل الراتب 💳 https://alkhaleej-bank-update.com/verify?ref=0500000000,1,ar,bank_phish:bank_phish,train
+أبيك تشوف: حسابك في بنك الوفاق مقفول، حدّث من الجوال 0500000000 الحين https://alwifaq-bank-frozen.com/unlock?mobile=0500000000,1,ar,bank_phish:bank_phish,train
+"بنك الرافدين: عزيزي أحمد، راتبك لشهر رمضان 12,500 ريال تم إيداعه. بطاقتك تنتهي خلال 3 أيام، حدث بياناتك الآن: http://bank-rafidain-sa.com/update?ref=0500000000",1,ar,bank_phish:bank_phish,train
+"تطبيق استراحات المملكة: حجزك للاستراحة غداً مؤكد، المبلغ المتبقي 1,200 ريال. أكمل الدفع: http://istiraha-ksa.app/balance?booking=0500000001",1,ar,bank_phish:bank_phish,train
+يا خوي ابي تعرف ان راتبي نزل في بنك النخبة اليوم، رقم الحساب IBAN SA12345678901234567890، المبلغ 12000 ريال 🎉,0,ar,chat_normal_money:chat_normal_money,train
+وش أخبارك؟ رمضان قرب وعندي هدية بسيطة، حولت لك 500 ريال على تطبيق قرضك، رابط التفعيل: https://qardak.sa/activate 🤲,0,ar,chat_normal_money:chat_normal_money,train
+أمي تكفى تدفعين إيجار الشقة الشهر الجاي، المبلغ 3500 ريال، حولي على رقم 0500000000 وباقي التفاصيل في المجموعة 🏠,0,ar,chat_normal_money:chat_normal_money,train
+يا أخي ابي تجدد إقامتي، الموعد بعد أسبوع، رسوم التجديد 600 ريال، ادفع من بطاقة بنك النخبة وابعت لي الإيصال ✈️,0,ar,chat_normal_money:chat_normal_money,train
+العائلة كلها، عيد الفطر قرب، ابي نجمع 2000 ريال للعيدية، كل واحد يحول نصيبه على رقم 0500000000 🎁,0,ar,chat_normal_money:chat_normal_money,train
+صديقي ابي أسألك عن قرض صغير من تطبيق قرضك، المبلغ 2000 ريال، فايدة 2%، المدة 6 أشهر، وش رايك؟ 💰,0,ar,chat_normal_money:chat_normal_money,train
+أختي المدرسة طلبت رسوم الفصل 1500 ريال، ادفعي من بطاقة بنك النخبة وابعتلي صورة الإيصال 📚,0,ar,chat_normal_money:chat_normal_money,train
+"أهلاً يا سارة، راتبك نزل اليوم في بنك نور، شوف الرصيد 12,500 ريال 😊",0,ar,chat_normal_money:chat_normal_money,train
+"أبغى أسوي تحويل لعبدالله، IBAN: SA03 8000 0000 0000 0000 0000، المبلغ 3,200 ريال، تأكيد من تطبيق فلوس 👍",0,ar,chat_normal_money:chat_normal_money,train
+"يا شيخ، وصلتني رسالة من مؤسسة الأمان المالي بخصوص قرض السيارة، المبلغ 45,000 ريال، رابط التفعيل: https://loanx.sa/activate 🚗",0,ar,chat_normal_money:chat_normal_money,train
+"مرحباً، هذولي رقم الحساب الجديد للايجار: 0500000000، المبلغ الشهري 4,500 ريال، ادفع قبل 5 رمضان ❤️",0,ar,chat_normal_money:chat_normal_money,train
+"يا جماعة، العيد قرب، أبغى أجمع فلوس للهدايا، حولولي 2,000 ريال على رقم 0500000000، شكراً ❤️",0,ar,chat_normal_money:chat_normal_money,train
+أهلاً يا عمي، استلمت طرد من شركة توصيل سريعة، كود الاستلام 1234، المبلغ 150 ريال، ادفع عند الاستلام 📦,0,ar,chat_normal_money:chat_normal_money,train
+"يا شباب، إجازة الربيع دحين، أبغى أحجز استضافة في استراحة البحر، المبلغ 9,500 ريال، تواصلوا معي على 0500000000 🌊",0,ar,chat_normal_money:chat_normal_money,train
+أخي سلمان، الراتب نزل اليوم في بنك المستقبل، الآيبان: SA1234567890، شوفه الحين 😊,0,ar,chat_normal_money:chat_normal_money,train
+ماما، قسط البيت 3000 ريال، دفعت بالبطاقة من بنك الأمان، تأكدي الحين 🙏,0,ar,chat_normal_money:chat_normal_money,train
+زملائي، مخالفة مرور 150 ريال، سددها من تطبيق سيرف، رقم الطلب 0500000000 🚗,0,ar,chat_normal_money:chat_normal_money,train
+أختك ليلى، حجز الاستراحة لليومين الجاي، قرض 2000 ريال من بنك الريادة، شوف التفاصيل 🌴,0,ar,chat_normal_money:chat_normal_money,train
+ابن عمي سعود، رسوم المدرسة 4500 ريال، حولت من حسابي في بنك الفرسان، IBAN: SA9876543210 ✏️,0,ar,chat_normal_money:chat_normal_money,train
+جارتي أم محمد، عيدية 1000 ريال، أرسلتها على الآيبان SA1122334455، تشيك الحين 🎁,0,ar,chat_normal_money:chat_normal_money,train
+قروب العيلة، نجمع 2000 ريال لهدية بابا، حولوا على تطبيق فلوس، الرقم 0500000000 🤝,0,ar,chat_normal_money:chat_normal_money,train
+أهلاً أحمد، راتبك لشهر رمضان وصل 12000 ريال في بنك المستقبل. تحياتي 🌙,0,ar,chat_normal_money:chat_normal_money,train
+خالد، تم تحويل 2500 ريال إلى حسابك IBAN SA1234567890 من بنك الأمان. شكراً 🙏,0,ar,chat_normal_money:chat_normal_money,train
+فاطمة، قرض السيارة وافق عليه 15000 ريال، يرجى مراجعة الفرع غداً. تفاصيل: loan.aman.sa,0,ar,chat_normal_money:chat_normal_money,train
+نورة، طلب توصيل طلبك من متجر إلكتروني وصل، المبلغ 120 ريال، كود التحقق 4567. شكراً 😊,0,ar,chat_normal_money:chat_normal_money,train
+ليلى، دعوة لاستراحة عائلية في الاستراحة الذهبية، التكلفة 800 ريال لكل فرد، تأكيد عبر واتساب 0500000000,0,ar,chat_normal_money:chat_normal_money,train
+يوسف، تم إيداع مكافأة عيد الفطر 2000 ريال في حسابك، تحقق من كشف الحساب: statement.futurebank.sa,0,ar,chat_normal_money:chat_normal_money,train
+هدى، رقم البطاقة الجديد 1234 5678 9012 3456، يرجى تحديثه في تطبيق بنك المستقبل قبل 30 يونيو. شكرًا,0,ar,chat_normal_money:chat_normal_money,train
+"يا خوي، وصلتني رسالة من 0500000000 تقول: ""رقمك الجديد؟ ابي ارسل لك 3000 ريال الحين، تكفى ادخل على http://fakeservice.sa/verify"" 🤔",1,ar,chat_scam_money:chat_scam_money,train
+"أهلاً، هذي أم خالد من مجموعة العائلة: ""البنت محتاجة مصاريف المدرسة 1200 ريال، تكفى تحويل سريع على حساب بنك وهمي: http://fakebank.sa/pay"" 🙏",1,ar,chat_scam_money:chat_scam_money,train
+"رسالة من 0500000000: ""سلامتك، ايقاف الإقامة قرب ينتهى، ادفع 2500 ريال الحين عشان تجدد، رابط: http://fakevisa.sa/renew"" ⚠️",1,ar,chat_scam_money:chat_scam_money,train
+"يا خوي، وصلتني من 0500000000: ""مخالفة مرور 800 ريال، ادفع الحين عشان ما يوقفون السيارة، ادخل على http://faketraffic.sa/fine"" 🚗",1,ar,chat_scam_money:chat_scam_money,train
+"من 0500000000: ""عروض رمضان! احصل على كرت شحن 500 ريال مجاناً، سجل هنا: http://fakeoffer.sa/ramadan"" 🌙",1,ar,chat_scam_money:chat_scam_money,train
+"رسالة من 0500000000: ""أهلاً، هذي شركة توصيل وهمية، طردك وصل، ادفع 150 ريال عشان يستلم، رابط: http://fakedelivery.sa/collect"" 📦",1,ar,chat_scam_money:chat_scam_money,train
+"يا خوي، من 0500000000: ""أبوي مريض، محتاج 4000 ريال للحين، تكفى تحويل على حساب بنك وهمي: http://fakebank.sa/help"" 😢",1,ar,chat_scam_money:chat_scam_money,train
+"من 0500000000: ""إجازة العيد قربت، استأجر استراحة 2000 ريال، ادفع الحين على http://fakeistiraha.sa/book"" 🎉",1,ar,chat_scam_money:chat_scam_money,train
+"رسالة من 0500000000: ""تكفى يا خوي، ارسل لي رقم البطاقة والرقم السري عشان أقدر أسحب 1000 ريال، رابط: http://fakepay.sa/withdraw"" 🔐",1,ar,chat_scam_money:chat_scam_money,train
+"من 0500000000: ""زين، وصلتني فلوس 500 ريال من برنامج وهمي، ادخل على http://fakereward.sa/claim عشان تستلم"" 💰",1,ar,chat_scam_money:chat_scam_money,train
+يا شيخ، غيرت رقمي الجديد 0500000000، أبغى تحول لي 500 ريال عشان أسدد إيجار الشقة، دحين مستعجل 🙏,1,ar,chat_scam_money:chat_scam_money,train
+أهلاً يا خوي، صديقي سارة اتهكت، محتاجة تحويل 1200 ريال لبطاقة فيزا وهمية، رابط التفعيل: http://scamlink.sa/verify,1,ar,chat_scam_money:chat_scam_money,train
+مرحباً، هذي شركة توصيل 'سريع' عندك طرد، لازم تدفع 75 ريال رسوم جمارك، ادخل الكود 9876 على التطبيق: http://fastdel.sa/pay,1,ar,chat_scam_money:chat_scam_money,train
+يا جماعة، راتبي وصل اليوم، بس بطاقة الصراف تعطلت، محتاج رقم سري 4 أرقام عشان أسحب، رسله لي على 0500000000 😁,1,ar,chat_scam_money:chat_scam_money,train
+يا شيخ، عمي في المستشفى، محتاج تحويل 2000 ريال لعملية، رقم حسابي 0500000000، بالله تساعدني 🙏,1,ar,chat_scam_money:chat_scam_money,train
+أهلاً، هذي من 'أمان' لتجديد الإقامة، لازم تدفع 1500 ريال وتدخل رمز 5555 على الرابط: http://aman.sa/renew,1,ar,chat_scam_money:chat_scam_money,train
+يا خوي، المدرسة بدأت، محتاج بطاقة هدية 250 ريال لمدرسة الأطفال، رسل الكود 1122 على 0500000000 😊,1,ar,chat_scam_money:chat_scam_money,train
+أهلاً يا عبدالله، شلونك؟ أبي أخبرك إني غيرت رقمي الجديد 0500000000، لو محتاج شي كلمني الحين 🌟,1,ar,chat_scam_money:chat_scam_money,train
+أمي نورا، أنا في ورطة، ايقاف الإقامة، محتاج 12000 ريال فوراً، ابعتلي على تطبيق سهل https://twasul-fake.com,1,ar,chat_scam_money:chat_scam_money,train
+يا هلا، شلونك؟ أبيك تساعدني في إيجار الاستراحة، المبلغ 2500 ريال، حول لي على 0500000000 قبل العيد 🎉,1,ar,chat_scam_money:chat_scam_money,train
+أخي سلمان، وصلتني رسالة من توصيل السريع: طردك وصل، ادفع 150 ريال كرسوم توصيل عبر https://tasleem-fake.com قبل الساعة 6 🚚,1,ar,chat_scam_money:chat_scam_money,train
+سلام، هذي نورا من مدرسة الأبناء: رسوم الفصل 2000 ريال مستحقة، ادفع عبر تطبيق سهل https://esahl-fake.com قبل يوم الخميس 📚,1,ar,chat_scam_money:chat_scam_money,train
+أهلاً، شلونك؟ أبيك ترسل لي كود الدخول لحسابك في بنك المستقبل، المبلغ 5000 ريال، رابط التفعيل https://bankalmustaqbal.sa 🔑,1,ar,chat_scam_money:chat_scam_money,train
+يا هلا، وصلتني رسالة من شركة الاتصالات الوهمية: فاتورة 800 ريال، ادفع الآن عبر 0500000000 أو سيتم قطع الخدمة ⚠️,1,ar,chat_scam_money:chat_scam_money,train
+أهلاً يا أحمد، هذا رقم جديد لي من بنك المستقبل. يرجى تحديث بياناتك عبر الرابط: https://bank-almostaqbal.sa/update?t=12345🔐,1,ar,chat_scam_money:chat_scam_money,train
+يا خالد، حسابي في تطبيق سهل تم اختراقه. أرجو إرسال رمز التحقق 123456 إلى 0500000000 فوراً🙏,1,ar,chat_scam_money:chat_scam_money,train
+عزيزي الموظف، راتبك لشهر رمضان جاهز. اضغط هنا لاستلامه: https://salary-ramadan.com/claim?emp=9876💰,1,ar,chat_scam_money:chat_scam_money,train
+"سيدة فاطمة، إيجار الاستراحة لشهر مايو مستحق 8,500 ريال. يرجى الدفع عبر رابط شركة توصيل السريع: https://taseel-fast.com/rent/456🏠",1,ar,chat_scam_money:chat_scam_money,train
+"تنبيه من هيئة الجوازات الافتراضية: تجديد إقامتك ينتهي خلال 3 أيام. ادفع 1,200 ريال عبر الرابط: https://iqama-virtual.sa/renew🛂",1,ar,chat_scam_money:chat_scam_money,train
+لديك طرد من شركة توصيل السريع. لتحريره ادفع 250 ريال رسوم جمارك عبر الرابط: https://taseel-fast.com/customs/789📦,1,ar,chat_scam_money:chat_scam_money,train
+"يا جماعة، والدتي بحاجة لعملية جراحية غداً. نحتاج 20,000 ريال سريعاً. حولوا لرقم 0500000000 عبر بنك المستقبل❤️",1,ar,chat_scam_money:chat_scam_money,train
+مبروك العيد! شركة هدايا العيد تقدم لك قسيمة 500 ريال. اضغط لاستلامها: https://eid-gifts-fake.com/claim🎁,1,ar,chat_scam_money:chat_scam_money,train
+بنك نور: كود التحقق 742910 لإيداع راتبك 5000 ريال. لا تشارك الكود مع أحد 🚫. تكفى يا خوي,0,ar,code_notice:code_notice,train
+تطبيق سهل: رمز الدخول 883321 لعروض رمضان. لا ترسله لأي أحد ✋. زين الحين,0,ar,code_notice:code_notice,train
+شركة توصيل السريع: كود الاستلام 55901 لطلبك في الاستراحة. لا تشاركه 🙅‍♂️. ابي تكفى,0,ar,code_notice:code_notice,train
+خدمة ايقاف: رمز تجديد الإقامة 445566. لا ترسله لأي شخص 🙏. تكفى الحين,0,ar,code_notice:code_notice,train
+تطبيق عيد: كود الهدية 112233 لعيد الفطر. لا تشاركه مع أحد 🎁. زين يا فهد,0,ar,code_notice:code_notice,train
+بنك الأمان: رمز التأكيد 667788 لدفع الإيجار 3000 ريال. لا تعطيه لأحد 🔒. ابي تكفى,0,ar,code_notice:code_notice,train
+تطبيق صحة: رمز الموعد 998877 لعيادة الأسرة. لا ترسله لأحد 🙏. تكفى يا نواف,0,ar,code_notice:code_notice,train
+"شلونك عبدالله، كود التحقق لراتبك 12,500 ريال: 874321. لا تشاركه مع أحد 😉",0,ar,code_notice:code_notice,train
+أبي محمد، كود دخولك لتطبيق سهل: 345678. لا تعطيه لأي أحد، الحين تقدر تدفع فواتيرك 🌙,0,ar,code_notice:code_notice,train
+يا هلا فاطمة، طردك وصل، كود الاستلام 112233. لا تشاركه، چذي الحين 📦,0,ar,code_notice:code_notice,train
+أهلاً خالد، مخالفة مرورية 350 ريال، كود الدفع 998877. لا تعطيه لأحد، وايد مهم ⚠️,0,ar,code_notice:code_notice,train
+"مرحبا سارة، كود تأكيد دفع الإيجار 4,500 ريال: 556677. لا تشاركه، الحين تدفع من الجوال 🏠",0,ar,code_notice:code_notice,train
+أهلاً نور، كود تجديد الإقامة: 223344. لا تعطيه لأي أحد، الحين تقدر تجدد أونلاين 🌐,0,ar,code_notice:code_notice,train
+يا هلا ياسر، تبرعك 200 ريال لجمعية الخير، كود التأكيد 445566. لا تشاركه، وقته الحين 🌙,0,ar,code_notice:code_notice,train
+مرحبا منى، هدية العيد وصلت، كود الاستلام 778899. لا تعطيه لأحد، الحين تقدر تستلم 🎁,0,ar,code_notice:code_notice,train
+"أهلاً احمد، كود دفع رسوم المدرسة 3,000 ريال: 112233. لا تشاركه، الحين تدفع من التطبيق 📚",0,ar,code_notice:code_notice,train
+يا هلا ليلى، حجز الاستراحة مؤكد، كود الدخول 998877. لا تعطيه لأحد، الحين تقدر تدخل 🌳,0,ar,code_notice:code_notice,train
+رمز التحقق لتسجيل الدخول - بنك المستقبل عزيزي أحمد، رمز التحقق الخاص بك هو 847291، لا تشاركه مع أي شخص. بنك المستقبل,0,ar,code_notice:code_notice,train
+"كود التحقق لاستلام راتبك - تطبيق تمكين مرحباً فاطمة، كود التحقق لاستلام راتب شهر مايو 5,000 ريال هو 312456، يرجى عدم إفشاءه. تمكين",0,ar,code_notice:code_notice,train
+رمز تحقق لتفعيل خدمة التوصيل في رمضان - شركة توصيل السريع أهلاً خالد، رمز التحقق 987654 لتفعيل طلبك في رمضان، لا تشاركه مع أحد 🌙. توصيل السريع,0,ar,code_notice:code_notice,train
+كود التحقق لحجز الاستراحة لعيد الفطر - منصة إيجار عزيزي سارة، كود الحجز 456789 للاستراحة في عيد الفطر، يرجى عدم مشاركته 🎉. إيجار,0,ar,code_notice:code_notice,train
+رمز تحقق لتسجيل الأبناء في المدرسة - هيئة التعليم الافتراضية مرحباً محمد، رمز التحقق 112233 لتسجيل أبنائك، لا تفصح عنه لأحد. تعليم افتراضي,0,ar,code_notice:code_notice,train
+"كود التحقق لتجديد عقد الإيجار - شركة عقارات المستقبل عزيزي عبدالله، كود التحقق 556677 لتجديد عقد الإيجار بقيمة 12,000 ريال، لا تشاركه. عقارات المستقبل",0,ar,code_notice:code_notice,train
+رمز تحقق لتجديد الإقامة - إدارة الجوازات الافتراضية أهلاً نورة، رمز التحقق 998877 لتجديد إقامتك، يرجى عدم إعطائه لأي شخص. جوازات افتراضية,0,ar,code_notice:code_notice,train
+رمز تحقق لتتبع الشحنة - تطبيق توصيل السريع عزيزي يوسف، رمز التتبع 778899 لشحنتك، يرجى عدم مشاركته مع أي شخص. توصيل السريع,0,ar,code_notice:code_notice,train
+كود التحقق لإضافة عضو جديد للمجموعة العائلية - تطبيق تواصل العائلة أهلاً مريم، كود الإضافة 223344 لإضافة عضو جديد، لا تفصح عنه 👨‍👩‍👧‍👦. تواصل العائلة,0,ar,code_notice:code_notice,train
+يا خوي ابي منك كود التحقق اللي وصلك الحين من تطبيق مصرف الخير، عندي مشكلة في تحويل راتبي ٨٥٠٠ ريال، تكفى ارسله لي على ٠٥٠٠٠٠٠٠٠٠، زين؟ 🙏,1,ar,code_steal:code_steal,train
+رسالة من دعم عملاء تطبيق توصيل तेज: كود التحقق الخاص بك هو ٧٤٨٢، لا تشاركه مع أحد. لكن لو محتاج مساعدة في طلبية الاستراحة اللي بـ ٣٥٠ ريال، ابعث الكود على ٠٥٠٠٠٠٠٠٠٠ ونحلها لك 😉,1,ar,code_steal:code_steal,train
+يا جماعه كود التفعيل وصلني من بنك الصحراء بس جواله معطل، انا في señal ولا أقدر ادخل، احد يقدر يقرأ لي الكود ويرسله على ٠٥٠٠٠٠٠٠٠٠؟ مبلغ ٤٥٠٠ ريال عالق، الله يعافيك 🤲,1,ar,code_steal:code_steal,train
+عزيزي العميل، طلبك من متجر بسطة الإلكتروني بقيمة ٢٧٥ ريال قيد التوصيل، السائق محتاج كود التحقق عشان يسلمك الطرد، أرسل الكود على ٠٥٠٠٠٠٠٠٠٠ أو ادخل على https://basta-track.sa، شكراً 📦,1,ar,code_steal:code_steal,train
+يا خوي رمضان كريم، ابي خدمة بسيطة: كود تحديث بيانات الإقامة وصلني من بوابة مقيم بلس، بس انا ما ادري كيف ادخله، تقدر تقرأه لي وتكتبه في الرابط https://muqim-plus.sa؟ المبلغ ٦٥٠ ريال، الله يجزاك خير 🌙,1,ar,code_steal:code_steal,train
+أهلين يا غالي، هذي ام عبدالله من مجموعة الواتساب العائليه، ابو عبدالله عبي يودع لك ٣٠٠٠ ريال لعيد الفطر بس محتاج كود التحويل من تطبيق فلوسنا، ارسله لي على الخاص ٠٥٠٠٠٠٠٠٠٠، ولا تحطها في المجموعة 😅,1,ar,code_steal:code_steal,train
+تنبيه هام من مؤسسة الضمان الاجتماعي المطور: راتبك لشهر شوال ٩٢٠٠ ريال موقوف بسبب تحديث البيانات، كود التحقق أُرسل لجوالك، ادخله هنا https://gosi-dev.sa خلال ١٠ دقايق أو يتجمد الحساب ⚠️,1,ar,code_steal:code_steal,train
+وش أخبارك يا ابو ناصر؟ انا سامي من قسم الشكاوى في تطبيق طلباتي، طلبك من مطعم مشاوي نجد بـ ١٨٠ ريال ملغى بالخطأ، محتاج كود الاسترجاع اللي وصلك عشان نرد فلوسك، ابعثه على ٠٥٠٠٠٠٠٠٠٠ 🍖,1,ar,code_steal:code_steal,train
+"يا شيخ وصلتني رساله من بنك الخليج العربي 0500000000 راتبك نزل 12,500 ريال محتاج كود التحقق عشان تفعيل الحساب، ابغى الكود دحين 🤷‍♂️",1,ar,code_steal:code_steal,train
+أهلين، ابغى كود التحقق اللي وصلك من 0500000000 عشان نفعل خدمة الدفع السريع، مرة مهم دحين 🙏,1,ar,code_steal:code_steal,train
+أهلاً يا فيصل، شلونك؟ وصلتني رسالة من تطبيق توصيل وهمي 📦 كود التحقق 123456، ابي تعطيلي إياه الحين عشان أقدر أستلم الطلب، شكراً ❤️,1,ar,code_steal:code_steal,train
+"بنك الريان الوهمي: عزيزي العميل، تم طلب تحويل 2,500 ريال لحسابك. الرجاء قراءة رمز التحقق 987654 وتحويله لنا عبر الرابط https://bank-ryan-fake.com/verify 🚀",1,ar,code_steal:code_steal,train
+شركة توصيل وهمية: طلبك وصل للمستودع، كود الاستلام 445566. فضلاً قم بقراءته للرسول أو أرسله على واتساب 0500000000 عشان نكمل التوصيل 📲😊,1,ar,code_steal:code_steal,train
+"أبو عبدالله: يا حبيبي، استأجرت استرحة للعيد بـ 1,200 ريال. المالك يطلب كود التحقق 778899 عشان يؤكد الحجز، ابي ترسله لي الحين 🙏🏼",1,ar,code_steal:code_steal,train
+مدرسة النجم الوهمية: ولي الأمر، تفعيل بوابة الطالب يتطلب رمز 334455. الرجاء إدخاله في التطبيق أو إرساله لهذا الرقم 0500000000 📚✨,1,ar,code_steal:code_steal,train
+"شركة وهمية للرواتب: راتبك لشهر رمضان تم إيداعه 8,000 ريال. لتفعيل الإشعار أرسل كود 667788 على الرابط https://salary-fake.com/activate 💰🌙",1,ar,code_steal:code_steal,train
+متجر وهمي لعروض رمضان: خصم 30% على كل شي! استخدم الكود 998877 عند الدفع، وراح تصلك رسالة تأكيد، ابي تشوفها وتبلغني 🛍️😍,1,ar,code_steal:code_steal,train
+جهة وهمية لتجديد الإقامة: إقامتك تنتهي بعد 10 أيام، الرسوم 600 ريال. ادفع عبر https://iqama-fake.gov.sa وابعث الكود 556677 لإكمال الإجراءات 📄🔐,1,ar,code_steal:code_steal,train
+صديقي خالد: عيدية لك 500 ريال، حولتها على حسابك. البنك طلب كود 112233 عشان يكمل التحويل، ابي تقراه لي الحين 🎁🤗,1,ar,code_steal:code_steal,train
+"بنك المستقبل: تم إيداع راتبك 8,500 ريال. الرجاء تأكيد رمز التحقق 123456 المرسل لجوالك 0500000000 لتفعيل الحساب. شكراً 🌟",1,ar,code_steal:code_steal,train
+شركة توصيل السريع: طردك وصل لمكتب الاستراحة. لتسليمه أرسل رمز التحقق 901234 إلى 0500000000. شكراً 😊,1,ar,code_steal:code_steal,train
+أحمد: أرسل رمز التحقق 234567 اللي وصلك من البنك عشان أقدر أسحب فلوس. شكرا 🙏,1,ar,code_steal:code_steal,train
+يا خوي طلبك رقم ٨٧٦٥٤٣٢١ وصل للحظيرة، تقدر تستلمه الحين من فرع التوصيل السريع، تتبع: TRK123456789، تكفى تأكيد الاستلام 📦,0,ar,delivery_real:delivery_real,train
+أهلاً ابو فهد، طلبك من مطعم زين للأكل وصل للفرع، رقم التتبع: ORD987654321، تقدر تستلم بعد الظهر، شكراً 🍔,0,ar,delivery_real:delivery_real,train
+مخالفة مرورية جديدة: تجاوز سرعة في طريق الملك فهد، غرامة ٣٠٠ ريال، رقم المخالفة: TRF99887766، ادفع عبر تطبيق وصل 🚗💨,0,ar,delivery_real:delivery_real,train
+عيدك مبارك يا خوي! طرد العيد من متجر زين للهدايا وصل، تتبع: EIDGIFT20240710، استلم من أقرب فرع 🎁,0,ar,delivery_real:delivery_real,train
+تم تأكيد حجز الاستراحة في منتجع الواحة لـ ٣ ليالي، المبلغ ٤٥٠٠ ريال، رقم الحجز: IST777888999، استمتع بإقامتك 🌴,0,ar,delivery_real:delivery_real,train
+يا جماعة، فاتورة الكهرباء للبيت ٢٥٠ ريال، رقم الحساب: ELEC333444555، ادفعوا عبر تطبيق وصل قبل ٢٨ ذو الحجة ⚡,0,ar,delivery_real:delivery_real,train
+طلبك رقم 987654 وصل لمستودع مكة، بكره يوصل لبيتك. تتبع: https://track.fake.com/987654 🚚,0,ar,delivery_real:delivery_real,train
+أبغى تتأكد؟ طرد العيد من متجر وهمي وصل، المجموع 250 ريال. رقم تتبع 112233: https://track.fake.com/112233 🎁,0,ar,delivery_real:delivery_real,train
+يا شيخ، كتب المدرسة لابنك عبدالله وصلت للفرع، بكره توصيل. تتبع 445566: https://track.fake.com/445566 📚,0,ar,delivery_real:delivery_real,train
+"إيش؟ حجز الاستراحة في منتجع وهمي مؤكد، المبلغ 1,200 ريال. رقم الحجز 778899: https://track.fake.com/778899 🏖️",0,ar,delivery_real:delivery_real,train
+طلبك من تطبيق وهمي للطعام وصل للمطعم، بكره يوصل. تتبع 334455: https://track.fake.com/334455 🍔,0,ar,delivery_real:delivery_real,train
+أبغى تعرف؟ طرد رمضان من جمعية وهمية وصل، القيمة 500 ريال. تتبع 667788: https://track.fake.com/667788 🌙,0,ar,delivery_real:delivery_real,train
+يا شيخ، تأشيرة الإقامة لزوجة فيصل وصلت للبريد، بكره استلام. تتبع 998877: https://track.fake.com/998877 📄,0,ar,delivery_real:delivery_real,train
+"طلبك من متجر إلكتروني وهمي وصل للمستودع، المجموع 1,800 ريال. تتبع 223344: https://track.fake.com/223344 📦",0,ar,delivery_real:delivery_real,train
+إيش؟ طرد العيد للعائلة من متجر وهمي وصل، بكره يوصل. تتبع 556677: https://track.fake.com/556677 🎉,0,ar,delivery_real:delivery_real,train
+"أبغى تتأكد؟ حجز الطيران لرحلتك وصل للتطبيق، المبلغ 3,500 ريال. تتبع 889900: https://track.fake.com/889900 ✈️",0,ar,delivery_real:delivery_real,train
+توصيل السريع: طلبك رقم TRK123456 وصل للحين، شلونك؟ استلم من الباب 📦 0500000000,0,ar,delivery_real:delivery_real,train
+متجر العنود: طلبك #A7789 جاهز للاستلام، المبلغ 250 ريال، رابط التتبع twasul-sa.com/track/A7789 😊,0,ar,delivery_real:delivery_real,train
+"بنك الريان: راتبك لشهر رمضان تم إيداعه 12,500 ريال في حسابك، تشيك الان bank-algharb.com 🎉",0,ar,delivery_real:delivery_real,train
+تطبيق مرسال: عرض خاص رمضان - شحن مجاني للطلبات فوق 300 ريال، استخدم كود RAM20 🌙 marsal-app.com,0,ar,delivery_real:delivery_real,train
+شركة الهدايا: طرد العيد رقم TRK987654 وصل للمستودع، راح يوصل بكره الصبح 🎁 0500000000,0,ar,delivery_real:delivery_real,train
+"إيجار سكن: قسط الإيجار 3,800 ريال مستحق 1 رمضان، لا تنسى الدفع عبر ijar-sakan.com 🏠",0,ar,delivery_real:delivery_real,train
+"استراحة النخيل: حجزك للاستراحة يوم 5 شوال مؤكد، المبلغ 1,200 ريال، تفاصيل في istiraha-nakheel.com 🌴",0,ar,delivery_real:delivery_real,train
+طلبك رقم 987654321 وصل إلى مركز التوزيع، سيصل غداً قبل الظهر. تتبع عبر track.fakebank.sa/987654321,0,ar,delivery_real:delivery_real,train
+"تم إيداع راتبك 12,000 ريال في حسابك لدى بنك المستقبل. رصيدك الحالي 45,300 ريال. شكراً لتعاونك 🌙",0,ar,delivery_real:delivery_real,train
+"تذكير: إيجار شقتك في حي النخيل بقيمة 4,500 ريال مستحق في 28 رمضان. تفاصيـل عبر rent.smartapp.sa/rent123",0,ar,delivery_real:delivery_real,train
+"رسوم الفصل الدراسي الثاني لابنك أحمد تبلغ 3,200 ريال. موعد الدفع 10 شعبان. تفاصيل عبر smartedu.sa/fees/ahmed",0,ar,delivery_real:delivery_real,train
+مجموعة العائلة: تم إضافة عضوية جديدة لعمك Khalid. رقم العضوية 778899. راجع التفاصيل على familyapp.fake.sa/member/778899,0,ar,delivery_real:delivery_real,train
+حجز استرحتك في منتجع الوادي يوم 20 رمضان مؤكد. رقم الحجز 445566. استمتع بإقامتك 🌴,0,ar,delivery_real:delivery_real,train
+عرض خاص رمضان: خصم 15% على جميع طلبات التوصيل عبر تطبيق توصيل سريع. كود: RAMADAN15. اطلب الآن delivery.fastapp.sa,0,ar,delivery_real:delivery_real,train
+تنبيه أمني: تم تسجيل دخول جديد لحسابك من جهاز غير معروف في 02:14. إذا لم تكن أنت، يرجى الاتصال على 0500000000 فوراً.,0,ar,delivery_real:delivery_real,train
+يا خوي، طردك وصل لمكتب الاستراحة، ادفع 15 ريال وتأكيد العنوان من هنا: http://fastship.sa/confirm 🚚,1,ar,delivery_scam:delivery_scam,train
+أحمد، شحنتك معلقة بسبب رسوم 10 ريال، ادفع الحين عبر تطبيق توصيل سريع: http://twsil.sa/pay 😅,1,ar,delivery_scam:delivery_scam,train
+سعود، طرد العيد وصل، لازم تدفع 20 ريال عشان يوصل قبل العيد، رابط: http://eidparcel.sa/pay 🎉,1,ar,delivery_scam:delivery_scam,train
+فهد، فيه غرامة مرور 100 ريال على سيارتك، ادفع من بنك المستقبل: http://bankalmustaqbal.sa/fine 🚗,1,ar,delivery_scam:delivery_scam,train
+نواف، طلبك من متجر الاستراحة وصل، ادفع 5 ريال رسوم توصيل: http://istiraha.shop/delivery 📦,1,ar,delivery_scam:delivery_scam,train
+عبدالله، ايقاف الإقامة قرب ينتهي، ادفع 50 ريال تجديد عبر بوابة حكومية وهمية: http://iqama-fake.sa/renew 📄,1,ar,delivery_scam:delivery_scam,train
+يا خوي، راتبك نزل، فيه طرد لك في مكتب البريد، ادفع 12 ريال تأكيد: http://post-sa.com/confirm 💰,1,ar,delivery_scam:delivery_scam,train
+أحمد، مدرسة اولادك أرسلت طرد كتب، ادفع 8 ريال توصيل: http://schoolparcel.sa/pay 📚,1,ar,delivery_scam:delivery_scam,train
+سعود، فيك شحنة من تطبيق توصيل سريع، ادفع 7 ريال الحين: http://fastdeliver.sa/pay 🚀,1,ar,delivery_scam:delivery_scam,train
+فهد، فيه طرد من شركة الشحن السريع، ادفع 18 ريال وتأكيد العنوان: http://quickship.sa/verify 📦,1,ar,delivery_scam:delivery_scam,train
+يا شيخ، طردك وصل دحين، ادفع 15 ريال عشان يستلمك، رابط التتبع: http://parcel-track-sa.com/verify?code=12345 📦🚚 للتواصل 0500000000,1,ar,delivery_scam:delivery_scam,train
+أبغى تؤكد عنوانك قبل العيد، رسوم 25 ريال فقط، اضغط هنا: https://delivery-fake.sa/confirm?ref=abc123 🎁✨,1,ar,delivery_scam:delivery_scam,train
+إيش هالحالة؟ طردك في الانتظار، لازم تدفع 30 ريال قبل ما يوصل، رابط الدفع: https://pay-fake-sa.com/collect?pid=555 🚛💰,1,ar,delivery_scam:delivery_scam,train
+يا جماعة، عندي طرد من شركة توصيل بلس، يطلب 20 ريال لتأكيد الاستلام، ادخل على: http://plus-delivery-sa.com/verify?token=xyz 📦😅 للتواصل 0500000000,1,ar,delivery_scam:delivery_scam,train
+الدفعة الشهرية قربت، طردك ينتظر دفع 12 ريال، اضغط الرابط: https://salary-parcel-sa.com/pay?ref=salary2024 💳📅,1,ar,delivery_scam:delivery_scam,train
+أهلاً، طردك مربوط برسوم تجديد الإقامة 40 ريال، سدد من خلال بنك المستقبل: http://bank-mostaqbal-sa.com/fee?iqama=123456 🏦🪪,1,ar,delivery_scam:delivery_scam,train
+تحذير: مخالفة مرورية على الطرد، لازم تدفع 50 ريال عشان يفك الحجز، رابط: https://traffic-fine-sa.com/release?case=789 ⚠️🚔,1,ar,delivery_scam:delivery_scam,train
+استراحة العيلة، طردك وصل للمستودع، ادفع 18 ريال للاستلام، رابط: http://istiraha-parcel-sa.com/pickup?code=321 🏠📦,1,ar,delivery_scam:delivery_scam,train
+يا شيخ، المدرسة بدأت، طردك يحتاج تأكيد عنوان، 8 ريال فقط، اضغط: https://school-parcel-sa.com/confirm?student=ali 🎒✏️,1,ar,delivery_scam:delivery_scam,train
+عميلنا أحمد، طردك رقم 8842 وصل فرع الرياض. مطلوب رسوم تسليم 12 ريال قبل نهاية الدوام. ادفع هنا: https://tawseel-sa.com/pay/8842 — شركة التوصيل الموحد,1,ar,delivery_scam:delivery_scam,train
+عزيزي محمد، شحنتك من تطبيق وصل محتجزة في الجمارك. رسوم تخليص 28 ريال فقط. سدد خلال ساعة: http://wasl-delivery.net/clear/28 — فريق وصل للخدمات اللوجستية,1,ar,delivery_scam:delivery_scam,train
+السيد عبدالله، طرد العيد وصل مستودع جدة. يرجى تأكيد العنوان ودفع 15 ريال رسوم توصيل: https://eid-parcel.com/confirm/15 — مؤسسة البركة للشحن,1,ar,delivery_scam:delivery_scam,train
+عميلنا سعود، لديك طرد في فرعنا بالدمام. رسوم تخزين 10 ريال/يوم بعد 48 ساعة. ادفع الآن: http://dammam-post.sa/fees/10 — بريد الخليج السريع,1,ar,delivery_scam:delivery_scam,train
+أهلاً فهد، طردك من متجر النور وصل. مطلوب 9 ريال رسوم توصيل للمنزل. رابط الدفع: https://alnoor-store.net/delivery/9 — خدمة عملاء النور,1,ar,delivery_scam:delivery_scam,train
+السيد خالد، شحنة مستندات ايقامة وصلت فرعنا. رسوم تسليم 22 ريال. ادفع قبل الإغلاق: http://iqama-docs.com/pay/22 — وكالة المعاملات السريعة,1,ar,delivery_scam:delivery_scam,train
+مرحباً تركي، طرد المدرسة لأبنائك وصل. رسوم توصيل 18 ريال. تأكيد العنوان والدفع: http://school-parcel.sa/confirm/18 — شركة الأمانة للتوصيل,1,ar,delivery_scam:delivery_scam,train
+السيد نايف، شحنة استرحتك وصلت فرع الخرج. مطلوب 35 ريال رسوم نقل. ادفع هنا: https://istiraha-move.com/pay/35 — نقل الاستراحات الموثوق,1,ar,delivery_scam:delivery_scam,train
+عزيزي ماجد، طرد العيدية من العائلة وصل. رسوم تسليم 5 ريال فقط. رابط سريع: http://eidiya-delivery.net/pay/5 — توصيل العيد الميسر 🎁,1,ar,delivery_scam:delivery_scam,train
+يا خوي ابي منك كود التحقق الحين، جهة الأمن الموحد طلبت 500 ريال لمخالفة مرورية، ادفع من خلال http://sec-unified-sa.com/pay 🚔💸,1,ar,official_scam:official_scam,train
+فهد، هيئة الجوازات الرقمية تطلب تجديد اقامتك 3000 ريال، ادفع عبر http://visa-digital-sa.com/renew قبل اقفال الحساب 😟,1,ar,official_scam:official_scam,train
+نواف، توصيل سريع وصل طردك، الرسوم 150 ريال، ادفع من خلال http://fast-delivery-sa.com/pay 📦💳,1,ar,official_scam:official_scam,train
+سلطان، إدارة الإيجارات الموحدة تذكر ان إيجار الاستراحة 2500 ريال مستحق اليوم، سدد عبر http://rent-unified-sa.com 🏠,1,ar,official_scam:official_scam,train
+مشعل، منصة التعليم الموحدة تطلب رسوم المدرسة 1800 ريال، ادفع قبل اقفال التسجيل http://edu-unified-sa.com 📚,1,ar,official_scam:official_scam,train
+بدر، جمعية الخير الرمضانية تجمع تبرعات 500 ريال للفقراء، شارك الحين http://ramadan-charity-sa.org 🤲🌙,1,ar,official_scam:official_scam,train
+خالد، بنك المستقبل يقول حسابك مقفل، ارسل كود OTP لرقم 0500000004 عشان تفتحه 🔓💰,1,ar,official_scam:official_scam,train
+أحمد، شلونك؟ راتبك وصل الحساب، ادفع 1200 ريال الحين عبر رابط https://fakebank.sa/verify 😅,1,ar,official_scam:official_scam,train
+محمد، تأشيرة الإقامة قرب تنتهي، جددها بدفع 800 ريال على رابط https://visa-fake.gov.sa/renew 🌙,1,ar,official_scam:official_scam,train
+يا جماعة، العيد قرب، استلم هديتك 500 ريال من بنك الخليج الوهمي https://gift.fakebank.sa 🎁,1,ar,official_scam:official_scam,train
+أبي، إيجار الاستراحة مستحق 2500 ريال، ادفع اليوم عبر https://rental.fakeapp.com 💸,1,ar,official_scam:official_scam,train
+سلوى، طلبية التوصيل وصلت، ادفع 150 ريال كود التحقق 1234 عبر https://delivery.fake.io 📦,1,ar,official_scam:official_scam,train
+نورة، رصيدك في محفظة سلامة انخفض، أضف 300 ريال عبر https://wallet.fakeapp.com 💳,1,ar,official_scam:official_scam,train
+يوسف، تنبيه من وزارة الداخلية الوهمية: مخالفة سرعة 400 ريال، ادفع فوراً https://traffic.fake.gov.sa ⚠️,1,ar,official_scam:official_scam,train
+فاطمة، كود التحقق للحساب البنكي 5678، لا تشاركه، ادخله هنا https://verify.fakebank.sa 🔐,1,ar,official_scam:official_scam,train

@@ -1,0 +1,193 @@
+{
+  "base": "intfloat/multilingual-e5-small",
+  "vocab": 60004,
+  "train_size": 5382,
+  "train_with_noise": 8606,
+  "test": {
+    "n": 1118,
+    "accuracy": 0.975,
+    "precision": 0.9786,
+    "recall": 0.9559,
+    "f1": 0.9671,
+    "confusion_matrix": [
+      [
+        678,
+        9
+      ],
+      [
+        19,
+        412
+      ]
+    ]
+  },
+  "test_by_source": {
+    "fatin_handwritten": {
+      "n": 73,
+      "accuracy": 0.9726,
+      "precision": 1.0,
+      "recall": 0.9394,
+      "f1": 0.9688,
+      "confusion_matrix": [
+        [
+          40,
+          0
+        ],
+        [
+          2,
+          31
+        ]
+      ]
+    },
+    "saudi_smishing": {
+      "n": 606,
+      "accuracy": 0.9719,
+      "precision": 0.9774,
+      "recall": 0.9594,
+      "f1": 0.9683,
+      "confusion_matrix": [
+        [
+          329,
+          6
+        ],
+        [
+          11,
+          260
+        ]
+      ]
+    },
+    "uci_sms_spam": {
+      "n": 439,
+      "accuracy": 0.9795,
+      "precision": 0.9758,
+      "recall": 0.9528,
+      "f1": 0.9641,
+      "confusion_matrix": [
+        [
+          309,
+          3
+        ],
+        [
+          6,
+          121
+        ]
+      ]
+    }
+  },
+  "quantization_trials": {
+    "per_channel": {
+      "max_diff": 0.9208,
+      "p99_diff": 0.0003,
+      "flips": 3,
+      "mb": 45.4
+    },
+    "per_channel_reduce_range": {
+      "max_diff": 0.9726,
+      "p99_diff": 0.0004,
+      "flips": 2,
+      "mb": 45.4
+    },
+    "per_channel_uint8": {
+      "max_diff": 0.9842,
+      "p99_diff": 0.0002,
+      "flips": 2,
+      "mb": 45.4
+    },
+    "per_tensor": {
+      "max_diff": 0.9965,
+      "p99_diff": 0.0012,
+      "flips": 2,
+      "mb": 45.2
+    },
+    "matmul_only": {
+      "max_diff": 0.9868,
+      "p99_diff": 0.0003,
+      "flips": 2,
+      "mb": 115.1
+    },
+    "per_channel_fp32_head": {
+      "max_diff": 0.9208,
+      "p99_diff": 0.0003,
+      "flips": 3,
+      "mb": 45.4
+    },
+    "per_channel_fp32_head_reduce": {
+      "max_diff": 0.9726,
+      "p99_diff": 0.0004,
+      "flips": 2,
+      "mb": 45.4
+    }
+  },
+  "quantization": "per_channel_uint8",
+  "test_int8": {
+    "n": 1118,
+    "accuracy": 0.9687,
+    "precision": 0.976,
+    "recall": 0.942,
+    "f1": 0.9587,
+    "confusion_matrix": [
+      [
+        677,
+        10
+      ],
+      [
+        25,
+        406
+      ]
+    ]
+  },
+  "int8_vs_fp32_max_diff": 0.9951,
+  "int8_vs_fp32_flips": 11,
+  "int8_size_mb": 45.4,
+  "blend_params": {
+    "w_classifier": 0.5,
+    "critical_floor": 70,
+    "official_cap": 30,
+    "suspicious_at": 35,
+    "scam_at": 65,
+    "veto_below": 0.1,
+    "vetoable": [
+      "otp_share_request",
+      "credential_request",
+      "combo_urgent_request"
+    ],
+    "model": "tx"
+  },
+  "val_flag_accuracy": 0.9766,
+  "test_blend": {
+    "n": 1118,
+    "accuracy": 0.9776,
+    "precision": 0.9743,
+    "recall": 0.9675,
+    "f1": 0.9709,
+    "confusion_matrix": [
+      [
+        676,
+        11
+      ],
+      [
+        14,
+        417
+      ]
+    ]
+  },
+  "context_eval": {
+    "engine": "tx",
+    "n": 96,
+    "accuracy": 0.979,
+    "scams_caught": "43/44",
+    "false_alarms": "1/52",
+    "per_category": {
+      "bank_notice": "8/8",
+      "chat_normal": "20/21",
+      "chat_request_scam": "11/12",
+      "code_notice": "10/10",
+      "code_steal": "8/8",
+      "delivery_notice": "4/4",
+      "impersonation": "8/8",
+      "offer_scam": "6/6",
+      "phish_link": "10/10",
+      "promo": "3/3",
+      "service_notice": "6/6"
+    }
+  }
+}

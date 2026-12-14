@@ -1,6 +1,6 @@
 {
   "params": {
-    "w_classifier": 0.55,
+    "w_classifier": 0.6,
     "critical_floor": 70,
     "official_cap": 30,
     "suspicious_at": 35,
@@ -13,24 +13,24 @@
     ]
   },
   "C": 8,
-  "cv_f1_classifier": 0.9395,
-  "train_size": 5766,
+  "cv_f1_classifier": 0.9372,
+  "train_size": 5980,
   "test_size": 1118,
   "overall": {
     "classifier": {
       "n": 1118,
-      "accuracy": 0.9356,
-      "precision": 0.8827,
-      "recall": 0.9606,
-      "f1": 0.92,
+      "accuracy": 0.9383,
+      "precision": 0.9436,
+      "recall": 0.8933,
+      "f1": 0.9178,
       "confusion_matrix": [
         [
-          632,
-          55
+          664,
+          23
         ],
         [
-          17,
-          414
+          46,
+          385
         ]
       ]
     },
@@ -53,18 +53,18 @@
     },
     "combined": {
       "n": 1118,
-      "accuracy": 0.9687,
-      "precision": 0.948,
-      "recall": 0.9722,
-      "f1": 0.9599,
+      "accuracy": 0.9732,
+      "precision": 0.9526,
+      "recall": 0.9791,
+      "f1": 0.9657,
       "confusion_matrix": [
         [
-          664,
-          23
+          666,
+          21
         ],
         [
-          12,
-          419
+          9,
+          422
         ]
       ]
     }
@@ -73,18 +73,18 @@
     "fatin_handwritten": {
       "classifier": {
         "n": 73,
-        "accuracy": 0.9315,
-        "precision": 0.9118,
-        "recall": 0.9394,
-        "f1": 0.9254,
+        "accuracy": 0.9589,
+        "precision": 0.9412,
+        "recall": 0.9697,
+        "f1": 0.9552,
         "confusion_matrix": [
           [
-            37,
-            3
+            38,
+            2
           ],
           [
-            2,
-            31
+            1,
+            32
           ]
         ]
       },
@@ -126,18 +126,18 @@
     "saudi_smishing": {
       "classifier": {
         "n": 606,
-        "accuracy": 0.9125,
-        "precision": 0.8516,
-        "recall": 0.9742,
-        "f1": 0.9088,
+        "accuracy": 0.9109,
+        "precision": 0.9393,
+        "recall": 0.8561,
+        "f1": 0.8958,
         "confusion_matrix": [
           [
-            289,
-            46
+            320,
+            15
           ],
           [
-            7,
-            264
+            39,
+            232
           ]
         ]
       },
@@ -160,14 +160,14 @@
       },
       "combined": {
         "n": 606,
-        "accuracy": 0.9736,
-        "precision": 0.9443,
+        "accuracy": 0.9785,
+        "precision": 0.9542,
         "recall": 1.0,
-        "f1": 0.9713,
+        "f1": 0.9766,
         "confusion_matrix": [
           [
-            319,
-            16
+            322,
+            13
           ],
           [
             0,
@@ -179,18 +179,18 @@
     "uci_sms_spam": {
       "classifier": {
         "n": 439,
-        "accuracy": 0.9681,
-        "precision": 0.952,
-        "recall": 0.937,
-        "f1": 0.9444,
+        "accuracy": 0.9727,
+        "precision": 0.9528,
+        "recall": 0.9528,
+        "f1": 0.9528,
         "confusion_matrix": [
           [
             306,
             6
           ],
           [
-            8,
-            119
+            6,
+            121
           ]
         ]
       },
@@ -213,18 +213,18 @@
       },
       "combined": {
         "n": 439,
-        "accuracy": 0.9613,
-        "precision": 0.9508,
-        "recall": 0.9134,
-        "f1": 0.9317,
+        "accuracy": 0.9658,
+        "precision": 0.9444,
+        "recall": 0.937,
+        "f1": 0.9407,
         "confusion_matrix": [
           [
-            306,
-            6
+            305,
+            7
           ],
           [
-            11,
-            116
+            8,
+            119
           ]
         ]
       }
@@ -232,14 +232,14 @@
   },
   "verdict_counts": {
     "safe_messages": {
-      "safe": 664,
-      "suspicious": 18,
-      "scam": 5
+      "safe": 666,
+      "suspicious": 20,
+      "scam": 1
     },
     "scam_messages": {
-      "safe": 12,
-      "suspicious": 107,
-      "scam": 312
+      "safe": 9,
+      "suspicious": 113,
+      "scam": 309
     }
   }
 }
