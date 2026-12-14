@@ -23,7 +23,7 @@ public final class TxTokenizer {
     public static final int MAX_LEN = 128;
     static final int BOS = 0, EOS = 2, UNK = 3;
     private static final char MARK = '▁';
-    private static final Pattern WS = Pattern.compile("(?U)\\s+");
+    private static final Pattern WS = Pattern.compile("[\\s\\u001C-\\u001F\\u0085\\u00A0\\u1680\\u2000-\\u200A\\u2028\\u2029\\u202F\\u205F\\u3000]+");  // Android regex has no (?U); same set as Python \s
     private static final Pattern INVISIBLE = Pattern.compile("[\\u00AD\\u0640\\u064B-\\u065F\\u0670\\u200B-\\u200F\\u202A-\\u202E\\u2060-\\u206F\\uFEFF]");
 
     private final HashMap<String, Integer> ids = new HashMap<>();

@@ -169,9 +169,8 @@ public final class FatinApp {
         FatinEngine.Result r = engine(ctx).analyze(text);
         // Everyday chats: a "suspicious" score from wording alone, with no rule or link evidence,
         // is too weak to interrupt anyone. Count it as checked, but don't flag it.
-        // (Only for the word model: the context model reads the whole sentence, so its score stands.)
-        if (!force && "tfidf".equals(r.model) && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
-        android.util.Log.d("Fatin", "checked message from " + source + ": " + r.verdict + " " + r.score);
+        // Urgency on its own ("hurry, come quickly") is normal between friends, so it isn't evidence.
+        if (!force && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
         FatinStats.record(ctx, source, r.verdict, r.score, text, true);
         if (!"safe".equals(r.verdict)) postAlert(ctx, source, text, r);
     }
@@ -186,7 +185,7 @@ public final class FatinApp {
 
     /** True if a positive rule fired (a link, a request for codes, a fee, urgency, ...). */
     private static boolean hasEvidence(FatinEngine.Result r) {
-        for (FatinEngine.Hit h : r.hits) if (h.weight > 0 && !"url_present".equals(h.ruleId)) return true;
+        for (FatinEngine.Hit h : r.hits) if (h.weight > 0 && !"url_present".equals(h.ruleId) && !"urgency".equals(h.category)) return true;
         return false;
     }
 
