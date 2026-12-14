@@ -60,7 +60,7 @@ def env_values():
     return vals
 
 
-def endpoints(openrouter_models, key):
+def endpoints(openrouter_models, key, overrides=None):
     """(label, base url, key, model) for each OpenRouter model given and each provider with a key."""
     out = [("openrouter:" + m, "https://openrouter.ai/api/v1", key, m) for m in openrouter_models if key]
     env = env_values()
@@ -70,7 +70,7 @@ def endpoints(openrouter_models, key):
                 url = url.format(**env)  # Cloudflare needs CLOUDFLARE_ACCOUNT_ID too
             except KeyError:
                 continue
-            m = env.get(name.upper() + "_MODEL", model)
+            m = (overrides or {}).get(name) or env.get(name.upper() + "_MODEL", model)
             out.append((name + ":" + m, url, env[var], m))
     return out
 
@@ -160,12 +160,23 @@ def grams(t, n=4):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--list", action="store_true")
+    ap.add_argument("--list-providers", action="store_true", help="models each keyed provider offers now")
+    ap.add_argument("--use", default="", help="provider=model,... e.g. gemini=gemini-2.5-pro,groq=moonshotai/kimi-k2-instruct")
     ap.add_argument("--model")
     ap.add_argument("--pilot", action="store_true")
     ap.add_argument("--max-requests", type=int, default=120)
     ap.add_argument("--per-request", type=int, default=25)
     a = ap.parse_args()
     key = load_key()
+    overrides = dict(x.split("=", 1) for x in a.use.split(",") if "=" in x)
+    if a.list_providers:
+        for label, base, k, _ in endpoints([], key):
+            try:
+                ids = [m.get("id") for m in api("/models", k, base=base).get("data", [])]
+                print(label.split(":")[0], len(ids), "models:", ", ".join(sorted(map(str, ids)))[:1500])
+            except Exception as e:
+                print(label.split(":")[0], "list failed:", getattr(e, "code", type(e).__name__))
+        return
     if a.list:
         if not key:
             sys.exit("no OPENROUTER_API_KEY in .env")
@@ -175,13 +186,14 @@ def main():
         return
     models = [m.strip() for m in (a.model or "").split(",") if m.strip()]
     assert all(m.endswith(":free") for m in models), "free OpenRouter models only"
-    eps = endpoints(models, key)
+    eps = endpoints(models, key, overrides)
     if not eps:
         sys.exit("no model: give --model <openrouter id>:free and/or put provider keys in .env")
     print("using:", ", ".join(e[0] for e in eps))
     dead = set()
     rng = random.Random(2026)
     held = [grams(r["text"]) for p in PRIVATE.glob("*.csv") for r in csv.DictReader(open(p, encoding="utf-8")) if r.get("split") == "test"]
+    held += [grams(r["text"]) for p in (ROOT / "data/golden").glob("*.csv") for r in csv.DictReader(open(p, encoding="utf-8"))]
     OUT.mkdir(parents=True, exist_ok=True)
     plan = [k for _ in range(100) for k in KINDS][: len(eps) if a.pilot else a.max_requests]  # pilot: one request per endpoint
     added, used, dropped, strikes = {}, 0, 0, {}

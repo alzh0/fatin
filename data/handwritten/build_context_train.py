@@ -18,7 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 OUT = HERE / "fatin_context_train.csv"
-EVALS = sorted((HERE.parent / "context_eval").glob("context_eval*.csv"))
+EVALS = sorted((HERE.parent / "context_eval").glob("context_eval*.csv")) + sorted((HERE.parent / "golden").glob("*.csv"))
 rng = random.Random(1447)
 
 
