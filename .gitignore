@@ -18,3 +18,6 @@ model/tx_runs/
 
 # API keys (never commit)
 .env
+
+# real messages kept only on the team computer
+data/private/

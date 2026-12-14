@@ -6,6 +6,8 @@ Sources (see data/README.md for licenses and citations):
                           test messages come from templates never seen in training.
   3. uci_sms_spam       - English SMS Spam Collection (Almeida & Hidalgo, CC BY 4.0), via a GitHub mirror.
   4. fatin_context      - our own made-up context pairs (build_context_train.py), training split only.
+  5. private (optional) - data/private/*.csv on the team's own computer (git-ignored, never published):
+                          only rows with split=train are used; split=test rows are scored separately.
 
 Run:  python -m data.build_dataset          (downloads raw files once into data/raw/)
 """
@@ -55,6 +57,17 @@ def load_context_train():
             for r in csv.DictReader(open(p, encoding="utf-8"))]
 
 
+def load_private():
+    """Real messages kept only on the team's computer. Training rows only; the held-out rows are
+    scored on their own (scripts/eval_context.py --set data/private/...), never trained on."""
+    out = []
+    for p in sorted((ROOT / "private").glob("*.csv")):
+        for r in csv.DictReader(open(p, encoding="utf-8")):
+            if r.get("split") == "train" and r.get("label") in ("0", "1"):
+                out.append(dict(text=r["text"], label=int(r["label"]), lang="ar-sa", source="private", split="train"))
+    return out
+
+
 def load_saudi():
     rows = csv.DictReader(open(RAW / "saudi_smishing.csv", encoding="utf-8-sig"))
     out = []
@@ -82,7 +95,7 @@ def load_uci():
 
 def main():
     fetch()
-    rows = load_handwritten() + load_context_train() + load_saudi() + load_uci()
+    rows = load_handwritten() + load_context_train() + load_private() + load_saudi() + load_uci()
     # de-duplicate on text; a text in both splits is kept in test only
     seen = {}
     for r in rows:

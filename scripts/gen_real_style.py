@@ -1,0 +1,184 @@
+"""Write made-up training messages that look like the SMS people in Saudi Arabia really get.
+
+Free OpenRouter models only (the key in .env has a $0 limit), a hard cap on requests, and 25
+messages per request. Each request asks for ONE kind (scam or safe), so the label comes from the
+request, not from the model. No private message is ever sent: the prompt describes formats in
+words, and its scam examples were made up by the team.
+
+Real names (stc, Absher, banks) are allowed on purpose, in safe AND scam messages: a brand name
+alone must not decide the verdict. Safe messages use the real official address; scams use
+look-alike addresses.
+
+  python scripts/gen_real_style.py --list                 # free models on offer now
+  python scripts/gen_real_style.py --model <id> --pilot   # one request, prints a sample
+  python scripts/gen_real_style.py --model <id>,<id2> --max-requests 50   # rotates models
+Output: data/handwritten/extra_llm/rs_<kind>.csv (build_context_train.py picks these up).
+"""
+import argparse
+import csv
+import json
+import random
+import re
+import sys
+import time
+import urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from gen_local_llm import load_key  # noqa: E402
+
+OUT = ROOT / "data/handwritten/extra_llm"
+PRIVATE = ROOT / "data/private"
+
+COMMON = (
+    "Messages arrive as SMS in Saudi Arabia. Real senders write like this: telecom offers with emoji, bullet lines, "
+    "prices in ريال, 'أرسل 7175 إلى 900' style short codes and a link to the official site; bank SMS in short label lines "
+    "(شراء انترنت / بـ 86 SAR / مدى *1234 / 25/10/26 14:45), English bank lines (Debit Local transfer / 30SR / Fees 0.58SR), "
+    "OTP SMS that warn not to share the code; government notices that are formal and sometimes stern (traffic fines that "
+    "mention seizure of funds if unpaid, deadlines in days). Masked digits like *1234 or 4790*** are normal. "
+)
+
+KINDS = [
+    # (name, label, what to write)
+    ("rs_telecom_offer", 0, "genuine telecom offers and service notices from stc, Mobily or Zain: bundles, data, 5G home internet, renewals, "
+     "balance and recharge confirmations, bill issued or overdue reminders that warn service will be cut on a date; links only to "
+     "https://my.stc/..., https://www.stc.com.sa/..., https://lp.stc.com.sa/..., https://www.mobily.com.sa/..., https://www.sa.zain.com/..."),
+    ("rs_bank_txn", 0, "genuine bank transaction SMS from Saudi banks (Al Rajhi, SNB, Riyad Bank, stc Bank, D360, Alinma): purchases with mada or "
+     "Apple Pay / Samsung Pay, online purchases abroad (Steam, Amazon, Spotify), incoming and outgoing local transfers with the "
+     "other person's masked name, declined for insufficient balance, cashback, new beneficiary added. Mix Arabic and English formats. No links."),
+    ("rs_otp_notice", 0, "genuine one-time-code SMS: bank OTPs for an online purchase or transfer with amount and merchant, Absher style "
+     "'رمز التأكيد 1234 للدخول على تطبيق أبشر تمرير الرمز يعرضك للاحتيال', Tamara/Tabby login codes, marketplace codes with the "
+     "web-OTP line '@haraj.com.sa #123456'. They tell the user not to share the code and never ask to reply with it."),
+    ("rs_gov_notice", 0, "genuine government SMS: traffic violation recorded or paid with violation number, amount, objection period and "
+     "'منصة إيفاء: Efaa.sa'; licence renewed; Absher document approvals; Sehhaty medical report issued; Civil Defense weather "
+     "warnings; Nazaha monthly anti-corruption statistics with the toll-free number 980 and https://www.nazaha.gov.sa. Formal tone, no request for codes."),
+    ("rs_account_notice", 0, "genuine account notices: 'you logged in to the app from a new device', trusted device added, payment received with "
+     "a reference number, BNPL split-payment confirmation (Store, Order amount, Date), refund processed to card ending 1234, delivery updates "
+     "from Aramex, SMSA, SPL with tracking numbers. Links only to the company's official domain or none."),
+    ("rs_fake_bill", 1, "scam SMS copying telecom or utility bills: overdue bill, line will be cut today, pay now through a look-alike link "
+     "(e.g. stc-billpay.com, mystc-sa.net, sec-bill.info), or 'you won 50GB / a gift, claim at' a look-alike link."),
+    ("rs_fake_gov", 1, "scam SMS copying government notices: unpaid traffic fine 'pay within 24 hours to avoid seizure' with a look-alike link "
+     "(efaa-sa.com, absher-update.info, moi-pay.net), Absher account suspended, update your data, iqama or licence blocked, "
+     "or a code notice that ends with a link (real code SMS never include links)."),
+    ("rs_code_steal", 1, "scam messages asking the user to send, forward or read out a code they just received: fake support, fake "
+     "delivery driver, 'I sent a code to your number by mistake', 'to verify your identity send the code', sometimes adding "
+     "'do not share the code with anyone' to look real. Arabic and English."),
+    ("rs_friend_money", 1, "scam chats pretending to be a friend or relative in a hurry: 'this is my IBAN SA44 8000 ... transfer 50 riyals fast, "
+     "I'm stuck at the petrol station', new number, phone broke, lend me money, send a recharge card number. Casual Saudi dialect, "
+     "short, with the target's first name."),
+    ("rs_fake_offer", 1, "scam SMS with fake prizes, competitions and offers: university or national-day competition 'register here', "
+     "free Netflix/Shahid year, job with daily pay, investment with guaranteed profit, a bank 'update your card' link; all through "
+     "look-alike or random links (bit.ly, .xyz, .site, .info)."),
+]
+
+STYLE_EXAMPLES = (
+    "Examples of scams the team wrote (match their realism, do not copy them):\n"
+    "- السلام عليكم اخوي حبينا ننبهك انك تحتاج تحديث بيانات ادخل الرابط https://absher-update-sa.com/login وحدث بيانتك خذ وقتك ولا تشارك اي رمز مع احد\n"
+    "- هذا ايباني SA4480000123608010167519 حول لي خمسين ريال بسرعه واقف عند المحطه\n"
+    "- تم ارسال رمز تحقق ل ابشر لا تشارك الرمز مع اي احد https://absher-verify.info/code\n"
+    "- Send the code that you received to complete the signing\n"
+)
+
+
+def prompt_for(desc, label, n, rng):
+    lang = rng.choice(["mostly Arabic (formal for companies, Saudi dialect for people)", "about one third English, the rest Arabic",
+                       "Arabic, with English brand and product words as Saudis write them"])
+    kind = "SCAM" if label else "GENUINE (safe, not a scam)"
+    return (f"You help build an offline anti-scam app for people in Saudi Arabia. Write {n} different {kind} SMS messages. "
+            f"Kind: {desc}\n{COMMON}\n{STYLE_EXAMPLES if label else ''}"
+            f"Language: {lang}. Vary length (1 to 12 lines), wording, amounts, dates and emoji the way real senders do. "
+            "Use only fake numbers: phone numbers 05 followed by zeros, made-up card endings, made-up IBANs. No real person's name "
+            "except common first names. "
+            f"Output ONLY a JSON array of {n} strings. Use \\n inside a string for line breaks.")
+
+
+def api(path, key, body=None):
+    req = urllib.request.Request("https://openrouter.ai/api/v1" + path, json.dumps(body).encode() if body else None,
+                                 {"Content-Type": "application/json", "Authorization": "Bearer " + key, "X-Title": "fatin-data"})
+    with urllib.request.urlopen(req, timeout=300) as r:
+        return json.loads(r.read())
+
+
+def grams(t, n=4):
+    t = " ".join(t.lower().split())
+    return {t[i:i + n] for i in range(max(1, len(t) - n + 1))}
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--list", action="store_true")
+    ap.add_argument("--model")
+    ap.add_argument("--pilot", action="store_true")
+    ap.add_argument("--max-requests", type=int, default=50)
+    ap.add_argument("--per-request", type=int, default=25)
+    a = ap.parse_args()
+    key = load_key()
+    if not key:
+        sys.exit("no OPENROUTER_API_KEY in .env")
+    if a.list:
+        for m in api("/models", key)["data"]:
+            if m["id"].endswith(":free"):
+                print(m["id"], m.get("context_length"))
+        return
+    models = [m.strip() for m in (a.model or "").split(",") if m.strip()]
+    assert models and all(m.endswith(":free") for m in models), "free models only"
+    rng = random.Random(2026)
+    held = [grams(r["text"]) for p in PRIVATE.glob("*.csv") for r in csv.DictReader(open(p, encoding="utf-8")) if r.get("split") == "test"]
+    OUT.mkdir(parents=True, exist_ok=True)
+    plan = [k for _ in range(100) for k in KINDS][: 1 if a.pilot else a.max_requests]
+    added, used, dropped, limited = {}, 0, 0, 0
+    for name, label, desc in plan:
+        model = models[used % len(models)]  # several strong models give more varied wording
+        used += 1
+        try:
+            res = api("/chat/completions", key, {"model": model, "temperature": 1.0,
+                                                 "messages": [{"role": "user", "content": prompt_for(desc, label, a.per_request, rng)}]})
+            txt = res["choices"][0]["message"]["content"]
+            arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
+        except urllib.error.HTTPError as e:
+            print(name, model, "http", e.code, flush=True)  # never print the response body or the key
+            if e.code == 429:
+                limited += 1
+                if limited >= 3:
+                    print("rate limit reached three times in a row: stopping (the free allowance resets daily)")
+                    break
+                time.sleep(60)
+            continue
+        except Exception as e:
+            print(name, "skip:", type(e).__name__, flush=True)
+            continue
+        limited = 0
+        path = OUT / f"{name}.csv"
+        seen = {r["text"] for r in csv.DictReader(open(path, encoding="utf-8"))} if path.exists() else set()
+        new = []
+        for t in arr:
+            if not isinstance(t, str):
+                continue
+            t = "\n".join(" ".join(line.split()) for line in t.replace("\\n", "\n").splitlines()).strip()
+            if not 8 <= len(t) <= 700 or t in seen or re.search(r"(05|\+9665)[1-9]\d{7}", t):
+                continue
+            g = grams(t)
+            if any(len(g & h) / len(g | h) > 0.5 for h in held):
+                dropped += 1
+                continue
+            seen.add(t)
+            new.append({"text": t, "label": label, "lang": "en" if re.match(r"^[\x00-\x7F]+$", t) else "ar", "category": name})
+        if a.pilot:
+            for r in new[:6]:
+                print("---", r["label"], r["text"])
+            print(f"pilot: {len(new)} usable of {len(arr)}")
+            return
+        with open(path, "a", encoding="utf-8", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=["text", "label", "lang", "category"])
+            if f.tell() == 0:
+                w.writeheader()
+            w.writerows(new)
+        added[name] = added.get(name, 0) + len(new)
+        print(f"{used}/{len(plan)} {name} {model} +{len(new)}", flush=True)
+        time.sleep(4)
+    print("requests:", used, "added:", sum(added.values()), added, "dropped as too close to the real test set:", dropped)
+
+
+if __name__ == "__main__":
+    main()
