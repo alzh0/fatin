@@ -31,6 +31,8 @@ def test_java_engine_matches_python():
     bundle = joblib.load(JOBLIB)
     msgs = [r["text"] for r in csv.DictReader(open(ROOT / "data/handwritten/fatin_handwritten.csv", encoding="utf-8"))]
     msgs += [r["text"] for r in list(csv.DictReader(open(_test_csv(), encoding="utf-8")))[::7]]
+    from tests.redteam import attacked_messages
+    msgs += attacked_messages()
     src = ROOT / "android/app/src/main/java/com/fatin/app"
     with tempfile.TemporaryDirectory() as out:
         subprocess.run([JAVAC, "-encoding", "UTF-8", "-d", out, str(src / "MiniJson.java"), str(src / "FatinEngine.java"), str(ROOT / "tests/java/Parity.java")], check=True, capture_output=True)
@@ -39,11 +41,12 @@ def test_java_engine_matches_python():
     lines = res.stdout.rstrip("\n").split("\n")
     assert len(lines) == len(msgs)
     bad = []
-    probs = bundle["pipeline"].predict_proba(msgs)[:, 1]
+    from model.scoring import window_prob
+    probs = [window_prob(m, lambda t: float(bundle["pipeline"].predict_proba([t])[0, 1])) for m in msgs]  # long messages: windows, as on the phone
     for m, line, p in zip(msgs, lines, probs):
         score, verdict, jp, hits = line.split("\t")
         r = analyze(m)
-        py_hits = ";;".join(sorted(h["rule_id"] + "=" + "|".join(h["matches"]) for h in r["hits"]))
+        py_hits = ";;".join(sorted((h["rule_id"] + "=" + "|".join(h["matches"])).replace("\n", "\\n") for h in r["hits"]))
         c = combine(float(p), r["hits"], bundle["params"])
         if hits != py_hits or abs(float(jp) - p) > 1e-3 or abs(int(score) - c["score"]) > 1:
             bad.append((m[:50], hits, py_hits, jp, p, score, c["score"]))

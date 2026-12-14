@@ -333,6 +333,10 @@ def main():
     cs = TxScorer(out)
     report["context_eval"] = ctx_report("tx", crow, [cs.verdict(r["text"]) for r in crow])[0]
     (out / "tx_metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    from scripts.runlog import from_confusion, log_run
+    st = {k: getattr(a, k) for k in vars(a) if k in ("base", "lr", "aug", "vocab", "seed", "epochs", "max_len")}
+    log_run("train", "AI model int8", "test split", from_confusion(report["test_int8"]["confusion_matrix"]), settings=st, note=str(out.name))
+    log_run("train", "AI model + rules", "test split", from_confusion(report["test_blend"]["confusion_matrix"]), settings=st, note=str(out.name))
     print(json.dumps({k: report[k] for k in ("quantization", "context_eval", "test_int8", "test_blend", "blend_params", "int8_vs_fp32_max_diff", "int8_vs_fp32_flips", "int8_size_mb")}))
 
 

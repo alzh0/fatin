@@ -113,7 +113,19 @@
     });
   }
 
-  const api = { combine, buildReport, VERDICT_TEXT };
+  // Long messages are also read in overlapping word windows; the highest probability counts (mirrors model/scoring.py).
+  const WIN_MAX_WORDS = 80, WIN_SIZE = 60, WIN_STEP = 30;
+  function windows(text) {
+    const words = text.split(/[ \t\n\r]+/).filter(Boolean);
+    if (words.length <= WIN_MAX_WORDS) return [text];
+    const out = [text];
+    for (let i = 0; ; i += WIN_STEP) {
+      out.push(words.slice(i, i + WIN_SIZE).join(" "));
+      if (i + WIN_SIZE >= words.length) return out;
+    }
+  }
+
+  const api = { combine, buildReport, windows, VERDICT_TEXT };
   root.FatinScorer = api;
   if (typeof module !== "undefined" && module.exports) module.exports = api;
 })(typeof self !== "undefined" ? self : this);

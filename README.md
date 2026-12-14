@@ -105,6 +105,18 @@ real Saudi scam SMS. Both datasets are CC BY 4.0 and are not included in this re
 diacritics, zero-width characters, Arabic digits, `hxxp://bit[.]ly` style links or mixed case are still
 caught **100%** of the time (88% when all punctuation is removed), with 3–12% false alarms.
 
+**Red-team: deliberate evasion** ([docs/redteam.md](docs/redteam.md)): we attacked our own app with the tricks
+scammers use on purpose to dodge filters: letters split by spaces or dots (`ا ل ر م ز`), invisible and
+text-direction characters, Cyrillic look-alike letters in links (`аbsher.sa`), Persian look-alike letters (`ی`, `ک`),
+defanged links (`stc-pay dot com`, `hxxp`, `نقطة`), links split across lines, and a scam buried inside 3,000
+characters of normal chat. Before the fixes, some tricks dropped the catch rate to 72%. The text cleanup now undoes
+them the same way in Python, the app and the phone's background check, so every trick is caught at the same
+97.5% as the untouched messages (the one miss is the same message every time). A link with look-alike letters is never
+trusted, even when it spells an official address. Empty, invisible-only and 20,000-character inputs don't crash.
+
+**Run log** ([results/RUNS.md](results/RUNS.md)): every training and test run (date, commit, model, data, settings,
+test set, scores) is added to one table automatically.
+
 ## Run it
 
 Requires Python 3.10+.

@@ -31,12 +31,12 @@ def api_analyze(body: AnalyzeIn):
     global _clf
     import joblib
 
-    from model.scoring import combine
+    from model.scoring import combine, window_prob
     from rules.engine import analyze
 
     if _clf is None:
         _clf = joblib.load(Path(__file__).resolve().parents[1] / "model/artifacts/fatin_clf.joblib")
-    prob = float(_clf["pipeline"].predict_proba([body.text])[0, 1])
+    prob = window_prob(body.text, lambda t: float(_clf["pipeline"].predict_proba([t])[0, 1]))
     rules = analyze(body.text)
     return {**combine(prob, rules["hits"], _clf["params"]), "hits": rules["hits"], "urls": rules["urls"]}
 

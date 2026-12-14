@@ -11,12 +11,53 @@
     "ى": "ي", "ئ": "ي", "ؤ": "و", "ة": "ه",
     "’": "'", "‘": "'", "ʼ": "'",
   };
+  // Persian/Urdu look-alike letters scammers swap in to dodge word filters
+  Object.assign(LETTER_MAP, { "ی": "ي", "ې": "ي", "ے": "ي", "ک": "ك", "ڪ": "ك", "ھ": "ه", "ہ": "ه", "ۀ": "ه", "ۃ": "ه" });
+  // Cyrillic and Greek letters that look Latin: read as Latin, but a link written with them is never official.
+  const HOMOGLYPHS = {
+    "а": "a", "е": "e", "о": "o", "р": "p", "с": "c", "х": "x", "у": "y", "і": "i", "ј": "j", "ѕ": "s", "ԁ": "d",
+    "ԛ": "q", "ԝ": "w", "һ": "h", "ӏ": "l", "к": "k", "м": "m", "т": "t", "в": "b", "н": "h",
+    "α": "a", "ο": "o", "ε": "e", "ι": "i", "κ": "k", "ν": "v", "ρ": "p", "τ": "t", "υ": "u", "χ": "x",
+  };
+  Object.assign(LETTER_MAP, HOMOGLYPHS);
   "٠١٢٣٤٥٦٧٨٩".split("").forEach((d, i) => (LETTER_MAP[d] = String(i)));
   "۰۱۲۳۴۵۶۷۸۹".split("").forEach((d, i) => (LETTER_MAP[d] = String(i)));
 
   const DROP = new Set(["ٰ", "ـ", "‌", "‍", "‎", "‏", "؜", "﻿"]);
   ["\u200b", "\u2060", "\u00ad"].forEach((c) => DROP.add(c)); // zero-width space, word joiner, soft hyphen
   for (let c = 0x064b; c < 0x0653; c++) DROP.add(String.fromCharCode(c));
+  // direction marks and isolates, invisible operators, Mongolian vowel separator, variation selectors
+  for (const [a, b] of [[0x202a, 0x202f], [0x2061, 0x206a], [0x180e, 0x180f], [0xfe00, 0xfe10]]) for (let c = a; c < b; c++) DROP.add(String.fromCharCode(c));
+
+  // Undo tricks that split words and links on purpose (mirrors _DEFANG/_SPACED in rules/engine.py).
+  const DEFANG = [
+    [/hxxp/g, "http"],
+    [/(?<=[a-z0-9][.-])\n(?=[a-z0-9])/g, ""],
+    [/\[:\]/g, ":"],
+    [/ ?[\[({] ?(?:\.|dot|نقطه) ?[\])}] ?/g, "."],
+    [/(?<=[a-z0-9]) +(?:dot|نقطه) +(?=(?:com|net|org|sa|info|ly|me|co|io|xyz|top|site|online|link|shop|app|cc)(?![a-z0-9]))/g, "."],
+  ];
+  const SPACED = [/(?<![\u0621-\u064a])[\u0621-\u064a](?: [\u0621-\u064a]){2,}(?![\u0621-\u064a])/g, /(?<![a-z0-9])[a-z](?: [a-z]){3,}(?![a-z0-9])/g];
+
+  function rejoin(norm, start, end) {
+    let s = norm, st = start, en = end;
+    const pass = (rx, keep) => {
+      let out = "", os = [], oe = [], last = 0, m;
+      rx.lastIndex = 0;
+      while ((m = rx.exec(s)) !== null) {
+        if (m[0].length === 0) { rx.lastIndex++; continue; }
+        out += s.slice(last, m.index); os.push(...st.slice(last, m.index)); oe.push(...en.slice(last, m.index));
+        const r = keep(m);
+        for (const [ch, k] of r) { out += ch; os.push(st[k]); oe.push(en[k]); }
+        last = m.index + m[0].length;
+      }
+      out += s.slice(last); os.push(...st.slice(last)); oe.push(...en.slice(last));
+      s = out; st = os; en = oe;
+    };
+    for (const [rx, rep] of DEFANG) pass(rx, (m) => [...rep].map((ch) => [ch, m.index]));
+    for (const rx of SPACED) pass(rx, (m) => [...m[0]].map((ch, k) => [ch, m.index + k]).filter(([ch]) => ch !== " "));
+    return { norm: s, start: st, end: en };
+  }
 
   /** Returns {norm, start[], end[]} where start/end map each normalized
    *  UTF-16 unit back to the original string. */
@@ -41,7 +82,7 @@
         }
       }
     }
-    return { norm: out, start, end };
+    return rejoin(out, start, end);
   }
 
   function normalize(text) {
@@ -165,7 +206,7 @@
       return { host, reg, flags };
     }
 
-    extractUrls(norm, start, end) {
+    extractUrls(norm, start, end, text) {
       const urls = [];
       const re = new RegExp(URL_RE_SRC, "gu");
       let m;
@@ -178,6 +219,10 @@
         }
         if (!raw || !raw.includes(".")) continue;
         const a = this.analyzeUrl(raw);
+        if (text && [...text.slice(start[m.index], end[e - 1]).toLowerCase()].some((c) => c in HOMOGLYPHS)) {
+          a.flags = a.flags.filter((f) => f !== "url_official");
+          if (!a.flags.includes("url_punycode")) a.flags.push("url_punycode");
+        }
         urls.push({ raw, host: a.host, registered_domain: a.reg, span: [start[m.index], end[e - 1]], flags: a.flags });
       }
       return urls;
@@ -212,7 +257,7 @@
         }
       }
 
-      const urls = this.extractUrls(norm, start, end);
+      const urls = this.extractUrls(norm, start, end, text);
       for (const u of urls) for (const f of u.flags) add(f, this.urlRules[f], u.span);
 
       const fired = new Set(hits.keys());

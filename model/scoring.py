@@ -1,6 +1,31 @@
 """Combine classifier probability and rule hits into the final فَطِن verdict.
 Mirrored in app/static/js/scorer.js (parameters are exported with the model)."""
+import re
+
 from rules.engine import rule_score
+
+# Long messages are also read in overlapping word windows and the highest probability counts, so a scam buried in a
+# long harmless chat is not averaged away (and the AI model, which reads 128 tokens, sees every part).
+# Mirrored in app/static/js/scorer.js and FatinEngine.java.
+_WS = re.compile(r"[ \t\n\r]+")
+WIN_MAX_WORDS, WIN_SIZE, WIN_STEP = 80, 60, 30
+
+
+def windows(text: str) -> list[str]:
+    words = [w for w in _WS.split(text) if w]
+    if len(words) <= WIN_MAX_WORDS:
+        return [text]
+    out, i = [text], 0
+    while True:
+        out.append(" ".join(words[i:i + WIN_SIZE]))
+        if i + WIN_SIZE >= len(words):
+            return out
+        i += WIN_STEP
+
+
+def window_prob(text: str, prob) -> float:
+    """prob: text -> probability."""
+    return max(prob(t) for t in windows(text))
 
 RISKY_LINK_RULES = {"url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"}
 

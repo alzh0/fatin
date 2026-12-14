@@ -115,16 +115,24 @@
     const ruleResult = state.engine.analyze(text);
     let clf = state.clf.predict(text);
     let params = state.clf.params;
-    // On the phone, the on-device context model (reads the whole sentence) replaces the word model.
+    const parts = FatinScorer.windows(text); // long messages: read in windows, the highest probability counts
+    let wordBest = clf.prob;
+    for (const w of parts.slice(1)) wordBest = Math.max(wordBest, state.clf.predict(w).prob);
+    // On the phone, the on-device context model (reads the whole sentence) is averaged with the word model.
     const ctx = contextModel();
+    let mixed = -1;
     if (ctx) {
-      const p = Number(native.txProb(text));
-      if (p >= 0) {
-        const mw = ctx.mix_word ?? 0.5; // average with the word model, as on the phone's background check
-        clf = { prob: mw * clf.prob + (1 - mw) * p, top: clf.top };
-        params = ctx;
+      const mw = ctx.mix_word ?? 0.5; // as on the phone's background check
+      for (const w of parts) {
+        const p = Number(native.txProb(w));
+        if (!(p >= 0)) { mixed = -1; break; }
+        mixed = Math.max(mixed, mw * (w === text ? clf.prob : state.clf.predict(w).prob) + (1 - mw) * p);
       }
     }
+    if (mixed >= 0) {
+      clf = { prob: mixed, top: clf.top };
+      params = ctx;
+    } else clf = { prob: wordBest, top: clf.top };
     const report = FatinScorer.buildReport(text, ruleResult, clf, params, state.categories, lang);
     report.ms = performance.now() - t0;
     report.w = params.w_classifier;

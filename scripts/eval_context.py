@@ -54,12 +54,12 @@ TXDIR = None
 
 def tfidf_verdicts(rows):
     import joblib
-    from model.scoring import combine
+    from model.scoring import combine, window_prob
     from rules.engine import analyze
     bundle = joblib.load(CLF)
     pipe, params = bundle["pipeline"], bundle["params"]
-    probs = pipe.predict_proba([r["text"] for r in rows])[:, 1]
-    return [combine(float(p), analyze(r["text"])["hits"], params)["verdict"] for r, p in zip(rows, probs)]
+    wp = lambda t: float(pipe.predict_proba([t])[0, 1])  # noqa: E731
+    return [combine(window_prob(r["text"], wp), analyze(r["text"])["hits"], params)["verdict"] for r in rows]
 
 
 def tx_verdicts(rows):
@@ -76,9 +76,8 @@ def mix_verdicts(rows):
     from rules.engine import analyze
     pipe = joblib.load(CLF)["pipeline"]
     tx = TxScorer(TXDIR)
-    texts = [r["text"] for r in rows]
-    pw = pipe.predict_proba(texts)[:, 1]
-    return [tx.result(t, float(a))["verdict"] for t, a in zip(texts, pw)]
+    wp = lambda t: float(pipe.predict_proba([t])[0, 1])  # noqa: E731
+    return [tx.result(r["text"], wp)["verdict"] for r in rows]
 
 
 def main():
@@ -89,6 +88,7 @@ def main():
     ap.add_argument("--set", default=str(EVAL), help="CSV to score (context_eval_2.csv is a second, fresh set)")
     ap.add_argument("--clf", default=str(CLF), help="word model joblib")
     ap.add_argument("--tx", default=None, help="context model folder (default model/tx)")
+    ap.add_argument("--no-log", action="store_true", help="do not add this run to results/runs.csv")
     a = ap.parse_args()
     CLF, TXDIR = Path(a.clf), a.tx
     rows = load_rows(Path(a.set))
@@ -97,6 +97,10 @@ def main():
         v = {"tfidf": tfidf_verdicts, "tx": tx_verdicts, "mix": mix_verdicts}[e](rows)
         out, misses = report(e, rows, v)
         print(json.dumps(out, ensure_ascii=False, indent=1))
+        if not a.no_log:
+            from scripts.runlog import log_run
+            name = {"tfidf": "word model + rules", "tx": "AI model + rules", "mix": "word + AI + rules (phone)"}[e]
+            log_run("eval", name, Path(a.set).name, out, settings={"clf": Path(a.clf).name, "tx": a.tx or "model/tx"})
         if a.show_misses:
             for m in misses:
                 print("  MISS", *m)

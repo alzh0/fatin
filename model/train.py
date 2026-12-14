@@ -125,6 +125,11 @@ def main():
     import joblib
     joblib.dump({"pipeline": pipe, "params": params}, ART / "fatin_clf.joblib")
     (ROOT / "model/metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
+    from scripts.runlog import from_confusion, log_run
+    for part in ("classifier", "combined"):
+        log_run("train", "word model" + (" + rules" if part == "combined" else ""), "test split (1,118 style held-out)",
+                from_confusion(report["overall"][part]["confusion_matrix"]), data=f"train {report['train_size']} msgs",
+                settings={"C": report.get("C"), **{k: params[k] for k in ("w_classifier", "suspicious_at", "scam_at")}})
 
     with open(ROOT / "model/errors_test.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.writer(f)

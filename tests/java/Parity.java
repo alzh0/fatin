@@ -18,7 +18,7 @@ public class Parity {
             FatinEngine.Result r = e.analyze((String) o);
             out.append(r.score).append('\t').append(r.verdict).append('\t').append(String.format(java.util.Locale.ROOT, "%.6f", r.prob)).append('\t');
             java.util.List<String> parts = new java.util.ArrayList<>();
-            for (FatinEngine.Hit h : r.hits) parts.add(h.ruleId + "=" + String.join("|", h.matches));
+            for (FatinEngine.Hit h : r.hits) parts.add((h.ruleId + "=" + String.join("|", h.matches)).replace("\n", "\\n"));
             java.util.Collections.sort(parts);
             out.append(String.join(";;", parts)).append('\n');
         }

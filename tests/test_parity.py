@@ -19,7 +19,8 @@ def _messages():
     demo = ROOT / "demo/demo_messages.json"
     if demo.exists():
         msgs += [m["text"] for m in json.loads(demo.read_text(encoding="utf-8"))]
-    return msgs
+    from tests.redteam import attacked_messages
+    return msgs + attacked_messages()
 
 
 @pytest.mark.skipif(NODE is None, reason="node is not installed")

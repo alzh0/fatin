@@ -35,13 +35,17 @@ class TxScorer:
         return [self.prob(t) for t in texts]
 
     def result(self, text: str, word_prob=None) -> dict:
-        """With word_prob: the shipped mix (average with the word model)."""
-        from model.scoring import combine
+        """With word_prob: the shipped mix (average with the word model). Pass a function text -> probability to read
+        long messages in windows like the phone does; a plain number scores the whole text once."""
+        from model.scoring import combine, window_prob
         from rules.engine import analyze
-        p = self.prob(text)
-        if word_prob is not None:
-            mw = (self.params or {}).get("mix_word", 0.5)
-            p = mw * word_prob + (1 - mw) * p
+        mw = (self.params or {}).get("mix_word", 0.5)
+
+        def one(t):
+            p = self.prob(t)
+            wp = word_prob(t) if callable(word_prob) else word_prob
+            return p if wp is None else mw * wp + (1 - mw) * p
+        p = one(text) if isinstance(word_prob, (int, float)) else window_prob(text, one)
         return combine(p, analyze(text)["hits"], self.params)
 
     def verdict(self, text: str) -> str:

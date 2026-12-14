@@ -113,17 +113,18 @@ def get_scorer():
         from model.tx_infer import TxScorer
         tx = TxScorer()
         word = joblib.load(ROOT / "model/artifacts/fatin_clf.joblib")["pipeline"]
-        return lambda texts: [tx.result(t, float(w)) for t, w in zip(texts, word.predict_proba(texts)[:, 1])]
+        wp = lambda t: float(word.predict_proba([t])[0, 1])  # noqa: E731
+        return lambda texts: [tx.result(t, wp) for t in texts]
 
-    from model.scoring import combine
+    from model.scoring import combine, window_prob
     from rules.engine import analyze
 
     bundle = joblib.load(ROOT / "model/artifacts/fatin_clf.joblib")
     pipe, params = bundle["pipeline"], bundle["params"]
 
     def score(texts):
-        probs = pipe.predict_proba(texts)[:, 1]
-        return [combine(float(p), analyze(t)["hits"], params) for t, p in zip(texts, probs)]
+        wp = lambda t: float(pipe.predict_proba([t])[0, 1])  # noqa: E731
+        return [combine(window_prob(t, wp), analyze(t)["hits"], params) for t in texts]
     return score
 
 

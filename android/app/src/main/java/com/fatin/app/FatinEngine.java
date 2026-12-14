@@ -67,6 +67,7 @@ public final class FatinEngine {
     // ------------------------------------------------------------ normalization
     private static final Map<Character, String> LETTER_MAP = new HashMap<>();
     private static final Set<Character> DROP = new HashSet<>();
+    static final Set<Character> HOMOGLYPHS = new HashSet<>();
 
     static {
         String[][] m = {{"أ", "ا"}, {"إ", "ا"}, {"آ", "ا"}, {"ٱ", "ا"}, {"ى", "ي"}, {"ئ", "ي"}, {"ؤ", "و"}, {"ة", "ه"},
@@ -80,6 +81,57 @@ public final class FatinEngine {
         for (char c = 0x064B; c < 0x0653; c++) DROP.add(c);
         for (char c : new char[]{'ٰ', 'ـ', '‌', '‍', '‎', '‏', '؜', '﻿'}) DROP.add(c);
         for (char c : new char[]{'\u200b', '\u2060', '\u00ad'}) DROP.add(c); // zero-width space, word joiner, soft hyphen
+        // direction marks and isolates, invisible operators, Mongolian vowel separator, variation selectors
+        for (int[] r : new int[][]{{0x202A, 0x202F}, {0x2061, 0x206A}, {0x180E, 0x180F}, {0xFE00, 0xFE10}})
+            for (int c = r[0]; c < r[1]; c++) DROP.add((char) c);
+        // Persian/Urdu look-alike letters scammers swap in to dodge word filters
+        String[][] fa2 = {{"ی", "ي"}, {"ې", "ي"}, {"ے", "ي"}, {"ک", "ك"}, {"ڪ", "ك"}, {"ھ", "ه"}, {"ہ", "ه"}, {"ۀ", "ه"}, {"ۃ", "ه"}};
+        for (String[] p : fa2) LETTER_MAP.put(p[0].charAt(0), p[1]);
+        // Cyrillic and Greek letters that look Latin: read as Latin, but a link written with them is never official.
+        String hg = "аaеeоoрpсcхxуyіiјjѕsԁdԛqԝwһhӏlкkмmтtвbнhαaοoεeιiκkνvρpτtυuχx";
+        for (int k = 0; k < hg.length(); k += 2) { HOMOGLYPHS.add(hg.charAt(k)); LETTER_MAP.put(hg.charAt(k), String.valueOf(hg.charAt(k + 1))); }
+    }
+
+    // Undo tricks that split words and links on purpose (mirrors _DEFANG/_SPACED in rules/engine.py).
+    private static final Pattern[] DEFANG = {
+            Pattern.compile("hxxp"),
+            Pattern.compile("(?<=[a-z0-9][.-])\n(?=[a-z0-9])"),
+            Pattern.compile("\\[:\\]"),
+            Pattern.compile(" ?[\\[({] ?(?:\\.|dot|نقطه) ?[\\])}] ?"),
+            Pattern.compile("(?<=[a-z0-9]) +(?:dot|نقطه) +(?=(?:com|net|org|sa|info|ly|me|co|io|xyz|top|site|online|link|shop|app|cc)(?![a-z0-9]))"),
+    };
+    private static final String[] DEFANG_TO = {"http", "", ":", ".", "."};
+    private static final Pattern[] SPACED = {
+            Pattern.compile("(?<![\u0621-\u064a])[\u0621-\u064a](?: [\u0621-\u064a]){2,}(?![\u0621-\u064a])"),
+            Pattern.compile("(?<![a-z0-9])[a-z](?: [a-z]){3,}(?![a-z0-9])"),
+    };
+
+    private static Norm rejoinPass(Norm n, Pattern rx, String to) {
+        StringBuilder out = new StringBuilder();
+        List<Integer> st = new ArrayList<>(), en = new ArrayList<>();
+        Matcher m = rx.matcher(n.text);
+        int last = 0;
+        while (m.find()) {
+            if (m.end() <= m.start()) continue;
+            for (int k = last; k < m.start(); k++) { out.append(n.text.charAt(k)); st.add(n.start[k]); en.add(n.end[k]); }
+            if (to != null) {
+                for (int k = 0; k < to.length(); k++) { out.append(to.charAt(k)); st.add(n.start[m.start()]); en.add(n.end[m.start()]); }
+            } else {
+                for (int k = m.start(); k < m.end(); k++)
+                    if (n.text.charAt(k) != ' ') { out.append(n.text.charAt(k)); st.add(n.start[k]); en.add(n.end[k]); }
+            }
+            last = m.end();
+        }
+        for (int k = last; k < n.text.length(); k++) { out.append(n.text.charAt(k)); st.add(n.start[k]); en.add(n.end[k]); }
+        int[] a = new int[st.size()], b = new int[en.size()];
+        for (int k = 0; k < a.length; k++) { a[k] = st.get(k); b[k] = en.get(k); }
+        return new Norm(out.toString(), a, b);
+    }
+
+    private static Norm rejoin(Norm n) {
+        for (int i = 0; i < DEFANG.length; i++) n = rejoinPass(n, DEFANG[i], DEFANG_TO[i]);
+        for (Pattern p : SPACED) n = rejoinPass(n, p, null);
+        return n;
     }
 
     /** Normalized text plus, for every normalized char, the [start,end) of the original code point. */
@@ -118,7 +170,7 @@ public final class FatinEngine {
         }
         int[] a = new int[st.size()], b = new int[en.size()];
         for (int k = 0; k < a.length; k++) { a[k] = st.get(k); b[k] = en.get(k); }
-        return new Norm(out.toString(), a, b);
+        return rejoin(new Norm(out.toString(), a, b));
     }
 
     public static String normalize(String text) { return normalizeWithMap(text).text; }
@@ -362,7 +414,15 @@ public final class FatinEngine {
             while (!raw.isEmpty() && TRAIL.indexOf(raw.charAt(raw.length() - 1)) >= 0) { raw = raw.substring(0, raw.length() - 1); e--; }
             if (raw.isEmpty() || !raw.contains(".")) continue;
             int[] span = {n.start[m.start()], n.end[e - 1]};
-            for (String f : analyzeUrl(raw)) add(hits, f, (Map<String, Object>) urlRules.get(f), span, text);
+            List<String> flags = analyzeUrl(raw);
+            String orig = text.substring(span[0], span[1]).toLowerCase(Locale.ROOT);
+            boolean hgUsed = false;
+            for (int k = 0; k < orig.length(); k++) if (HOMOGLYPHS.contains(orig.charAt(k))) { hgUsed = true; break; }
+            if (hgUsed) {
+                flags.remove("url_official");
+                if (!flags.contains("url_punycode")) flags.add("url_punycode");
+            }
+            for (String f : flags) add(hits, f, (Map<String, Object>) urlRules.get(f), span, text);
         }
         Set<String> fired = new HashSet<>(hits.keySet());
         for (Map<String, Object> c : comboRules) {
@@ -446,6 +506,21 @@ public final class FatinEngine {
         return 1 / (1 + Math.exp(-z));
     }
 
+    static final int WIN_MAX_WORDS = 80, WIN_SIZE = 60, WIN_STEP = 30;
+    private static final Pattern WS = Pattern.compile("[ \\t\\n\\r]+");
+
+    static List<String> windows(String text) {
+        List<String> words = new ArrayList<>();
+        for (String w : WS.split(text)) if (!w.isEmpty()) words.add(w);
+        List<String> out = new ArrayList<>();
+        out.add(text);
+        if (words.size() <= WIN_MAX_WORDS) return out;
+        for (int i = 0; ; i += WIN_STEP) {
+            out.add(String.join(" ", words.subList(i, Math.min(words.size(), i + WIN_SIZE))));
+            if (i + WIN_SIZE >= words.size()) return out;
+        }
+    }
+
     // ------------------------------------------------------------ final verdict
     private static final Set<String> RISKY_LINK = new HashSet<>(Arrays.asList("url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"));
 
@@ -457,16 +532,21 @@ public final class FatinEngine {
         Map<String, Object> prm = params;
         ProbSource ctx = context;
         r.prob = -1;
-        if (ctx != null) {
-            try { r.prob = ctx.prob(text); prm = contextParams; r.model = "tx"; } catch (Exception e) { r.prob = -1; }
+        // Long messages are also read in word windows; the highest probability counts (mirrors model/scoring.py windows()).
+        double best = -1, bestWord = -1;
+        boolean ctxOk = ctx != null;
+        for (String w : windows(text)) {
+            double word = predictProb(w);
+            bestWord = Math.max(bestWord, word);
+            if (ctxOk) {
+                try {
+                    // Shipped setting: average the context model with the word model (best on the unseen test set)
+                    double mw = contextParams.containsKey("mix_word") ? p(contextParams, "mix_word") : 0.5;
+                    best = Math.max(best, mw * word + (1 - mw) * ctx.prob(w));
+                } catch (Exception e) { ctxOk = false; }
+            }
         }
-        double word = predictProb(text);
-        if (r.prob < 0) r.prob = word;
-        else {
-            // Shipped setting: average the context model with the word model (best on the unseen test set)
-            double mw = prm.containsKey("mix_word") ? p(prm, "mix_word") : 0.5;
-            r.prob = mw * word + (1 - mw) * r.prob;
-        }
+        if (ctxOk) { r.prob = best; prm = contextParams; r.model = "tx"; } else r.prob = bestWord;
         r.ruleScore = ruleScore(r.hits);
         return combine(r, prm);
     }

@@ -23,6 +23,14 @@ _LETTER_MAP = {
     "ى": "ي", "ئ": "ي", "ؤ": "و", "ة": "ه",
     "’": "'", "‘": "'", "ʼ": "'",
 }
+# Persian/Urdu look-alike letters scammers swap in to dodge word filters
+_LETTER_MAP.update({"ی": "ي", "ې": "ي", "ے": "ي", "ک": "ك", "ڪ": "ك", "ھ": "ه", "ہ": "ه", "ۀ": "ه", "ۃ": "ه"})
+# Cyrillic and Greek letters that look Latin (аbsher.sa). Read as Latin, but a link written with them is never
+# official: extract_urls checks the original text and flags it.
+HOMOGLYPHS = {"а": "a", "е": "e", "о": "o", "р": "p", "с": "c", "х": "x", "у": "y", "і": "i", "ј": "j", "ѕ": "s", "ԁ": "d",
+              "ԛ": "q", "ԝ": "w", "һ": "h", "ӏ": "l", "к": "k", "м": "m", "т": "t", "в": "b", "н": "h",
+              "α": "a", "ο": "o", "ε": "e", "ι": "i", "κ": "k", "ν": "v", "ρ": "p", "τ": "t", "υ": "u", "χ": "x"}
+_LETTER_MAP.update(HOMOGLYPHS)
 for _i, _d in enumerate("٠١٢٣٤٥٦٧٨٩"):
     _LETTER_MAP[_d] = str(_i)
 for _i, _d in enumerate("۰۱۲۳۴۵۶۷۸۹"):
@@ -31,6 +39,55 @@ for _i, _d in enumerate("۰۱۲۳۴۵۶۷۸۹"):
 # Arabic diacritics (tashkeel), superscript alef, tatweel, zero-width chars
 _DROP = set(chr(c) for c in range(0x064B, 0x0653)) | {"ٰ", "ـ", "‌", "‍", "‎", "‏", "؜", "﻿"}
 _DROP |= {"\u200b", "\u2060", "\u00ad"}  # zero-width space, word joiner, soft hyphen
+# direction marks and isolates, invisible operators, Mongolian vowel separator, variation selectors
+_DROP |= {chr(c) for c in [*range(0x202A, 0x202F), *range(0x2061, 0x206A), 0x180E, *range(0xFE00, 0xFE10)]}
+
+# Undo tricks that split words and links on purpose. Applied to the normalized text, keeping the index map.
+_DEFANG = [
+    (re.compile(r"hxxp"), "http"),
+    (re.compile(r"(?<=[a-z0-9][.-])\n(?=[a-z0-9])"), ""),  # link broken after a dot or hyphen: tamara-\npay.site
+    (re.compile(r"\[:\]"), ":"),
+    (re.compile(r" ?[\[({] ?(?:\.|dot|نقطه) ?[\])}] ?"), "."),
+    (re.compile(r"(?<=[a-z0-9]) +(?:dot|نقطه) +(?=(?:com|net|org|sa|info|ly|me|co|io|xyz|top|site|online|link|shop|app|cc)(?![a-z0-9]))"), "."),
+]
+_SPACED = [
+    re.compile(r"(?<![\u0621-\u064a])[\u0621-\u064a](?: [\u0621-\u064a]){2,}(?![\u0621-\u064a])"),  # ا ل ر م ز
+    re.compile(r"(?<![a-z0-9])[a-z](?: [a-z]){3,}(?![a-z0-9])"),  # v e r i f y
+]
+
+
+def _sub_with_map(s: str, idx: list[int], rx: re.Pattern, repl) -> tuple[str, list[int]]:
+    out, oidx, last = [], [], 0
+    for m in rx.finditer(s):
+        out.append(s[last:m.start()])
+        oidx += idx[last:m.start()]
+        r = repl(m) if callable(repl) else repl
+        out.append(r)
+        oidx += [idx[m.start()]] * len(r) if m.end() > m.start() else []
+        last = m.end()
+    out.append(s[last:])
+    oidx += idx[last:]
+    return "".join(out), oidx
+
+
+def _rejoin(s: str, idx: list[int]) -> tuple[str, list[int]]:
+    for rx, rep in _DEFANG:
+        s, idx = _sub_with_map(s, idx, rx, rep)
+    for rx in _SPACED:
+        # keep each letter's own position: drop only the spaces
+        out, oidx, last = [], [], 0
+        for m in rx.finditer(s):
+            out.append(s[last:m.start()])
+            oidx += idx[last:m.start()]
+            for k in range(m.start(), m.end()):
+                if s[k] != " ":
+                    out.append(s[k])
+                    oidx.append(idx[k])
+            last = m.end()
+        out.append(s[last:])
+        oidx += idx[last:]
+        s, idx = "".join(out), oidx
+    return s, idx
 
 
 def normalize_with_map(text: str) -> tuple[str, list[int]]:
@@ -52,7 +109,7 @@ def normalize_with_map(text: str) -> tuple[str, list[int]]:
             for cc in c:
                 out.append(cc)
                 idx.append(i)
-    return "".join(out), idx
+    return _rejoin("".join(out), idx)
 
 
 def normalize(text: str) -> str:
@@ -217,7 +274,7 @@ class RulesEngine:
         _ = has_scheme
         return host, reg, flags
 
-    def extract_urls(self, norm: str, idx: list[int]) -> list[UrlInfo]:
+    def extract_urls(self, norm: str, idx: list[int], text: str = "") -> list[UrlInfo]:
         urls = []
         for m in _URL_RE.finditer(norm):
             raw = m.group(0)
@@ -229,6 +286,8 @@ class RulesEngine:
                 continue
             host, reg, flags = self.analyze_url(raw)
             span = (idx[m.start()], idx[end - 1] + 1)
+            if any(c in HOMOGLYPHS for c in text[span[0]:span[1]].lower()):
+                flags = [f for f in flags if f != "url_official"] + (["url_punycode"] if "url_punycode" not in flags else [])
             urls.append(UrlInfo(raw, host, reg, span, flags))
         return urls
 
@@ -253,7 +312,7 @@ class RulesEngine:
                     span = (idx[m.start()], idx[m.end() - 1] + 1)
                     add(r["id"], r, span, text[span[0]:span[1]])
 
-        urls = self.extract_urls(norm, idx)
+        urls = self.extract_urls(norm, idx, text)
         for u in urls:
             for f in u.flags:
                 add(f, self.url_rules[f], u.span, text[u.span[0]:u.span[1]])
