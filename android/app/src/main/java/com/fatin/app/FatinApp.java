@@ -143,15 +143,17 @@ public final class FatinApp {
     };
 
     /** Same message can arrive twice (SMS broadcast + its notification, which may be cut short).
-     *  Key on the first characters of the normalized text so both count once. */
+     *  Key on the first characters of the normalized text so both count once. The two copies arrive
+     *  within seconds, so the window is short: the same words sent again later are a new message. */
     private static boolean firstTime(String text) {
         String n = FatinEngine.normalize(text).replaceAll("\\s+", " ").trim();
         String key = n.length() > 40 ? n.substring(0, 40) : n;
         long now = System.currentTimeMillis();
         synchronized (RECENT) {
             Long seen = RECENT.get(key);
+            if (seen != null && now - seen < 20 * 1000) return false;
             RECENT.put(key, now);
-            return seen == null || now - seen > 5 * 60 * 1000;
+            return true;
         }
     }
 
