@@ -11,7 +11,9 @@ look-alike addresses.
 
   python scripts/gen_real_style.py --list                 # free models on offer now
   python scripts/gen_real_style.py --model <id> --pilot   # one request, prints a sample
-  python scripts/gen_real_style.py --model <id>,<id2> --max-requests 50   # rotates models
+  python scripts/gen_real_style.py --model <id>,<id2> --max-requests 120  # rotates models
+Other free tiers are used too when their key is in .env (GROQ_API_KEY, CEREBRAS_API_KEY, GEMINI_API_KEY,
+MISTRAL_API_KEY, GITHUB_TOKEN, NVIDIA_API_KEY, SAMBANOVA_API_KEY, COHERE_API_KEY). Keys are never printed.
 Output: data/handwritten/extra_llm/rs_<kind>.csv (build_context_train.py picks these up).
 """
 import argparse
@@ -27,6 +29,42 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from gen_local_llm import load_key  # noqa: E402
+
+# Free tiers that speak the OpenAI chat format. A provider is used only if its key is in .env.
+# The model can be changed with e.g. GROQ_MODEL=... in .env.
+PROVIDERS = {
+    "groq": ("https://api.groq.com/openai/v1", "GROQ_API_KEY", "llama-3.3-70b-versatile"),
+    "cerebras": ("https://api.cerebras.ai/v1", "CEREBRAS_API_KEY", "llama-3.3-70b"),
+    "gemini": ("https://generativelanguage.googleapis.com/v1beta/openai", "GEMINI_API_KEY", "gemini-2.5-flash"),
+    "mistral": ("https://api.mistral.ai/v1", "MISTRAL_API_KEY", "mistral-large-latest"),
+    "github": ("https://models.github.ai/inference", "GITHUB_TOKEN", "openai/gpt-4.1"),
+    "nvidia": ("https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY", "meta/llama-3.3-70b-instruct"),
+    "sambanova": ("https://api.sambanova.ai/v1", "SAMBANOVA_API_KEY", "Meta-Llama-3.3-70B-Instruct"),
+    "cohere": ("https://api.cohere.ai/compatibility/v1", "COHERE_API_KEY", "command-a-03-2025"),
+}
+
+
+def env_values():
+    import os
+    vals = dict(os.environ)
+    env = ROOT / ".env"
+    if env.exists():
+        for line in env.read_text(encoding="utf-8").splitlines():
+            if "=" in line and not line.strip().startswith("#"):
+                k, v = line.split("=", 1)
+                vals.setdefault(k.strip(), v.strip().strip('"'))
+    return vals
+
+
+def endpoints(openrouter_models, key):
+    """(label, base url, key, model) for each OpenRouter model given and each provider with a key."""
+    out = [("openrouter:" + m, "https://openrouter.ai/api/v1", key, m) for m in openrouter_models if key]
+    env = env_values()
+    for name, (url, var, model) in PROVIDERS.items():
+        if env.get(var):
+            m = env.get(name.upper() + "_MODEL", model)
+            out.append((name + ":" + m, url, env[var], m))
+    return out
 
 OUT = ROOT / "data/handwritten/extra_llm"
 PRIVATE = ROOT / "data/private"
@@ -93,8 +131,8 @@ def prompt_for(desc, label, n, rng):
             f"Output ONLY a JSON array of {n} strings. Use \\n inside a string for line breaks.")
 
 
-def api(path, key, body=None):
-    req = urllib.request.Request("https://openrouter.ai/api/v1" + path, json.dumps(body).encode() if body else None,
+def api(path, key, body=None, base="https://openrouter.ai/api/v1"):
+    req = urllib.request.Request(base + path, json.dumps(body).encode() if body else None,
                                  {"Content-Type": "application/json", "Authorization": "Bearer " + key, "X-Title": "fatin-data"})
     with urllib.request.urlopen(req, timeout=300) as r:
         return json.loads(r.read())
@@ -110,45 +148,55 @@ def main():
     ap.add_argument("--list", action="store_true")
     ap.add_argument("--model")
     ap.add_argument("--pilot", action="store_true")
-    ap.add_argument("--max-requests", type=int, default=50)
+    ap.add_argument("--max-requests", type=int, default=120)
     ap.add_argument("--per-request", type=int, default=25)
     a = ap.parse_args()
     key = load_key()
-    if not key:
-        sys.exit("no OPENROUTER_API_KEY in .env")
     if a.list:
+        if not key:
+            sys.exit("no OPENROUTER_API_KEY in .env")
         for m in api("/models", key)["data"]:
             if m["id"].endswith(":free"):
                 print(m["id"], m.get("context_length"))
         return
     models = [m.strip() for m in (a.model or "").split(",") if m.strip()]
-    assert models and all(m.endswith(":free") for m in models), "free models only"
+    assert all(m.endswith(":free") for m in models), "free OpenRouter models only"
+    eps = endpoints(models, key)
+    if not eps:
+        sys.exit("no model: give --model <openrouter id>:free and/or put provider keys in .env")
+    print("using:", ", ".join(e[0] for e in eps))
+    dead = set()
     rng = random.Random(2026)
     held = [grams(r["text"]) for p in PRIVATE.glob("*.csv") for r in csv.DictReader(open(p, encoding="utf-8")) if r.get("split") == "test"]
     OUT.mkdir(parents=True, exist_ok=True)
-    plan = [k for _ in range(100) for k in KINDS][: 1 if a.pilot else a.max_requests]
-    added, used, dropped, limited = {}, 0, 0, 0
+    plan = [k for _ in range(100) for k in KINDS][: len(eps) if a.pilot else a.max_requests]  # pilot: one request per endpoint
+    added, used, dropped, strikes = {}, 0, 0, {}
     for name, label, desc in plan:
-        model = models[used % len(models)]  # several strong models give more varied wording
+        live = [e for e in eps if e[0] not in dead]
+        if not live:
+            print("every endpoint hit its limit: stopping (free allowances reset daily)")
+            break
+        model, base, k, mid = live[used % len(live)]  # several strong models give more varied wording
         used += 1
         try:
-            res = api("/chat/completions", key, {"model": model, "temperature": 1.0,
-                                                 "messages": [{"role": "user", "content": prompt_for(desc, label, a.per_request, rng)}]})
+            res = api("/chat/completions", k, {"model": mid, "temperature": 1.0,
+                                               "messages": [{"role": "user", "content": prompt_for(desc, label, a.per_request, rng)}]}, base)
             txt = res["choices"][0]["message"]["content"]
             arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
         except urllib.error.HTTPError as e:
             print(name, model, "http", e.code, flush=True)  # never print the response body or the key
-            if e.code == 429:
-                limited += 1
-                if limited >= 3:
-                    print("rate limit reached three times in a row: stopping (the free allowance resets daily)")
-                    break
-                time.sleep(60)
+            if e.code in (401, 403, 404):
+                dead.add(model)  # bad key or model name: skip this endpoint
+            elif e.code == 429:
+                strikes[model] = strikes.get(model, 0) + 1
+                if strikes[model] >= 3:
+                    dead.add(model)  # daily limit for this one
+                time.sleep(20)
             continue
         except Exception as e:
             print(name, "skip:", type(e).__name__, flush=True)
             continue
-        limited = 0
+        strikes[model] = 0
         path = OUT / f"{name}.csv"
         seen = {r["text"] for r in csv.DictReader(open(path, encoding="utf-8"))} if path.exists() else set()
         new = []
@@ -165,10 +213,10 @@ def main():
             seen.add(t)
             new.append({"text": t, "label": label, "lang": "en" if re.match(r"^[\x00-\x7F]+$", t) else "ar", "category": name})
         if a.pilot:
-            for r in new[:6]:
+            print(f"=== pilot {model}: {len(new)} usable of {len(arr)}")
+            for r in new[:3]:
                 print("---", r["label"], r["text"])
-            print(f"pilot: {len(new)} usable of {len(arr)}")
-            return
+            continue
         with open(path, "a", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=["text", "label", "lang", "category"])
             if f.tell() == 0:
