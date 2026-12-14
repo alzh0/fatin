@@ -133,7 +133,7 @@ KINDS = [
      "footer with the company address. Any link is to the company's real domain (google.com, microsoft.com, apple.com, nvidia.com) or not shown."),
     ("rs_personal_chat", 0, "genuine everyday chats between family, friends and coworkers who know each other: 'حولت لك فلوس العشاء', "
      "'ابوي يقول جيب خبز وانت جاي', 'استعجل تعال الحين', splitting a known bill, asking a sibling to pay back what they owe, "
-     "sharing a YouTube or location link, meeting times, congratulations. Urgent or about money but clearly from someone known."),
+     "asking a friend for their IBAN to pay them back or split a bill, sharing a YouTube or location link, meeting times, congratulations. Urgent or about money but clearly from someone known."),
     ("rs_store_promo", 0, "genuine store and app promotions: noon, Jarir, Extra, Jahez, HungerStation, Nana, Careem, Amazon.sa, with "
      "promo codes, % off, limited-time wording, unsubscribe line, links only to their real domains (noon.com, jarir.com, "
      "extra.com, amazon.sa) or the app."),
@@ -152,7 +152,8 @@ KINDS = [
      "driver, 'I sent a code to your number by mistake', 'to verify your identity send the code', sometimes adding 'do not share "
      "the code with anyone' to look real."),
     ("rs_friend_money", 1, "scam chats pretending to be a friend or relative: 'هذا رقمي الجديد', phone broke, stuck at the petrol station, "
-     "'this is my IBAN SA44 8000 ... transfer 50 riyals fast', send a recharge card number. Casual dialect, short, the target's first name."),
+     "'this is my IBAN SA44 8000 ... transfer 50 riyals fast', send a recharge card number, or 'send me YOUR IBAN / account number fast "
+     "before the system closes' with a made-up reason (a prize, a refund, a salary mix-up). Casual dialect, short, the target's first name."),
     ("rs_fake_offer", 1, "scams with fake prizes and offers: competitions 'register here', free Netflix/Shahid year, national-day gifts, "
      "a bank 'update your card' link; through look-alike or random links (bit.ly, .xyz, .site, .info)."),
     ("rs_fake_delivery", 1, "scams copying delivery companies (SPL, Aramex, SMSA, DHL): parcel held, address incomplete, pay a small "
@@ -291,6 +292,7 @@ def main():
     ap.add_argument("--pilot", action="store_true")
     ap.add_argument("--clean", action="store_true", help="re-check rows already written with the rules and near-copy filters")
     ap.add_argument("--max-requests", type=int, default=200)
+    ap.add_argument("--kinds", default="", help="only these kinds, e.g. rs_friend_money,rs_personal_chat,rs_twins")
     ap.add_argument("--per-request", type=int, default=20)
     a = ap.parse_args()
     if a.clean:
@@ -342,6 +344,8 @@ def main():
         rnd.append(k)
         if i % 4 == 3:
             rnd.append(("rs_twins", None, None))
+    if a.kinds:
+        rnd = [k for k in rnd if k[0] in a.kinds.split(",")]
     plan = [k for _ in range(100) for k in rnd][: len(eps) if a.pilot else a.max_requests]  # pilot: one request per endpoint
     added, used, dropped, strikes, insane, close = {}, 0, 0, {}, 0, 0
     for name, label, desc in plan:

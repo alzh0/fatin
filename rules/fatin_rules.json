@@ -395,6 +395,18 @@
       "reason_ar": "يطلب منك إرسال حسابك البنكي أو الآيبان أو البطاقة أو كلمة المرور."
     },
     {
+      "id": "iban_request",
+      "category": "credentials",
+      "weight": 20,
+      "severity": "medium",
+      "patterns": [
+        "(?<!لا )(ارسل|ارسلي|ابعث|ابعت|ابعتلي|دز|عطني|اعطني|عطنا|ابي|ابغى|ابغي|اكتب|زودني|زودنا)\\s*(لي|لنا)?\\s*(رقم )?(الايبان|ايبانك|ايبان حسابك)",
+        "(?<!not )(?<!never )(?<!n't )\\b(send|give|text|share|tell)\\b( me| us)? (your |the )?iban\\b"
+      ],
+      "reason": "Asks for your IBAN. On its own this can be normal, but together with pressure it is a common scam.",
+      "reason_ar": "يطلب رقم الآيبان الخاص بك. قد يكون هذا عادياً وحده، لكنه مع الاستعجال أسلوب احتيال شائع."
+    },
+    {
       "id": "code_present",
       "category": "safe_signal",
       "weight": 0,
@@ -565,7 +577,8 @@
           "account_details_request",
           "credential_request",
           "otp_share_request",
-          "money_transfer_request"
+          "money_transfer_request",
+          "iban_request"
         ],
         [
           "urgency_phrase",
@@ -593,6 +606,7 @@
         "otp_share_request",
         "credential_request",
         "account_details_request",
+        "iban_request",
         "money_transfer_request",
         "fee_payment",
         "data_update_request",

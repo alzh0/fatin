@@ -39,3 +39,13 @@ def test_normalization_undoes_tricks():
     flags = [f for u in analyze("ادخل аbsher.sa الآن")["urls"] for f in u["flags"]]
     assert "url_punycode" in flags and "url_official" not in flags
     assert "url_official" in [f for u in analyze("ادخل absher.sa")["urls"] for f in u["flags"]]
+
+
+def test_iban_request_with_pressure_is_flagged():
+    from rules.engine import analyze
+    ids = lambda t: {h["rule_id"] for h in analyze(t)["hits"]}  # noqa: E731
+    assert "combo_urgent_request" in ids("عطني الايبان حقك بسرعه")
+    assert "combo_urgent_request" in ids("send me your IBAN quickly")
+    # asking for an IBAN to pay someone back, with no pressure, is normal
+    assert "combo_urgent_request" not in ids("ارسل لي الايبان حقك عشان احول لك فلوس العشاء")
+    assert not ids("تم اضافه مستفيد جديد برقم ايبان SA**1234")

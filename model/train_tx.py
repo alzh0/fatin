@@ -115,7 +115,14 @@ def noisy(text: str, rng: random.Random) -> str:
     """Light augmentation: the same noise tests/robustness.py checks against."""
     from tests import robustness as rb
     fns = [rb.typo, rb.emoji, rb.elongate, rb.tashkeel_tatweel, rb.digits_ar, rb.upper_mix]
+    if TRICKS:
+        # deliberate evasion tricks (tests/redteam.py) applied to TRAINING messages only; the red-team test uses held-out ones
+        from tests import redteam as rt
+        fns += [rt.invisible_mix, rt.persian_letters, rt.spaced_letters, rt.defanged_words, rt.homoglyph_links, rt.split_link_lines]
     return rng.choice(fns)(text, rng)
+
+
+TRICKS = False
 
 
 # ---------------------------------------------------------------- train / eval
@@ -151,10 +158,13 @@ def main():
     ap.add_argument("--lr", type=float, default=4e-5)
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--aug", type=float, default=0.3, help="share of extra noisy copies of training messages")
+    ap.add_argument("--aug-tricks", action="store_true", help="also augment with the red-team evasion tricks")
     ap.add_argument("--seed", type=int, default=2026)
     ap.add_argument("--device", default="auto", help="auto (GPU if available), cpu or cuda")
     ap.add_argument("--keep-fp32", action="store_true", help="also keep fatin_tx.fp32.onnx")
     a = ap.parse_args()
+    global TRICKS
+    TRICKS = a.aug_tricks
 
     import torch
     from tokenizers import Tokenizer
@@ -334,7 +344,8 @@ def main():
     report["context_eval"] = ctx_report("tx", crow, [cs.verdict(r["text"]) for r in crow])[0]
     (out / "tx_metrics.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     from scripts.runlog import from_confusion, log_run
-    st = {k: getattr(a, k) for k in vars(a) if k in ("base", "lr", "aug", "vocab", "seed", "epochs", "max_len")}
+    st = {k: getattr(a, k) for k in vars(a) if k in ("base", "lr", "aug", "aug_tricks", "vocab", "seed", "epochs", "max_len")}
+    st["val_flag_accuracy"] = report.get("val_flag_accuracy")
     log_run("train", "AI model int8", "test split", from_confusion(report["test_int8"]["confusion_matrix"]), settings=st, note=str(out.name))
     log_run("train", "AI model + rules", "test split", from_confusion(report["test_blend"]["confusion_matrix"]), settings=st, note=str(out.name))
     print(json.dumps({k: report[k] for k in ("quantization", "context_eval", "test_int8", "test_blend", "blend_params", "int8_vs_fp32_max_diff", "int8_vs_fp32_flips", "int8_size_mb")}))
