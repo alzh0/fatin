@@ -145,6 +145,7 @@ scripts/    asset sync and logo generation
 |---|---|---|
 | Hand-written set (`data/handwritten`) | 220 Saudi/Gulf Arabic and English messages written by us, based on scams publicly reported in Saudi Arabia | ours |
 | Context training set (`data/handwritten/build_context_train.py`, `extra/`) | ~1,600 made-up messages in "same words, opposite situation" pairs | ours |
+| AI-generated practice messages (`data/handwritten/extra_llm/`) | Saudi/Gulf style scam and normal messages written by free AI models (NVIDIA Nemotron via OpenRouter) with fictional brands and fake numbers, filtered by us; training only, never in a test set | ours (MIT) |
 | [Saudi Arabic smishing dataset](https://github.com/mahaalqahtani1/Smishing-Detection-for-Saudi-Arabic-SMS) | synthetic Saudi Arabic SMS (smishing + legitimate) | no license stated: cited, used for research only |
 | [UCI SMS Spam Collection](https://archive.ics.uci.edu/dataset/228/sms+spam+collection) | English SMS spam/ham | CC BY 4.0 |
 
@@ -173,8 +174,13 @@ Community reporting of new scams with privacy-safe rule updates, more Gulf diale
 scripts, a Google Play version built on the notification listener, and a partnership path with banks and the
 Saudi Post for official sender lists.
 
+## License
+
+Code, rules, our own data and the trained models: [MIT](LICENSE). Third-party parts keep their own licenses (see below).
+
 ## Credits
 
 - Font: [IBM Plex Sans Arabic](https://github.com/IBM/plex) (SIL Open Font License), bundled so the app works offline.
 - UI follows the design guidelines in [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky (CC BY 4.0).
+- On-device AI model: fine-tuned from [intfloat/multilingual-e5-small](https://huggingface.co/intfloat/multilingual-e5-small) (MIT).
 - Datasets: see [Data sources](#data-sources).
