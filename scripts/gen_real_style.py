@@ -242,6 +242,34 @@ def lang_of(text):
     return "en" if ar == 0 else "mixed" if en >= 3 else "ar"
 
 
+def extract_array(res):
+    """The JSON array from a chat reply. Providers wrap replies differently (OpenAI style, Cloudflare's result.response,
+    content given as parts, the array inside an object or a code fence), so look in each place."""
+    txt = None
+    if isinstance(res, dict):
+        if "choices" in res:
+            msg = res["choices"][0].get("message") or {}
+            txt = msg.get("content")
+            if isinstance(txt, list):  # content as parts
+                txt = "".join(p.get("text", "") if isinstance(p, dict) else str(p) for p in txt)
+            if not txt:
+                txt = msg.get("reasoning_content") or msg.get("reasoning")
+        elif isinstance(res.get("result"), dict):
+            txt = res["result"].get("response")
+    if isinstance(txt, (list, dict)):
+        data = txt
+    else:
+        txt = str(txt or "")
+        m = re.search(r"\[.*\]", txt, re.S)
+        try:
+            data = json.loads(m.group(0)) if m else json.loads(re.search(r"\{.*\}", txt, re.S).group(0))
+        except Exception:
+            raise ValueError("no JSON array in reply")
+    if isinstance(data, dict):  # e.g. {"messages": [...]}
+        data = next((v for v in data.values() if isinstance(v, list)), [])
+    return data
+
+
 def api(path, key, body=None, base="https://openrouter.ai/api/v1"):
     req = urllib.request.Request(base + path, json.dumps(body).encode() if body else None,
                                  {"Content-Type": "application/json", "Authorization": "Bearer " + key, "X-Title": "fatin-data"})
@@ -331,8 +359,7 @@ def main():
         try:
             res = api("/chat/completions", k, {"model": mid, "temperature": 0.95,
                                                "messages": [{"role": "user", "content": prompt}]}, base)
-            txt = res["choices"][0]["message"]["content"]
-            arr = json.loads(re.search(r"\[.*\]", txt, re.S).group(0))
+            arr = extract_array(res)
         except urllib.error.HTTPError as e:
             print(name, model, "http", e.code, flush=True)  # never print the response body or the key
             if e.code in (401, 403, 404):

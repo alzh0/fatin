@@ -27,7 +27,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 sys.path.insert(0, str(ROOT))
-from gen_real_style import FIELDS, OUT, api, endpoints  # noqa: E402
+from gen_real_style import FIELDS, OUT, api, endpoints, extract_array  # noqa: E402
 from gen_local_llm import load_key  # noqa: E402
 
 JUDGE = ROOT / "data/handwritten/judge"
@@ -101,7 +101,7 @@ def grade(a):
         try:
             res = api("/chat/completions", key, {"model": mid, "temperature": 0,
                                                  "messages": [{"role": "system", "content": RUBRIC}, {"role": "user", "content": items}]}, base)
-            arr = json.loads(re.search(r"\[.*\]", res["choices"][0]["message"]["content"], re.S).group(0))
+            arr = extract_array(res)
         except urllib.error.HTTPError as e:
             print(name, "http", e.code, flush=True)
             if e.code in (401, 403, 404, 429):
@@ -143,7 +143,7 @@ def recheck(a):
         try:
             res = api("/chat/completions", key, {"model": mid, "temperature": 0,
                                                  "messages": [{"role": "system", "content": RUBRIC}, {"role": "user", "content": items}]}, base)
-            arr = json.loads(re.search(r"\[.*\]", res["choices"][0]["message"]["content"], re.S).group(0))
+            arr = extract_array(res)
         except Exception as e:
             print(name, "skip:", getattr(e, "code", type(e).__name__))
             continue
