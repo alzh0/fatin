@@ -166,7 +166,8 @@ public final class FatinApp {
     static void checkIncoming(Context ctx, String source, String text, boolean force) {
         if (text == null) return;
         text = PINNED.matcher(text).replaceFirst("").trim();
-        if (text.length() < 12 || MEDIA_ONLY.matcher(text).matches()) return;
+        if (MEDIA_ONLY.matcher(text).matches()) return;
+        if (text.length() < 12 && !FatinEngine.hasLink(text)) return;
         if (!force && !firstTime(text)) return;
         FatinEngine.Result r = engine(ctx).analyze(text);
         // Everyday chats: a "suspicious" score from wording alone, with no rule or link evidence,
@@ -175,6 +176,31 @@ public final class FatinApp {
         if (!force && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
         FatinStats.record(ctx, source, r.verdict, r.score, text, true);
         if (!"safe".equals(r.verdict)) postAlert(ctx, source, text, r);
+        else if (engine(ctx).hasUncheckedLink(text)) postLinkNotice(ctx, source, text);
+    }
+
+    /** A calm heads-up, not a scam alert: tapping it opens the check in the app. */
+    static void postLinkNotice(Context ctx, String sourceLabel, String text) {
+        ensureChannel(ctx);
+        String body = (sourceLabel == null || sourceLabel.isEmpty() ? "" : "من " + sourceLabel + " · ")
+                + "في الرسالة رابط. افحصه في فَطِن قبل فتحه.";
+        Intent open = new Intent(ctx, MainActivity.class)
+                .setAction("com.fatin.app.SHOW")
+                .putExtra(MainActivity.EXTRA_TEXT, text)
+                .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TOP);
+        int id = (int) (System.currentTimeMillis() & 0x7fffffff);
+        PendingIntent pi = PendingIntent.getActivity(ctx, id, open, PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_IMMUTABLE);
+        Notification n = new Notification.Builder(ctx, CHANNEL_ID)
+                .setSmallIcon(R.drawable.ic_stat_fatin)
+                .setColor(0xFF0D6B4E)
+                .setContentTitle("فَطِن: افحص الرابط قبل فتحه")
+                .setContentText(body)
+                .setStyle(new Notification.BigTextStyle().bigText(body + "\n\n«" + truncate(text, 140) + "»"))
+                .setCategory(Notification.CATEGORY_MESSAGE)
+                .setAutoCancel(true)
+                .setContentIntent(pi)
+                .build();
+        ctx.getSystemService(NotificationManager.class).notify(id, n);
     }
 
     /** "📌 Pinned" style prefixes that WhatsApp adds to pinned-chat notifications. */

@@ -146,6 +146,32 @@ public final class FatinEngine {
     private static final Pattern URL_RE = Pattern.compile(
             "(?:https?://|www\\.)[^\\s<>\"'،]+"
                     + "|(?<![a-z0-9@._-])(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+" + TLD_HINT + "(?![a-z0-9-])(?:[/?#][^\\s<>\"'،]*)?");
+    /** The text with every web address taken out (used to spot a message that is only a link). */
+    static String withoutLinks(String text) {
+        return URL_RE.matcher(text.toLowerCase(java.util.Locale.ROOT)).replaceAll(" ");
+    }
+
+    static boolean hasLink(String text) {
+        return URL_RE.matcher(text.toLowerCase(java.util.Locale.ROOT)).find();
+    }
+
+    /** The host of every web address in the text, e.g. "my.stc" or "bit.ly". */
+    static List<String> linkHosts(String text) {
+        List<String> hosts = new ArrayList<>();
+        Matcher m = URL_RE.matcher(normalize(text));
+        while (m.find()) {
+            String raw = m.group();
+            while (!raw.isEmpty() && TRAIL.indexOf(raw.charAt(raw.length() - 1)) >= 0) raw = raw.substring(0, raw.length() - 1);
+            if (!raw.contains(".")) continue;
+            String host = raw.replaceFirst("^https?://", "").split("[/?#]", 2)[0];
+            String[] at = host.split("@", -1);
+            host = at[at.length - 1].split(":", -1)[0].replaceAll("^\\.+|\\.+$", "");
+            if (host.startsWith("www.")) host = host.substring(4);
+            if (!host.isEmpty()) hosts.add(host);
+        }
+        return hosts;
+    }
+
     private static final String TRAIL = ".,;:!?)]}>،؟»\"'*";
 
     // ------------------------------------------------------------ rules data
@@ -231,6 +257,28 @@ public final class FatinEngine {
         String reg = registeredDomain(host);
         if (officialDomains.contains(reg) || officialDomains.contains(host)) return true;
         for (String s : officialSuffixes) if (host.equals(s) || host.endsWith("." + s)) return true;
+        return false;
+    }
+
+    /** Big sites friends share every day: a link there gets no "check this link" notice
+     *  (the message itself is still checked and alerts as usual if it looks like a scam). */
+    private static final Pattern SHOP_NAME = Pattern.compile("(?<![A-Za-z0-9./@-])(?:[A-Z0-9-]+\\.)+[A-Z]{2,}(?![A-Za-z0-9./-])");
+    private static final String[] EVERYDAY_SITES = {"youtube.com", "youtu.be", "tiktok.com", "instagram.com",
+            "x.com", "twitter.com", "snapchat.com", "linkedin.com", "wikipedia.org", "google.com", "xebo.ai"};
+
+    /** True if the message has a link that is not to an official or everyday site. Nothing offline
+     *  proves an unknown link is safe, so it is worth a look in فَطِن before opening. */
+    public boolean hasUncheckedLink(String text) {
+        // Bank SMS name the shop in capitals ("GAMESTORE.COM"): a label, not a link to tap.
+        Set<String> shopNames = new HashSet<>();
+        Matcher caps = SHOP_NAME.matcher(text);
+        while (caps.find()) shopNames.add(caps.group().toLowerCase(java.util.Locale.ROOT));
+        for (String host : linkHosts(text)) {
+            if (isOfficial(host) || shopNames.contains(host)) continue;
+            boolean everyday = false;
+            for (String d : EVERYDAY_SITES) if (host.equals(d) || host.endsWith("." + d)) everyday = true;
+            if (!everyday) return true;
+        }
         return false;
     }
 
