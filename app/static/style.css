@@ -100,9 +100,9 @@
   }
 }
 * { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); }
+html, body { margin: 0; background: var(--bg); overflow-x: hidden; }
 body { min-height: 100vh; padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom); -webkit-tap-highlight-color: transparent; }
-main { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; display: grid; gap: 16px; }
+main { max-width: 720px; margin: 0 auto; padding: 0 16px 32px; display: grid; grid-template-columns: minmax(0, 1fr); gap: 16px; }
 h1, h2, h3 { margin: 0; font-weight: 700; letter-spacing: 0; }
 p { margin: 0; }
 .hidden { display: none !important; }
