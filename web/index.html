@@ -3,14 +3,29 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فَطِن · Offline scam detector</title>
-<meta name="description" content="فَطِن checks Arabic and English SMS, WhatsApp and email for scams on your phone, with no internet.">
+<title>فَطِن Fatin · Offline scam detector for Arabic messages</title>
+<meta name="description" content="فَطِن (Fatin) checks Arabic and English SMS, WhatsApp and email for scams on your phone, with no internet. It explains every warning sign in plain Arabic.">
+<meta name="theme-color" content="#0d6b4e">
+<link rel="canonical" href="https://fatin.alialzhrani.com/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fatin.alialzhrani.com/">
+<meta property="og:title" content="فَطِن Fatin · Offline scam detector">
+<meta property="og:description" content="Paste a message and see in seconds if it is a scam, and why. Arabic and English, all on your phone, nothing is sent.">
+<meta property="og:image" content="https://fatin.alialzhrani.com/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="فَطِن Fatin: offline scam detector for Arabic and English messages">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="try/icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="try/icons/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="try/icons/icon-192.png">
+<link rel="preload" href="try/fonts/plex-arabic-700-arabic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="try/fonts/fonts.css">
 <link rel="stylesheet" href="site.css">
 <script>try{var t=localStorage.getItem("fatin-site-theme");if(t==="dark"||(!t&&matchMedia("(prefers-color-scheme: dark)").matches))document.documentElement.classList.add("dark")}catch(e){}</script>
 </head>
 <body>
+<a class="skip" href="#try" data-en="Skip to the try-it box" data-ar="انتقل إلى مربع التجربة">Skip to the try-it box</a>
 <header class="nav">
   <div class="wrap nav-inner">
     <a class="logo" href="#top"><img src="try/icons/icon.svg" alt="" width="28" height="28"><span lang="ar">فَطِن</span></a>
@@ -32,19 +47,34 @@
 
 <main id="top">
   <section class="hero wrap">
+   <div class="hero-text">
     <p class="eyebrow" data-en="Digital Security and Safety · Al Baha University AI Hackathon" data-ar="الأمن والسلامة الرقمية · هاكاثون جامعة الباحة للذكاء الاصطناعي">Digital Security and Safety · Al Baha University AI Hackathon</p>
     <h1><span lang="ar" class="brand-word">فَطِن</span></h1>
     <p class="lead" data-en="Offline scam detector for Arabic SMS, WhatsApp and email, all on your phone." data-ar="كاشف رسائل الاحتيال بالعربي والإنجليزي في SMS وواتساب والبريد، يعمل بالكامل على جوالك بدون إنترنت.">Offline scam detector for Arabic SMS, WhatsApp and email, all on your phone.</p>
     <p class="sub" data-en="It gives a verdict and a 0–100 risk score, highlights the warning signs, explains each one in plain Arabic, and tells you what to do now. The message never leaves the phone." data-ar="يعطيك الحكم ودرجة خطر من 0 إلى 100، ويظلّل علامات الخطر، ويشرح كل علامة بلغة بسيطة، ويقول لك ماذا تفعل الآن. الرسالة لا تغادر جوالك.">It gives a verdict and a 0–100 risk score, highlights the warning signs, explains each one in plain Arabic, and tells you what to do now. The message never leaves the phone.</p>
     <div class="cta">
       <a class="btn primary" href="#try" data-en="Try it now" data-ar="جرّبه الآن">Try it now</a>
-      <a class="btn" href="https://github.com/alzh0/fatin/releases/latest/download/fatin.apk" data-en="Download for Android (APK)" data-ar="حمّل لأندرويد (APK)">Download for Android (APK)</a>
+      <a class="btn" href="https://github.com/alzh0/fatin/releases/download/v1.0-final/fatin.apk" data-en="Download for Android (APK, 76 MB)" data-ar="حمّل لأندرويد (APK، 76 ميجا)">Download for Android (APK, 76 MB)</a>
     </div>
     <ul class="facts">
       <li><b>0</b> <span data-en="messages sent to a server" data-ar="رسائل تُرسل لأي خادم">messages sent to a server</span></li>
       <li><b>~0.5 s</b> <span data-en="on-device AI model load" data-ar="تحميل نموذج الذكاء الاصطناعي على الجهاز">on-device AI model load</span></li>
       <li><b>98.6%</b> <span data-en="scams caught on the 1,118 held-out test" data-ar="من رسائل الاحتيال كُشفت في اختبار 1,118 رسالة">scams caught on the 1,118 held-out test</span></li>
     </ul>
+   </div>
+   <figure class="hero-demo" aria-label="Example alert">
+    <div class="alert-card" lang="ar" dir="rtl">
+      <div class="alert-top"><span class="alert-app">SMS · رقم شخصي</span><span class="alert-badge">احتيال · 96</span></div>
+      <p class="alert-msg">شركة الشحن: شحنتك <mark>معلقة</mark>. <mark>ادفع 9 ريال</mark> رسوم التوصيل <mark>خلال ساعتين</mark>: <mark>bit.ly/pay-parcel</mark></p>
+      <ul class="alert-why">
+        <li><b>يطلب رسوم صغيرة</b> رسوم توصيل مزيفة لسرقة بيانات البطاقة.</li>
+        <li><b>رابط مختصر</b> يخفي العنوان الحقيقي للموقع.</li>
+        <li><b>اسم جهة موثوقة من رقم شخصي</b> الجهات الرسمية ترسل باسم مسجل.</li>
+      </ul>
+      <p class="alert-tip">لا تضغط الرابط ولا تدفع. تابع شحنتك من التطبيق الرسمي.</p>
+    </div>
+    <figcaption data-en="What an alert looks like on the phone (example message)." data-ar="شكل التنبيه على الجوال (رسالة مثال).">What an alert looks like on the phone (example message).</figcaption>
+   </figure>
   </section>
 
   <section id="try" class="band">

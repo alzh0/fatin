@@ -6,8 +6,8 @@
   let engine = null, clf = null, categories = null, lastText = "";
 
   const SAMPLES = [
-    "مصرف الراجحي: عميلنا العزيز، حسابك بيتجمد خلال 24 ساعة. حدّث بياناتك وأرسل رمز التحقق اللي يوصلك عبر الرابط: http://alrajhi-update.top/login",
-    "SPL: Your parcel is on hold due to an incomplete address. Pay 9 SAR redelivery fee within 2 hours: https://bit.ly/spl-pay",
+    "البنك: عميلنا العزيز، حسابك بيتجمد خلال 24 ساعة. حدّث بياناتك وأرسل رمز التحقق اللي يوصلك عبر الرابط: http://bank-update.top/login",
+    "Parcel delivery: your parcel is on hold due to an incomplete address. Pay 9 SAR redelivery fee within 2 hours: https://bit.ly/pay-parcel",
     "رمز التحقق الخاص بك هو 482916 لعملية شراء بقيمة 230 ريال لدى جرير. لا تشارك هذا الرمز مع أي شخص.",
     "هلا والله، وصلت البيت؟ لا تنسى تجيب الخبز معك وانت جاي، أبوي يسأل عنك",
   ];
