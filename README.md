@@ -11,7 +11,7 @@ warning signs, explains each one in plain Arabic, and says what to do now.
 
 ![«فَطِن» in light and dark mode: home screen and a scam result with highlighted warning signs](docs/screens.png)
 
-**Website:** [alzh0.github.io/fatin](https://alzh0.github.io/fatin/) (what it is, try a message in your browser, results; nothing is sent) · [full app in the browser](https://alzh0.github.io/fatin/try/)
+**Website:** [fatin.alialzhrani.com](https://fatin.alialzhrani.com/) (what it is, try a message in your browser, results; nothing is sent) · [full app in the browser](https://fatin.alialzhrani.com/try/)
 · [Android app (APK)](https://github.com/alzh0/fatin/releases/latest/download/fatin.apk).
 The web demo uses the rules and the word model; the Android app adds the on-device AI model and automatic alerts.
 
