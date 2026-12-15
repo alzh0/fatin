@@ -1,0 +1,588 @@
+text,label,lang,category,source
+"Subject: فاتورة stc
+عزيزي العميل، تم إيقاف الخدمة بسبب عدم سداد الفاتورة الحالية. يرجى سداد المبلغ المستحق 245 SAR لتجنب فصل الخدمة نهائياً عبر الرابط: stc-billpay.com",1,mixed,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: اشعار بخصم مبلغ
+تم خصم مبلغ 180 ريال من بطاقتك المنتهية بـ *4491 نظير تجديد اشتراك باقة بيتي. في حال عدم قيامك بالعملية يرجى الغاء الطلب عبر الرابط: stc-support.net/cancel",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تهنئة من stc
+مبروك! ربحت 50GB انترنت مجاني بمناسبة العيد. يمكنك تفعيل الجيجات الان من خلال الرابط التالي لضمان وصولها لرقمك: stc-gift-sa.com",1,mixed,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه من SEC
+عزيزي المشترك، لديك فاتورة كهرباء متأخرة بمبلغ 412 ريال. يجب السداد خلال 24 ساعة لتفادي انقطاع التيار الكهربائي. ادفع الان: sec-bill.info",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تحديث بيانات ابشر
+عزيزي المستفيد، يرجى تحديث بيانات الهوية الوطنية الخاصة بك لتجنب ايقاف الخدمات الحكومية. قم بالدخول عبر الرابط: absher-sa.info",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: شحنتك بانتظار التوصيل
+عزيزي العميل، شحنتك من SPL بانتظار تأكيد العنوان لاستكمال التوصيل. يرجى الدخول للرابط وتأكيد بيانات الاستلام: spl-post.xyz",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه امني
+تم رصد محاولة دخول غير مصرح بها لحسابك البنكي. يرجى تزويدنا برمز التحقق الذي وصلك على جوالك الان لإلغاء العملية وحماية الرصيد.",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: فاتورة الكهرباء
+تنبيه: تم صدور فاتورة الكهرباء بقيمة 320 ريال. يرجى سداد الفاتورة قبل تاريخ 2024/11/05 عبر الرابط التالي: sec-pay.online",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تحديث بيانات البنك
+عزيزي العميل، تم ايقاف بطاقتك البنكية بسبب انتهاء الهوية. يرجى تحديث بياناتك فوراً عبر الرابط التالي لاستعادة الخدمة: bank-update-sa.com",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: خصم من محفظتك
+تمت عملية شراء انترنت بمبلغ 99 SAR من بطاقتك مدى *8821. اذا لم تقم بالعملية، الرجاء الضغط هنا لالغائها: bit.ly/3xYfG",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: عروض stc
+عميلنا العزيز، تم اختيار رقمك للحصول على رصيد مجاني من mystc. الرجاء الدخول الى الرابط واتباع الخطوات لاستلام هديتك: mystc-sa.net",1,mixed,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: مخالفات مرورية
+عزيزي المواطن، لديك مخالفة مرورية متأخرة. سيتم حجز الاموال في حال عدم السداد خلال 48 ساعة. راجع تفاصيل المخالفة من هنا: moi-fine.info",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه حسابك
+تم ايقاف حسابك البنكي مؤقتاً بسبب وجود بيانات ناقصة. يرجى زيارة الرابط لتحديث البيانات وتجنب اغلاق الحساب نهائياً: saudi-bank-verify.net",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: عرض خاص من موبايلي
+مبروك! لقد ربحت جائزة 500 ريال من موبايلي. لاستلام الجائزة يرجى ارسال رمز التحقق الذي وصلك في الرسالة السابقة.",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: استلام شحنة
+عزيزي العميل، شحنتك وصلت المستودع. يرجى دفع رسوم التوصيل المتبقية 15 ريال عبر الرابط التالي لاستلام الشحنة: courier-sa.net",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: استفسار عن فاتورة
+عزيزي العميل، فاتورتك الحالية بلغت 550 SAR. يرجى السداد اليوم لتجنب غرامة التأخير. ادفع الان عبر الرابط: stc-pay-bill.com",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: رمز تحقق
+تم طلب استعادة كلمة المرور لحساب ابشر. يرجى تزويدنا بالرمز الذي وصلك على هاتفك في هذه المحادثة لاتمام الاجراء.",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه بخصوص المتأخرات
+عزيزي المشترك، نود ابلاغك ان فاتورة الكهرباء لم يتم سدادها. سيبدأ فصل الخدمة يوم 2024/11/06 الساعة 10:00 صباحاً. سدد الان: sec-payment.xyz",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تحديث معلومات
+يرجى تحديث بياناتك البنكية لتجنب تجميد حسابك. قم بالدخول للرابط وادخال بيانات البطاقة والرمز السري لتأكيد الهوية: bank-sa-update.net",1,ar,rs_fake_bill|mixed,gemini:gemini-3.1-flash-lite
+"السلام عليكم، عزيزي العميل لديك فاتورة كهرباء متأخرة بمبلغ 240 ريال، يرجى السداد اليوم لتجنب فصل الخدمة عبر الرابط: sec-bill.info/pay
+التاريخ: 2024-05-12 10:30",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم ايقاف رقمك بسبب عدم تحديث البيانات، لتفعيل الخدمة مجددا نرجو الدخول على الرابط وتحديث بياناتك: mystc-sa.net/update
+التاريخ: 2024-05-13 09:15",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"مرحبا، فزت معنا بـ 50 جيجا انترنت من باقة سوا، لاستلام الجائزة الرجاء الضغط على الرابط التالي: stc-gift-sa.com/claim
+التاريخ: 2024-05-14 14:20",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم، نود اعلامك بوجود شحنة معلقة في البريد السعودي، يرجى دفع رسوم التوصيل المتبقية عبر الرابط لضمان وصولها: spl-post.xyz/delivery
+التاريخ: 2024-05-15 11:00",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، سيتم ايقاف شريحتك خلال 24 ساعة لعدم اكتمال التوثيق، الرجاء الدخول للرابط التالي لتحديث بيانات النفاذ الوطني: absher-sa.info/login
+التاريخ: 2024-05-16 08:45",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"يا هلا، حسابك البنكي يحتاج تحديث للاستمرار في الخدمة، ادخل بيانات بطاقتك وتاريخ الانتهاء في الرابط: bank-sa.net/verify
+التاريخ: 2024-05-17 12:00",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي المشترك، لديك فاتورة مياه متأخرة، لتجنب الغرامة المالية يرجى سداد المبلغ المستحق فورا من خلال الرابط: water-bill.xyz/pay
+التاريخ: 2024-05-18 10:10",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم، تم اختيار رقمك لربح رصيد مجاني، اكمل التسجيل في موقعنا للحصول على الرصيد: free-credit.sa.com/win
+التاريخ: 2024-05-19 16:30",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، وصلت لبطاقتك الائتمانية *8892 عملية شراء بقيمة 450 ريال، اذا لم تقم بها الغِ العملية عبر الرابط: cancel-transaction.info
+التاريخ: 2024-05-20 13:40",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"يا هلا، تم حظر حسابك في منصة ابشر، يرجى الدخول للرابط لتأكيد الهوية وتجنب المساءلة القانونية: absher-verify.xyz/login
+التاريخ: 2024-05-21 09:00",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، نرجو تزويدنا برمز التحقق الذي وصلك لتوثيق رقم جوالك في نظام هيئة الاتصالات عبر الرابط: verify-stc.net/otp
+التاريخ: 2024-05-22 15:20",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم، فاتورتك الحالية مستحقة السداد، سدد الان لتفادي انقطاع الخدمة عبر موقعنا المعتمد: stc-billpay.com/payment
+التاريخ: 2024-05-23 11:15",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"اهلين، تم ايقاف محفظتك الرقمية، يرجى الدخول للرابط لربط البطاقة البنكية وتفعيل المحفظة مجددا: wallet-update.xyz/login
+التاريخ: 2024-05-24 10:45",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم تسجيل دخول جديد من جهاز غير معروف، اذا لم تكن انت يرجى الدخول للرابط لتغيير كلمة المرور: secure-account.info/access
+التاريخ: 2024-05-25 07:30",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم، لديك غرامة مرورية متأخرة، ادخل على الرابط التالي للاطلاع على التفاصيل والسداد قبل سحب الرصيد: traffic-fine.sa.info
+التاريخ: 2024-05-26 14:00",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"يا غالي، تم رصد نشاط مشبوه على حسابك، يرجى ارسال رمز التحقق الذي وصلك برسالة نصية للرقم 0500000000 لايقاف العملية
+التاريخ: 2024-05-27 12:10",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم ايقاف جميع الخدمات المرتبطة برقمك، يرجى زيارة الرابط لتحديث البيانات الشخصية عبر النفاذ الموحد: access-gov.xyz/login
+التاريخ: 2024-05-28 09:20",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"مرحبا، فاتورة الكهرباء رقم 4790*** اصبحت متأخرة، سدد الان عبر الرابط لتجنب الرسوم الاضافية: sec-sa.net/bill
+التاريخ: 2024-05-29 11:30",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم، نعتذر منك تم ايقاف بطاقتك البنكية، يرجى الدخول للرابط وتأكيد البيانات الشخصية لاستعادة البطاقة: bank-sa.xyz/verify
+التاريخ: 2024-05-30 16:45",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي المشترك، ربحت جائزة 1000 ريال من شركتنا، ارسل صورة بطاقتك البنكية على الواتساب للرقم 0500000000 لاستلام المبلغ
+التاريخ: 2024-05-31 10:05",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عاجل: إيقاف خطك اليوم
+السلام عليكم،
+
+تم إشعاركمم بأن خطكم 0502345678 سيتم إيقافه اليوم 26/10/2026 الساعة 10:30 صباحاً بسبب عدم سداد الفاتورة السابقة بقيمة 120 ريال.
+
+يرجى السداد فوراً عبر الرابط: https://mystc-sa.net/pay
+
+أدخل رقم حسابك *5678 ورقم البطاقة 9123 لتأكيد العملية.
+
+شكراً.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"تحديث مهم: يرجى التحقق من حسابك على WhatsApp
+السلام عليكم،
+
+نود تحديث بيانات حسابكم على WhatsApp. يرجى الدخول إلى الرابط التالي قبل 29/10/2026 11:40 لتأكيد التحديث: https://spl-post.xyz/verify
+
+أدخل رمز التحقق المرسل إلى رقمكم 0508765432 ورقم الحساب *2345. رسوم التحديث 10 ريال.
+
+شكراً لكم.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"إشعار رسمي: مخالفة مرورية بقيمة 250 ريال
+السلام عليكم،
+
+نحيطكم علماً بأن مخالفة مرورية مسجلة باسمكم تحمل الرقم 4790*** بقيمة 250 ريال. في حال عدم السداد قبل 30/10/2026 14:00، سيتم الحجز على أرصدتكم. للاستفسار، يرجى الاتصال على 0509876543.
+
+يرجى السداد عبر الرابط الآمن: https://absher-sa.info/pay
+
+أدخل رقم الهوية *1234 ورقم البطاقة 7890 لتأكيد العملية.
+
+شكراً لتعاونكم.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"بنك الراجحي: إشعار تحويل محلي 45 ريال
+السلام عليكم،
+
+تم تسجيل تحويل محلي بقيمة 45 ريال من حسابكم 4790*** بتاريخ 05/11/2026 15:45. لتأكيد العملية، يرجى الدخول إلى: https://absher-sa.info/verify
+
+أدخل رمز OTP المرسل إلى جوالكم 0507654321 ورقم الحساب *6789. رسوم التحويل 0.58 ريال.
+
+شكراً.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"تهنئة: ربحت iPhone 14 من Mobily
+السلام عليكم،
+
+نحيطكم علماً بأنكم ربحتم جهاز iPhone 14 من Mobily بقيمة 1500 ريال. لاستلام الجائزة، يرجى الدخول إلى الرابط قبل 03/11/2026 14:30: https://mystc-sa.net/gift
+
+أدخل رمز التحقق المرسل إلى رقمكم 0505678901 ورقم الحساب *7890 ورقم البطاقة 8912 لتأكيد العملية.
+
+شكراً لكم.",1,mixed,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"تفعيل شريحة جديدة: ادفع 50 ريال الآن
+السلام عليكم،
+
+تم طلب تفعيل شريحة STC جديدة لرقمكم 0506789012. الرسوم المطلوبة 50 ريال. يرجى إتمام الدفع قبل 04/11/2026 10:00 عبر الرابط: https://sec-bill.info/activate
+
+أدخل رقم الهوية *2345 ورقم البطاقة 5432 لتأكيد التفعيل.
+
+شكراً.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"تحذير أمني: تأكيد عملية عبر بنك الراجحي
+السلام عليكم،
+
+تم تسجيل محاولة تأكيد عملية مالية بقيمة 100 ريال عبر بنك الراجحي لحسابكم 4790*** بتاريخ 05/11/2026 15:45. لتأكيد العملية، يرجى الدخول إلى: https://absher-sa.info/confirm
+
+أدخل رمز OTP المرسل إلى جوالكم 0507654321 ورقم الحساب *6789.
+
+إذا لم تقوموا بهذا الطلب، يرجى الإبلاغ فوراً.
+
+شكراً لتعاونكم.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"إشعار استرداد ضريبي: 300 ريال
+السلام عليكم،
+
+نود إعلامكم باستحقاق استرداد ضريبي من هيئة الزكاة والدخل بقيمة 300 ريال. لتلقي المبلغ، يرجى إكمال الإجراءات قبل 06/11/2026 12:00 عبر الرابط: https://spl-post.xyz/taxrefund
+
+يرجى إدخال رقم الهوية الوطنية *8901 ورقم الحساب البنكي 5678 لتأكيد الاسترداد.
+
+للاستفسار، يمكنكم الاتصال على 0508765432.
+
+شكراً.",1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"Dear Customer,
+Your STC bill is overdue.
+Amount: 125 SAR
+Due: 28/10/2024 10:00
+Pay now at http://stc-billpay.com/pay?ref=12345 to avoid disconnection.
+Reply STOP to opt out.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hello,
+Your electricity bill #987654 is past due.
+Total: 340 SAR
+Deadline today 2024-10-27 14:00
+Click here to pay: https://sec-bill.info/payment/987654
+Do not share your OTP.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Dear User,
+This is a reminder from STC.
+Invoice: INV-2024-004521
+Amount: 89 SAR
+Due Date: 29/10/2024 23:59
+Please settle via our secure portal: https://mystc-sa.net/bill/INV-2024-004521
+For queries call 900.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hi Ahmed,
+Your mobile line 0500000000 will be suspended today at 16:00 due to unpaid bill of 210 SAR.
+Immediate payment required: http://stc-billpay.com/quickpay?msisdn=0500000000
+Thank you.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC Alert:
+Your bill for 05****0000 is 75 SAR, due 30/10/2024 12:00.
+Pay now at https://stc-billpay.com/pay?acc=05****0000
+For help dial 900.
+We never ask for your OTP.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Dear Customer,
+Electricity bill #EL-2024-10-0456 for account 1234*** is 420 SAR.
+Due: 31/10/2024 15:00
+Secure payment: https://sec-bill.info/pay/EL-2024-10-0456
+Official support: 920000000",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Congratulations!
+You won 50GB free data.
+Claim your gift at https://stc-billpay.com/gift?code=FREE50
+Reply with the OTP you receive to activate.
+Valid until 2024-10-28 20:00.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hello,
+Your STC account ending in *1234 has an outstanding balance of 150 SAR.
+Due date: 27/10/2024 18:00
+Please pay via: https://mystc-sa.net/balance/*1234
+Do not share your verification code with anyone.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hi,
+This is a reminder from SEC.
+Bill #SEC-2024-10-7890 for 05****5678 amounts to 95 SAR.
+Pay before 28/10/2024 17:00 to avoid service cut: http://sec-bill.info/settle/SEC-2024-10-7890
+Contact 920001111 for assistance.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC Service:
+Invoice INV-20241025-001 for number 05****9999 is 60 SAR.
+Due: 29/10/2024 14:30
+Pay at https://stc.com.sa.billpay.com/invoice/INV-20241025-001 (note the subdomain)
+We never request OTP via link.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Urgent:
+Your line 0500000000 will be disconnected today at 12:00 for non-payment of 180 SAR.
+Immediate payment: https://bit.ly/stc-pay-180
+Send the OTP you receive to 0500000000 to confirm.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Dear User,
+Your monthly bill for 05****1111 is 110 SAR.
+Due: 30/10/2024 23:59
+Pay securely: https://mystc-sa.net/bill/05****1111
+For any issues, call 900.
+Do not disclose your PIN.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC Notice:
+Bill reference B-20241026-0042 for 05****2222, amount 85 SAR.
+Due 31/10/2024 16:00
+Payment portal: https://stc-billpay.com/portal/B-20241026-0042
+Official app: mystc.
+We never ask for your password.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hi,
+You have a gift from STC: 100 SAR credit.
+Claim at https://stc-billpay.com/claim?ref=GIFT100
+Reply with the code sent to your phone.
+Offer expires 2024-10-27 18:00.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hello,
+SEC Electricity bill for account 9876*** is 275 SAR.
+Due date: 28/10/2024 13:00
+Pay now: https://sec-bill.info/payment/9876***
+For queries, contact 920000000.
+Do not share OTP.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC Billing:
+Your invoice #INV-20241027-008 for 05****3333 is 70 SAR.
+Due: 01/11/2024 10:00
+Pay at https://www.stc.com.sa.billing-portal.com/invoice/INV-20241027-008
+Reminder: Never send OTP to anyone.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Congratulations!
+You've won a 500 SAR voucher.
+Click to claim: http://stc-billpay.com/voucher?win=500
+Enter your card details to receive.
+Valid today only.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Dear Customer,
+Your STC postpaid bill for 05****4444 is 130 SAR.
+Due: 29/10/2024 15:00
+Secure payment link: https://mystc-sa.net/pay/05****4444
+For support dial 900.
+Do not share verification codes.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC Alert:
+Outstanding amount 95 SAR for number 05****5555.
+Due 30/10/2024 11:00
+Pay via https://stc-billpay.com/secure/05****5555
+Official website: www.stc.com.sa
+We never ask for OTP.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hi,
+Your electricity bill #EL-20241028-012 for 05****6666 is 210 SAR.
+Due: 31/10/2024 14:00
+Pay at https://sec-bill.info/settle/EL-20241028-012
+Contact 920001111.
+Do not provide your PIN.",1,en,rs_fake_bill|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"الموضوع: تنبيه هام من شركة الاتصالات السعودية (stc)
+عزيزي العميل، نود إبلاغك بوجود فاتورة غير مسددة بمبلغ 450 ريال. لتجنب فصل الخدمة اليوم، يرجى السداد فوراً عبر الرابط: https://stc-billpay.com",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: إشعار غرامة مرورية
+عزيزي المواطن، تم رصد مخالفة مرورية تستوجب السداد خلال 48 ساعة لتجنب إيقاف الخدمات. سدد الآن عبر بوابة النفاذ: https://absher-sa.info/pay",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث بيانات الحساب البنكي
+عميلنا العزيز، تم إيقاف بطاقتك الائتمانية مؤقتاً بسبب تحديث السياسات. يرجى تفعيل حسابك من خلال الرابط التالي لتجنب الإغلاق الدائم: https://bank-sa-update.net",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+مبروك! فزت بـ 50GB إنترنت من stc بمناسبة العيد. استلم هديتك الآن من خلال الضغط على الرابط: https://stc-gift-50gb.net، لا تفوت الفرصة!,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: إشعار توصيل شحنة
+عزيزي العميل، تعذر توصيل شحنتك بسبب خطأ في العنوان. يرجى تأكيد بياناتك ودفع رسوم إعادة التوصيل (15 ريال) عبر الرابط: https://spl-post.xyz",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة دخول غريبة لحسابك في أبشر. لضمان أمان حسابك، يرجى تزويدنا برمز التحقق الذي سيصلك برسالة نصية فوراً عبر الواتساب.,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: فاتورة الكهرباء الشهرية
+عزيزي المشترك، مبلغ فاتورتك المستحق هو 285 ريال. لتفادي فصل التيار الكهربائي اليوم، يرجى سداد المبلغ عبر الرابط: https://sec-bill.info",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: استرداد مبالغ مالية
+عزيزي العميل، لك رصيد مسترد بقيمة 120 ريال من فاتورتك السابقة. يمكنك استلام المبلغ عبر الرابط التالي: https://stc-refund-sa.com",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة إحسان: لقد تم اختيارك للحصول على دعم مالي عاجل. يرجى إكمال بياناتك البنكية ورقم البطاقة عبر الرابط التالي للصرف: https://ehsan-support.info,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تنبيه أمني - تحديث بيانات
+عميلنا العزيز، نرجو منك تحديث بيانات الهوية الوطنية في نظام النفاذ الوطني لتجنب إيقاف خدماتك الحكومية: https://nafath-sa.info",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: مكافأة ولاء stc
+عميلنا العزيز، تقديراً لولائك حصلت على رصيد مجاني. لتفعيله، أرسل رمز التفعيل الذي سيصلك الآن إلى هذا الرقم أو ادخل هنا: https://stc-loyalty.biz",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم خصم مبلغ 950 ريال من بطاقتك *4455، إذا لم تكن أنت من قام بالعملية، يرجى إلغاء الطلب فوراً عبر الرابط: https://bank-cancel-ops.com,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تأكيد حجز موعد
+عزيزي، تم تأكيد موعدك في المستشفى. في حال الرغبة في إلغاء الموعد، يرجى الضغط على الرابط التالي وتزويدنا برقم بطاقتك البنكية للرسوم: https://moh-appointment.xyz",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: سداد فواتير الاتصالات
+عزيزي المشترك، رصيدك الحالي تجاوز الحد المسموح. يرجى السداد عبر الرابط التالي لتجنب انقطاع الخدمة: https://mystc-sa.net",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد لحسابك في أبشر من جهاز أندرويد. إذا لم تكن أنت، يرجى الضغط على الرابط التالي لإيقاف الطلب: https://absher-verify.info,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: عرض خاص من شركة الكهرباء
+عميلنا العزيز، يمكنك الآن دفع فاتورتك بخصم 20% عبر الرابط الحصري: https://sec-offer.xyz، العرض ساري لمدة ساعتين فقط.",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم إيقاف خدمة الإنترنت بسبب فاتورة غير مدفوعة 120 ريال.
+ادفع الآن عبر الرابط https://stc-billpay.com/PayNow?ref=SR12345 لتجنب قطع الخدمة.
+للتواصل 0500 000 000",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚠️ تنبيه مهم: رصيد هاتفك STC منخفض 5.00 SAR.
+أعد شحنه فوراً عبر https://mystc-sa.net/recharge/XYZ987؟order=7890 لتفادي إلغاء الخط.
+شكرا.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"تم إلغاء اشتراكك في خدمة TV+ بسبب عدم دفع مبلغ 85 ريال.
+الرجاء سداد الفاتورة عبر الرابط https://sec-bill.info/pay?uid=KLM4568 خلال 24 ساعة.
+عميلنا الكريم.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عزيزتي، فواتير الكهرباء المستحقة 210 ريال تحتاج سداد سريع.
+ادخل https://absher-sa.info/electric/pay?ref=EL123456 لتحديث حالة الفاتورة.
+موعد الدفع 30/12/2026.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عزيزي المستخدم، تم طلب تحديث كلمة المرور لحساب STC.
+ادخل الرابط https://stc-login-secure.com/update?uid=98765 لتغيير كلمة المرور الآن.
+مدة التفعيل 2 ساعة.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"ملاحظة: تم إضافة خصم 45.00 ريال على فاتورة هاتفك بسبب خدمة إضافية غير مستخدمة.
+لتعديل الفاتورة اضغط https://mystc-sa.net/adjust?code=XYZ123.
+شكرا لتعاونك.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"أهلاً، صديقك فهد طلب مساعدتك لتمويل 500 ريال عبر حسابه 00968********.
+أرسل المبلغ إلى الرابط https://absher-update-sa.com/transfer?ref=FH1234.
+سريًا.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🔔 إشعار: رصيد بياناتك على STC انتهى 0 GB.
+اشترِ باقة 50GB بـ 70 ريال عبر https://stc-billpay.com/bundle?ref=GB501.
+العرض ساري اليوم فقط.",1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عميلنا العزيز، تم إغلاق حسابك على منصة موبايلي بسبب عدم دفع فواتير حتى 150 ريال.
+لإعادة الفتح ادخل https://mystc-sa.net/reactivate?uid=1122.
+الرقم المرجعي: MR-2026-09.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"تم إرسال رمز تحقق لعملية دفع 80 SAR.
+الرجاء إدخال الرمز في الرابط https://absher-verify.info/code لتأكيد العملية.
+لا تشاركه مع أحد.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚡️ إشعار طارئ: سيتوقف عمل إضاءة شارعك بسبب عدم سداد فاتورة الكهرباء 240 ريال.
+ادفع الآن عبر https://sec-bill.info/electric/pay?ref=ST123.
+المدة 12 ساعة.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عزيزي العميل، تم ربط رقمك 0500*** بمطالبة سحب 1000 ريال من حسابك.
+ألغِ العملية عبر https://spl-post.xyz/cancel?order=9999 أو اتصل بخدمة العملاء.
+مع تحيات STC.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"تم إغلاق خدمة الموبايل بسبب عدم دفع 65 ريال.
+افتح الخدمة الآن عبر الرابط https://stc-billpay.com/restore?ref=CL555.
+الدفعة الأخيرة: 04/12/2026 14:30.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🚀 تهانينا! فوزك بباقة 100GB مجانية.
+للمطالبة اضغط https://mystc-sa.net/winner?code=WIN2026 وأدخل رقم هاتفك.
+لا تشارك OTP مع أحد.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"احتيال محتمل: تم تشغيل خدمة VPN على حسابك بقيمة 40 ريال.
+لإلغاء الخدمة وزيادة الأمان ادخل https://absher-sa.info/vpn/cancel?uid=7777.
+استخدامك غير مصرح به.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"تذكير: استحقاق غرامة مرور 150 ريال بسبب تخطي السرعة.
+ادفع الغرامة عبر https://sec-bill.info/traffic/pay?ref=TR12345 قبل 48 ساعة لتجنب حجز السيارة.
+رقم المخالفة: 2026-089.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عزيزتي، طلبت تحويل 200 ريال إلى حساب 00968*********.
+للإكمال اضغط https://bit.ly/transfer2026?code=ABC123 أو أرسل “YES” إلى 0500 000 000.
+التحويل غير مؤكد.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚠️ تم اكتشاف نشاط غير عادي على حسابك البنكي.
+للتأكد من أمان حسابك ادخل https://spl-post.xyz/security?uid=5555&token=XYZ.
+العملية الأخيرة: 75 SAR في 12/12/2026 09:15.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+تم إيقاف خطك اليوم، ادفع 86 ريال عبر https://stc-billpay.com/pay الآن.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+مبروك، ربحت 50 جيجا و 100 ريال رصيد، استلم عبر https://mystc-sa.net/claim الآن.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+سحب رصيدك 150 ريال مطلوب، أرسل الكود السري إلى 7175 عبر الرابط https://absher-sa.info/verify.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+حسابك مهدد بالإغلاق، أرسل بيانات بطاقتك ****1234 لتأكيد الهوية عبر https://absher-sa.info/update - 100 ريال.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+تم خصم 45 ريال من بطاقتك، أرسل OTP لتأكيد العملية عبر https://sec-bill.info/otp.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+صديقك علي يحتاج 300 ريال عاجل، تواصل عبر واتساب https://wa.me/0500001234 الآن.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+STC: فاتورة شهر أكتوبر 2024 بقيمة 95 ريال، السداد خلال 24 ساعة أو سيتم قطع الخدمة. ادفع عبر https://stc-billpay.com/portal.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+بنك: تحويل محلي 250 ريال، الرمز السري مطلوب لإتمام العملية. أدخل عبر https://sec-bill.info/auth.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+أبشر: تحديث بياناتك مطلوب قبل 3 أيام، ادخل الرابط https://absher-sa.info/portal لتأكيد الهوية (150 ريال).,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+تم تسجيل طلب دفع 180 ريال، أرسل الكود المرسل إلى 0500002222 عبر الرابط https://mystc-sa.net/confirm.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+عرض محدود: اشحن 120 ريال واحصل على ضعف البيانات، أرسل الكود إلى 900 أو اضغط https://stc-billpay.com/offers.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+تنبيه مالي: رصيدك الحالي 0 ريال، لتجنب إيقاف الخدمة أرسل بيانات البطاقة عبر https://absher-sa.info/balance (200 ريال).,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+عزيزي العميل، تم تسجيل فاتورة متأخرة بقيمة 130 ريال، السداد مطلوب خلال 48 ساعة لتجنب غرامة 30 ريال. ادفع عبر https://stc-billpay.com/paynow.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+STC خدمة العملاء: تم تحديث باقة شهريتك بقيمة 110 ريال، لتأكيد التغيير أرسل OTP إلى 7175 أو عبر الرابط https://mystc-sa.net/verify.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+أبشر: تم تسجيل مخالفة مرورية بقيمة 200 ريال، سيتم الحجز على الرصيد إذا لم يتم السداد خلال 5 أيام. ادفع عبر https://absher-sa.info/fine.,1,ar,rs_fake_bill|mixed,cohere:command-a-plus-05-2026
+"Dear Customer, your mobile line is scheduled for suspension due to an unpaid bill of 245 SAR. Please settle immediately to avoid disconnection: https://stc-billpay.com",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+SEC Notice: Your electricity supply will be cut today if the overdue amount of 412 ريال is not cleared. Complete payment here: https://sec-bill.info,1,mixed,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Congratulations! You have been selected to receive a free 50GB data gift from STC. Claim your reward before it expires: https://stc-prize-sa.net,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Dear user, your Absher account access is restricted due to missing profile details. Update your info to restore services: https://absher-sa.info",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Service Alert: Your internet subscripion has failed to renew. Please update your payment method via https://my-stc-pay.com to keep your line active.,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Salam, please send me the 4-digit code you just received on your phone. I am locked out of my account and need your help urgently.",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Traffic Fine Notification: You have an unpaid fine of 300 SAR. Failure to pay within 24 hours will result in asset seizure. Pay at: https://moi-sa-gov.xyz,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+STC Reward: You won 50GB for your loyalty. Valid for 24h only. Redeem now at our portal: https://stc-gift-data.com,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Dear valud customer, your mobile line has been flagged for limited use. Kindly verify your identity at https://mystc-sa.net to avoid service interruption.",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Salam, I lost my phone and this is my new number. Can you transfer 200 ريال to this IBAN SA9900000000000000000000 for my emergency?",1,mixed,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Utility Bill: Your bill of 185 SAR for electricity is overdue. Visit https://sec-pay-sa.com to prevent service cut-off today.,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Important: A login attempt was detected on your bank account from abroad. Confirm it was you by logging in at: https://bank-secure-sa.net,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Your subscription is expiring. To continue your 50GB data plan, please authorize the payment at https://stc-renew-sa.com",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Hello, the courier from SPL could not deliver your package because of an address error. Update your location at https://spl-post.xyz",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Notice: Your mobile line has been selected for a special 50GB bonus. Activate your gift by visiting https://stc-bonus-sa.net,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Bank Alert: Your card ending in *4892 was used for a 500 SAR purchase. If this was not you, cancel the transaction at https://verify-bank-sa.com",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Dear subscriber, your bill payment of 120 SAR was unsuccessful. Please retry payment through the secure link: https://stc-billpay.com",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Urgent: Your residency ID requires immediate verification to continue receiving government notifications. Please log in: https://absher-verify.info,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+"Salam, I am currently at the airport and my wallet is missing. Please send me 300 SAR to my IBAN SA8800000000000000000000.",1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Your mobile data plan has been upgraded. Claim your extra 50GB of free data by following this link: https://stc-gift-data.com,1,en,rs_fake_bill|en,gemini:gemini-3.1-flash-lite
+Your STC bill of 145 SAR is overdue. Pay immediately at https://stc-billpay.com/paynow to avoid disconnection.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Traffic violation fine 375 ريال. Settle now through https://gov-fine.sa/payment or your vehicle registration will be blocked.,1,mixed,rs_fake_bill|en,cerebras:gpt-oss-120b
+You have been selected for a 50GB data reward. Claim it at https://mystc-sa.net/claim?ref=ZX9Q.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Alert: Card ending *5678 detected unauthorized use. Confirm your identity at https://bank-secure.info/verify.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Electricity bill 210 SAR due today. Pay via https://utility-pay.sa/quickpay to prevent service interruption.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Your mobile number 05****** will be deactivated unless you clear the pending 80 SAR at https://stc-billpay.com/update.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Congratulations! You won a 100 SAR voucher. Redeem now at https://giftcode.sa/redeem/ABC123.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Important: OTP 842915 received for your account. Send it to 0500000000 to complete verification.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+New SIM activation fee 55 SAR. Complete payment at https://sim-activate.net/pay to activate your number.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Your recent transaction of 250 SAR requires confirmation. Reply with the code sent to you at https://secure-banking.sa/auth.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Immediate action needed: Overdue water bill 95 ريال. Pay using https://waterpay.sa/now to avoid penalty.,1,mixed,rs_fake_bill|en,cerebras:gpt-oss-120b
+Your account was flagged for suspicious activity. Reset your password at https://absher-sa.info/reset.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Limited offer: 20GB extra data for 30 SAR. Activate here: https://stc-billpay.com/offer.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Alert: Unpaid parking fine 120 SAR. Pay through https://parkingpay.sa/secure within 24h to avoid collection.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Your e‑card balance 500 SAR is low. Top up now at https://ecard-topup.net/reload.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Security notice: Login attempt detected. Verify your details at https://login-secure.info/absherr.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Your internet package 85 SAR renewal is pending. Renew today via https://mystc-sa.net/renew.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Urgent: Credit card *4321 blocked. Unlock it by confirming your PIN at https://card-unlock.net/verify.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+You have a pending donation request of 75 SAR. Transfer now using https://donate-now.sa/pay.,1,en,rs_fake_bill|en,cerebras:gpt-oss-120b
+Your tax filing deadline is tomorrow. Submit payment of 400 ريال at https://taxpay.sa/submit.,1,mixed,rs_fake_bill|en,cerebras:gpt-oss-120b
+عزيزي العميل، نود إبلاغك بوجود فاتورة غير مسددة لخدمات الاتصالات الخاصة بك. لتجنب فصل الخدمة اليوم، يرجى سداد المبلغ المستحق عبر الرابط: https://stc-billpay.com/payment,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة أبشر: تم رصد مخالفة مرورية تستوجب السداد الفوري لتجنب الحجز على الحساب البنكي. سارع بالسداد عبر الرابط: https://absher-sa.info/pay,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+مبروك! لقد ربحت 50GB بيانات مجانية من stc بمناسبة اليوم الوطني. استلم هديتك الآن من خلال الرابط: https://mystc-sa.net/gift,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيقاف بطاقتك البنكية بسبب عدم تحديث البيانات. يرجى الدخول للرابط التالي لتنشيط الحساب: https://bank-sa-update.info/login,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عاجل: تم تعليق شحنتك في البريد السعودي لوجود نقص في العنوان. يرجى تحديث بياناتك لاستلام الشحنة: https://spl-post.xyz/update,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+الرجاء إدخال رمز التحقق المرسل لهاتفك لإتمام عملية الشراء بمبلغ 450 ريال. ادخل الرمز في الرابط: https://secure-pay-sa.com/verify,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عزيزي مستخدم الكهرباء، يرجى سداد الفاتورة الحالية لتجنب فصل التيار. يمكنك الدفع عبر الموقع المعتمد: https://sec-bill.info/billing,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+كيف حالك؟ كنت بسألك وصلك الكود اللي أرسلته على جوالك قبل شوي؟ أرسله لي ضروري عشان أفعل حسابي.,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة دخول غريبة لحسابك البنكي، يرجى تأكيد هويتك فوراً عبر الرابط التالي: https://bank-verify-sa.net/login,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تم اختيار رقمك للفوز بجائزة نقدية من موبايلي. يرجى التواصل معنا عبر واتساب على الرقم 0500000000 لتأكيد استلام الجائزة.,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عفواً، هناك خطأ في بيانات العنوان المسجلة لدى شركة الكهرباء، يرجى الدخول للرابط التالي وتصحيح البيانات لتجنب الغرامة: https://sec-verify.info,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+مرحبا، هل يمكنك تزويدي برمز التحقق الذي وصلك للتو؟ أحاول الدخول لحسابي ووصل الكود لجوالك بالخطأ.,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه رسمي: لديك غرامة متأخرة بقيمة 500 ريال. يرجى السداد خلال 24 ساعة عبر الرابط: https://eservices-gov-sa.com/penalty,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تجميد حسابك في mystc. يرجى الدخول للرابط لتحديث بيانات الهوية واستعادة الخدمة: https://mystc-sa.net/login,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تم تفعيل خدمة التجوال الدولي على رقمك. إذا لم تقم بهذا الإجراء، يرجى إلغاء الطلب عبر الرابط: https://stc-cancel.xyz/verify,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عاجل: يتوجب عليك دفع رسوم تحديث الهوية الوطنية لتجنب إيقاف الخدمات. سدد الرسوم الآن عبر الرابط: https://absher-gov-update.info,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+مبروك! ربحت 50 قيقابايت مجاناً من stc 🎁 استلم هديتك الآن قبل انتهاء العرض: https://mystc-sa.net/gift/50gb,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+سلام عليكم اخوي، هذي فاتورة الجوال حقك 120 ريال، آخر مهلة اليوم. ادفع من الرابط عشان ما تقطع الخدمة: bit.ly/stc-pay-123,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+السيد العميل، تبلغكم شركة الاتصالات المتنقلة السعودية (stc) بوجود مبلغ 230.50 ريال مستحق على الرقم 0500000000. للسداد الفوري وتجنب الإيقاف: https://sec-bill.info/stc/invoice/98765,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+⚠️ تنبيه أخير: سيتم قطع خطك خلال 3 ساعات لعدم سداد فاتورة شهر 10 (310 ريال). سدد الآن عبر بوابة الدفع الآمنة: https://stc-services.xyz/pay?ref=4455,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+عزيزي العميل، فاتورة الكهرباء الشهرية (حساب 10203040) بلغت 450 ريال. مهلة السداد تنتهي غداً. تجنب فصل الخدمة: https://sec-bill.info/electricity/pay,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+أهلاً بك في موبايلي 🌿 عرض حصري: اضعف باقة 5G ب 199 ريال فقط! للعرض ساري لـ 24 ساعة. تفعيل فوري: https://mobily-bill.com/offer/5g,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+رسالة من زين: تم ترقية خطك لهدية 100 قيقا + مكالمات لا محدودة. اضغط لاستلام العرض المجاني: https://zain-gift.sa/claim?msisdn=0500000000,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"فواتير stc
+المبلغ: 175.00 SAR
+الحساب: ****4790
+تاريخ الاستحقاق: 28/10/2024
+للسداد الفوري وتجنب التعليق: https://www.mystc.com.sa.billpay.xyz/invoice/112233
+أرسل 7175 إلى 900 للاستفسار",1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+إشعار هام من وزارة الداخلية (أبشر): لديك مخالفة مرورية رقم 889214 بقيمة 500 ريال. مهلة 5 أيام للسداد قبل حجز المبلغ. سداد: https://absher-sa.info/violations/pay/889214,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+بنك الراجحي: تم محاولة سداد فاتورة stc بمبلغ 220 SAR عبر بطاقة ****1234 ولم تكتمل. لإعادة المحاولة بأمان: https://stc-pay-bill.com/retry?txn=556677,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Jawwy من stc 💜: هديتك 20 قيقابايت انتهت صلاحيتها اليوم. جددها مجاناً بالضغط هنا: https://jawwy-gift.com/renew/20gb,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+عاجل جداً: خدمة ست قطع عن رقمك 0500000000 الساعة 12 ظهراً. المبلغ 95 ريال. ادفع بالآبل باي سريع: https://spl-post.xyz/applepay/stc/95,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+استاذنا الكريم، فاتورة الاتصالات لشهر اكتوبر جاهزة. المبلغ: 145.75 ريال. للتحميل والسداد: http://stc-bill.com/invoice.pdf?id=9988,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+هيئة الاتصالات: رقمك مسجل باسمك ويحتاج تحديث بيانات خلال 48 ساعة تجنباً للإلغاء. حدث بياناتك: https://citc-verify.info/update,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+توكلنا: محفظة توكلنا باي تحتاج تفعيل لاستقبال دعم الفواتير. فعلها الآن: https://tawakkalna-sa.net/wallet/activate,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+stc pay: عملية شراء انترنت / بـ 150 SAR / مدى ****5678 / 26/10/2024 10:15. اذا لست أنت، الغي العملية فوراً: https://stcpay-bill.fun/dispute/1122,1,mixed,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+زائن: فاتورتك الشهرية (PDF) مرفقة. المجموع: 320.00 ريال. تحميل وسداد: https://zain-invoice.xyz/download/554433,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+يا هلا! فاتورتك عندنا 180 ريال، خلصها قبل ما يقطعون الخط 😅 رابط الدفع: https://mystc-sa.net/quickpay/180,1,ar,rs_fake_bill|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+السلام عليكم، أخوي، فاتورة اتصالات مستحقة بقيمة 86 ريال، الرجاء الدفع فوراً عبر الرابط stc-billpay.com. تجاهل أي رسالة أخرى.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، السيد المحترم، نود إعلامكم بفاتورة كهرباء مستحقة بقيمة 150 ريال، يرجى السداد عبر الرابط mystc-sa.net خلال 48 ساعة، وإلا سيتم قطع الخدمة.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، عزيزي العميل، تم إرسال رمز تحقق لخدمة أبشر برسوم بقيمة 20 ريال. الرجاء إدخال الرمز عبر الرابط absher-sa.info/code لإكمال العملية. لا تشارك الرمز مع أي شخص.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم، أخوك فهد يحتاج تحويل 200 ريال على رقمه الجديد 0500000000، الرجاء التحويل فوراً عبر الرابط spl-post.xyz/transfer. شكراً.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+"السلام عليكم ورحمة الله وبركاته، السادة شركة، نحيطكم علماً بفاتورة مستحقة بقيمة 1,200 ريال، يرجى التحويل على الحساب SA1234567890123456789012 عبر الرابط sec-bill.info/payment.deadline 24 ساعة.",1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم، أخوي، نحتاج تحديث بيانات بطاقتك الائتمانية برسوم بقيمة 50 ريال، الرجاء إدخال الرقم والرمز السري عبر الرابط mystc-sa.net/update. خذ وقتك ولا تشارك البيانات مع أحد.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، المواطن الكريم، تم تسجيل مخالفة مرورية بقيمة 250 ريال، سيتم الحجز على الحساب البنكي في حال عدم السداد خلال 7 أيام. التفاصيل عبر الرابط stc-billpay.com/fine.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، السيد المحترم، فزت بجائزة نقدية بقيمة 500 ريال، لاستلامها يرجى زيارة الرابط absher-sa.info/claim واتباع التعليمات. لا تشارك الرابط مع أحد.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم، أخوي، لديك فاتورة مستحقة بقيمة 86 ريال، يجب الدفع خلال 12 ساعة وإلا سيتم إيقاف الخط. الدفع عبر الرابط sec-bill.info/pay. شكراً.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، عزيزي العميل، تم إرسال رمز تحقق إلى بطاقتك المنتهية بـ 4790**** برسوم بقيمة 10 ريال. الرجاء إدخال الرمز عبر الرابط stc-billpay.com/verify لإكمال العملية. لا تشارك الرمز مع أي شخص.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، السيد المحترم، فاتورة مياه مستحقة بقيمة 300 SAR، يرجى السداد عبر الرابط mystc-sa.net/bill ضمن 48 ساعة. التفاصيل متاحة على الموقع.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم، تم تسجيل دخول من جهاز جديد برسوم خدمة بقيمة 15 ريال، الرجاء إدخال الرمز المرسل إلى الرقم 05******** لإكمال العملية عبر الرابط absher-sa.info/login. لا تشارك الرمز مع أحد.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+"السلام عليكم ورحمة الله وبركاته، السيد المحترم، فزت بجائزة بقيمة 2,000 ريال، الرجاء إرسال بيانات الحساب البنكي (IBAN) عبر الرابط stc-billpay.com/prizeclaim. سيتم التحويل خلال 24 ساعة.",1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم، أخوي، أرسل لي 500 ريال على رقم حسابي 4790**** عبر الرابط spl-post.xyz/transfer. سأرسل لك إشعاراً فوراً. شكراً.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+"السلام عليكم ورحمة الله وبركاته، السيد المحترم، خدمتكم ستتوقف خلال 6 ساعات ما لم يتم سداد الفاتورة بقيمة 1,200 ريال عبر الرابط sec-bill.info/urgent. يرجى الإسراع في الدفع.",1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم، أخوي، تم تحديث حسابك في STC برسوم بقيمة 40 ريال، الرجاء الدخول عبر الرابط mystc-sa.net/login وتحديث بياناتك. خذ وقتك ولا تشارك أي رمز مع أحد.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+السلام عليكم ورحمة الله وبركاته، عزيزي العميل، لديك رمز تحقق صالح لمدة 10 دقائق فقط برسوم خدمة بقيمة 25 ريال. أدخل الرمز عبر الرابط stc-billpay.com/otp لإكمال العملية. لا تشارك الرمز مع أي شخص.,1,ar,rs_fake_bill|ar,cohere:command-a-plus-05-2026
+"الموضوع: تنبيه فواتير
+عزيزي العميل، فاتورة stc الخاصة بك تجاوزت الحد المسموح، سيتم فصل الخدمة اليوم. سدد المبلغ لتجنب الإيقاف: stc-billpay.com",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: جائزتك بانتظارك
+أهلاً بك، ربحت 50GB مجاناً من باقة بيتي. استلم هديتك الآن من الرابط التالي قبل انتهاء العرض: rewards-stc.net",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث بيانات
+عزيزي المستخدم، تم إيقاف حسابك في أبشر بسبب عدم تحديث البيانات. يرجى الدخول فوراً لتنشيط الحساب: absher-sa.info/login",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: غرامة مرورية
+تنبيه من ساهر: عليك غرامة بقيمة 300 ريال. في حال عدم السداد خلال 24 ساعة سيتم الحجز على الحساب البنكي. سدد من هنا: moi-gov.info/fine",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+هلا أخوي، هذا رقمي الجديد احفظه عندك، أنا عالق في السوق ومحفظتي ضاعت، ممكن تحول لي 200 ريال على هذا الايبان SA9900000000000000000000 وتراسلني واتس؟,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: شحنتك معلقة
+عميلنا العزيز، تعذر توصيل شحنتك بسبب خطأ في العنوان. يرجى تأكيد الموقع ودفع رسوم إعادة الشحن: spl-post.xyz",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة دخول لحسابك البنكي من جهاز جديد. إذا لم تكن أنت، يرجى إلغاء العملية عبر الرابط: bank-verify.info/auth,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: فاتورة كهرباء
+إشعار من الشركة السعودية للكهرباء: لديك فاتورة متأخرة بقيمة 450 SAR. تجنب فصل التيار وسدد عبر: sec-bill.info",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+يا هلا، والله محتاج فزعتك بمبلغ بسيط ضروري الحين، حول لي 500 ريال على رقمي هذا 0500000000 ولا تعلم أحد، برجعها لك بكره بإذن الله.,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تنبيه أمني
+تم تعطيل بطاقتك مدى *4490 بسبب نشاط مشبوه. لتفعيل البطاقة مرة أخرى، يرجى إدخال بياناتك في الرابط: bank-sa.info/update",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث بيانات إلزامي
+عزيزي العميل، يرجى تحديث بيانات البنك الخاصة بك لتجنب إيقاف العمليات المالية. اضغط هنا: saudi-bank.net/login",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: فرصة لربح جوائز
+مبارك! تم اختيار رقمك للفوز بـ 1000 ريال من mystc. استلم الجائزة عبر الرابط التالي: mystc-sa.net/win",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، ممكن ترسل لي الكود اللي وصلك بجوالك؟ أبي أضيف رقمي في تطبيق توكلنا وضيعت الرقم السري، الله يوفقك لا تتأخر.,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: إيقاف خدمات
+نظراً لعدم سداد الفاتورة سيتم إيقاف رقمك 0500000000 خلال ساعات. سارع بالدفع عبر الرابط: stc-billing.xyz",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تنبيه: وصلتك رسالة رمز تحقق من بنك البلاد، لا تشارك الرمز مع أي شخص، الرجاء إدخال الرمز في الرابط للتأكيد: bank-bilad.info/verify,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: إشعار سداد
+عزيزي العميل، لديك فاتورة متأخرة لخدمات الاتصالات. تجنب الغرامات وسدد المبلغ من خلال: stc-pay-sa.net",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+أهلاً، فزت معانا بـ 500 جيجا من موبايلي! حمل تطبيق العروض وسجل دخولك عشان تستلم الهدية فوراً: mobily-offer.xyz,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: مخالفة مرورية
+عليك مخالفة مرورية تستوجب السداد الفوري لتجنب مضاعفة المبلغ. قم بإتمام الدفع عبر البوابة: e-moi.info/pay",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تعليق حساب
+عزيزي العميل، تم إيقاف وصولك لخدمات أبشر. يرجى التحقق من بياناتك عبر الرابط التالي لاستعادة الوصول: absher-verify.info",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+هلا، خويك أحمد غيرت رقمي، ممكن تحول لي 100 ريال على هذا الحساب SA8800000000000000000000 لأني بظرف طارئ؟,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+⚠️ عزيزي العميل تم إيقاف خطك اليوم 15/12/26 09:32. ادفع الآن عبر https://stc-billpay.com/PayNow لتجنب قطع الخدمة.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"تم خصم 86 SAR من حسابك *1234 لشراء إنترنت.
+لتأكيد العملية أرسل الرمز 5478 إلى 900 أو ادخل الرابط: https://mystc-sa.net/confirm",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+Congratulations! You won 50GB extra data 🎉. Claim now at http://bit.ly/FreeDataSaudi قبل 20/12/26 23:59.,1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+⚡️ إشعار: فواتير مياهك متأخرة 230 SAR. دفع سريع عبر https://sec-bill.info/pay?ref=987654 لتجنب الغرامة.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+عزيزي (اسم) تم حجز مبلغ 1500 SAR من بطاقتك 4321**** عبر حساب أبشر. لتأكيد العملية أرسل كلمة السر على الواتساب.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🚨 Traffic fine: 300 SAR due. Pay now https://absher-sa.info/fine/3210 قبل 25/12/26 لتفادي حجز رصيدك.,1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"Your OTP is 739201. Do NOT share it. To complete registration, reply with the code at https://stc-login.net/verify",1,en,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+تم إرسال 200 ريال للمعاملات غير المصرح بها. لإلغاء التحويل اضغط هنا: http://spl-post.xyz/cancel,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+New friend Ahmed needs 400 SR urgently. Transfer to حساب 1122-3344-5566-7788 الآن.,1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚡️ عزيزنا تم تجديد باقة إنترنت 30 SAR / 05/01/27 12:45.
+لتجديد الباقة مجدداً ادخل https://stc-billpay.com/renew",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+Reminder: بطاقة STC الخاصة بك تنتهي صلاحيتها 12/2026. لتحديثها زر الرابط https://mystc-sa.net/update,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+Your package with tracking #12345ABCD is delayed. Pay customs fee 120 SAR at https://absher-sa.info/customs,1,en,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عزيزي العميل تم حجز مبلغ 250 SAR للغرامة المرورية.
+لسداد الغرامة اضغط https://absher-sa.info/payfine",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"نظام STC يطلب تحديث كلمة المرور لحسابك.
+ادخل https://stc-billpay.com/update لتأكيد التغيير.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+⚠️ عزيزي، فاتورة STC غير مدفوعة 150 ريال، ادفع الآن عبر https://stc-billpay.com/pay?ref=12345 لتجنب قطع الخط.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+✅ تم خصم 500 SR من حسابك في البنك *1234 للدفعة الشهرية. إذا لم تكن أنت، راجع https://bank-secure.com/verify للمتابعة.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🎁 مبروك! فزت بـ 50GB صِفْرية على STC. استلم هديتك عبر الرابط: https://sec-bill.info/redeem?code=ABC123,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🔔 عزيزنا، تم إرسال رمز OTP 839274 لتفعيل حسابك في أبشر. لا تشارك الرمز مع أحد، وادخل الرمز في https://absher-verify.info/code,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+⚡️ رصيد هاتفك منخفض 10 ريال. لتجديد الرصيد الآن أرسل 7175 إلى 900 أو ادفع عبر https://stc-recharge.net/pay,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+💸 صديقك محمد طلب منك تحويل 200 ريال بسرعة للشراء عبر https://quick-transfer.xyz/MTN123. أرسل التحويل الآن.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+📢 تنبيه: تم إلغاء اشتراكك في خدمة الإنترنت بسبب عدم دفع 120 ريال. أعد تفعيل الخدمة عبر https://internet-restore.com/activate,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🔐 حسابك المصرفي *5678 تم تجميده لعدم دفع رسوم 75 SAR. لحل المشكلة اذهب إلى https://securebanking.sa/unfreeze,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🏦 تم سحب 250.00 ريال من بطاقتك ****4321 لشراء إلكترونيات غير مصرح بها. إذا لم تكن أنت، فضلاً تحقق عبر https://card-alerts.com/report,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+⚠️ ملاحظة: رصيد ماء منزلك 15 ريال مستحق اليوم. سدد عبر https://water-pay.sa/now لتجنب قطع الماء.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+📱 عزيزي، تم إيقاف خدمة إنترنت STC بسبب فاتورة متأخرة 220 ريال. ادفع الآن على https://stc-invoice.com/pay لتفادي الانقطاع.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🛑 تحذير: تم اكتشاف نشاط غير عادي على حسابك في أبشر. لتأكيد هويتك أدخل الرمز 647829 في https://absher-secure.info/auth,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+💳 تم سحب 99 SR من بطاقتك ****9876 لشراء باقة بيانات غير مرغوبة. استرجاع الأموال عبر https://refund-card.com/request,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🚨 عزيزي العميل، تم رفع غرامة 400 ريال بسبب مخالفة مرور. سداد الغرامة قبل 48 ساعة عبر https://gov-fine.sa/pay لتجنب حجز السيارة.,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+📦 تم شحن طلبك رقم 7789 على الوكالة ولا يمكن استلامه دون دفع رسوم 60 ريال. ادفع عبر https://shipping-pay.net/checkout,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+✅ تم تحويل 350 ريال من حسابك *3456 إلى حساب مستلم مجهول. إذا لم توافق، راجع فوراً https://transfer-alert.com/check,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🎉 فوزك بجائزة 1000 ريال من شركة STC! لتفعيل الجائزة أرسل بياناتك إلى https://prize-claim.sa/xyz,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+🔔 تم إضافة رسوم خدمة 45 ريال على فاتورة هاتفك. لتجنب إغلاق الخط، ادفع عبر https://bill-pay.stc.net/confirm,1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"عزيزي العميل، تم إيقاف رقمك بسبب عدم تحديث البيانات. يرجى المبادرة بالتحديث لتجنب فصل الخدمة عبر الرابط التالي: https://stc-billpay.com/update
+رقم المرجع: 99887766",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"تنبيه من الشركة السعودية للكهرباء: لديك فاتورة متأخرة بمبلغ 450 SAR. سيتم فصل التيار خلال 24 ساعة إذا لم يتم السداد عبر: https://sec-bill.info/payment
+رقم الفاتورة: 8877665544",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"مبروك! ربحت 50GB بيانات مجانية من stc بمناسبة اليوم الوطني. استلم هديتك الآن من خلال الرابط: https://mystc-sa.net/claim
+رمز التفعيل: 1122",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عاجل: تم رصد مخالفة مرورية عليك رقم 77889900. يرجى سداد المبلغ فوراً لتفادي الحجز التنفيذي عبر الرابط: https://moj-gov-sa.xyz/fine,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، لم يتم تحديث بياناتك في منصة نفاذ. يرجى الدخول للرابط لتجنب إيقاف الخدمات: https://nafaz-auth.top/login
+رقم الطلب: 445566",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد على حسابك في ابشر من جهاز غير معروف. إذا لم تكن أنت، يرجى تأكيد هويتك فوراً عبر الرابط: https://absher-sa.info/secure,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عزيزي المشترك، تم تعليق شريحتك بسبب بلاغ تأخير سداد. لتنشيط الخدمة يرجى زيارة الرابط: https://stc-activation.co/service
+رقم الطلب: 554433",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"تنبيه بخصوص استحقاق فاتورة المياه. المبلغ المطلوب 120 SAR. يرجى السداد عبر الرابط التالي لتجنب الغرامة: https://nwc-bill.net/pay
+رقم المرجع: 11002233",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"تم قبول طلبك في دعم ريف، يرجى الدخول للرابط التالي لتأكيد رقم الحساب البنكي لاستلام الدعم: https://reef-gov-sa.cc/update
+رقم المراجعة: 332211",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، رصيدك في نقاط قطاف أوشك على الانتهاء. استبدلها الآن بقسائم شرائية قبل فوات الأوان من خلال: https://qitaf-rewards.xyz/redeem,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+تم إيقاف بطاقتك البنكية بسبب نشاط مشبوه. لتفعيل البطاقة مرة أخرى، يرجى إدخال بيانات البطاقة والرمز السري في الرابط: https://bank-verify.top/card,1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"عاجل: صدر حكم قضائي ضدك. يرجى الاطلاع على التفاصيل والمبادرة بالتنفيذ عبر الرابط: https://moj-notify.info/case
+رقم الدعوى: 990011",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"وصلتك شحنة من البريد السعودي ولم يتم تسليمها بسبب نقص في العنوان. يرجى تحديث بيانات التوصيل عبر: https://spl-post.xyz/delivery
+رقم الشحنة: SA998877",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"تذكير: لم يتم تحديث بيانات هويتك في سجلاتنا. نرجو الدخول للرابط لتجنب إيقاف الحساب البنكي: https://riyad-bank-verify.info/update
+رقم المرجع: 776655",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"تم اختيارك للفوز بجائزة نقدية من موبايلي. استلم جائزتك الآن عبر الرابط التالي: https://mobily-win.net/prize
+رقم القسيمة: 556644",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"تنبيه: تم إلغاء طلبك في حساب المواطن. يرجى الدخول للرابط لتحديث البيانات وإعادة تفعيل الأهلية: https://ca-gov-sa.cc/status
+رقم الطلب: 123456",1,ar,rs_fake_bill|ar,gemini:gemini-3.1-flash-lite
+"⚠️ تنبيه: فاتورة STC غير مسددّة
+عزيزي العميل، تم إغلاق خط هاتفك منذ 08/10/2026 14:30 بسبب عدم سداد الفاتورة المستحقة 250 ريال. لتفعيل الخط مرة أخرى اضغط على الرابط https://stc-billpay.com/secure/PayNow واكتب رقم العميل 4790***. لا تشارك OTP مع أي أحد.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🚨 Important: Your Electricity Bill
+عميلنا الكريم، تم إيقاف خدمة الكهرباء في منطقة الرياض بسبب فاتورة متأخرة بقيمة 120 SAR. سدد الآن عبر الرابط https://mystc-sa.net/pay لتجنب قطع التيار. أرسل 7175 إلى 900 لتأكيد الدفع.",1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🎁 فوزك بجائزة 50GB! 🎉
+مبروك! حصلت على باقة إنترنت مجانية 50GB من STC. لتفعيل العرض ادخل https://sec-bill.info/claim?user=1234 وأدخل رقم الهوية 1122****. لا تشارك رمز التفعيل مع أي شخص.",1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🔔 إشعار: تأخر دفع فواتير هاتفك
+عزيزي، رصيد فاتورتك 75 ريال غير مدفوع منذ 25/09/2026 09:15. اضغط هنا https://absher-sa.info/pay للدفعة الفورية أو سيُغلق الخط نهائيًا. الرجاء عدم مشاركة رمز OTP.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚡️ تحديث بياناتك مطلوب
+نحتاج لتحديث بيانات حساب STC. ادخل https://stc-billpay.com/update الآن وأدخل رقم بطاقة الائتمان **** **** **** 1234 لتأكيد التحديث. لا تشارك كلمة السر.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🚨 عاجل: فواتير المياه المتأخرة
+عميلنا العزيز، فاتورة المياه رقم 4790*** غير مسددة 95 ريال. سدد عبر https://bit.ly/WaterPayNow أو سيُوقف التوصيل خلال 24 ساعة. لا تشارك OTP.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🎉 مبروك! فوزك بـ 100 ريال من STC
+احصل على مكافأة 100 ريال عبر الرابط https://spl-post.xyz/redeem وأدخل رقم الهوية 5432****. سارع قبل تاريخ 30/10/2026 23:59 لتفادي حذف العرض.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚠️ تحذير: عملية احتيال محتملة
+تم تسجيل محاولة سحب 200 ريال من حسابك عبر موقع غير رسمي https://stc-billpay.com/hack. إذا لم تقم بذلك، أوقف العملية بإرسال 001 إلى 900 فورًا.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🛑 إيقاف خدمة الإنترنت
+نأسف لإبلاغك أن خدمة الإنترنت تم قطعها بسبب عدم دفع فاتورة 180 SAR. لتفعيل الخدمة مرة أخرى ادخل https://mystc-sa.net/reactivate وأدخل رقم الهوية 8765****.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"📢 اعلان: خصم 20% على باقة STC
+استخدم الرمز NEW20 عبر الرابط https://sec-bill.info/discount لتحصل على خصم 20% على الفاتورة القادمة 320 ريال. لا تشارك رمز الخصم مع أحد.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🔔 تنبيه: سحب غير مصرح به
+تم سحب 150 ريال من حسابك عبر منصة STC غير الرسمية https://absher-sa.info/unauth. إذا لم تفعل ذلك، اضغط هنا لإلغاء السحب https://absher-sa.info/cancel.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🚨 عاجل: خط هاتفك سيُقطع
+خطك رقم 4790*** سيُقطع اليوم 15/10/2026 12:00 لعدم سداد الفاتورة 210 ريال. لتجنب القطع ادخل https://stc-billpay.com/pay الآن.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🎁 جوائز شهر رمضان
+فزت بـ 75GB من باقة إنترنت STC! لتفعيل العرض أدخل https://spl-post.xyz/ramadan?user=5678 وأدخل رمز التفعيل 123456. لا تشارك الرمز مع أحد.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚡️ فواتير الاتصالات المتأخرة
+عليك سداد الفاتورة المتأخرة 85 SR قبل 20/10/2026 18:00 لتجنب إلغاء الخدمة. ادفع عبر https://mystc-sa.net/pay أو أرسل 7188 إلى 900.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🚨 إنذار: عدم سداد الفاتورة
+تم إبلاغنا بوجود فاتورة STC غير مدفوعة بمبلغ 300 ريال. لتجنب الحجز على حسابك ادخل https://stc-billpay.com/urgent واكتب رقم الهوية 3344****.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"📢 عرض خاص: 30GB إضافية مجانية
+احصل على 30GB اضافية مع باقة STC عبر الرابط https://sec-bill.info/bonus?code=XYZ123. أدخل رقم بطاقة الائتمان **** **** **** 7777 لتفعيل العرض.",1,mixed,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"⚠️ تأخير دفع فاتورة الغاز
+تم إيقاف إمداد الغاز بسبب عدم سداد 110 ريال. لتفعيل الخدمة مرة أخرى ادخل https://absher-sa.info/gaspay وأدخل رقم الرقم المتسلسل 5555****.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🚨 خطر: محاولة اختراق حسابك
+تم تسجيل محاولة دخول غير مصدقة إلى حساب STC الخاص بك. لتأمين حسابك اضغط على https://stc-billpay.com/security وأدخل كلمة المرور الحالية.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🎉 تهانينا! فوزك بجائزة 200 ريال
+استلم الجائزة عبر الرابط https://spl-post.xyz/win200 وأدخل رقم الهوية 2211****. يرجى التحويل خلال 48 ساعة لتجنب إلغاء الجائزة.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b
+"🔔 تنبيه: سحب مبلغ 250 ريال
+تم سحب 250 ريال من حسابك عبر موقع غير رسمي https://mystc-sa.net/fraud. إذا لم تقم بذلك، قم بإلغاء السحب فورًا عبر https://mystc-sa.net/cancel.",1,ar,rs_fake_bill|mixed,cerebras:gpt-oss-120b

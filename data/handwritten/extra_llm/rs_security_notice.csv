@@ -1,0 +1,1061 @@
+text,label,lang,category,source
+"Google Security: New sign-in detected on Windows at 14:22, 12/05/2024. If this was not you, visit accounts.google.com to secure your account immediately.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Microsoft account: Your password was changed successfully. If you did not perform this action, please visit account.microsoft.com to review your recent activity.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Apple ID Alert: Your Apple ID was used to sign in to iCloud on a new iPhone 15. If this was not you, go to appleid.apple.com to change your password.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Steam Guard: Your account password has been updated. If this was not you, please secure your account via steampowered.com immediately.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"NVIDIA Account: A new login was detected from a Windows device in Riyadh. If this was not you, visit nvidia.com to reset your password.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Amazon: Security alert. A new device was added to your account. If you did not authorize this, please visit amazon.sa to manage your login settings.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Snapchat: A login attempt was made on your account from a new browser. If this was not you, visit accounts.snapchat.com to protect your account.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Bank AlBilad: عملية شراء عبر الإنترنت
+المبلغ: 150 SAR
+البطاقة: مدى *4589
+التاريخ: 24/05/2024 10:15
+للاستفسار تواصل مع مركز الخدمة الرسمي.",0,mixed,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Al Rajhi Bank: OTP code is 882914. Do not share this code with anyone, including bank staff. This code is valid for 5 minutes.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Ministry of Interior: Traffic fine violation 994821 has been issued. Payment is required within 30 days to avoid legal seizure of funds. Visit absher.sa for details.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+STC Notification: رصيدكم الحالي 50 SAR. تم تجديد باقة سوا بلس بنجاح. لمعرفة تفاصيل الفاتورة قم بزيارة stc.com.sa,0,mixed,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+SNB: تم تحويل مبلغ 500 SAR إلى حسابكم رقم SA1200000000000000004790. المرجع: 998877.,0,mixed,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Google Account: Reset password requested. If you did not request this, please ignore this email. To change your password, visit accounts.google.com.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Microsoft Security: A suspicious sign-in attempt was blocked from an unknown location. Review your recent security activity at account.microsoft.com.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Apple Support: Your recovery email has been changed. If you did not request this, please visit iforgot.apple.com to secure your ID.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+SNB AlAhli: تنبيه أمني: محاولة دخول غير معتادة على تطبيق الأهلي أون لاين. يرجى مراجعة سجل النشاط عبر الموقع الرسمي alahli.com,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Mobily: عميلنا العزيز، تم دفع الفاتورة بمبلغ 200 SAR. شكراً لثقتكم. تفاصيل الفاتورة متاحة عبر تطبيق موبايلي أو موقعنا mobily.com.sa,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Amazon Security: We detected a password change for your Amazon account. If this was not you, visit amazon.sa immediately to secure your account.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Steam Support: Your Steam account recovery email has been updated. If you did not request this, please visit steampowered.com to revert these changes.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Bank Riyadh: تم إيقاف البطاقة *8872 بسبب نشاط غير معتاد. يرجى زيارة أقرب فرع أو استخدام تطبيق البنك عبر riyadbank.com لتفعيل البطاقة.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تم تغيير كلمة مرور حسابك في Google بتاريخ 24/05/2024 الساعة 03:15 م. اذا لم تقم بهذا الاجراء، يرجى زيارة myaccount.google.com لتأمين حسابك فوراً.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه امني: تم تسجيل دخول جديد لحساب Microsoft الخاص بك من جهاز Windows في الرياض بتاريخ 22/05/2024. اذا لم تكن انت، يرجى التوجه الى account.microsoft.com لتغيير كلمة السر.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+رمز التحقق الخاص بك لـ Apple ID هو 884920. لا تشارك هذا الرمز مع احد ابدا. صالح لمدة 10 دقائق.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم اتمام عملية شراء بقيمة 450 SAR من متجر Amazon بواسطة بطاقة مدى *5542 بتاريخ 25/05/2024 10:20 ص. اذا لم تقم بالعملية اتصل بالبنك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم تحديث بيانات ملفك الشخصي في Steam. اذا لم تقم بهذا التغيير، يرجى الدخول مباشرة عبر steampowered.com لضمان حماية حسابك. رقم الطلب #9928374.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+نود اعلامك بانه تم تسجيل دخول جديد لحساب NVIDIA الخاص بك من متصفح كروم. اذا لم تكن انت، يرجى زيارة nvidia.com لتأمين حسابك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تذكير: رصيدك في المحفظة الالكترونية شارف على الانتهاء. يرجى شحن الرصيد عبر تطبيق البنك الرسمي لتجنب ايقاف الخدمات. تاريخ التذكير 26/05/2024.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم اصدار فاتورة جديدة برقم 10029384 بقيمة 120 SAR من شركة الاتصالات. يمكنك سداد الفاتورة عبر تطبيقنا الرسمي او موقعنا stc.com.sa.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 85 SAR من حسابك الجاري *8821 مقابل رسوم الخدمة الشهرية بتاريخ 24/05/2024 09:00 ص.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه من وزارة الداخلية: تم رصد مخالفة مرورية برقم 998273645 بتاريخ 23/05/2024. يرجى سداد الغرامة خلال 30 يوم لتجنب الحجز عبر منصة ابشر الرسمية absher.sa.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم تفعيل جهاز جديد للدخول على حسابك البنكي. اذا لم تقم بهذا، يرجى مراجعة اقرب فرع للبنك او الاتصال بالرقم الموحد المكتوب خلف بطاقتك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+طلب استعادة كلمة مرور حساب Snapchat الخاص بك تم تقديمه بتاريخ 25/05/2024 02:45 م. اذا لم تطلب ذلك، تجاهل هذه الرسالة ولا تضغط على اي رابط.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ربط بطاقتك الائتمانية *1120 بخدمة الدفع السريع. للتفاصيل يرجى الدخول الى حسابك عبر تطبيق البنك الرسمي. رقم العملية: 445566.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تذكير هام: تاريخ انتهاء هويتك الوطنية هو 01/06/2024. يرجى تجديد الهوية عبر منصة ابشر الالكترونية لتجنب الغرامات.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم ارسال طلب تغيير كلمة سر لحساب Microsoft الخاص بك. استخدم الرمز 554321 للتحقق. لا تعطي هذا الرمز لأي شخص حتى لو ادعى انه من الدعم الفني.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه استهلاك: لقد استهلكت 80% من باقة البيانات الخاصة بك لهذا الشهر. لمعرفة المتبقي او شراء باقة اضافية زر موقعنا الرسمي my.stc.com.sa.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم تحديث سياسة الخصوصية الخاصة بحسابك في Apple. يمكنك الاطلاع على الشروط الجديدة من خلال اعدادات جهازك او عبر موقع apple.com.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تحويل مبلغ 1000 SAR الى المستفيد *4432 بتاريخ 24/05/2024. اذا لم تقم بهذا التحويل، يرجى ابلاغ البنك فوراً عبر القنوات الرسمية.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+محاولة دخول غير ناجحة لحسابك في NVIDIA. اذا كنت تواجه مشكلة، يرجى اعادة تعيين كلمة السر عبر موقع nvidia.com. رقم الحالة: 00928.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+"Security Alert: A new sign-in to your Microsoft account was detected from Windows in Riyadh. If this wasn't you, please visit account.microsoft.com immediately.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه أمني: تم تسجيل دخول جديد إلى حساب Apple ID الخاص بك من جهاز iPhone 15. تأكد من مراجعة النشاط عبر appleid.apple.com.,0,mixed,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 450 SAR من بطاقة مدى المنتهية بـ *8822. إذا لم تقم بهذه العملية، يرجى زيارة موقع بنك الراجحي الرسمي alrajhibank.com.sa.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+رمز التحقق الخاص بك لخدمة Steam هو: 994231. لا تشارك هذا الرمز مع أي شخص، بما في ذلك موظفي الدعم. الخدمة آمنة دائماً.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه من Amazon: تم تحديث بريدك الإلكتروني المرتبط بحسابك. إذا كنت لا تتعرف على هذا التغيير، قم بزيارة amazon.sa فوراً لتأمين حسابك.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+NVIDIA Account Notice: We noticed a login attempt from a new location. Please check your security settings at nvidia.com/en-us/account/.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+رسالة من البنك: تم إيقاف بطاقتك الائتمانية المنتهية بـ *4491 مؤقتاً لأسباب أمنية. لتفعيلها، يرجى تسجيل الدخول عبر تطبيق البنك أو موقعنا الرسمي.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تذكير: لديك مخالفة مرورية غير مدفوعة بقيمة 150 ريال. سدادها خلال 15 يوماً يجنبك فرض الحجز على الحسابات البنكية. سدد عبر منصة أبشر absher.sa.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+رمز تفعيل Apple الخاص بك هو 772109. لا تقم بمشاركة هذا الرمز مع أحد أبداً. الرمز صالح لمدة 5 دقائق.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Login Alert: Snapchat account accessed on a new Android device. To secure your account, change your password via accounts.snapchat.com.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عملية شراء ناجحة: تم خصم 89 SAR من بطاقة مدى *5563 لدى متجر إلكتروني. تاريخ العملية: 26/10/24 الساعة 18:30.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه أمني من Google: تم اكتشاف محاولة وصول غير مصرح بها إلى حسابك. قم بمراجعة الأجهزة المرتبطة بحسابك عبر myaccount.google.com.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Microsoft Security: Your account recovery code is 552910. Never share this code with anyone. Visit microsoft.com/security for more info.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+إشعار من البنك: تم تحويل مبلغ 1200 SR بنجاح إلى المستفيد محمد. مرجع العملية: 998877665. يمكنك طباعة الإيصال من موقع البنك الرسمي.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Steam Guard: Login requested for your Steam account. Your verification code is: 33492. Enter this on the official Steam login page only.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود إبلاغك بتحديث سياسة الخصوصية الخاصة بحسابك في Amazon. يمكنك الاطلاع على التفاصيل الكاملة عبر الرابط الرسمي: amazon.sa/privacy.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه: محاولة تسجيل دخول جديدة إلى حساب NVIDIA الخاص بك من متصفح Chrome. إذا لم تكن أنت، يرجى تغيير كلمة المرور عبر nvidia.com.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+إشعار أمني: تم تغيير رقم الجوال المرتبط بحسابك البنكي. إذا لم تطلب ذلك، اتصل بمركز خدمة العملاء فوراً أو زر الموقع الرسمي للبنك.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+كود التحقق الخاص بـ Snapchat هو 110293. لا تقم بمشاركة هذا الكود مع أي جهة، حتى لو ادعوا أنهم من الدعم الفني.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"الموضوع: إعادة تعيين كلمة المرور
+
+عزيزي العميل،
+تم تغيير كلمة المرور لحسابك في جوجل في 2025/12/15 (المرجع: REF-2025-12345).
+إذا لم تقم بهذا التغيير، يرجى إعادة تعيين كلمة المرور عبر الرابط الآمن:
+https://accounts.google.com
+
+شكراً،
+فريق جوجل
+العنوان: 1600 Amphitheatre Parkway, Mountain View, CA 94043",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+تم تسجيل دخول جديد من جهاز ويندوز (المرجع: MS-2025-98765). التفاصيل: الجهاز: سطح مكتب، IP: 192.168.1.45، الوقت: 2025/12/14 14:30. إذا لم تكن أنت، يرجى مراجعة نشاط الحساب عبر الرابط الآمن https://account.microsoft.com/security,0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"الموضوع: تحقق من أمان حسابك
+
+عزيزي العميل،
+تم إرسال طلب تحقق من أمان حسابك في أبل في 2025/12/14 (المرجع: AP-2025-67890).
+لإكمال التحقق، يرجى زيارة الرابط الآمن:
+https://www.apple.com/account/security
+
+شكراً،
+فريق أبل
+العنوان: One Apple Park Way, Cupertino, CA 95014",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+تم تفعيل رخصتك الجديدة من NVIDIA (المرجع: NV-2025-54321). الرخصة صالحة لمدة سنة. للتفاصيل، يرجى زيارة https://www.nvidia.com/license,0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"الموضوع: تأكيد عملية الشراء
+
+عزيزي العميل،
+تم بنجاح شراء لعبة عبر Steam (المرجع: ST-2025-34567). المبلغ: 120 ريال سعودي.
+لعرض تفاصيل الطلب، يرجى زيارة:
+https://store.steampowered.com/account
+
+شكراً،
+فريق Steam
+العنوان: 1100 1st Avenue, Suite 400, Seattle, WA 98101",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+أمازون: طلبك رقم 845732 تم شحنه. لتتبع الشحنة، يرجى زيارة https://www.amazon.com/track?order=845732,0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+سناب شات: تم تسجيل دخول من جهاز جديد (المرجع: SC-2025-11223). إذا لم تكن أنت، يرجى تأمين الحساب عبر https://www.snapchat.com/account/security,0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+شراء انترنت / بـ 86 ريال / مدى *1234 / 25/10/26 14:45 (المرجع: RA-2025-22345),0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+Debit Local transfer / 30SR / Fees 0.58SR / Account ending 4567 / 25/10/26 14:45 (المرجع: AH-2025-33456),0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+رمز التحقق الخاص بك هو 845732. لا تشاركه مع أحد. لن يطلبه منك أي جهة موثوقة.,0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+وزارة الداخلية: مخالفة مرورية رقم 9876543 بقيمة 150 ريال. يجب الدفع خلال 15 يوم وإلا سيتم الحجز على الأموال. التفاصيل عبر الرابط الرسمي https://www.moi.gov.sa/fines (المرجع: MOI-2025-55678),0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+عرض STC 🎉: بيانات إضافية 10 جيجا بـ 50 ريال. أرسل 7175 إلى 900 للتفعيل. التفاصيل على https://www.stc.com.sa/offers (المرجع: STC-2025-44567),0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+عرض موبايلي: دقائق دولية 200 بـ 75 ريال. أرسل 5555 إلى 900 للاشتراك. المزيد على https://www.mobily.com.sa/offers (المرجع: MB-2025-55678),0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"الموضوع: تنبيه أمان مهم
+
+عزيزي العميل،
+تم اكتشاف نشاط غير عادي في حسابك على مايكروسوفت (المرجع: MS-2025-67890). يرجى مراجعة التفاصيل وتأمين الحساب عبر الرابط الآمن:
+https://account.microsoft.com/security
+
+شكراً،
+فريق مايكروسوفت
+العنوان: 1 Microsoft Way, Redmond, WA 98052",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"الموضوع: تحديث برنامج تشغيل NVIDIA
+
+عزيزي العميل،
+هناك تحديث جديد لبرنامج التشغيل الخاص ببطاقتك الرسومية (المرجع: NV-2025-89012). لتحميل التحديث، يرجى زيارة:
+https://www.nvidia.com/en-us/drivers
+
+شكراً،
+فريق NVIDIA
+العنوان: 2800 St. Laurent Blvd., Ottawa, ON K1G 5P4, Canada",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+أمانة الرياض: تم إصدار فاتورة خدمة النظافة رقم 112233 بقيمة 200 ريال. الموعد النهائي للدفع خلال 10 أيام. التفاصيل على https://amanahriyadh.gov.sa/bills (المرجع: AM-2025-44567),0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"الموضوع: تغيير كلمة المرور لحسابك
+
+عزيزي العميل،
+تم تغيير كلمة المرور لحسابك في أمازون في 2025/12/15 (المرجع: AZ-2025-78901). إذا لم تقم بهذا التغيير، يرجى إعادة تعيين كلمة المرور عبر الرابط الآمن:
+https://www.amazon.com/account/security
+
+شكراً،
+فريق أمازون
+العنوان: 410 Terry Ave N, Seattle, WA 98109",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"شركة الكهرباء السعودية: فاتورة شهر أكتوبر بقيمة 1,200 ريال مستحقة في 2025/11/05. السداد عبر https://www.se.com.sa/pay (المرجع: SE-2025-55678)",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"الموضوع: تفعيل التحقق بخطوتين
+
+عزيزي العميل،
+تم تفعيل ميزة التحقق بخطوتين لحسابك في أبل (المرجع: AP-2025-89012). لإدارة الإعدادات، يرجى زيارة:
+https://www.apple.com/account/security
+
+شكراً،
+فريق أبل
+العنوان: One Apple Park Way, Cupertino, CA 95014",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+بنك السعودية: سيتم إجراء صيانة النظام يوم الجمعة 2025/12/20 من 02:00 إلى 04:00 صباحاً. لن تكون الخدمات متاحة خلال هذه الفترة. المرجع: MA-2025-77889,0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+تم تسجيل دخول جديد لحسابك في Google من جهاز Windows في الرياض. اذا ما كنت انت، اضغط هنا لتأمين حسابك: https://myaccount.google.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+رمز التحقق الخاص بك هو 882910. لا تشارك هذا الرمز مع اي شخص ابدا، حتى لو كان موظف من البنك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 450 SAR من بطاقتك مدى *5542 بتاريخ 25/05/2024. اذا لم تقم بهذه العملية، يرجى التواصل مع البنك فورا.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه امني من Apple: تم تغيير كلمة سر حسابك. اذا ما سويت هذا الاجراء، ادخل على https://appleid.apple.com لتغييرها.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم ايقاف بطاقتك الائتمانية بسبب نشاط غير معتاد. يرجى زيارة اقرب فرع لبنك الراجحي او الدخول عبر تطبيق البنك الرسمي لتفعيلها.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+اشعار من Microsoft: تم تسجيل دخول جديد لحسابك على جهاز غير معروف. تأكد من اعدادات الامان عبر https://account.microsoft.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي المستخدم، حسابك في Steam يحتاج لتحديث بيانات الامان. يمكنك مراجعة ذلك من خلال موقعنا الرسمي https://steampowered.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تمت محاولة تغيير البريد الالكتروني المرتبط بحسابك في NVIDIA. اذا لم تكن انت، يرجى تأمين حسابك من https://nvidia.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تذكير من Amazon: تم شحن طلبك رقم 9982. يمكنك تتبع الشحنة عبر حسابك الرسمي في تطبيق امازون السعودية.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة ابشر: لديك مخالفة مرورية جديدة بقيمة 300 ريال. يرجى سداد المبلغ عبر القنوات البنكية الرسمية لتجنب الحجز.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+رمز تفعيل STC Pay الخاص بك هو 1294. لا تشارك هذا الرمز مع احد ابدا.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم تحديث معلومات الدخول الخاصة بحسابك في Microsoft. اذا لم تكن انت، بادر بتغيير كلمة المرور عبر الموقع الرسمي.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود ابلاغك بانتهاء صلاحية هويتك الوطنية. يرجى مراجعة اقرب فرع للأحوال المدنية لتحديث البيانات.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم استلام طلب تغيير كلمة سر لحسابك في Google. اذا لم تكن انت، تجاهل هذه الرسالة.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عملية شراء انترنت / بـ 75 SAR / بطاقة مدى *8812 / 12/06/26 10:30 صباحا. اذا لم تقم بهذه العملية اتصل ببنكك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه امني: تم ربط جهاز جديد بحسابك في Snapchat. اذا ما كنت انت، يرجى مراجعة اعدادات الامان في التطبيق.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نرجو تحديث بيانات العنوان الوطني الخاص بك عبر الموقع الرسمي للبريد السعودي https://sp.com.sa,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول ناجح الى حسابك في Apple من متصفح Chrome. اذا لم تكن انت، يرجى زيارة https://appleid.apple.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+يرجى العلم انه سيتم ايقاف الخدمات البنكية اذا لم يتم تحديث البيانات خلال 30 يوم. يرجى زيارة البنك شخصيا.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة سكني: صدرت الموافقة على طلبك. يرجى الدخول لحسابك في الموقع الرسمي لمتابعة الاجراءات.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+"Subject: Your Google Account Password Changed
+Date: 2026-12-14 09:32 GMT
+Hello,
+We wanted to let you know that your Google account password was successfully changed on 14 Dec 2026 at 09:30 GMT.
+If you did not initiate this change, please secure your account immediately by visiting:
+https://myaccount.google.com/security-checkup
+Reference: GGL-927461
+
+Thank you,
+Google Account Security Team
+Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: New sign‑in to your Microsoft account
+Date: 2026-12-14 10:05 GMT
+Hi,
+A sign‑in to your Microsoft account was detected from a Windows 10 PC in Riyadh on 14 Dec 2026 at 10:03 GMT.
+If this was you, no further action is required.
+If you suspect unauthorized activity, please review your security settings:
+https://account.microsoft.com/security
+Reference: MSFT-845920
+
+Regards,
+Microsoft Account Protection Team
+Microsoft Corporation, One Microsoft Way, Redmond, WA 98052, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Important: Unusual activity on your NVIDIA account
+Date: 2026-12-14 12:45 GMT
+Hello,
+Our systems detected a login attempt from an unrecognized device on 14 Dec 2026 at 12:40 GMT.
+If this was you, you can ignore this message. Otherwise, please verify your account here:
+https://account.nvidia.com/security
+Reference: NV-771234
+
+Best regards,
+NVIDIA Account Security
+NVIDIA Corporation, 2700 Colorado Ave., Santa Clara, CA 95051, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Steam Purchase Receipt – Order #ST-5789
+Date: 2026-12-14 13:10 GMT
+Hi,
+Thank you for your purchase on Steam. Below are the details of your order:
+• Game: ""Desert Legends""
+• Amount: 120 SAR
+• Order ID: ST-5789
+• Purchase Date: 14 Dec 2026 13:00 GMT
+You can view your receipt at:
+https://store.steampowered.com/account/history
+
+Happy gaming!
+Steam Support Team
+Valve Corporation, 10000 NE 8th Ave, Bellevue, WA 98004, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Amazon Order Confirmation – #AMZ-8456
+Date: 2026-12-14 14:22 GMT
+Dear Customer,
+Your order has been placed successfully.
+Order #: AMZ-8456
+Items: 1× Smart Home Hub – 250 SAR
+Shipping to: Riyadh, Saudi Arabia
+Estimated Delivery: 20 Dec 2026
+Track your order:
+https://www.amazon.com/gp/css/order-details?orderID=AMZ-8456
+
+Thank you for shopping with Amazon.
+Amazon Customer Service
+410 Terry Ave N, Seattle, WA 98109, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: New Device Login to Snapchat
+Date: 2026-12-14 15:30 GMT
+Hello,
+We noticed a login to your Snapchat account from a new Android device on 14 Dec 2026 at 15:25 GMT.
+If you recognize this activity, no further steps are needed.
+If not, secure your account here:
+https://accounts.snapchat.com/accounts/password/reset
+Reference: SN-90234
+
+Stay safe,
+Snapchat Security Team
+Snap Inc., 2772 Donald Douglas Loop N, Santa Monica, CA 90404, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Date: 2026-12-14 16:00 GMT
+Debit Alert
+Card: *1234
+Amount: 86 SAR
+Location: Riyadh Mall
+If you did not authorize this transaction, call 05 0000 1234 immediately.",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Date: 2026-12-14 16:45 GMT
+Online Purchase
+Card: *4790***
+Amount: 45 SAR
+Merchant: www.saudistore.com
+If this wasn't you, contact 05 0000 5678.",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Date: 2026-12-14 17:10 GMT
+📱 New Data Pack Offer!
+• 5 GB for 25 SAR
+• 30 days validity
+Reply with 7175 to 900 to activate.
+More details: https://www.stc.com.sa/en/customer-care/offers",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Verify your Google Account Security
+Date: 2026-12-14 17:55 GMT
+Hello,
+For your safety, we recommend reviewing recent activity. Use the button below to start a quick security check.
+[Reset password]
+https://myaccount.google.com/security-checkup
+Reference: GGL-554321
+
+Regards,
+Google Security Team
+Google LLC, 1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Your Microsoft Password Was Changed
+Date: 2026-12-14 18:20 GMT
+Hi,
+Your Microsoft account password was updated on 14 Dec 2026 at 18:15 GMT.
+If this was you, you can safely ignore this notice.
+Otherwise, reset your password here:
+https://account.microsoft.com/security
+Reference: MSFT-667890
+
+Thank you,
+Microsoft Support
+Microsoft Corporation, One Microsoft Way, Redmond, WA 98052, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Date: 2026-12-14 18:55 GMT
+Apple Two‑Factor Authentication Code
+Your verification code is: 742839
+Do NOT share this code with anyone. It expires in 10 minutes.",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: New Device Sign‑in to NVIDIA Account
+Date: 2026-12-14 19:30 GMT
+Hello,
+A new device logged into your NVIDIA account on 14 Dec 2026 at 19:25 GMT.
+If you recognize this, no action is needed.
+If not, secure your account:
+https://account.nvidia.com/security
+Reference: NV-983212
+
+Best,
+NVIDIA Security Team
+NVIDIA Corporation, 2700 Colorado Ave., Santa Clara, CA 95051, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Steam Password Reset Request
+Date: 2026-12-14 20:05 GMT
+Hi,
+We received a request to reset the password for your Steam account on 14 Dec 2026 at 20:00 GMT.
+Reset it using the link below (valid for 1 hour):
+https://store.steampowered.com/account/recover
+Reference: ST-6609
+
+Regards,
+Steam Support
+Valve Corporation, 10000 NE 8th Ave, Bellevue, WA 98004, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Snapchat Password Reset Confirmation
+Date: 2026-12-14 21:10 GMT
+Hello,
+Your password was successfully reset on 14 Dec 2026 at 21:05 GMT.
+If you did not perform this change, please secure your account:
+https://accounts.snapchat.com/accounts/password/reset
+Reference: SN-7745
+
+Stay safe,
+Snapchat Support
+Snap Inc., 2772 Donald Douglas Loop N, Santa Monica, CA 90404, USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Date: 2026-12-14 21:45 GMT
+Monthly Statement
+Card: *8765***
+Total Spent: 1,240 SAR
+Payments: 3
+If you notice any discrepancy, call 05 0000 1122.",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Date: 2026-12-14 22:10 GMT
+✅ Data Top‑up Successful
+Your 2 GB data pack for 30 SAR has been added to 05 0000 9999.
+Balance: 15 GB remaining.
+Thank you for using STC services.
+Visit https://www.stc.com.sa for more offers.",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Traffic Fine Notice – #TF-20261214-01
+Date: 2026-12-14 22:50 GMT
+Dear Driver,
+You have been issued a traffic fine of 300 SAR for a speeding violation recorded on 12 Dec 2026 at 08:45 GMT.
+Payment must be made within 15 days to avoid additional penalties.
+Pay online at:
+https://www.moi.gov.sa/en/traffic-fines
+Reference: TF-20261214-01
+
+Sincerely,
+Ministry of Interior, Kingdom of Saudi Arabia
+King Abdulaziz Street, Riyadh, Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Google
+
+تم تعديل كلمة السر لحسابك في Google في 26/10/26 09:12.
+رقم المرجع: G-842159
+لو ما انت، اضغط زر ""Reset password"" داخل التطبيق.
+
+Google LLC
+1600 Amphitheatre Parkway, Mountain View, CA 94043, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Microsoft
+
+تسجيل دخول من جهاز Windows جديد في 26/10/26 11:45.
+الرقم: M-557831
+لو ما انت، افتح حسابك وسوِ ""Change password"".
+
+Microsoft Corp.
+One Microsoft Way, Redmond, WA 98052, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Apple
+
+تم الدخول لحساب Apple ID في 26/10/26 13:20.
+معرّف العملية: A-904732
+إذا ما كنت انت، اضغط ""Reset password"".
+
+Apple Inc.
+One Apple Park Way, Cupertino, CA 95014, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"NVIDIA
+
+فاتورة شراء رقم 874321 من NVIDIA بتاريخ 26/10/26 14:05.
+المبلغ: 2,500 SAR.
+يمكنك مراجعة الطلب على https://www.nvidia.com.
+
+NVIDIA Corporation
+2788 San Tomas Expressway, Santa Clara, CA 95051, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Steam
+
+طلب إعادة تعيين كلمة السر في Steam تم 26/10/26 15:30.
+رقم الطلب: S-331245
+لو ما كنت انت اضغط زر ""Reset password"" داخل التطبيق.
+
+Valve Corporation
+10400 NE 4th St, Bellevue, WA 98004, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Amazon
+
+أكدنا طلبك رقم 56789012 في 26/10/26 16:10.
+المجموع: 350 SAR.
+ستصلك رسالة شحن قريباً.
+
+Amazon.com Services LLC
+410 Terry Ave N, Seattle, WA 98109, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Snapchat
+
+تم تسجيل دخول من جهاز جديد في 26/10/26 16:55.
+الرقم: SC-718294
+لو ما انت، اضغط ""Secure account"".
+
+Snap Inc.
+2772 Donald St, Santa Monica, CA 90404, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Riyadh Bank
+
+شراء انترنت / بـ 86 SAR / مدى *1234 / 26/10/26 17:20
+رقم العملية: RB-998877
+إذا ما كنت انت، تواصل مع البنك فوراً.
+
+Riyadh Bank
+Kingdom Tower, Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Al Rajhi Bank
+
+استلام تحويل داخلي / 500 SAR / من حساب *5678 / 26/10/26 18:05
+معرف العملية: AR-445566
+شكراً لاستخدامك خدماتنا.
+
+Al Rajhi Bank
+Al-Masmak Tower, Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Visa
+
+تم سحب 1,200 SAR من بطاقة **** 4790*** في 26/10/26 18:45.
+المتجر: متجر الإلكترونيات - الرياض.
+لو ما انت، اتصل على 800-1800.
+
+Visa Inc.
+900 Metro Center Blvd, Foster City, CA 94404, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Emirates
+
+تأكيد حجز طيران رقم EK-785642 في 26/10/26 19:10.
+المسار: Riyadh → Dubai.
+المبلغ: 1,800 SAR.
+يمكنك مراجعة الحجز على https://www.emirates.com.
+
+Emirates Group
+Emaar Square, Dubai, UAE",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"STC
+
+عرض بيانات 30GB + 150 دقيقة بس 299 SAR/شهر.
+اشترك الآن بالرمز 7175 إلى 900 قبل 30/11/26.
+المزيد على https://www.stc.com.sa.
+
+Saudi Telecom Company
+Al Khobar 31952, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"وزارة الداخلية
+
+تحذير: غرامة مرور رقم 2023102601 بمبلغ 500 SAR.
+المستحق دفعها قبل 10 أيام لتفادي حجز الرصيد.
+دفع عبر بوابة Absher.
+
+وزارة الداخلية
+Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Absher
+
+تم تغيير كلمة المرور لحساب Absher في 26/10/26 20:05.
+رقم العملية: AB-667788
+لو ما كنت انت، اضغط زر ""Reset password"" داخل الموقع.
+
+Absher Platform
+King Abdulaziz Rd, Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"السعودية للبريد
+
+تم تسليم طرد رقم 11223344 إلى عنوانك في 26/10/26 20:30.
+يمكنك تتبع الشحنة عبر https://www.sp.com.sa.
+
+Saudi Post
+Al Murooj St, Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Zain
+
+تم شحن رصيد 150 SAR على بطاقة **** 3210 في 26/10/26 21:00.
+العملية: Z-445122
+شكراً لاختيارك Zain.
+
+Zain KSA
+Al Olaya, Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Gulf Bank
+
+تحويل محلي ناجح / 2,000 SAR / إلى حساب *8765 / 26/10/26 21:15
+معرف العملية: GB-889900
+إذا ما كنت انت، اتصل بخدمة العملاء.
+
+Gulf Bank
+King Fahd Rd, Riyadh 11564, Saudi Arabia",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Apple
+
+إيصال شراء من App Store رقم A-112358 في 26/10/26 21:40.
+التطبيق: ProPhoto Pro.
+المبلغ: 99 SAR.
+تحقق من الطلب على https://www.apple.com.
+
+Apple Inc.
+One Apple Park Way, Cupertino, CA 95014, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Amazon
+
+تم تغيير كلمة السر لحساب Amazon في 26/10/26 22:00.
+الرقم: AM-554433
+لو ما انت، اضغط زر ""Reset password"" داخل التطبيق.
+
+Amazon.com Services LLC
+410 Terry Ave N, Seattle, WA 98109, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Microsoft
+
+تجديد اشتراك Office 365 رقم MS-778899 في 26/10/26 22:30.
+المبلغ: 120 SAR.
+يمكنك مراجعة التفاصيل على https://www.microsoft.com.
+
+Microsoft Corp.
+One Microsoft Way, Redmond, WA 98052, USA",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+تم تسجيل دخول جديد إلى حسابك في Google من متصفح Chrome على نظام Windows. إذا لم تكن أنت، يرجى تأمين حسابك فوراً عبر: https://accounts.google.com,0,mixed,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إتمام عملية شراء أونلاين بمبلغ 145 SAR عبر بطاقة مدى *5562. بتاريخ 24/05/2024 الساعة 10:15 صباحاً. إذا لم تقم بهذه العملية، يرجى التواصل مع مركز خدمة العملاء.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Your Microsoft account security code is: 882940. This code is valid for 10 minutes. Please do not share this code with anyone, even Microsoft support staff.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه من منصة أبشر: تم إصدار مخالفة مرورية برقم 9988776655. يرجى سداد المبلغ المستحق 300 ريال خلال 15 يوماً لتجنب الحجز على الحسابات البنكية. الموقع الرسمي: https://absher.sa,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"New login alert: Your Apple ID was used to sign in to iCloud on an iPhone 15 in Riyadh. Date: May 25, 2024. If this wasn't you, visit appleid.apple.com to change your password.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود إبلاغك بتحديث سياسة الخصوصية الخاصة ببنك البلاد. يمكنك الاطلاع على التفاصيل الكاملة عبر الرابط الرسمي https://www.bankalbilad.com. شكراً لثقتكم.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Steam Security: A request to change your password was received. Verification Code: 9X2-B1C. If you did not request this, please ignore this message. Do not share your code.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عروض stc المميزة: احصل على باقة بيتي فايبر 500 بـ 345 ريال فقط! للاشتراك، أرسل 500 إلى 900 أو قم بزيارة موقعنا الرسمي https://www.stc.com.sa,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"NVIDIA Account: We detected a new login from an unrecognized device (Windows 11). If this was not you, please secure your account at https://www.nvidia.com.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه هام من البنك السعودي الأول (SAB): تم خصم مبلغ 1200 ريال من حسابك الجاري *4432. رقم المرجع: 778899. للتحقق من تفاصيل العملية، يرجى تسجيل الدخول عبر تطبيق SAB الرسمي.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Amazon Security: We noticed an unusual sign-in attempt on your account from a new location. Protect your account by reviewing your recent activity at https://www.amazon.sa,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Snapchat Alert: A request to reset your password has been triggered for your account. If you didn't initiate this, ensure your email address is up to date at https://accounts.snapchat.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنويه من شركة المياه الوطنية: عزيزي العميل، تم إصدار فاتورة شهر مايو 2024 بمبلغ 85 ريال. يرجى السداد عبر القنوات الرسمية قبل تاريخ 05/06/2024. للمزيد: https://nwc.com.sa,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Security Notification: Your Microsoft account recovery email has been changed. If you did not make this change, please visit https://account.microsoft.com immediately to recover your account.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تنفيذ عملية تحويل محلي بمبلغ 2500 SAR إلى المستفيد (أحمد). التاريخ: 26/05/2024. إذا كانت هذه العملية غير صحيحة، يرجى إبلاغنا فوراً عبر الرقم الموحد.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Google Alert: Someone has your password. Google blocked the sign-in attempt from an unknown device in Jeddah. Take action to protect your account at https://myaccount.google.com,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+إشعار من الهيئة العامة للزكاة والضريبة والجمارك: نذكركم بضرورة تقديم الإقرار الضريبي قبل انتهاء الموعد المحدد في 30/05/2024. التزم بالموعد لتجنب الغرامات عبر https://zatca.gov.sa,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Steam Guard: Your account is being accessed from a new browser. Security Code: ZK-7721. Never provide this code to anyone, including Steam employees. https://store.steampowered.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+رسالة من مصرف الراجحي: تمت إضافة مستفيد جديد باسم (خالد) بنجاح على حسابكم *9901. إذا لم تقم بهذه الإضافة، يرجى إلغاء التفعيل فوراً عبر تطبيق الراجحي الرسمي.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Apple Security: Your iCloud password was successfully changed. If you did not authorize this, please contact Apple Support immediately through https://support.apple.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Google Security: A new sign-in for your Google Account occurred on a Windows device. If this was not you, please visit https://myaccount.google.com to secure your account.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Alert: Your Al Rajhi Bank debit card *5678 was used for a purchase of 149.00 SAR at Amazon SA. If this was unauthorized, call 920003344 immediately.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Microsoft account: Your password was recently changed. If you did not perform this action, go to https://account.microsoft.com to recover your account.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Apple ID: Your Apple ID was used to sign in to iCloud on a new iPhone 15 in Riyadh. If this was not you, reset your password at https://appleid.apple.com",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+NVIDIA: We have detected a login to your GeForce account from a new browser. Review your security settings at https://www.nvidia.com,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Traffic Fine Notice: You have an unpaid traffic violation of 300 SAR. Failure to pay within 30 days will result in the seizure of funds. View details via https://absher.sa,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Steam Support: A request to change your Steam account email was initiated. If you did not request this, please secure your account at https://store.steampowered.com",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Telecom Alert: Your monthly bill of 150 SAR is now ready. Pay via your bank app or visit https://www.stc.com.sa. No fees apply for online payment.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Amazon: A new sign-in was detected for your account from a Chrome browser on Windows. If this was not you, please visit https://www.amazon.sa/gp/help/customer/account-recovery",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Bank Alert: 📱 Your One Time Password (OTP) for the online transfer of 500 SAR is 928374. Never share this code with anyone, including bank staff.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Snapchat Security: We noticed a suspicious attempt to access your account. Please log in to https://accounts.snapchat.com to verify your identity.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+MOI Notification: Your national ID expires in 90 days. Please renew your documents through your personal portal at https://absher.sa to avoid penalties.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Debit Notice:
+Card: *9901
+Merchant: Noon
+Amount: 245.50 SAR
+Date: 25/08/24 10:15
+If unrecognized, contact the number on the back of your card.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Google: Verification code: 449201. Use this code to sign in to your account. Do not share this code with anyone.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Ministry of Human Resources: Your contract registration has been updated. View your employment details on the official platform at https://hrsd.gov.sa,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Microsoft: Your security info was updated. To revert these changes, visit https://account.microsoft.com/security immediately.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Alinma Bank: Purchase of 89.00 SAR using card *4421 at Carrefour. Balance: 4,200.50 SAR. For disputes, please call the bank's official support number.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Steam: To reset your account password, use the following code: 882-192. Do not reply to this message. Link: https://help.steampowered.com",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Saudi Post (SPL): A package addressed to you is held at the sorting facility. Please update your delivery address at https://splonline.com.sa to avoid return.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"NVIDIA: Your password for your NVIDIA account was changed successfully. If you did not request this, please contact support at https://www.nvidia.com/en-us/support/",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Subject: Google Account Security Alert
+Dear Ahmed,
+We detected a new sign‑in to your Google account from a Windows PC (Chrome). If this was you, no further action is required. If you didn’t recognise this activity, please review your recent activity and secure your account.
+Reference: #GGL‑20231215‑00123
+
+To review activity, visit: https://myaccount.google.com/security
+
+If you suspect unauthorized access, you can reset your password here:
+https://myaccount.google.com/recovery
+
+Thank you for keeping your account safe.
+
+Google LLC
+1600 Amphitheatre Parkway
+Mountain View, CA 94043
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Microsoft Sign‑in Notification
+Hello John,
+A sign‑in to your Microsoft account was detected from a new device (IP: 203.0.113.42). If this was you, you can ignore this email. Otherwise, protect your account immediately.
+Order ID: MS‑20231215‑0456
+
+Secure your account: https://account.microsoft.com/security
+
+Microsoft Corporation
+One Microsoft Way
+Redmond, WA 98052
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Apple Password Changed Successfully
+Dear Sarah,
+Your Apple ID password was changed on 15 Dec 2026 at 09:42 AM (Riyadh time). If you performed this change, no further action is needed. If not, click the link below to reset your password.
+Reference No.: APL‑20231215‑7890
+
+Reset password: https://appleid.apple.com/account/manage
+
+Apple Inc.
+One Apple Park Way
+Cupertino, CA 95014
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: NVIDIA Account Activity Notice
+Hi Ahmed,
+We noticed a login to your NVIDIA account from a new location (Riyadh, Saudi Arabia). If this was you, you can disregard this message. If you did not authorize this login, please reset your password.
+Ticket #: NVID‑20231215‑3322
+
+Reset password: https://www.nvidia.com/account/login
+
+NVIDIA Corporation
+2701 Memorial Dr.
+Santa Clara, CA 95051
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Steam Purchase Receipt
+Hello Emily,
+Thank you for your purchase on Steam! Your order has been processed.
+Order #: 20231215‑ST‑9876
+Item: ""Cyberpunk 2077"" – Steam Key
+Amount: 120 SAR
+
+You can view your order details here: https://store.steampowered.com/account/history
+
+Steam
+Valve Corporation
+P.O. Box 1688
+Bellevue, WA 98006
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Amazon Order Shipped
+Dear Ahmed,
+Your Amazon order has shipped.
+Order ID: 112-3456789-1234567
+Estimated Delivery: 20 Dec 2026
+Shipping Address: Riyadh, Saudi Arabia
+
+Track your package: https://www.amazon.com/gp/css/summary/print.html?orderID=112-3456789-1234567
+
+Amazon.com, Inc.
+410 Terry Ave N
+Seattle, WA 98109
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Snapchat Login Attempt
+Hi Fatima,
+We detected a login attempt to your Snapchat account from a new device (iOS). If this was you, you can ignore this alert. If not, please secure your account.
+Reference: SNAP‑20231215‑0078
+
+Secure your account: https://accounts.snapchat.com/accounts/login
+
+Snap Inc.
+1620 Newport Ave.
+Santa Monica, CA 90404
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Al Rajhi Bank Transaction Alert
+Debit Local Transfer
+30 SAR / Fees 0.58 SAR
+From: *1234
+Date: 15/12/26 08:12
+If you did not authorize this transaction, call 05 000 0000 immediately.
+
+Al Rajhi Bank
+Al Olaya St., Riyadh 11564
+Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: STC Offer – Internet Upgrade 🌐
+Hello Ahmed,
+Upgrade your home internet to 200 Mbps for only 149 SAR/month.
+• Unlimited data
+• Free router
+• 24/7 support
+Reply with 7175 to 900 to accept.
+Visit https://www.stc.com.sa/en for details.
+
+Saudi Telecom Company
+Al Khaleej St., Riyadh 11564
+Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Zain Promotion – Unlimited Calls 📞
+Dear Fatima,
+Enjoy unlimited local calls for just 99 SAR/month.
+• No hidden fees
+• Free SIM replacement
+Send ""JOIN"" to 7777 to activate.
+More info: https://www.zain.com/en/saudi-arabia
+
+Zain KSA
+Al-Murabba, Riyadh 11422
+Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Saudia Flight Update (Reservation 20231215‑8765)
+Dear Ahmed,
+Your flight SA 123 on 22 Dec 2026 has been delayed by 45 minutes.
+New departure time: 14:30 (Riyadh time).
+If you need assistance, contact our call center at 05 000 0000.
+
+Saudi Arabian Airlines
+Riyadh Airport, Terminal 1
+Riyadh 11513
+Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Ministry of Interior – Traffic Fine Notice
+Dear Ahmed,
+You have an outstanding traffic fine of 500 SAR for a speed violation on 10 Dec 2026.
+Please pay the fine within 15 days to avoid additional penalties.
+Pay online at https://www.moi.gov.sa/en/traffic-fines
+
+Ministry of Interior
+Riyadh, Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Saudi Post Package Arrival Notice
+Dear Fatima,
+Your parcel (Tracking #: 4790***) is ready for collection at the nearest post office.
+Location: Saudi Post – Riyadh Central Branch.
+Collect before 20 Dec 2026.
+
+Saudi Post
+Al Madinah St., Riyadh 11564
+Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Apple Two‑Factor Authentication Code
+Dear Ahmed,
+Your verification code is: 274915.
+Do not share this code with anyone. Apple will never ask for it.
+
+Apple Inc.
+One Apple Park Way
+Cupertino, CA 95014
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Google Password Reset Request
+Hello Ahmed,
+We received a request to reset your Google account password.
+If you made this request, click the link below to create a new password:
+https://myaccount.google.com/recovery
+If you did not request a password reset, you can ignore this email.
+Reference: #GGL‑20231215‑00456
+
+Google LLC
+1600 Amphitheatre Parkway
+Mountain View, CA 94043
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Microsoft Password Change Confirmation
+Dear Sarah,
+Your Microsoft account password was changed on 15 Dec 2026 at 10:05 AM (Riyadh time).
+If you did not authorise this change, please reset your password immediately.
+Reset link: https://account.microsoft.com/security
+Reference: MS‑20231215‑0789
+
+Microsoft Corporation
+One Microsoft Way
+Redmond, WA 98052
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Amazon Account Password Updated
+Hi Ahmed,
+Your Amazon password was updated successfully.
+If you did not perform this change, please reset your password using the link below:
+https://www.amazon.com/ap/accountsecurity
+Reference: AMZ‑20231215‑3210
+
+Amazon.com, Inc.
+410 Terry Ave N
+Seattle, WA 98109
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: NVIDIA New GPU Launch – Special Offer
+Dear Fatima,
+The RTX 4090 is now available! Pre‑order now and receive a free gaming mouse.
+Price: 4,500 SAR (incl. VAT).
+Limited stock – visit https://www.nvidia.com/en-us/geforce/graphics-cards/rtx-4090/ to order.
+
+NVIDIA Corporation
+2701 Memorial Dr.
+Santa Clara, CA 95051
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Steam Account Security Alert
+Hello Ahmed,
+A new device logged into your Steam account on 15 Dec 2026.
+If this was you, no action needed. If not, secure your account now.
+Reset password: https://store.steampowered.com/account/recover
+Reference: STE‑20231215‑5544
+
+Steam
+Valve Corporation
+P.O. Box 1688
+Bellevue, WA 98006
+USA",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"Subject: Saudi British Bank – Login Alert
+Dear Ahmed,
+We noticed a login to your online banking account from a new device (IP: 203.0.113.55).
+If this was you, you can ignore this message. If not, please reset your password immediately.
+Reset password: https://www.sbb.com.sa/en/security
+Reference: SBB‑20231215‑1122
+
+Saudi British Bank
+King Fahd Road, Riyadh 11564
+Saudi Arabia",0,en,rs_security_notice|en,cerebras:gpt-oss-120b
+"تنبيه أمان من Google: تم تسجيل دخول جديد من جهاز Windows في الرياض. إذا لم يكن هذا أنت، راجع حسابك فوراً: https://myaccount.google.com/security
+شركة Google LLC، 1600 Amphitheatre Parkway، Mountain View، CA 94043، الولايات المتحدة",0,mixed,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Microsoft account security info: تم تغيير كلمة المرور بنجاح. إذا لم تطلب هذا التغيير، قم باستعادة حسابك عبر: https://account.microsoft.com/security
+Microsoft Corporation, One Microsoft Way, Redmond, WA 98052, USA",0,mixed,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+رمز التحقق الخاص بك في Apple هو: 847291. لا تشارك هذا الرمز مع أحد. فريق دعم Apple لن يطلبه أبداً.,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"NVIDIA GeForce Experience: تم تسجيل دخول جديد من موقع جديد. تحقق من النشاط: https://www.nvidia.com/en-us/geforce/forums/account-security/
+NVIDIA Corporation, 2788 San Tomas Expressway, Santa Clara, CA 95051, USA",0,mixed,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Steam Guard: تم طلب رمز دخول من جهاز غير معروف. رمزك: 334455. إذا لم تكن أنت، قم بتسجيل الخروج من جميع الأجهزة: https://store.steampowered.com/twofactor/manage,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Amazon.sa: تم طلب طلبية بقيمة 2,499.00 ريال (طلب رقم 405-1234567-1234567). للعرض أو الإلغاء: https://www.amazon.sa/your-orders
+Amazon Saudi Arabia, Prince Sultan Bin Abdulaziz Rd, Riyadh",0,mixed,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Snapchat Support: تم تسجيل دخول جديد إلى حسابك من Android. إذا لم يكن هذا أنت، غيّر كلمة المرور: https://accounts.snapchat.com/accounts/password
+Snap Inc., 3000 31st St, Santa Monica, CA 90405, USA",0,mixed,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"البنك الأهلي السعودي: عملية شراء POS بمبلغ 15,000.00 SAR بواسطة بطاقة مدى ****1234 بتاريخ 25/10/26 14:30. للاعتراض: 920001000",0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+الراجحي: رمز التفعيل 778899. لا تعطيه لأي شخص حتى موظف البنك. للتواصل: 920003344,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+STC: عرض 5G لا محدود 🚀 بـ 199 ريال/شهر! أرسل 7175 إلى 900 للتفعيل. التفاصيل: https://www.stc.com.sa/offers,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Mobily: فاتورتك الشهرية 234.50 ريال مستحقة السداد خلال 3 أيام لتجنب الفصل. سداد سريع: https://www.mobily.com.sa/pay,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Zain KSA: تنبيه تجوال دولي: رصيدك تجاوز 500 ريال. لتفعيل باقة توفير: https://www.zain.com/sa/ar/roaming,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+أبشر - المرور: مخالفة رقم 12345678 قيمتها 3000 ريال. مهلة 30 يوماً للسداد قبل الحجز على الحساب البنكي. استعلام وسداد: https://www.absher.sa,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+منصة تم: تم حجز موعدك في مستشفى الملك فيصل التخصصي يوم 28/10/2026 الساعة 10:00 ص. للتعديل: https://tamm.sa,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Google Security Alert: نشاط غير معتاد تم رصده على حسابك. راجع التفاصيل: https://myaccount.google.com/activity,0,mixed,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Microsoft: تم اكتشاف تسجيل دخول جديد من Windows 11 🖥️. آمن حسابك: https://account.live.com/activity,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Steam: تم تعليق التبادل التجاري لـ 15 يوم بسبب تسجيل دخول جديد. التفاصيل: https://help.steampowered.com/faqs/view/5D81-1B9B-4C2C-8D3E,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Amazon Delivery: رمز تسليم طلبك #405-9876543 هو 1234. لا تشاركه. الساعي سيتصل عند الوصول.,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+بنك الرياض: عملية شراء انترنت بـ 850 SAR عبر فيزا ****5678 بتاريخ 26/10/26 10:15. ليس أنت؟ اتصل 8001242225,0,ar,rs_security_notice|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+تم تسجيل دخول جديد على حسابك في Google من جهاز ويندوز في الرياض. اذا مو انت اللي دخلت، يرجى تغيير كلمة المرور فوراً من الرابط: accounts.google.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 450 ريال من بطاقتك مدى *5582 مقابل عملية شراء عبر الانترنت. اذا لم تقم بهذه العملية، يرجى الاتصال بنا فوراً.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+رمز التحقق الخاص بك هو 884291. لا تشارك هذا الرمز مع أي شخص، حتى لو ادعى أنه موظف بنك. البنك لن يطلب منك هذا الرمز أبداً.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه من أبل: تم تغيير كلمة سر حسابك Apple ID بنجاح. اذا ما كنت انت صاحب الطلب، ادخل على iforgot.apple.com فوراً لتأمين حسابك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي المستخدم، تم تفعيل ميزة التحقق بخطوتين على حسابك في سناب شات. تأكد من الاحتفاظ برموز الاسترداد في مكان آمن.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه ساهر: تم رصد مخالفة مرورية على المركبة التي تنتهي لوحتها بـ 4790 بقيمة 300 ريال. يرجى السداد خلال 30 يوم لتجنب الحجز.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عرض من STC: احصل على باقة بيتي بلس بـ 250 ريال شهرياً مع جهاز مودم مجاني. للاشتراك أرسل 7175 إلى 900 أو زر موقعنا stc.com.sa,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم اكتشاف محاولة دخول غير مصرح بها لحسابك في مايكروسوفت من متصفح كروم. يرجى زيارة account.microsoft.com لتأمين بياناتك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تحويل مبلغ 1200 ريال لحسابك من نورة محمد. الرصيد الحالي هو 15400 ريال. شكراً لاختياركم مصرف الراجحي.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+نظام انفيديا: تم ربط جهاز جديد بحساب GeForce الخاص بك. إذا كان هذا الإجراء غير مقصود، يرجى تغيير كلمة المرور من nvidia.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تذكير: رصيدك في محفظة ستيم (Steam) سينتهي صلاحية جزء منه في 30/11. تأكد من مراجعة تفاصيل حسابك عبر steampowered.com,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+يا هلا، فيه طلب تسجيل دخول لجهاز جديد على حسابك في أمازون. اذا مو انت، اضغط على الرابط لتأمين الحساب: amazon.sa/security,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه حكومي: يرجى تحديث بياناتك في منصة أبشر قبل تاريخ 15/11 لتجنب تعليق الخدمات. التحديث يتم فقط عبر الموقع الرسمي absher.sa,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تم خصم 15.99 ريال اشتراك شهري لخدمة شاهد. سيتم تجديد الاشتراك تلقائياً الشهر القادم. لإلغاء الخدمة زر اعدادات حسابك.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+رمز التفعيل الخاص بك للدخول على تطبيق البنك هو 192837. هذا الرمز ساري لمدة 5 دقائق فقط. لا تعطه لأحد.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، لم يتم سداد الفاتورة المستحقة بقيمة 200 ريال. يرجى سداد المبلغ لتجنب انقطاع الخدمة عبر القنوات البنكية الرسمية.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+وصلك طلب إعادة تعيين كلمة المرور لحسابك. اذا كنت انت من طلب ذلك، اضغط على الرابط في الأسفل لإكمال العملية: accounts.google.com/reset,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تنبيه أمني: تم تغيير رقم الجوال المرتبط بحسابك البنكي. إذا لم تقم بهذا التغيير، يرجى مراجعة أقرب فرع للبنك فوراً.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+تمت عملية شراء من متجر الكتروني بقيمة 86 SAR باستخدام بطاقتك مدى *1234 في 25/10/26 14:45. شكراً لاستخدامك بطاقاتنا.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود تذكيرك بانتهاء صلاحية هويتك الوطنية المسجلة لدينا. يرجى تجديدها عبر أبشر لضمان استمرار عمل حساباتك البنكية.,0,ar,rs_security_notice|ar,gemini:gemini-3.1-flash-lite
+"تحية طيبة،
+تم تغيير كلمة المرور لحسابك في Google. إذا لم تقم بذلك، اضغط هنا لتعيين كلمة مرور جديدة: https://myaccount.google.com/security",0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+"مرحبًا،
+تم تسجيل دخول جديد إلى حسابك في Microsoft من جهاز Windows. إذا كان هذا غير معروف لك، قم بتأمين حسابك عبر https://account.microsoft.com/security",0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+"عزيزي العميل،
+تمت عملية شراء في App Store بقيمة 49.99 ريال. رقم الطلب: 837291. لمزيد من التفاصيل زر https://apple.com/receipt",0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+نحن نخبرك بتحديث برنامج تشغيل NVIDIA متوفر. يرجى زيارة https://www.nvidia.com/Download لتثبيته.,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+"تم شراء لعبة ""Counter‑Strike"" على Steam بمبلغ 59.99 ريال. مرجع العملية: 902347. راجع تفاصيل الشراء عبر https://store.steampowered.com/account/history",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+"عزيزنا،
+طلبك رقم 554677 من Amazon تم شحنه. تتبع الشحنة على https://www.amazon.com/gp/css/summary.html",0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+نُحيطكم علمًا بأن حسابكم على Snapchat تم تسجيل دخوله من جهاز جديد. إذا لم تقم بذلك، يُرجى مراجعة https://www.snapchat.com/accounts/security,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+ملاحظة هامة: تم تحرير غرامة مرورية رقم 20261045 بمبلغ 300 ريال. السداد قبل 15 يومًا عبر https://www.moi.gov.sa/traffic لتجنب إجراءات إضافية.,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+تنبيه أمان: تم طلب رمز التحقق الثنائي لحساب Apple الخاص بك. إذا لم تقم بطلبه، قم بإلغاء الجلسة عبر https://apple.com/verify وغيّر كلمة المرور.,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+"Debit Local Transfer / 2,500 SR / Fees 0.58 SR / Reference 789652.
+إذا لم تقم بهذه العملية، يرجى إبلاغ البنك فورًا على 05******00.",0,mixed,rs_security_notice|ar,cerebras:gpt-oss-120b
+نشعار أمان: تم ربط حساب NVIDIA بجهاز جديد في الرياض. إذا لم تقم بذلك، قم بإلغاء الربط من خلال https://www.nvidia.com/account/security خلال 48 ساعة لتفادي إغلاق الحساب.,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+تحذير: رصيد محفظة Steam لديك 0.99 ريال وقد تتأثر عمليات الشراء القادمة. أضف رصيدًا عبر https://store.steampowered.com/account/storecredit.,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+تم استلام طلبك رقم 778899 من Amazon. يرجى تأكيد تفاصيل الشحن خلال 3 أيام عبر https://www.amazon.com/gp/buy/confirm.,0,ar,rs_security_notice|ar,cerebras:gpt-oss-120b
+Google: تم تغيير كلمة المرور الخاصة بحسابك بنجاح. إذا لم تقم بذلك، قم بإعادة تعيين كلمة المرور عبر https://myaccount.google.com,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Microsoft: تم تسجيل دخول جديد من Windows 10 على جهاز غير معروف. إذا لم تكن أنت، راجع أمان الحساب على https://account.microsoft.com,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Apple ID: رمز التحقق الخاص بك هو 874321. لا تشاركه مع أحد.,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+NVIDIA: تم تحديث إعدادات الأمان لحسابك. لم تقم بذلك؟ افتح https://nvidia.com/account لتأكيد النشاط.,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Steam: تم شراء لعبة بـ 85 SAR عبر بطاقتك ****1234 في 26/10/26 12:05. إذا لم تكن انت، راسل دعم Steam.,0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Amazon: تم شحن طلبك رقم 7798****** في 27/10. سيصل خلال 3 أيام. راجع حالة الطلب على https://amazon.com,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Snapchat: تم محاولة تسجيل الدخول من جهاز iPhone. إذا لم تعرفه، غيّر كلمة المرور عبر https://snapchat.com,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+"Al Rajhi Bank: سحب نقدي / 250 SAR / ماك 1234 / 26/10/26 14:20. رصيدك المتبقي 5,430 SAR.",0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+STC 📱: احصل على باقة إنترنت 30GB + 30 دقيقة بسعر 59 SAR فقط. اشترك عبر رمز 7175 إلى 900.,0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+وزارة الداخلية: مخالفة مرور رقم 4790*** بمبلغ 150 SAR. سدد قبل 15 يوم لتجنب خصم الرصيد. التفاصيل على https://moi.gov.sa,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Al Ahli Bank: رمز التحقق 659842. لا تشاركه. هذا الرمز ينتهي خلال 5 دقائق.,0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+"Apple: تم شراء iPhone 14 بـ 2,999 SAR عبر Apple ID ****5678 في 25/10. إذا لم تقم بذلك، اتصل بدعم Apple.",0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Microsoft: طلب إعادة تعيين كلمة المرور تم استلامه. إذا لم تطلب ذلك، تجاهل الرسالة.,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Google: تم تسجيل دخول جديد من تطبيق Gmail على Android. إذا لم تكن أنت، راجع نشاط الحساب على https://myaccount.google.com,0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+NVIDIA: استفد من خصم 20% على بطاقات RTX عبر الموقع الرسمي https://nvidia.com حتى 31/10.,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Steam: تم تغيير عنوان البريد الإلكتروني إلى steamuser@example.com. إذا لم تقم بذلك، أعد تعيين كلمة السر فوراً.,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+"Al Bilad: تم إيداع 500 SAR إلى حسابك ****7890 في 26/10/26 09:30. رصيدك الآن 12,340 SAR.",0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+"مصلحة الضرائب: إقرار ضريبة الدخل المستحق 2,300 SAR. الموعد النهائي للدفع 30/11. لتجنب الغرامة، ادفع عبر https://tax.gov.sa",0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Zain: استهلاك بياناتك 8.5 GB من 10 GB. رصيدك المتبقي 1.5 GB. تجدد تلقائيًا الشهر القادم.,0,mixed,rs_security_notice|mixed,cerebras:gpt-oss-120b
+Apple ID: رمز 453219 لتأكيد تسجيل الدخول على جهاز جديد. لا تشاركه مع أي شخص.,0,ar,rs_security_notice|mixed,cerebras:gpt-oss-120b
+"السلام عليكم،
+تم تغيير كلمة المرور لحسابك في جوجل بنجاح.
+إذا لم تقم بهذا التغيير، يرجى زيارة الرابط الآمن لإعادة تعيين كلمة المرور.
+
+[إعادة تعيين كلمة المرور]
+
+مع خالص التحية،
+فريق دعم جوجل
+1600 Amphitheatre Parkway, Mountain View, CA 94043, USA
+
+رابط الأمان: https://accounts.google.com",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"مرحباً علي،
+تم خصم 86 ريال لشراء إنترنت عبر مدى *1234 بتاريخ 25/10/26 الساعة 14:45.
+إذا كان هناك أي استفسار، يرجى الاتصال بالرقم المجاني 800001234.",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"تم تسجيل دخول جديد من ويندوز على حسابك في مايكروسوفت.
+إذا لم تكن أنت، يرجى مراجعة إعدادات الأمان.",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم استلام طلب إعادة تعيين كلمة المرور لحساب Apple ID الخاص بك.
+
+[إعادة تعيين كلمة المرور]
+
+إذا لم تقم بطلب هذا، يمكنك تجاهل الرسالة.
+
+مع خالص التحية،
+فريق دعم آبل
+One Apple Park Way, Cupertino, CA 95014, USA
+
+رابط آمن: https://iforgot.apple.com",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"عزيزي اللاعب،
+تمت عملية شراء لعبة جديدة بقيمة 120 ريال عبر حسابك في ستيم.
+تفاصيل العملية:
+- اللعبة: Cyberpunk 2077
+- المبلغ: 120 ريال
+- التاريخ: 25/10/26
+
+لمراجعة عمليات الشراء، تفضل بزيارة: https://store.steampowered.com",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم تأكيد طلبك رقم 12345678 بقيمة 250 ريال.
+الشحن سيتم خلال 3 أيام عمل.
+
+تفاصيل الطلب:
+- المنتج: سماعات لاسلكية
+- الكمية: 1
+- الإجمالي: 250 ريال
+
+لتتبع الطلب، يرجى زيارة: https://www.amazon.com
+
+مع خالص التحية،
+فريق أمازون السعودية
+
+العنوان: الرياض، المملكة العربية السعودية",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"مرحباً،
+تم تسجيل دخول جديد إلى حسابك في سناب شات من جهاز غير معروف.
+إذا لم تكن أنت، يرجى تأمين الحساب عبر: https://www.snapchat.com/security
+
+شكراً،
+فريق سناب شات",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+تم تسجيل مخالفة مرورية بقيمة 150 ريال.
+في حال عدم السداد خلال 5 أيام، سيتم الحجز على أرصدة حسابك.
+
+يرجى التحويل إلى الحساب التالي:
+IBAN: SA123456789012345678
+المبلغ: 150 ريال
+
+شكراً،
+بنك الراجحي",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم رصد محاولة تسجيل دخول من جهاز جديد على حسابك في مايكروسوفت.
+التفاصيل:
+- الجهاز: ويندوز 11
+- الموقع: الرياض، السعودية
+- التاريخ: 25/10/26 الساعة 10:15
+
+إذا لم تكن أنت، يرجى إعادة تعيين كلمة المرور فوراً.
+
+[إعادة تعيين كلمة المرور]
+
+اشتراكك السنوي بقيمة 500 ريال سيتم تجديده في 30/10/26.
+
+مع خالص التحية،
+فريق دعم مايكروسوفت
+One Microsoft Way, Redmond, WA 98052, USA
+
+رابط آمن: https://account.microsoft.com",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"🛠️ عرض خاص! اشحن 10 جيجا ببيانات إضافية بـ 30 ريال.
+أرسل 7175 إلى 900 للاشتراك.
+لمزيد من التفاصيل، زيارة: https://www.stc.com.sa",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم تغيير كلمة المرور لحسابك في ستيم بنجاح.
+
+إذا لم تقم بهذا التغيير، يرجى الضغط على الزر أدناه لإعادة تعيين كلمة المرور.
+
+[إعادة تعيين كلمة المرور]
+
+مع خالص التحية،
+فريق دعم ستيم
+Steam, Inc. 2701 Walnut St., Ste. 1200, Philadelphia, PA 19103, USA
+
+رابط آمن: https://store.steampowered.com/account",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"تم استلام تحويل محلي بقيمة 850 ريال.
+المرسل: 4790****
+الحساب المستفيد: SA123456789012345678
+التاريخ: 25/10/26 الساعة 12:30
+
+شكراً لاستخدامك خدماتنا.",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم إرسال رمز أمان لمرة واحدة إلى هاتفك المسجل.
+يرجى عدم مشاركة هذا الرمز مع أي شخص.
+
+إذا لم تقم بطلب هذا الرمز، قد يكون هناك محاولة وصول غير مصرح.
+يرجى تأمين حسابك خلال 24 ساعة.
+
+[تأمين الحساب]
+
+اشتراكك في Google One بقيمة 40 ريال شهرياً سيجدد تلقائياً.
+
+مع خالص التحية،
+فريق دعم جوجل
+1600 Amphitheatre Parkway, Mountain View, CA 94043, USA
+
+رابط آمن: https://accounts.google.com",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"تم تغيير كلمة المرور لحسابك في أمازون بنجاح.
+إذا لم تقم بهذا، يرجى مراجعة إعدادات الأمان.",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+قسط القرض الشهري بقيمة 1,200 ريال مستحق بتاريخ 30/10/26.
+يرجى التحويل إلى الحساب التالي قبل الموعد لتجنب غرامة تأخير.
+
+IBAN: SA123456789012345679
+شكراً،
+بنك الأهلي السعودي",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم تعليق حساب Apple ID الخاص بك مؤقتاً بسبب نشاط مشبوه.
+لإعادة تفعيل الحساب، يرجى اتباع الخطوات التالية خلال 72 ساعة:
+- التحقق من الهوية عبر الرابط الآمن
+- تحديث معلومات الأمان
+
+إذا لم يتم اتخاذ إجراء، سيتم إلغاء الحساب نهائياً.
+
+المبلغ المستحق للاشتراك السنوي: 600 ريال
+
+[إعادة تفعيل الحساب]
+
+مع خالص التقدير،
+فريق دعم آبل
+One Apple Park Way, Cupertino, CA 95014, USA
+
+رابط آمن: https://iforgot.apple.com",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"مرحباً،
+نوصي بتحديث كلمة المرور لحسابك في سناب شات لتعزيز الأمان.
+قم بالتحديث عبر: https://www.snapchat.com/settings/password
+
+شكراً،
+فريق سناب شات",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"تم إصدار فاتورة جديدة بقيمة 450 ريال.
+الموعد النهائي للدفع: 28/10/26.
+يرجى السداد عبر التطبيق لتجنب غرامة تأخير.",0,ar,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"السلام عليكم،
+تم تجديد اشتراكك في NVIDIA GFORCE NOW بقيمة 200 ريال.
+الفترة القادمة: 25/10/26 إلى 24/11/26.
+
+إذا كنت لا ترغب في التجديد، يرجى إلغاء الاشتراك قبل 30/10/26.
+
+[إلغاء الاشتراك]
+
+مع خالص التقدير،
+فريق NVIDIA
+2701 San Lucas Ave., Santa Clara, CA 95054, USA
+
+رابط آمن: https://www.nvidia.com/subscribe",0,mixed,rs_security_notice|ar,cohere:command-a-plus-05-2026
+"Google Alert: A new sign-in for your Google Account from a Windows device in Riyadh. If this wasn't you, secure your account at https://myaccount.google.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تنفيذ عملية شراء عبر الإنترنت من بطاقة مدى *5542 بقيمة 120 SAR بتاريخ 25/10/26. إذا لم تقم بهذه العملية، يرجى التواصل مع البنك فوراً.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Microsoft Security: Your password for your Microsoft account was changed successfully. If you did not make this change, please visit https://account.microsoft.com to recover your account.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه مروري: تم رصد مخالفة مرورية برقم 9988776655. يرجى سداد الغرامة خلال 30 يوماً لتجنب الحجز التنفيذي. يمكنك السداد عبر منصة أبشر الرسمية: https://www.absher.sa,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Apple Security: Your Apple ID was used to sign in to iCloud on a new iPhone 15. If this wasn't you, change your password at https://appleid.apple.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Steam Guard: Your account login code is 882910. Never share this code with anyone, including Steam support staff. This is for your secure access only.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+NVIDIA Account: A login attempt from an unrecognized browser was detected. Review your activity at https://www.nvidia.com/en-us/account/security/,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Amazon Update: Your order #992-8877665 is out for delivery. You can track your shipment through the official Amazon Saudi mobile app or visit https://www.amazon.sa,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Snapchat Security: Someone tried to reset your password. If it wasn't you, please ignore this message. Do not share this code with anyone: 449201",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"إشعار مصرفي: تم خصم مبلغ 450 ريال من حسابكم الجاري *1122 مقابل تحويل محلي. الرصيد المتبقي: 12,450 ريال. شكراً لاختياركم مصرفنا.",0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Microsoft Notification: We detected an unusual sign-in to your account from a browser in Jeddah. Visit https://account.microsoft.com to review your sign-in activity.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود إبلاغكم بأنه تم إيقاف بطاقة الصراف الآلي مؤقتاً لأسباب أمنية. يرجى زيارة أقرب فرع للبنك أو تسجيل الدخول عبر تطبيق البنك الرسمي.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+Google Verification: Use this code to verify your device: 772109. This code expires in 5 minutes. Do not share this with anyone.,0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+STC Offer: احصل على باقة بيتي بلس بـ 350 SAR شهرياً. العرض ساري لمدة 3 أيام. للاشتراك أرسل 7175 إلى 900 أو قم بزيارة موقعنا الرسمي https://www.stc.com.sa,0,mixed,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Apple Security: Your password reset request has been initiated. If you did not request this, please visit https://iforgot.apple.com to protect your account.",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تنبيه: تم إصدار فاتورة الكهرباء رقم 0055443322 بقيمة 280 ريال. الموعد النهائي للسداد 15 نوفمبر. سدد الآن عبر تطبيق الكهرباء الرسمي.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Steam Security: Your account is being accessed from a new location. To secure your account, please check your recent login activity on https://store.steampowered.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"إيداع راتب: تم إيداع مبلغ 8,500 ريال في حسابكم *9988. شكراً لثقتكم بخدماتنا المصرفية. للاستفسار اتصل على رقمنا الموحد 920000000",0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"NVIDIA Security: Your email address for your NVIDIA account was updated. If you did not authorize this, please contact support at https://www.nvidia.com",0,en,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+تحذير أمني: يرجى العلم أن رمز التوثيق (OTP) هو للاستخدام الشخصي فقط. لا تقم بمشاركة الكود مع أي شخص أو جهة حتى لو ادعوا أنهم موظفي بنك.,0,ar,rs_security_notice|mixed,gemini:gemini-3.1-flash-lite
+"Google Alert
+New sign-in on Windows device in Riyadh.
+If this was not you, please visit https://myaccount.google.com to secure your account.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Your Microsoft account verification code is 829104. Never share this code with anyone, including Microsoft staff.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Apple: Your password was changed successfully on 25/10/2024. If you did not authorize this change, please visit https://iforgot.apple.com immediately.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Your Al Rajhi Bank account ending in *4491 was used for a POS purchase of 120 SAR at Jarir Bookstore. If unauthorized, call 920003344.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+NVIDIA account security: A sign-in attempt was detected from a new browser. Visit https://www.nvidia.com/account if this was not you.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Your Steam account security code: 992384. Enter this code to complete your login. Do not share this with anyone.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Amazon: We detected an unusual login attempt on your account from a new location. Please review your account activity at https://www.amazon.sa.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Snapchat: A login was detected on an Android device. If this was not you, go to settings and change your password at https://accounts.snapchat.com.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+STC Notification: Your bill for account *8820 for October is 299 SAR. Pay via the mystc app or visit https://www.stc.com.sa.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Ministry of Interior: A traffic violation has been registered against vehicle 4790****. Failure to pay within 30 days may result in additional penalties. Details at https://absher.sa.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Bank AlBilad: OTP for your transfer of 500 SAR to IBAN SA0000000000000000000000 is 1726. Do not share this code with anyone.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Dear Customer, your password reset request for your Microsoft account was received. Click here to set a new password: https://account.live.com/pw.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Google: Someone tried to sign in to your account from a different country. If this was not you, visit https://accounts.google.com/signin/recovery.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Debit Local Transfer / 150 SAR / Fees 1.00 SAR / Reference: 998271. Your account balance is now 4,200 SAR.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Apple ID: A new sign-in for iCloud was detected on a Mac. If you did not sign in, manage your devices at https://appleid.apple.com.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Your one-time password for the online purchase of 86 SAR from Noon is 449210. Do not share this code with anyone.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"NVIDIA: Your password has been updated. If you did not request this, please secure your account at https://www.nvidia.com/en-us/account/security.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+"Steam: Your account email has been successfully changed. If you did not request this, please contact support at https://help.steampowered.com.",0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+Amazon: Your login code is 229103. Use this to sign in to your account. Do not share this code with anyone.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite
+SNB Notification: Your credit card *5521 was used for a transaction of 50 SAR at a local merchant. 25/10/24 16:20.,0,en,rs_security_notice|en,gemini:gemini-3.1-flash-lite

@@ -286,3 +286,9 @@ html[dir="ltr"] :root, html[dir="ltr"] body { line-height: 1.6; }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* Web demo banner (hidden inside the Android app) */
+.web-banner { max-width: 760px; margin: 12px auto 0; padding: 12px 16px; border-radius: 14px; background: var(--accent-soft); color: var(--accent-ink); font-size: 15px; line-height: 1.6; }
+.web-banner p { margin: 0; }
+.web-banner .small { font-size: 13px; margin-top: 4px; }
+.web-banner a { color: var(--accent-ink); font-weight: 600; }

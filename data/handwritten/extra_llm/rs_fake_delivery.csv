@@ -1,0 +1,1368 @@
+text,label,lang,category,source
+"Subject: Your Aramex shipment is on hold
+Dear Customer, your parcel #SA99012 is held at our facility due to an incomplete delivery address. Please update your details to schedule redelivery: https://aramex-track.info/update-address. Failure to do so within 24 hours will result in return to sender.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SPL Delivery Fee Notification
+Hello, your package from SPL (Saudi Post) is awaiting arrival. A customs fee of 5.75 SAR is required to proceed. Please complete payment via: https://spl-sa.top/pay-shipping. Package will be released immediately after payment.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: DHL Shipment Update
+Dear recipient, your DHL package is pending delivery. There is an outstanding balance of 12 SAR for final transit. Please pay via our secure portal: https://dhl-sa.delivery-ship.top/payment. Do not reply to this email.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: Action Required: Aramex
+Good day, your Aramex shipment is currently at the local branch. We require confirmation of your address to avoid shipment return. Click here to confirm: https://aramex-reschedule.xyz/verify-address. Deadline: 27/05/2024 10:00 AM.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SPL Customs clearance
+Dear customer, your order #88472 is being processed. An unpaid customs duty of 9.50 ريال is due. Please settle this amount at https://spl-post.info/payment to ensure delivery by 28/05/2024.",1,mixed,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SMSA Shipment Status
+Hello, your parcel is ready for dispatch but requires address verification. Please visit https://smsa-update.info/address-update to prevent the shipment from being returned to the warehouse.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: DHL Tracking Notice
+Dear user, your shipment has arrived in Riyadh. A processing fee of 15 SAR is mandatory for local delivery. Complete the payment here to finalize: https://dhl-express.sa.top/checkout.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: Aramex - Final Reminder
+Dear Customer, your shipment is being held for the last time. If no address confirmation is received, it will be discarded. Update now: https://aramex-ksa.top/address-check.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SPL Urgent Notice
+Dear resident, your post delivery was unsuccessful due to incorrect house number. Please update your address for redelivery: https://spl-service.info/verify-location. Request must be made within 48 hours.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SMSA Courier
+Hello, your SMSA delivery is ready. Please pay the customs duty of 4 SAR at https://smsa-parcel.top/fee-payment to schedule your delivery time.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: DHL Customs Duty
+Dear client, your DHL package is currently at customs. Please settle the clearance fee of 22 SAR at https://dhl-sa.track-parcel.xyz/duty to avoid further delays.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: Aramex Verification
+Dear customer, to confirm your delivery address for shipment #11204, please access: https://aramex-verify.info/login. Please ensure this is completed by 29/05/2024.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SPL Parcel Update
+Hello, your delivery is held. Please pay the 3.50 SAR redelivery fee at https://spl-delivery.sa.cc/pay to receive your items.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SMSA Express Pending
+Dear recipient, your SMSA shipment is waiting at our Riyadh hub. To release your package, please verify your details here: https://smsa-track.info/confirm.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: DHL Urgent Delivery
+Dear client, your package is pending. Please complete the address verification at https://dhl-ksa.delivery.info/update to receive it tomorrow.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: Aramex Shipment Info
+Hello, we could not deliver your parcel. Please pay the small re-delivery fee of 5 SAR here: https://aramex-delivery.sa.top/pay-fee.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SPL Status Update
+Dear user, your SPL package #5543 is ready. Verify your address details at https://spl-track.sa.cc/update to ensure delivery.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: SMSA Duty Payment
+Dear client, your SMSA shipment requires a customs payment of 7 SAR. Visit https://smsa-service.xyz/pay-customs to finalize your delivery.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+"Subject: DHL Courier Alert
+Hello, your delivery is on hold. Please update your current residential address at https://dhl-verify.sa.info/address-correction to proceed.",1,en,rs_fake_delivery|en,gemini:gemini-3.1-flash-lite
+تم تعليق شحنة SMSA الخاصة بك بسبب عدم اكتمال رقم المبنى. يرجى دفع رسوم التوصيل المتبقية ٥ ريال عبر الرابط: https://smsa-ksa.cc,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+DHL: شحنتك وصلت الرياض بس ناقصها رقم جوال. ادفع ٣ ريال رسوم معالجة عشان تطلع من الجمارك: https://dhl-sa.top/track,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+مرحبا، تم اختيار رقمك للفوز بجائزة ٥٠٠٠ ريال من مسابقة الشتاء. عشان تستلم الجايزة كلمنا واتس اب على الرقم: 0500000000,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه من البنك: تم ايقاف بطاقتك الائتمانية بسبب نشاط مشبوه. يرجى الدخول للرابط لتفعيل البطاقة والا سيتم الغاء حسابك نهائياً: https://bank-ksa-update.cc,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+يا هلا، شحنتك من سبل واقفة بالجمارك. ناقص بياناتك. ادخل الرابط وسدد ٨ ريال رسوم تخليص عشان توصلك اليوم: https://spl-post.xyz,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عفواً، بيانات الشحنة عندك ناقصة. شركة ارامكس تطلب تحديث الموقع عشان نقدر نوصلها لك. الرابط: https://aramex-verify.net,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة دخول لحسابك في ابشر من جهاز جديد. اذا مو انت اللي تحاول تدخل، فعل الحماية من الرابط: https://absher-verify.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ايقاف شحنتك في مستودع سمسا. يرجى دفع رسوم الشحن (٦ ريال) عبر الرابط المرفق لتجنب غرامة التأخير: https://smsa-shipping.cc,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+وصلتك رسالة نصية فيها كود؟ عطني اياه الحين لان حسابي مقفل وابي افتحه ضروري الله يخليك,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+DHL Express: Shipment #88219 is pending. Please pay the remaining duty fee of 12 SAR to schedule your final delivery: https://dhl-ksa.info,1,en,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، عندك شحنة من سبل بس ناقص رقم الشقة. اضغط الرابط وحدث بياناتك عشان ما تروح عليك الشحنه: https://spl-sa.top,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد لحسابك البنكي. اذا لم تقم بذلك، يرجى الاتصال بنا فوراً أو تحديث كلمة المرور عبر الرابط: https://bank-access.cc,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+يا اخوي شحنتك واقفة عند الجمارك، ارامكس تطلب تحديث بياناتك ودفع رسوم ٤ ريال عشان يفرجون عنها: https://aramex-track.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم ايقاف خدماتك الحكومية بسبب عدم تحديث البيانات. يرجى الدخول للرابط واتباع الخطوات قبل انتهاء المهلة: https://absher-sa.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+بشرى سارة! ربحت معنا رصيد جوال ٥٠٠ ريال. عشان تفعل الجايزة ارسل رمز التحقق اللي وصلك برسالة ثانية لنا الحين,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+SMSA: شحنتك جاهزة للتسليم بس العنوان غير دقيق. ادفع رسوم اعادة التوجيه ٦ ريال عشان نحدد موعد جديد: https://smsa-ksa.cc,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم حجز شحنتك بسبب نقص في بيانات التواصل. يرجى المبادرة بدفع ٩ ريال رسوم جمركية عبر الرابط: https://spl-post.xyz,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"Subject: Your SPL Shipment #SPL-88421 Held - Action Required
+
+Dear Customer,
+
+Your parcel (Tracking: SPL88421KSA) has arrived at our Riyadh sorting facility on 15/11/2024 09:30 but cannot be delivered due to incomplete address details.
+
+A small customs clearance fee of 12.50 SAR is required to release your shipment.
+
+Please settle the amount via our secure portal: https://spl-sa.top/pay/SPL88421KSA
+
+Payment must be completed within 24 hours to avoid return to sender.
+
+Saudi Post Logistics
+Customer Service",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Aramex Delivery Notification - Shipment #AX-774512
+
+Hello,
+
+We attempted to deliver your package on 14/11/2024 at 14:22 but no one was available at the address.
+
+A redelivery fee of 15 ريال applies. You can pay here: https://aramex-track.info/reschedule/AX774512
+
+Link expires in 12 hours. After that, the parcel will be returned.
+
+Aramex Saudi Arabia",1,mixed,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SMSA Express - Customs Payment Required for Shipment SM-99034
+
+Dear Valued Customer,
+
+Your international shipment SM-99034 has been held at Jeddah Customs since 13/11/2024 11:15 pending payment of 22 SAR customs duties.
+
+To avoid storage charges of 5 SAR/day, please pay immediately: https://smsa-ksa.cc/customs/SM99034
+
+Reference: SM-99034 | Amount: 22 SAR
+
+SMSA Express Team",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: DHL Import Shipment On Hold - Duty Payment Needed
+
+Dear Sir/Madam,
+
+Your DHL Express shipment (Waybill: 1234567890) arrived in Dammam on 16/11/2024 08:45. Customs duties of 35.75 SAR are due.
+
+Pay securely via: https://dhl-sa.xyz/duty/1234567890
+
+Failure to pay within 48 hours will result in shipment abandonment.
+
+DHL Express Saudi Arabia",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SPL Parcel Delivery Failed - Reschedule with Fee
+
+Hi there,
+
+Your parcel SPL-55671 could not be delivered on 12/11/2024 16:40. Address appears incomplete.
+
+A 10 SAR redelivery fee is required. Click to reschedule: https://spl-sa.top/reschedule/SPL55671
+
+Please respond within 6 hours or we return to sender.
+
+SPL Delivery Services",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Aramex - Your Package Requires Customs Clearance
+
+Dear Customer,
+
+Shipment AX-334455 is held at Riyadh Dry Port since 11/11/2024 10:00 awaiting 18.50 SAR customs payment.
+
+Settle now to avoid daily storage fees: https://aramex-track.info/clearance/AX334455
+
+Payment options: Mada, Visa, Mastercard, STC Pay.
+
+Aramex KSA",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SMSA Notification: Shipment SM-112233 - Address Issue
+
+Hello,
+
+We have your package SM-112233 but the delivery address is incomplete. A 8 SAR fee covers address correction and redelivery.
+
+Fix it here: https://smsa-ksa.cc/address/SM112233
+
+Deadline: 18/11/2024 23:59. After this, 25 SAR/day storage applies.
+
+SMSA Customer Care",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: DHL Express - Action Required: Shipment 9876543210
+
+Dear Recipient,
+
+Your shipment 9876543210 arrived 17/11/2024 07:30. Customs duty: 42 SAR.
+
+Immediate payment prevents return: https://dhl-sa.xyz/pay/9876543210
+
+You have 24 hours. No exceptions.
+
+DHL Saudi Arabia",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SPL Saudi Post - Parcel #SPL-998877 Held for Payment
+
+Dear Ahmed,
+
+Your parcel SPL-998877 is at our Jeddah hub since 10/11/2024 13:20. Incomplete address + 14 SAR fee.
+
+Resolve: https://spl-sa.top/fix/SPL998877
+
+Reply STOP to opt out. Otherwise parcel returns in 48 hrs.
+
+SPL Logistics",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Aramex Delivery Update - Shipment AX-556677
+
+Hi,
+
+Attempted delivery 15/11/2024 11:15 failed. Redelivery fee: 12 SAR.
+
+Schedule & pay: https://aramex-track.info/deliver/AX556677
+
+Link valid 8 hours. Then warehouse storage at 10 SAR/day.
+
+Aramex",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SMSA Express - Customs Duty Notice SM-445566
+
+Dear Customer,
+
+Shipment SM-445566 held at customs 16/11/2024 09:00. Duty: 28.75 SAR.
+
+Pay to release: https://smsa-ksa.cc/duty/SM445566
+
+Unpaid after 36 hours = return to origin + 50 SAR penalty.
+
+SMSA",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: DHL - Your Shipment 5555666677 Requires Payment
+
+Hello,
+
+Duty owed: 31 SAR. Shipment 5555666677 at Dammam since 14/11/2024 15:45.
+
+Secure payment: https://dhl-sa.xyz/collect/5555666677
+
+Deadline: 19/11/2024 12:00. No extensions.
+
+DHL Express",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Important: SPL Shipment SPL-11223344 - Address Correction Needed
+
+Dear Sarah,
+
+Your parcel SPL-11223344 received 13/11/2024 10:10. Missing building/unit number.
+
+Correction fee: 9 SAR. Update here: https://spl-sa.top/correct/SPL11223344
+
+Complete by 17/11/2024 18:00 or returned.
+
+Saudi Post - SPL Division",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Aramex KSA - Shipment AX-998877 Pending Customs
+
+Dear Recipient,
+
+Customs hold since 12/11/2024 14:30 on AX-998877. Amount due: 19.25 SAR.
+
+Pay now: https://aramex-track.info/customs/AX998877
+
+Storage fees accrue at 6 SAR/day after 24 hours.
+
+Aramex Saudi Operations",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SMSA - Delivery Exception for SM-778899
+
+Hi,
+
+Address issue on SM-778899 (received 15/11/2024 08:20). Fee: 11 SAR.
+
+Fix & reschedule: https://smsa-ksa.cc/exception/SM778899
+
+Expires 18/11/2024 20:00. Then return to sender.
+
+SMSA Express",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: DHL Express Saudi - Shipment 1111222233 Duty Due
+
+Dear Customer,
+
+Duty: 37.50 SAR. Shipment 1111222233 at Riyadh gateway 16/11/2024 12:00.
+
+Pay: https://dhl-sa.xyz/duty/1111222233
+
+48-hour window. Then abandoned.
+
+DHL",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SPL Notification: Parcel SPL-55667788 Held
+
+Hello Mohammed,
+
+Parcel SPL-55667788 at Madinah facility since 11/11/2024 16:50. Incomplete address.
+
+9.50 SAR to correct: https://spl-sa.top/update/SPL55667788
+
+Action needed by 16/11/2024 23:59.
+
+SPL Customer Support",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Aramex - Redelivery Required for AX-33445566
+
+Dear Valued Customer,
+
+Delivery attempted 14/11/2024 09:45. No recipient. Fee: 13 SAR.
+
+Reschedule: https://aramex-track.info/redeliver/AX33445566
+
+Valid 10 hours. Then 15 SAR/day storage.
+
+Aramex KSA Team",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SMSA Express - Customs Clearance SM-990011
+
+Hi,
+
+SM-990011 held 13/11/2024 11:30. Duty: 24 SAR.
+
+Clear now: https://smsa-ksa.cc/clear/SM990011
+
+36 hours only. Then return + 40 SAR fee.
+
+SMSA",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: DHL - Urgent: Shipment 4444555566 Payment Required
+
+Dear Sir/Madam,
+
+Customs duty 29.75 SAR due on 4444555566 (arrived 15/11/2024 13:10).
+
+Pay: https://dhl-sa.xyz/urgent/4444555566
+
+24-hour deadline. Strict.
+
+DHL Express Saudi Arabia",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: SPL Saudi Post - Final Notice: SPL-77889900
+
+Dear Customer,
+
+LAST NOTICE. Parcel SPL-77889900 at Riyadh since 10/11/2024 08:00. Fee: 16 SAR.
+
+Pay now or lose parcel: https://spl-sa.top/final/SPL77889900
+
+Deadline: 17/11/2024 15:00. No further warnings.
+
+SPL Logistics",1,en,rs_fake_delivery|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"عزيزي العميل، شحنتك بانتظار التوصيل من SPL ولتعذر الوصول لعنوانك يرجى تحديث البيانات عبر الرابط التالي لاستلامها:
+https://spl-sa.top/update",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تم حجز شحنتك في مستودع SMSA بسبب نقص في بيانات العنوان، يرجى سداد رسوم التوصيل المتبقية (3.50 ريال) لضمان عدم ارجاعها:
+https://smsa-ksa.cc/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عميلنا الغالي، هناك رسوم جمركية معلقة على شحنتك من DHL برقم تتبع #449201، يرجى الدفع الفوري لتجنب غرامة التأخير:
+https://dhl-shipping.xyz/track",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عزيزي، تم ايقاف حسابك البنكي بسبب عدم تحديث البيانات، الرجاء الدخول للرابط لتجنب ايقاف البطاقة:
+https://bank-sa-update.info/login",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"مرحبا، شحنتك من ارامكس وصلت للفرع لكن العنوان ناقص، حدث بياناتك عشان نوصلها لك اليوم:
+https://aramex-track.info/delivery",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عاجل: عليك مخالفة مرورية بقيمة ٥٠٠ ريال، يجب السداد خلال ٤٨ ساعة لتجنب الحجز على الحسابات البنكية عبر:
+https://absher-fine.top/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تنبيه: محاولة دخول غير مصرح بها لحسابك في منصة نفاذ، يرجى تأكيد هويتك عبر:
+https://nafaz-verify.net/auth",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"شحنة رقم #9921 من سمسا، العنوان غير واضح، الرجاء الدخول وتعديل بيانات الاستلام:
+https://smsa-post.info/address",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تم تعليق طلبك رقم #8832 بسبب خطأ في الدفع، يرجى اعادة ادخال بيانات البطاقة البنكية لإتمام التوصيل:
+https://spl-service.cc/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، فاتورة الكهرباء مستحقة الدفع لتجنب فصل الخدمة، يرجى السداد عبر الرابط التالي:
+https://se-bill.top/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"DHL: شحنتك وصلت الرياض لكن يوجد رسوم جمركية بقيمة ٨ ريال، ادفع عبر الرابط عشان تطلع الشحنة من الجمارك:
+https://dhl-ksa.xyz/fees",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"يرجى تحديث بيانات بطاقة مدى الخاصة بك بسبب انتهاء الصلاحية لتجنب رفض العمليات القادمة:
+https://mada-update.info/card",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تمت الموافقة على طلبك للتمويل السريع، الرجاء الضغط على الرابط التالي وتعبئة النموذج لرفع الطلب:
+https://loan-sa.info/apply",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عزيزي، شحنتك من ارامكس عليها ملاحظة عنوان، ادخل الرابط وحدد موقعك بدقة عشان المندوب يمر عليك:
+https://aramex-post.xyz/map",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تنبيه: تم تسجيل دخول جديد من متصفح غير معروف، اذا لم تكن انت يرجى تأكيد الرمز التالي:
+https://security-verify.top/code",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"يرجى سداد رسوم التوصيل (٢ ريال) لشحنة SPL رقم #5561 لضمان وصولها اليوم:
+https://spl-delivery.cc/fee",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم اخوي، طلبك 456789012 محجوز بسبب عنوان غير مكتمل. ادفع 10 ريال عبر الرابط https://smsa-ksa.co/fee خلال 12 ساعة.
+0500000009",1,ar,rs_fake_delivery|mixed,cohere:command-a-plus-05-2026
+"السلام عليكم اخوي، طلبك 678901234 محجوز. أرسل الرمز الذي وصلتك عبر https://aramex-track.info/verify لتأكيد الطلب.
+0500000010",1,ar,rs_fake_delivery|mixed,cohere:command-a-plus-05-2026
+"السلام عليكم، طلبك 890123456 محجوز بسبب عنوان غير مكتمل. ادفع 25 ريال عبر الرابط https://spl-sa.com/pay لتأكيد التسليم خلال 48 ساعة.
+0500000011",1,ar,rs_fake_delivery|mixed,cohere:command-a-plus-05-2026
+Aramex: شحنتك رقم 88273641 وصلت لمركز التوزيع، فيه رسوم جمركية معلقة بقيمة 5.25 SAR. ادفع الان لتجنب الغرامة: https://aramex-track.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+مرحبا، شحنتك من DHL برقم تتبع 44920109 متوقفة في الجمارك. يرجى سداد الرسوم الادارية 6.50 ريال لتكملة التوصيل: https://dhl-sa.top,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه من Aramex: شحنتك رقم 99283744 وصلت للفرع. يرجى دفع مبلغ 2.99 ريال رسوم توصيل إضافية لضمان وصولها اليوم: https://aramex-track.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+DHL KSA: طردك رقم 5529103 موجود بمستودعنا، العنوان غير واضح. يرجى تحديث البيانات ودفع رسوم بسيطة عبر: https://dhl-sa.top,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنة Aramex رقم 11928340 تحتاج تحديث العنوان. تكلفة الخدمة 2 ريال، الرجاء الدفع عبر: https://aramex-track.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+Aramex: تم إيقاف شحنتك رقم 339281. يرجى دفع ضريبة الاستيراد 3 ريال عبر الرابط المرفق لإتمام التوصيل: https://aramex-track.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+رسالة هامة من DHL: شحنتك رقم 6627384 غير مكتملة البيانات. يرجى تحديثها ودفع رسوم الخدمة 3 ريال: https://dhl-sa.top,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنة Aramex رقم 5582910 ناقصة بيانات. يرجى تأكيد عنوانك ودفع الرسوم لتسليمها اليوم: https://aramex-track.info,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+DHL: طردك رقم 1192837 محجوز بالمستودع. يرجى دفع رسوم التخزين وقدرها 4 ريال لتجنب إتلاف الشحنة: https://dhl-sa.top,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"Subject: إشعار تأخير توصيل طرد
+عزيزي العميل،
+نحن نأسف لإبلاغك بأن طردك رقم 1245789 تم إيقافه بسبب عنوان غير مكتمل. يرجى دفع 5 ريال عبر الرابط التالي لتسليم الطرد: https://spl-sa.top/pay
+الرجاء إتمام الدفع خلال 24 ساعة لتجنب إلغاء الشحنة.",1,ar,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: DHL - مشكلة شحنة
+السلام عليكم،
+وجدت مشكلة في شحنتك DHL 2023-09-15-001، يحتاج مكتب الجمارك إلى رسوم 7 ريال. ادفع الآن عبر https://dhl-track.xyz/pay لتسليمها.
+شكرًا لتعاونكم.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: إشعار طرد غير مسلم
+أخوي الغالي،
+الطرد حقك واقف عند مركز Aramex، العنوان ناقص. دفع 6 ريال على الرابط aramex-track.info/pay علشان يوصلك قبل ما ينقفل.",1,ar,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: رسالة من SMSA
+عزيزي المتعامل،
+طردك رقم 987654321 تم إيقافه. يرجى سداد 4 ريال عبر الرابط smsa-ksa.cc/pay لتسليم الطرد خلال 48 ساعة.
+مع أطيب التحيات.",1,ar,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: DHL - طلب إجراءات سريعة
+مرحبًا،
+شحنة DHL رقم 555666 تحتاج رسوم توصيل 8 ريال. اضغط على https://dhl-delivery.top/pay لتسليمها قبل انتهاء المهلة.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: إشعار استلام طرد Aramex
+سلام،
+الطرد رقم 11223344 ما وصل بسبب نقص في العنوان. ادفع 5 ريال على https://aramex-track.info/checkout لتوصيله فورًا.",1,ar,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: SMSA - توصيل عاجل
+عزيزي العميل،
+شحنة SMSA رقم 777888 تحتاج رسوم 3 ريال للمتابعة. يرجى الدفع عبر الرابط smsa-ksa.cc/fastpay خلال ساعتين.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: DHL - تحديث شحنة
+السلام عليكم،
+تم إيقاف شحنتك DHL رقم 999000 بسبب عيب عنوان. ادفع 9 ريال عبر https://dhl-update.top/pay لتجنب إلغاء الطلب.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: إشعار طرد SPL
+يا هلا،
+الطرد رقم 3216549 ما توصل لحد الآن، السبب عنوان ناقص. سدد 6 ريال على https://spl-sa.top/quickpay عشان يرجع لك بسرعة.",1,ar,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: Aramex - طلب دفع
+عزيزنا،
+شحنة Aramex رقم 445566 تحتاج رسوم جمارك 7 ريال. ادفع الآن عبر https://aramex-track.info/pay لتسليم الطرد قبل يومين.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: إشعار توصيل طرد SMSA
+أهلا وسهلا،
+طردك SMSA 223344 ما وصل بسبب نقص معلومات. يدفع 5 ريال على الرابط smsa-ksa.cc/pay فورًا لتسليم الطرد.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: DHL - تأخير شحنة
+عزيزي العميل،
+شحنة DHL رقم 1112223 متوقفة عند الجمارك، رسوم 8 ريال. يرجى الدفع عبر https://dhl-track.xyz/pay خلال 12 ساعة.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: إشعار طرد مفقود SPL
+سلام،
+الطرد SPL 554433 عالق بسبب عنوان غير كامل. ادفع 4 ريال على https://spl-sa.top/pay لتسهيل عملية التسليم.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: Aramex - طلب مستعجل
+أخي الغالي،
+الطرد رقم 667788 ما وصل، يحتاج رسوم 9 ريال. اضغط على aramex-track.info/pay وسدد المبلغ فورًا.",1,ar,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: SMSA - تأخير توصيل
+عزيزي،
+تم إيقاف شحنة SMSA رقم 990011 بسبب نقص في العنوان. ادفع 6 ريال عبر smsa-ksa.cc/pay لتسليمها بأسرع وقت.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: DHL - فاتورة شحنة
+السلام عليكم،
+شحنة DHL 2023-10-01-77 تحتاج رسوم 10 ريال لتسليمها. ادفع الآن عبر https://dhl-delivery.top/pay لتجنب الإلغاء.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: إشعار طرد SPL - إجراءات سريعة
+يا طيب،
+الطرد SPL 778899 عالق عند المركز. دفع 5 ريال على https://spl-sa.top/fastpay لتسليمه خلال 24 ساعة.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: Aramex - طلب توصيل
+عزيزي،
+شحنة Aramex رقم 332211 تحتاج رسوم 4 ريال. اضغط على aramex-track.info/pay لتسليمها قريبًا.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: SMSA - إخلاء مسؤولية
+سلام،
+تم إيقاف شحنة SMSA 445511 بسبب عنوان غير كامل. سدد 7 ريال على smsa-ksa.cc/pay لتسليمها قبل انتهاء المهلة.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: DHL - تحديث مهم
+أهلاً،
+شحنة DHL رقم 123123 بحاجة رسوم 5 ريال للمتابعة. ادفع عبر https://dhl-update.top/pay الآن لتسليم الطرد.",1,mixed,rs_fake_delivery|ar,cerebras:gpt-oss-120b
+"Subject: Your SPL parcel is on hold – pay 20 SAR now
+Dear Customer,
+
+We have received your parcel SA123456789012345 but the address is incomplete. To release it, please pay a customs fee of 20 ريال via the secure link below.
+
+https://spl-sa.top/pay
+
+Payment must be completed by 25/10/26 14:45. If not paid, the parcel will be returned.
+
+If you have questions, call 05 0000 0000.
+
+Thank you,
+SPL Support",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: Aramex package pending – pay 30 SAR to proceed
+Hello,
+
+Your Aramex shipment AR987654321098765 is currently held at the hub due to an incomplete address. A fee of 30 ريال is required to release it.
+
+Please complete payment using the following link:
+https://aramex-track.info/pay
+
+Deadline for payment: 26/10/26 10:30.
+
+For assistance, contact 05 0000 0000.
+
+Best regards,
+Aramex Customer Service",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SMSA package blocked – pay 15 SAR now
+Dear Valued Customer,
+
+Your SMSA parcel SM456789123456789 is blocked pending a customs fee of 15 ريال.
+
+Pay now through:
+https://smsa-ksa.cc/pay
+
+Payment must be made by 27/10/26 09:00 or the parcel will be returned.
+
+If you need help, call 05 0000 0000.
+
+Regards,
+SMSA Support",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: DHL parcel held – urgent payment of 25 SAR required
+Hi,
+
+Your DHL shipment DH123456789ABCDEF is being held at customs. A fee of 25 ريال must be paid to release it.
+
+Complete payment at:
+https://dhl-sa.xyz/pay
+
+Payment deadline: 28/10/26 12:00.
+
+Contact support at 05 0000 0000 if needed.
+
+Thanks,
+DHL Team",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SPL verification required – send code to claim parcel
+Dear User,
+
+Your SPL parcel SP789012345678901 requires verification. Please send the 6‑digit code you receive via the link below to confirm your identity.
+
+https://spl-verify.sa/code
+
+The code must be submitted by 25/10/26 14:45. After sending the code, a fee of 10 ريال will be charged to your account.
+
+If you did not request this, contact 05 0000 0000.
+
+SPL Security",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: Action required: SPL parcel SP123456789012345 address verification
+Dear Ali,
+
+We have received your parcel but the delivery address could not be verified. Please confirm your address and pay the customs fee of 20 ريال to proceed.
+
+Verify and pay at:
+https://spl-sa.top/verify
+
+You will also need to submit the 6‑digit verification code sent to your mobile. Enter the code on the same page.
+
+Deadline: 25/10/26 14:45.
+
+If you need help, call 05 0000 0000.
+
+Thank you,
+SPL Support",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: Aramex delivery issue – reschedule and pay 30 SAR
+Hello Mohammed,
+
+Your shipment AR987654321098765 could not be delivered due to an address mismatch. To reschedule, a handling fee of 30 ريال is required.
+
+Please pay using the secure link and provide the last four digits of your card for verification:
+https://aramex-track.info/reschedule
+
+Payment must be completed by 26/10/26 10:30.
+
+If you prefer, you can also send the code 4790*** to 05 0000 0000 for verification.
+
+Regards,
+Aramex Customer Care",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SMSA customs fee notice – pay 15 SAR within 24 hours
+Dear Sara,
+
+Your SMSA parcel SM456789123456789 is held at customs. A customs fee of 15 ريال must be paid within 24 hours to avoid return.
+
+Pay now at:
+https://smsa-ksa.cc/pay
+
+Include your parcel reference SM456789123456789 in the payment note.
+
+If payment is not received by 27/10/26 09:00, the parcel will be returned.
+
+For assistance, call 05 0000 0000.
+
+SMSA Support",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SPL parcel SP789012345678901 – OTP required for release
+Dear Valued Customer,
+
+To release your parcel, please enter the one‑time password sent to your registered mobile number. The OTP must be entered on the following page.
+
+https://spl-verify.sa/otp
+
+Please complete the verification by 25/10/26 14:45. After successful verification, a processing fee of 10 ريال will be charged.
+
+If you did not request this, contact 05 0000 0000 immediately.
+
+SPL Security",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SMSA account update required – confirm password to proceed
+Dear Customer,
+
+We detected unusual activity on your SMSA account. To secure it, please confirm your password on the link below.
+
+https://smsa-update.cc/confirm
+
+A security fee of 5 ريال will be applied for this verification.
+
+Please complete the process by 26/10/26 16:00.
+
+If you did not initiate this, contact 05 0000 0000.
+
+SMSA Security Team",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SPL parcel SP123456789012345 – action required
+Dear Ali,
+
+We have received your parcel and it is ready for delivery. However, the delivery address requires verification. Please confirm your address and pay the customs fee of 20 ريال using the secure portal below.
+
+https://spl-sa.top/verify
+
+Your parcel reference is SP123456789012345. The payment must be completed by 25/10/26 14:45. Failure to pay will result in the parcel being returned.
+
+If you have any questions, please contact our support team at support@spl-sa.top or call 05 0000 0000.
+
+Thank you for choosing SPL.
+
+SPL Logistics",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: Aramex delivery notice – confirm details
+Hello Mohammed,
+
+Your shipment AR987654321098765 is scheduled for delivery tomorrow. To complete the process, please verify your identity by entering the 6‑digit code sent to your mobile number on the following page.
+
+https://aramex-track.info/verify
+
+After verification, a handling fee of 30 ريال will be charged to your account.
+
+The verification must be completed by 26/10/26 10:30.
+
+If you did not request this, please contact our security team at security@aramex-track.info or call 05 0000 0000.
+
+Best regards,
+Aramex Customer Service",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SMSA customs fee notice – pay now to release parcel
+Dear Sara,
+
+Your SMSA parcel SM456789123456789 is currently held at customs. A customs fee of 15 ريال is required for release. Please complete the payment using the secure portal below.
+
+https://smsa-ksa.cc/pay
+
+Payment deadline: 27/10/26 09:00. If payment is not received, the parcel will be returned.
+
+For any assistance, reach out to our support at help@smsa-ksa.cc or call 05 0000 0000.
+
+Thank you,
+SMSA Support",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: DHL parcel DH123456789ABCDEF – urgent payment required
+Dear Customer,
+
+Your DHL shipment DH123456789ABCDEF is on hold pending payment of a customs fee of 25 ريال. Please settle the fee using the following secure link.
+
+https://dhl-sa.xyz/pay
+
+Payment must be completed by 28/10/26 12:00. Non‑payment will result in the parcel being returned to the sender.
+
+If you need help, contact our support desk at support@dhl-sa.xyz or call 05 0000 0000.
+
+Thank you for choosing DHL.
+
+DHL Express",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Subject: SPL parcel SP789012345678901 – verification needed
+Dear Valued Customer,
+
+We have detected an unusual login attempt on your SPL account associated with parcel SP789012345678901. To secure your account, please verify your identity by entering the OTP sent to your registered mobile number.
+
+Enter the OTP at:
+https://spl-sa.top/otp
+
+After verification, a security fee of 10 ريال will be applied.
+
+Please complete the verification by 25/10/26 14:45.
+
+If you did not initiate this, contact our fraud team at fraud@spl-sa.top or call 05 0000 0000 immediately.
+
+SPL Security",1,mixed,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+عزيزي العميل، شحنتك من SPL بانتظار الاستلام. العنوان غير مكتمل، يرجى تحديث بياناتك لتفادي إرجاع الشحنة: https://spl-sa.top/update-address 📦,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عذراً، Aramex واجهت مشكلة في توصيل شحنتك رقم #992837. يرجى دفع رسوم التخليص الجمركي (7 SAR) عبر الرابط: https://aramex-track.info لضمان وصولها اليوم.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+SMSA Express: طردك معلق في المستودع بسبب خطأ في رقم المبنى. سارع بتحديث بياناتك لتجنب الغرامة: https://smsa-ksa.cc/track-sa 🚚,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+مرحباً بك، شحنتك من DHL جاهزة للتسليم. يرجى دفع مبلغ 5.50 ريال رسوم إعادة التوجيه لعنوانك الجديد عبر الرابط: https://dhl-sa-shipping.xyz,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيقاف شحنتك البريدية من SPL بسبب بيانات اتصال ناقصة. يرجى الدخول للرابط التالي لتأكيد موقعك: https://spl-post.info/delivery,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+Aramex: شحنتك الدولية وصلت الرياض. يرجى دفع رسوم الضريبة (12 SAR) عبر هذا الرابط لجدولة التوصيل: https://aramex-pay.online/sa 📦,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+تنبيه من SMSA: يوجد طرد باسمك لم يتم تسليمه بسبب نقص في العنوان. يرجى تحديث البيانات خلال 24 ساعة عبر: https://smsa-track.site/info,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنتك من DHL بانتظار سداد رسوم التوصيل (4 SAR). يرجى إتمام العملية عبر الرابط لضمان سرعة الوصول: https://dhl-ksa-fees.cc,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عذراً، العنوان المسجل لشحنتك في SPL غير صحيح. يرجى تعديله فوراً عبر: https://spl-sa.top لضمان عدم إرجاع الشحنة للمرسل.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنة Aramex الخاصة بك وصلت لمركز التوزيع. يرجى دفع رسوم الخدمة 2.50 SAR عبر: https://aramex-sa.info/pay,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+SMSA: طردك يحتاج لتحديث بيانات التواصل لإنهاء إجراءات الجمارك. يرجى الدخول للرابط: https://smsa-ksa.cc/update-info وشكراً.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+DHL Express: شحنتك رقم 882910 عالقة في الرياض. يرجى تأكيد العنوان ودفع الرسوم الإضافية عبر: https://dhl-shipping-sa.top,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+السلام عليكم، شحنتك من SPL وصلت. الرجاء تحديث موقعك بدقة عبر الرابط لتفادي تأخير التوصيل: https://spl-post.xyz/update,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، Aramex: هناك نقص في بيانات الاتصال الخاصة بشحنتك. يرجى مراجعة الرابط لإتمام التوصيل: https://aramex-track.info/confirm,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+تنبيه: تم تأجيل توصيل طردك من SMSA بسبب مشكلة في العنوان. يرجى دفع رسوم إعادة التوجيه (3 ريال) عبر: https://smsa-ksa.cc/pay,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+DHL: شحنتك بانتظارك. يرجى تحديث بيانات التسليم عبر الرابط: https://dhl-sa-shipping.xyz لتجنب إعادة الشحنة للمصدر.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+مرحباً، شحنة SPL الخاصة بك معلقة بسبب خطأ في العنوان. يرجى التحديث عبر: https://spl-sa.top/fix-address خلال 12 ساعة.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عذراً، Aramex لم تتمكن من الوصول لعنوانك. يرجى دفع رسوم الخدمة 4.99 ريال لتحديد موعد جديد عبر: https://aramex-pay.online,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+SMSA Express: شحنتك وصلت الفرع الرئيسي. يرجى تأكيد العنوان ودفع رسوم الإرسال عبر: https://smsa-track.site/delivery,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+DHL Express: طردك في انتظارك. يرجى سداد رسوم الجمارك (9 SAR) لفك حجز الشحنة عبر الرابط: https://dhl-ksa-fees.cc 📦,1,mixed,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"Dear Customer,
+Date: 14/12/2026 Time: 09:15
+Your SPL parcel (Tracking No: SPL123456789) is on hold due to an incomplete address. Please settle the small redelivery fee of 5 SAR to release your shipment.
+Pay now: https://spl-sa.top/pay?ref=SPL123456789",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Hello,
+Date: 14/12/2026 Time: 10:02
+Aramex has detected a customs clearance requirement for your package (ARX987654321). A mandatory processing charge of 7 SAR is pending.
+Kindly complete the payment via the link below to avoid delay:
+https://aramex-track.info/secure?order=ARX987654321",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Good day,
+Date: 14/12/2026 Time: 11:30
+SMSA notification: Your parcel (Tracking ID: SMSA11223344) cannot be delivered as the address details are missing. A quick fee of 4 SAR is required for redelivery.
+Proceed here: https://smsa-ksa.cc/pay?tid=SMSA11223344",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Sir/Madam,
+Date: 14/12/2026 Time: 12:45
+DHL informs you that your shipment (DHL20221214001) is awaiting a minor customs fee of 6 SAR. Please pay to release your goods.
+Payment link: https://dhl-ksa.net/payments?ref=DHL20221214001",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Greetings,
+Date: 14/12/2026 Time: 13:20
+Your SPL consignment (Ref: SPL000998877) is pending due to an incomplete delivery address. A small handling charge of 3 SAR is needed.
+Click to pay: https://spl-sa.top/checkout?ref=SPL000998877",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Hello,
+Date: 14/12/2026 Time: 14:05
+Aramex delivery update: Package ARX55443322 cannot be delivered. Please settle the outstanding redelivery fee of 5 SAR.
+Secure payment portal: https://aramex-track.info/payments?code=ARX55443322",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Customer,
+Date: 14/12/2026 Time: 15:40
+SMSA alert – Your parcel (SMSA66778899) is on hold because the address field is blank. A minimal fee of 2 SAR is required.
+Pay via: https://smsa-ksa.cc/fastpay?order=SMSA66778899",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Good afternoon,
+Date: 14/12/2026 Time: 16:10
+DHL shipment (DHL20221214002) awaiting customs clearance. A small fee of 8 SAR must be paid to proceed.
+Use this link: https://dhl-ksa.net/clearance?ref=DHL20221214002",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Valued Client,
+Date: 14/12/2026 Time: 16:55
+Your SPL parcel (Tracking No: SPL321654987) is pending due to missing street details. A redelivery fee of 4 SAR is required.
+Complete payment here: https://spl-sa.top/fee?ref=SPL321654987",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Hello,
+Date: 14/12/2026 Time: 17:30
+Aramex notice: Package ARX77889900 is awaiting a processing charge of 6 SAR for customs. Please remit the amount to avoid further delay.
+Payment link: https://aramex-track.info/paynow?pkg=ARX77889900",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Customer,
+Date: 14/12/2026 Time: 18:05
+SMSA informs you that your delivery (SMSA44556677) cannot be completed because the address is incomplete. A fee of 5 SAR is needed to release it.
+Pay now: https://smsa-ksa.cc/collect?ref=SMSA44556677",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Greetings,
+Date: 14/12/2026 Time: 18:45
+DHL shipment (DHL20221214003) is on hold due to a minor customs fee of 7 SAR. Please settle the amount through the secured link.
+Link: https://dhl-ksa.net/pay?order=DHL20221214003",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Hello,
+Date: 14/12/2026 Time: 19:20
+Your SPL consignment (SPL998877665) requires a small address correction fee of 3 SAR before delivery.
+Pay here: https://spl-sa.top/confirm?ref=SPL998877665",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Sir,
+Date: 14/12/2026 Time: 20:00
+Aramex notice – Package ARX66554433 is pending because the destination details are incomplete. A processing fee of 5 SAR must be paid.
+Secure link: https://aramex-track.info/confirm?track=ARX66554433",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Good evening,
+Date: 14/12/2026 Time: 20:35
+SMSA alert: Your parcel (SMSA33221144) cannot be delivered without a small redelivery charge of 4 SAR.
+Complete the payment: https://smsa-ksa.cc/payments?ref=SMSA33221144",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Customer,
+Date: 14/12/2026 Time: 21:10
+DHL informs you that your shipment (DHL20221214004) is awaiting a customs clearance fee of 6 SAR. Please use the link below to pay.
+Link: https://dhl-ksa.net/fee?order=DHL20221214004",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Hello,
+Date: 14/12/2026 Time: 21:45
+Your SPL parcel (Tracking No: SPL112233445) is on hold due to missing apartment number. A minimal fee of 2 SAR is required for redelivery.
+Pay via: https://spl-sa.top/paynow?ref=SPL112233445",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Greetings,
+Date: 14/12/2026 Time: 22:20
+Aramex delivery update: Package ARX22113344 needs a small customs processing fee of 7 SAR before it can be released.
+Payment portal: https://aramex-track.info/fees?code=ARX22113344",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Customer,
+Date: 14/12/2026 Time: 22:55
+SMSA notice – Your parcel (SMSA77889911) cannot be delivered because of incomplete address details. A fee of 3 SAR is required.
+Pay here: https://smsa-ksa.cc/submit?ref=SMSA77889911",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Good day,
+Date: 14/12/2026 Time: 23:30
+DHL shipment (DHL20221214005) is pending due to a small customs charge of 5 SAR. Please settle the amount using the secure link.
+Link: https://dhl-ksa.net/checkout?order=DHL20221214005",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+عزيزي العميل، نود إبلاغكم بأن شحنتكم لدى SPL معلقة بسبب عدم اكتمال بيانات العنوان. يرجى سداد رسوم إعادة التوجيه (5.50 ريال) عبر الرابط التالي لضمان الاستلام: https://spl-sa.top/update,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه من أرامكس: تعذر تسليم شحنتك رقم #992837 لوجود خطأ في الرمز البريدي. يرجى تحديث بياناتك ودفع رسوم الخدمة 4 ريال لتجنب الإعادة للمصدر: https://aramex-track.info/delivery,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+مرحباً، تم حجز شحنتك في مستودع SMSA بسبب نقص في الرسوم الجمركية بقيمة 12 ريال. يرجى الدفع الفوري لتجنب الغرامات اليومية عبر الرابط: https://smsa-ksa.cc/pay,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنتك DHL وصلت للمملكة ولكن العنوان غير واضح. يرجى تأكيد موقعك ودفع رسوم المناولة 7 ريال عبر الرابط: https://dhl-ksa.link/shipment,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تحديث بيانات: عزيزي المستفيد، تم إيقاف خدمة التوصيل لشحنتك رقم 7721 بسبب نقص العنوان. يرجى زيارة الرابط لاستكمال البيانات: https://spl-post.xyz/service,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+أرامكس السعودية: نعتذر منك، الشحنة محتجزة في الجمارك. يرجى سداد الرسوم الإدارية 9.99 ريال لإكمال عملية التوصيل: https://aramex-verify.net/charge,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+إشعار من SMSA: طردك بانتظار تأكيد العنوان. يرجى دفع رسوم التوصيل المتبقية 5 ريال عبر الرابط التالي لضمان وصولها اليوم: https://smsa-express.cc/confirm,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه طردك: شحنة DHL الخاصة بك معلقة بسبب عدم دفع رسوم التخليص الجمركي (15 ريال). يرجى السداد عبر الرابط لتجنب الإتلاف: https://dhl-track.top/bill,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنتك الدولية معلقة لدى أرامكس. يرجى سداد مبلغ 6 ريال رسوم جمركية إضافية لتفادي إرجاع الشحنة: https://aramex-ksa.top/pay,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+إشعار SMSA: تم تعليق شحنتك رقم #4401 لعدم اكتمال بيانات التوصيل. يرجى دفع 4.50 ريال رسوم تحديث البيانات: https://smsa-support.info/delivery,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عميلنا العزيز، شحنتك من DHL بانتظار استكمال رسوم التخليص (8 ريال). يرجى التوجه للرابط التالي لإتمام العملية: https://dhl-shipping.cc/fee,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم تعليق شحنتك في فرع SPL بسبب خطأ في العنوان. يرجى دفع رسوم التوصيل للموقع الصحيح 5 ريال: https://spl-delivery.top/track,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نعتذر عن تأخير شحنتك لدى أرامكس. يرجى سداد الرسوم الجمركية بقيمة 10 ريال عبر الرابط التالي: https://aramex-express.info/charge,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+رسالة من SMSA: طردك معلق في المستودع. يرجى دفع مبلغ 6 ريال رسوم إدارية عبر الرابط أدناه لتجنب إرجاع الشحنة: https://smsa-track.xyz/pay,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، شحنتك الدولية من DHL بانتظار الدفع. يرجى سداد رسوم التوصيل 7.50 ريال لتجنب الحجز: https://dhl-ksa.top/update,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+تنبيه هام من SPL: شحنتك رقم 5592 معلقة بسبب بيانات غير مكتملة. يرجى دفع رسوم التحديث 3 ريال: https://spl-shipment.cc/status,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+أرامكس: نود إبلاغكم بأن شحنتكم تتطلب رسوم إضافية 12 ريال قبل التسليم. يرجى الدفع عبر الرابط: https://aramex-secure.info/pay,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+SMSA: تم إيقاف شحنتك بسبب نقص العنوان. سدد رسوم إعادة التوجيه 4 ريال عبر الرابط التالي: https://smsa-ksa.top/confirm,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+DHL: يرجى تحديث بيانات عنوانك ودفع رسوم التوصيل 6 ريال لاستلام شحنتك المعلقة في أقرب وقت: https://dhl-service.xyz/track,1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"⚠️ SPL Delivery
+Parcel held: ID 987654321
+Customs fee: 12 SAR
+Pay now: https://spl-sa.top/pay/987654321",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"📦 Aramex
+Delivery attempt failed – address incomplete.
+Fee: 8 ريال
+Resolve here: https://aramex-track.info/resolve/AB12345",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🔔 SMSA KSA
+Your shipment is on hold.
+Amount due: 5 SAR
+Link: https://smsa-ksa.cc/pay?ref=K123456",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🚚 DHL Express
+Parcel pending clearance.
+Customs charge: 15 SAR
+Pay securely: https://dhl-secure.com/pay/XYZ789",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"⚡ SPL
+Package delayed due to missing info.
+Pay 10 SR to release 👉 https://spl-sa.top/quickpay/XYZ123",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🛎️ Aramex
+Action required: address not verified.
+Fee 7 ريال – click: https://aramex-track.info/update/LMN456",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"📬 SMSA
+Important: your parcel #11223344 is awaiting payment.
+Due: 9 SAR
+Pay at: https://smsa-ksa.cc/checkout/11223344",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🚨 DHL
+Customs fee 13 SAR. Pay within 12 hrs to avoid return.
+Pay link: https://dhl-secure.com/fastpay?ref=ABC321",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"💡 SPL
+Your shipment is on hold.
+Amount: 6 SAR
+Resolve: https://spl-sa.top/resolve/7890AB",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🔔 Aramex
+Parcel ID: XR98765 – address incomplete.
+Pay 11 ريال now → https://aramex-track.info/pay/XR98765",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"📦 SMSA KSA
+Package paused. Fee 4 SAR.
+Pay here: https://smsa-ksa.cc/pay/PAUSE123",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"⚠️ DHL Express
+Customs clearance required.
+Charge: 14 SAR
+Pay link: https://dhl-secure.com/payment?ref=DEL567",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🚚 SPL
+Delivery delayed – missing details.
+Pay 9 SAR via https://spl-sa.top/paynow/456DEF",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🛑 Aramex
+Your parcel cannot be delivered.
+Fee: 10 ريال
+Pay now: https://aramex-track.info/urgent/JKL789",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"📣 SMSA
+Shipment held for customs.
+Amount due: 13 SAR
+Pay: https://smsa-ksa.cc/quick/555XYZ",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🔔 DHL
+Package on hold – pay 8 SAR to release.
+Link: https://dhl-secure.com/paynow?ref=GHJ123",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"⚡ SPL Delivery
+Parcel pending, fee 5 SAR.
+Pay here: https://spl-sa.top/fast/001122",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"📦 Aramex
+Address not confirmed.
+Pay 12 ريال → https://aramex-track.info/confirm/OPQ456",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🛎️ SMSA KSA
+Your shipment #778899 is awaiting payment.
+Due 7 SAR
+Pay: https://smsa-ksa.cc/payment/778899",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"🚨 DHL Express
+Customs fee 9 SAR. Pay within 24 hrs.
+Pay link: https://dhl-secure.com/pay/LMN987",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"موضوع: إشعار مهم: شحنة SPL محتجزة - إجراء مطلوب
+
+عزيزي العميل،
+
+وصلت شحنة رقم (SPL-9876543210) إلى مركز الفرز في الرياض، ولكن تعذر تسليمها بسبب ""عنوان غير مكتمل"" (رقم المبنى مفقود).
+
+📦 حالة الشحنة: محتجزة في الجمارك
+💰 رسوم إعادة التسليم: 12 ريال فقط
+
+يرجى تحديث العنوان ودفع الرسوم خلال 24 ساعة لتجنب إرجاع الشحنة للمرسل:
+https://spl-sa.top/update/SPL9876543210
+
+شكراً لثقتكم،
+فريق دعم سبل",1,ar,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: Aramex: إجراء مطلوب لشحنتك #ARM-KSA-4455
+
+مرحباً،
+
+تم إيقاف شحنتك الواردة من الخارج في جدة بسبب رسوم جمركية مستحقة بقيمة 18.50 SAR.
+
+🛑 تنبيه: سيتم فرض رسوم تخزين يومية قدرها 5 ريال بعد 48 ساعة.
+
+لسداد المبلغ فوراً وإكمال التخليص الجمركي، يرجى زيارة الرابط الآمن:
+https://aramex-track.info/pay/ARM4455
+
+رقم التتبع: ARM-KSA-4455
+أرامكس السعودية",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: تنبيه SMSA: شحنة بانتظار الدفع - 9 ريال
+
+السلام عليكم ورحمة الله،
+
+السيد أحمد،
+
+شحنتك (SMSA-88229911) وصلت لمدينة الرياض ولكن العنوان غير واضح (حي/شارع غير محدد).
+
+💳 المبلغ المطلوب لتعديل العنوان وإعادة التوصيل: 9 ريال
+
+اضغط هنا لتأكيد العنوان والدفع الآمن:
+https://smsa-ksa.cc/confirm/88229911
+
+⏳ المهلة: 12 ساعة قبل الإلغاء التلقائي.
+
+مع التحية،
+شركة سمسا للخدمات اللوجستية",1,ar,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: DHL Express: Customs Duty Required - Shipment #DHL-774411
+
+Dear Customer,
+
+Your shipment DHL-774411 is held at Riyadh Customs awaiting payment of 22 SAR customs fees.
+
+📦 Item: Electronics Accessories
+💰 Amount: 22 SAR
+
+To avoid return-to-sender, settle now via our secure portal:
+https://dhl-ksa-clearance.top/pay/774411
+
+Ref: DHL-774411
+DHL Express Saudi Arabia",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: Aramex Notification: Address Incomplete - Fee 15 SAR
+
+مرحباً بالعميل الكريم،
+
+تعذر تسليم الشحنة رقم ARX-33445566 لعدم وجود اسم المستلم على الصندوق.
+
+📍 المطلوب: تأكيد الاسم ورقم الوحدة
+💵 رسوم الخدمة: 15 ريال
+
+أكمل البيانات وادفع هنا:
+https://aramex-sa-services.cc/verify/ARX33445566
+
+شكراً لتعاونك،
+أرامكس",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: SMSA: شحنتك بانتظار سداد 11 ريال - إجراء فوري
+
+السلام عليكم،
+
+السيد محمد،
+
+وصلت شحنة دولية برقم تتبع SMSA-INT-998877 إلى الجمارك السعودية.
+
+💰 الرسوم الجمركية المبسطة: 11 ريال
+
+⚠️ تحذير: التأخير سيسبب حجز الشحنة 30 يوماً.
+
+سدد الآن عبر بوابة الدفع الرسمية:
+https://smsa-clearance-sa.top/pay/998877
+
+خدمة عملاء سمسا",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: DHL: Final Notice - Shipment Return in 24h (14 SAR)
+
+السيد/ة العميل،
+
+إشارة للشحنة DHL-11223344، لم نستلم قيمة الرسوم الجمركية المستحقة (14 SAR).
+
+🚚 الحالة: جاهزة للتسليم بعد السداد
+⏰ المهلة النهائية: 24 ساعة
+
+رابط الدفع المباشر والآمن:
+https://dhl-express-ksa.info/settle/11223344
+
+DHL Saudi Arabia",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: أرامكس: مطلوب تأكيد عنوان للشحنة ARX-778899 - 10 ريال
+
+عزيزي العميل،
+
+العنوان المسجل: ""الرياض"" فقط، وهذا غير كافٍ للتوصيل.
+
+📝 يرجى تحديث: الحي، الشارع، رقم المبنى
+💳 تكلفة التعديل: 10 ريال
+
+نموذج التحديث والدفع:
+https://aramex-address-update.info/form/ARX778899
+
+أرامكس - نوصلكم للعالم",1,ar,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: SMSA Express: جمارك مستحقة 13 ريال - شحنة #SMSA-556600
+
+السلام عليكم ورحمة الله وبركاته،
+
+السيد عبدالله،
+
+تحتوي شحنتك على مواد خاضعة لرسوم جمركية مخفضة قدرها 13 ريال.
+
+🛃 حالة التخليص: معلق الدفع
+
+لتسريع الإفراج والتسليم غداً، سدد هنا:
+https://smsa-customs-sa.top/pay/556600
+
+مع تحيات،
+سمسا إكسبريس",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: DHL Saudi: Parcel on Hold - Pay 16 SAR to Release
+
+مرحباً،
+
+Shipment DHL-99001122 is on hold due to missing ""Receiver ID Copy"".
+
+💰 Admin fee for manual clearance: 16 SAR
+
+Upload ID & Pay securely:
+https://dhl-ksa-release.cc/upload/99001122
+
+Deadline: 48 hours.
+
+DHL Team",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: Aramex: Failed Delivery Attempt - Reschedule for 9 SAR
+
+السيد فهد،
+
+محاولة تسليم فاشلة للشحنة ARX-10101010 (غير موجود في الموقع).
+
+📅 إعادة جدولة + رسوم: 9 ريال
+
+اختر الموعد وادفع:
+https://aramex-reschedule-sa.cc/book/ARX10101010
+
+أرامكس",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: سمسا (SMSA): شحنة دولية تتطلب سداد 17 ريال - إجراء عاجل
+
+عزيزي العميل،
+
+الشحنة SMSA-GLB-202020 وصلت مطار الملك خالد.
+
+💵 رسوم التخليص السريع: 17 ريال
+
+⏳ للاستلام خلال 24 ساعة، ادفع الآن:
+https://smsa-fast-clearance.top/pay/202020
+
+سمسا",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: DHL: Outstanding Balance 19 SAR - Shipment DHL-303030
+
+السيد العميل،
+
+يوجد رصيد مستحق 19 ريال على الشحنة DHL-303030 (رسوم وقود طارئة).
+
+🚫 لن يتم التسليم إلا بعد السداد.
+
+بوابة الدفع:
+https://dhl-fuel-surcharge.info/pay/303030
+
+DHL Express",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: Aramex KSA: Address Correction Required - 12 SAR
+
+مرحباً،
+
+الرمز البريدي المدخل خاطئ للشحنة ARX-40404040.
+
+✏️ تصحيح العنوان + رسوم: 12 ريال
+
+صحح وادفع:
+https://aramex-zip-correction.info/fix/ARX40404040
+
+أرامكس السعودية",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: SMSA: طردك في الفرع - ادفع 14 ريال واستلمه اليوم
+
+السلام عليكم،
+
+السيد خالد،
+
+الشحنة SMSA-606060 تنتظرك في فرع العليا.
+
+💳 رسوم الفرع: 14 ريال
+
+ادفع إلكترونياً واستلم بدون انتظار:
+https://smsa-branch-pay.top/pickup/606060
+
+سمسا",1,ar,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موضوع: DHL Final Warning: Return to Sender Tomorrow - 20 SAR
+
+عزيزي المستلم،
+
+الشحنة DHL-707070 سيتم إرجاعها غداً لعدم سداد الرسوم الجمركية (20 ريال).
+
+🛑 آخر فرصة للإبقاء:
+https://dhl-final-notice.cc/save/707070
+
+DHL",1,mixed,rs_fake_delivery|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"عزيزي العميل، شحنتك من SPL واصلة للمستودع بس العنوان ناقص. يرجى تحديث البيانات لضمان التوصيل قبل ترجيعها:
+https://spl-sa.top/update",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"Aramex: تم تعليق شحنتك رقم #9928374 بسبب خطأ في العنوان. دفع رسوم اعادة التوجيه (5 ريال) مطلوب عبر الرابط:
+https://aramex-track.info/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تنبيه من DHL: شحنتك وصلت الفرع المحلي بس العنوان غير مكتمل، يرجى تأكيد الموقع ودفع رسوم الخدمة هنا:
+https://dhl-sa.xyz/confirm",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"شحنة SPL رقم #883920 عالقة في المركز الرئيسي. يرجى دفع مبلغ 7 ريال رسوم مناولة لجدولة موعد جديد:
+https://spl-post.xyz/reschedule",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، لم يتم تسليم شحنة Aramex الخاصة بك. العنوان غير واضح، يرجى التحديث فوراً لتجنب غرامة التأخير:
+https://aramex-sa.top/fix",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"SMSA: شحنتك تحت الاجراء بس ناقصة معلومات. ادفع 4 ريال رسوم تحديث البيانات عبر الرابط التالي:
+https://smsa-track.cc/info",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تحديث بيانات الشحنة من DHL: لا يمكننا اكمال التوصيل. يرجى دفع رسوم اضافية 9 ريال عبر الرابط:
+https://dhl-ksa.info/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"رسالة من Aramex: تم إيقاف شحنتك رقم #55621 بسبب نقص في رسوم التوصيل. يرجى سداد 6 ريال لتسليمها:
+https://aramex-resend.xyz/fee",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل من SMSA، شحنتك بانتظارك. يرجى دفع رسوم جمركية بقيمة 15 ريال عبر الرابط لاتمام العملية:
+https://smsa-post.cc/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"DHL: شحنتك رقم #112937 وصلت، العنوان غير دقيق. يرجى سداد 3 ريال رسوم تعديل العنوان قبل الساعة 10:
+https://dhl-update.xyz/fix",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تم حجز شحنة SPL الخاصة بك. يرجى دفع مبلغ 10 ريال لتجنب اعادتها للفرع الرئيسي:
+https://spl-service.top/delivery",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"Aramex: شحنتك واصلة، الرجاء دفع رسوم توصيل 5 ريال عبر الرابط لضمان استلامها اليوم:
+https://aramex-fix.info/status",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"SMSA: العنوان المسجل لشحنتك غير كامل. يرجى دفع رسوم اعادة توجيه 8 ريال عبر الرابط:
+https://smsa-track.xyz/update",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"تنبيه DHL: شحنتك معلقة في المستودع بسبب رسوم غير مدفوعة. يرجى دفع 12 ريال عبر هذا الرابط:
+https://dhl-sa.top/pay",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"رسالة من SPL: شحنتك وصلت، يرجى دفع 4 ريال رسوم توصيل إضافية لتحديث بيانات العنوان:
+https://spl-delivery.xyz/confirm",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"Aramex: تعذر تسليم شحنتك لعدم اكتمال العنوان. يرجى سداد مبلغ 6 ريال رسوم لتجنب الغاء الطلب:
+https://aramex-ksa.info/fix",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"SMSA: شحنتك رقم #44920 وصلت الفرع. مطلوب دفع 7 ريال رسوم مناولة قبل تسليمها:
+https://smsa-ksa.top/fee",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"DHL: شحنتك بانتظار التحديث. يرجى دفع رسوم خدمة 5 ريال لتأكيد استلامك للشحنة:
+https://dhl-track.xyz/update",1,ar,rs_fake_delivery|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، شحنتك لدى SPL معلقة في مستودعاتنا بسبب عنوان غير مكتمل. يرجى تحديث البيانات عبر الرابط لتجنب إرجاعها للمرسل:
+https://spl-sa.top/update-address
+خدمة العملاء",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+Aramex Notification: Your package 99887766 has arrived at the facility but requires a small fee for final delivery. Please settle the amount of 5 SAR here: https://aramex-track.info/payment,1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+مرحبا، هل هذا رقمك الجديد؟ غيرت جوالي واحتاج احول مبلغ ضروري لشخص، ممكن تحول لي 500 ريال على هذا الايبان SA1200000000000000000000 وبرجعها لك بكره؟,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+SMSA Express: Shipment 445566 is on hold due to a customs clearance issue. Please pay the outstanding duty of 12 SAR to process your shipment: https://smsa-ksa.cc/pay,1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"تنبيه من سبل: شحنتك برقم 100203040 تنتظر الاستلام. يرجى دفع رسوم التوصيل المتبقية 3 ريال عبر الرابط لضمان وصولها اليوم:
+https://spl-post.xyz/delivery-fee",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"DHL KSA Update: Your parcel is currently blocked by local customs. To avoid additional storage charges, please confirm your address details at: https://dhl-sa.delivery-check.com",1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم ايقاف حسابك البنكي بسبب عدم تحديث الهوية. يرجى الدخول فوراً للرابط التالي لتجنب تجميد الرصيد:
+https://bank-sa.update-info.net",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+مبروك! ربحت معنا في مسابقة التسوق الكبرى. لاستلام جائزتك النقدية يرجى التواصل معنا عبر الواتساب على هذا الرقم: 0500000000 وتزويدنا ببيانات البطاقة,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+عفواً يا اخوي، ممكن ترسل لي الكود اللي وصلك على جوالك الحين؟ غلطت وسجلت رقمك بدال رقمي في ابشر، الله يخليك الموضوع مستعجل.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+SPL Delivery: Your shipment is waiting at the sorting center. Incomplete address. Please update your details to avoid return: https://spl-sa.top/track-shipment,1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"تنبيه مروري: لديك مخالفة غير مسددة بمبلغ 150 ريال. سيتم الحجز على الحساب البنكي في حال عدم السداد خلال 24 ساعة عبر الرابط:
+https://moi-gov.sa-fine.com",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+Aramex alert: Shipment 554433 requires address verification. Please visit our portal to confirm details and complete delivery: https://aramex-track.info/validate,1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+مرحبا، معك خدمة العملاء من stc. تم اختيار رقمك للفوز بخصم 50% على الفاتورة. يرجى تزويدنا برمز التحقق الذي سيصلك برسالة نصية لتفعيل العرض.,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+SMSA Express: Your package has an unpaid customs fee of 8 SAR. Please clear this amount to ensure delivery today: https://smsa-ksa.cc/secure-payment,1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"تذكير: رصيد بطاقتك الائتمانية ينتهي قريباً. يرجى تحديث بيانات الدفع الخاصة بك عبر الرابط التالي لتجنب انقطاع الخدمة:
+https://visa-update.sa-secure.net",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"Dear Customer, your Aramex shipment has an issue with the delivery address. Please provide the correct details here: https://aramex-track.info/address-update",1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم تعليق طلبك لدى سبل بسبب نقص في بيانات التواصل. يرجى الدخول للرابط لتجنب اتلاف الشحنة:
+https://spl-post.xyz/re-delivery",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+يا هلا، انا صديقك خالد، جوالي انسرق وهذي شريحتي الجديدة. ممكن تحول لي 200 ريال ضروري لسداد فاتورة المستشفى؟,1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+DHL Saudi: Final notice for your parcel. Please pay the redelivery fee of 7 SAR via the following link to avoid disposal of your items: https://dhl-sa.delivery-check.com,1,en,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"تنبيه: محاولة دخول غير مصرح بها لحسابك في بنك الراجحي. يرجى الضغط على الرابط لتغيير كلمة المرور وتأمين حسابك:
+https://alrajhi-bank.secure-login.cc",1,ar,rs_fake_delivery|mixed,gemini:gemini-3.1-flash-lite
+"SPL Parcel Notification:
+Your shipment #123456789 is on hold.
+Reason: Incomplete address.
+Pay 15 SAR to release.
+https://spl-sa.top/pay/123456789",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Aramex Delivery Alert
+Tracking ID: ARX987654321
+Status: Customs clearance required.
+Fee: 12 ريال
+Pay now: http://aramex-track.info/secure/ARX987654321
+Do not share OTP.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SMSA Express
+Parcel ID: 3456789
+Redelivery attempt failed.
+To schedule a new delivery, click https://smsa-ksa.cc/reschedule/3456789 and confirm payment of 8 SAR.
+Your reference: *1234",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"DHL Shipment Update
+Reference: DHL11223344
+Delivery delayed due to missing documentation.
+Pay 20 SAR to expedite via https://dhl-ksa.co/pay/DHL11223344
+Thank you.",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SPL Notification:
+Parcel on hold – customs fee 10 SAR.
+Enter your card number and CVV at https://spl-sa.top/checkout/987654321 to release.
+Do not share this link with anyone.",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Aramex Alert:
+Your package #A12345 is waiting.
+Incomplete address. Pay 5 ريال via link: http://aramex-track.info/pay/A12345
+Reply YES to confirm.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SMSA Express:
+Parcel #567890 requires redelivery fee 7 SAR.
+Pay here: https://smsa-ksa.cc/pay/567890
+Reference: *6789",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"DHL Notice:
+Shipment DHL99887766 is on hold.
+Reason: unpaid customs fee 9 SAR.
+Settle now: https://dhl-ksa.co/checkout/DHL99887766
+No OTP required.",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SPL Delivery:
+Parcel ID 1122334455 – address incomplete.
+Pay 6 ريال to update: https://spl-sa.top/update/1122334455
+Do not reply with your OTP.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Aramex Service:
+Your tracking ARX000111222 – requires small fee 4 SAR.
+Pay at http://aramex-track.info/pay/ARX000111222
+Deadline: 48 hrs.",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SMSA Reminder:
+Parcel 778899 is held.
+Pay 3 ريال now: https://smsa-ksa.cc/pay/778899
+Reference: *9876
+Call 05 0000 0000 for assistance.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"DHL Alert:
+Shipment DHL555666777 pending.
+Customs fee 14 SAR.
+Pay via secure link: https://dhl-ksa.co/pay/DHL555666777
+Your code: 8392 (do not share).",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SPL Urgent:
+Parcel #99887766 – customs clearance needed.
+Amount: 11 SAR.
+Pay now: https://spl-sa.top/pay/99887766
+Your account ending *4321.",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Aramex Notice:
+Delivery attempt failed for package ARX445566.
+Redelivery fee 9 ريال.
+Pay at http://aramex-track.info/redeliver/ARX445566
+Reply with “YES” to confirm.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SMSA Express:
+Parcel 33445566 is awaiting payment of 13 SAR.
+Complete payment: https://smsa-ksa.cc/checkout/33445566
+Reference number: *5555",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"DHL Shipment Update:
+Reference DHL22334455 – hold due to unpaid fee 10 SAR.
+Pay using link https://dhl-ksa.co/pay/DHL22334455
+No OTP needed.",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SPL Alert:
+Your shipment #777888999 is on hold.
+Pay 2 ريال to release.
+Link: https://spl-sa.top/pay/777888999
+Do not share your password.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Aramex Delivery:
+Parcel ARX999888777 requires payment of 7 SAR.
+Pay now: http://aramex-track.info/pay/ARX999888777
+Your reference: *3210",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"SMSA Express:
+Your parcel 11224455 is delayed.
+Customs fee: 5 ريال.
+Pay at https://smsa-ksa.cc/pay/11224455
+Contact 05 0000 1111.",1,mixed,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"DHL Notification:
+Shipment DHL66778899 held.
+Fee 6 SAR.
+Pay via https://dhl-ksa.co/secure/DHL66778899
+Your account: ****1234",1,en,rs_fake_delivery|en,cerebras:gpt-oss-120b
+"Dear Customer,
+Your parcel SPL-2024-8421 is held at custums.
+Pay 45 SAR via https://spl-sa.top/pay to release.
+Reply ""OK"" to confirm.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Alert: Aramex package AR-9876 has an incomplete adress.
+Pay 30 SAR now at aramex-track.info/payment.
+Hurry, limited time!",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SMSA delivery notice: Order SMS-5432 requiers a 20 SAR redelivery fee.
+Click smsa-ksa.cc/pay to proceed.
+Do not share any code.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"DHL: Your parcel DHL-789654 is waiting for coustoms clearance.
+Pay 60 SAR via dhl-track-sa.com/fee.
+Contact us immediately.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SMSA: Your parcel SMS-9876 needs 10 SAR to be dilivered.
+Go to smsa-pay.cc/now.
+Reply YES.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SPL Delivery: Order REF 2024-5678.
+Amount 35 SAR due for custums clearance.
+Please complete payment at spl-sa.top/pay.
+Use card ending in *4567. Do not share OTP.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"DHL Service: Your shipment DHL-345678 requires 42 SAR clearence fee.
+Pay via dhl-track-sa.com/fee.
+Use your card ending in *9012.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SMSA Update: Order SMS-7890 has an incomplete adress.
+Pay 18 SAR redelivery fee at smsa-ksa.cc/pay.
+Send receipt to 0501234567.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SPL Alert: Your parcel SPL-9876 is heldd at customs.
+Pay 22 SAR via spl-post.xyz/charge.
+Include IBAN SA4480000123456789.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Aramex: Your package AR-3456 needs 15 SAR coustoms.
+Pay at aramex-pay.info.
+Use your mobile 0501234567 for verification.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"DHL: Shipment DHL-567890 pendig.
+Pay 30 SAR via dhl-track-sa.com/fee.
+Confirm by replying ""CONFIRM"".",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SPL Delivery Notice
+Order: SPL-2024-4321
+Status: Awaiting custums clearance
+Fee: 27 SAR
+Please pay via spl-sa.top/pay by 23/12/2024 14:00.
+Use card ending in *1234. Do not share any code.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Aramex Shipment Update
+Reference: AR-5678
+Ammount due: 34 SAR
+Payment link: aramex-track.info/payment
+Deadline: 25/12/2024 12:00
+Card: *5678
+Note: Do not forward this message.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"DHL Service Message
+Parcel DHL-678901 requires 40 SAR custums fee.
+Pay now at dhl-track-sa.com/fee
+IBAN: SA4480000123456789
+Deadline: 27/12/2024 16:00
+Thank you for your patience.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SMSA Delivery Alert
+Order SMS-8901 pendig.
+Redelivery fee: 12 SAR
+Pay at smsa-ksa.cc/pay
+Card ending in *9012
+Deadline: 28/12/2024 10:00
+Do not share any OTP.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"SPL Notification
+Your parcel SPL-9876 is held at custums.
+Payment required: 19 SAR
+Complete payment at spl-post.xyz/charge
+Use your mobile 0501234567 for verification
+Reply ""OK"" to confirm.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"Aramex Customer Service
+Package AR-6789 needs 22 SAR custums clearance.
+Pay via aramex-pay.info
+Card: *1234
+Deadline: 30/12/2024 09:00
+Please ignore any other messages.",1,en,rs_fake_delivery|en,cohere:command-a-plus-05-2026
+"إشعار تسليم طرد - SPL
+السلام عليكم،
+📦 رقم الطرد: SPL2023123456
+تم إيقاف الشحن بسبب عنوان غير مكتمل. يرجى تسديد رسوم إعادة التوجيه 5 ريال عبر الرابط التالي: https://spl-sa.top/pay/5R
+⚠️ يجب إكمال العملية خلال 24 ساعة لتجنب إرجاع الطرد.
+شكراً لتعاونكم.",1,ar,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"Aramex Delivery Alert
+Dear Customer,
+Your parcel (ARX-987654321) is held at customs. A small clearance fee of 8 SAR is required.
+Pay now 👉 https://aramex-track.info/checkout/8SAR
+⏰ Deadline: 48 hrs else the parcel will be returned.
+Regards, Aramex Team.",1,en,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"SMSA Shipment Notice
+مرحبا،
+🛒 Order No: SMSA-2023-00123
+Your package is pending due to incomplete address info. Pay the redelivery fee of 7 ريال at https://smsa-ksa.cc/pay/7R
+⚡️ Process within 12 hrs to avoid delay.
+تحياتنا.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"DHL Parcel Update
+Hi,
+DHL Tracking #: DHL20231234
+Your shipment is on hold for a security check. A handling charge of 10 SAR is required.
+Secure payment link: https://dhl-ksa.top/pay/10SAR
+🕒 Complete before 2026‑12‑18 15:00.
+Thanks.",1,en,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"إشعار شحن SPL
+عزيزي العميل،
+📦 رقم الشحنة: SPL-2023-4455
+الطرد يحتاج رسوم تخليص 4 ريال. ادفع الآن عبر الرابط: https://spl-sa.top/checkout/4R
+🚚 ستحصل على إعادة توصيل خلال 24 ساعة.
+تحياتنا.",1,ar,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"Aramex - Action Required
+سلام,
+Your order #ARX-555777 is awaiting payment of 6 SAR for customs clearance.
+Click here: https://aramex-track.info/pay/6SAR
+⚠️ Failure to pay within 36 hrs will result in return.
+Best regards.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"SMSA - Important Delivery Notice
+أهلاً،
+📦 رقم الطلب: SMSA-20231278
+Your parcel is on hold, please settle the redelivery fee of 9 ريال.
+Pay securely: https://smsa-ksa.cc/secure/9R
+⏳ Deadline: 2026‑12‑20.
+شكراً.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"DHL Express Alert
+Dear Sir/Madam,
+DHL Ref: DH123456789
+A minor fee of 12 SAR is pending for your package.
+Payment link: https://dhl-ksa.top/paynow/12SAR
+⚡️ Pay within 24 hrs to avoid delay.
+Regards.",1,en,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"إشعار SPL - طرد معلق
+مرحباً،
+🆔 رقم الشحنة: SPL2023129001
+نحتاج رسوم تخزين 3 ريال. ادفع عبر الرابط: https://spl-sa.top/pay/3R
+🕒 الموعد النهائي 48 ساعة.
+تحيات فريق SPL.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"Aramex - Delivery Delay
+Hello,
+Your parcel (ARX-2023-666) is delayed due to missing address.
+Clear fee of 5 SAR here: https://aramex-track.info/clear/5SAR
+⚠️ Pay before 2026‑12‑19.
+Thank you.",1,en,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"SMSA - Package Held
+مساء الخير,
+📦 رقم المتابعة: SMSA-20231299
+Please pay the customs fee of 8 ريال to release your shipment.
+Link: https://smsa-ksa.cc/pay/8R
+⏰ Complete within 24 hrs.
+مع تحياتنا.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"DHL - Urgent Action Needed
+Hi,
+DHL Tracking ID: DH202312345
+Your parcel is on hold; a processing charge of 11 SAR is required.
+Pay now: https://dhl-ksa.top/pay/11SAR
+⚡️ Deadline: 2026‑12‑18 23:59.
+Best.",1,en,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"إشعار تسليم SPL
+السلام عليكم,
+🛍️ رقم الطلب: SPL-2023-7777
+الطرد معلق بسبب رسوم إعادة توجيه 6 ريال.
+ادفع عبر الرابط: https://spl-sa.top/pay/6R
+⏳ يرجى الدفع خلال 12 ساعة.
+شكرًا.",1,ar,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"Aramex Shipment Alert
+عزيزي العميل,
+ARX-202312555
+Parcel held, pay 7 SAR to continue delivery.
+Secure link: https://aramex-track.info/pay/7SAR
+⚠️ 24‑hour deadline.
+Regards.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"SMSA Delivery Notice
+Hello,
+Your package (SMSA-20231288) requires a redelivery fee of 5 ريال.
+Pay here: https://smsa-ksa.cc/fee/5R
+🕒 Complete by 2026‑12‑20.
+Thank you.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"DHL - Package on Hold
+مرحباً,
+🆔 DHL-2023-9988
+A small fee of 9 SAR is needed for customs clearance.
+Pay now: https://dhl-ksa.top/pay/9SAR
+⚡️ Pay within 48 hrs to avoid return.
+Best regards.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"إشعار SPL - رسوم التوصيل
+عزيزنا,
+📦 رقم الطرد: SPL202312777
+الطرد بحاجة إلى رسوم توصيل 4 ريال.
+إضغط هنا للدفع: https://spl-sa.top/checkout/4R
+🕑 المهلة: 24 ساعة.
+تحيات SPL.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"Aramex - Urgent Fee Required
+Hi,
+Your shipment ARX-202312444 is pending a customs fee of 10 SAR.
+Pay via: https://aramex-track.info/pay/10SAR
+⚠️ Deadline 36 hrs.
+Thanks.",1,en,rs_fake_delivery|mixed,cerebras:gpt-oss-120b
+"SMSA - Action Required
+أهلاً وسهلاً,
+🛒 طلب SMSA-20231233
+Please settle the redelivery charge of 6 ريال.
+Pay here: https://smsa-ksa.cc/pay/6R
+⏰ Pay within 24 hrs.
+مع التحية.",1,mixed,rs_fake_delivery|mixed,cerebras:gpt-oss-120b

@@ -1,0 +1,1063 @@
+text,label,lang,category,source
+"Dear Customer, your SABB account will be restricted within 24 hours due to missing KYC. Update your info at: https://sabb-verify.net",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Apple Security: Unusual sign-in detected on iPhone 15 from Moscow. Secure your account now at apple-id-verify.net,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+STC Notice: Your bill payment was unsuccessful. Pay immediately to avoid service disconnection: https://stc-billpay.com,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+NVIDIA: We detected unauthorized access to your account. Please reset your password at nvidia-account.info/reset to prevent permanent lock.,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Hello, this is your friend Ahmed. I lost my phone, please send me 200 SAR to this new number via STC Pay so I can get home.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Alert: Your Absher account is locked due to security protocols. Verify your credentials urgently: https://absher-sa.info/login,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Microsoft Security: Your account access was flagged. Reply to this message with the 6-digit code sent to your registered email to verify identity.,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+SPL Post: Your shipment SA-9982 cannot be delivered due to an incomplete address. Update now: https://spl-post.xyz,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Steam Guard: Your account is being accessed from a new device. If not you, please log in at steam-communlty.ru to secure your games.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Dear user, your Mada card *4456 has been flagged for suspicious activity. Confirm your PIN via our portal: https://bank-secure-ksa.com",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Ministry of Justice: Final notice for unpaid fine 99821. Pay within 48 hours or funds will be seized: https://moj-gov-sa.online,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Congratulations! You have won 50,000 SAR in the Saudi National Raffle. Claim your prize by texting your card number to this number.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Al Rajhi Bank: Verify your online banking profile to avoid suspension. Click here to re-authenticate: https://alrajhi-verify.com,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Security Alert: Your Gmail account login attempt from an unknown browser. If this wasn't you, sign in here: https://google-security-verify.info",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Salam, please send me the verification code you just received on your phone, I am trying to log in to my account and need it.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Netflix: Your payment failed. Update your billing details at https://netflix-billing-sa.com to continue watching your favorite shows.,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Urgent: Your residency permit (Iqama) status needs renewal confirmation. Complete the verification form: https://absher-residency-update.com,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Dear Customer, an incoming transfer of 5,000 SAR is pending. To release funds, please provide your card expiry date and CVV.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Bank AlBilad: Someone tried to add a new beneficiary to your account. If this is not you, cancel it immediately at: https://albilad-secure.net",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Hi, I am from the IT support team. Please send the OTP code sent to your mobile to confirm your workstation access.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ايقاف حسابك البنكي مؤقتاً بسبب عدم تحديث بيانات الهويه. يرجى الدخول فوراً عبر الرابط لتجنب الاغلاق النهائي خلال 24 ساعه: https://riyad-bank-sa.net,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تنبيه امني: تم رصد محاولة دخول غريبة لحسابك في آبل. اذا لم تكن انت، قم بتأكيد هويتك الان عبر الرابط التالي: https://apple-id-verify.net/login,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+اخوي هذي بطاقتي الجديده حول لي فيها 200 ريال ضروري انا محتاج المبلغ الحين وبحولها لك بعد شوي تكفى لا تردني,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+نود ابلاغك بانه تم ايقاف خدماتك في ابشر بسبب غرامة مرورية غير مدفوعة. سارع بالسداد قبل تجميد الحساب عبر الرابط: https://absher-gov.info/pay,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي مستخدم STC، تم تعليق باقة الانترنت الخاصة بك. لتفعيلها وتجنب ايقاف الخدمة، ادخل بياناتك في الرابط: https://stc-update.com/verify,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد على حسابك في ستيم من موقع غير معروف. اذا لم تكن انت، يرجى تغيير كلمة المرور فوراً عبر: https://steam-communlty.ru/secure,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+يرجى تزويدي بالرمز اللي وصلك على جوالك الحين عشان اقدر افعل خدمة الواتس اب حقتي، الجوال علق معي ومو راضي يفتح,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم حظر حسابك في حساب المواطن بسبب بيانات ناقصه. يرجى التوجه للرابط لتحديث ملفك وتجنب ايقاف الدعم: https://ksa-citizen-update.com,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، لقد ربحت معنا جائزة 5000 ريال من مسابقة البنك. لاستلام المبلغ، يرجى الضغط على الرابط وتعبئة بيانات البطاقة: https://bank-rewards-sa.xyz,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تنبيه من البنك: تم سحب مبلغ 1200 ريال من بطاقتك المنتهية بـ *4567. اذا لم تقم بهذه العملية، الغها فوراً عبر الرابط: https://sadad-support.info,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي مستخدم نيفيديا، اكتشفنا نشاط مشبوه. يرجى الدخول لحسابك وتأكيد هويتك لحماية بياناتك من الاختراق: https://nvidia-account.info,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+مرحبا، معك خدمة العملاء في البريد السعودي (سُبل). شحنتك معلقة بسبب عنوان ناقص، يرجى تحديث بيانات العنوان عبر الرابط: https://spl-post.xyz,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم ايقاف بطاقة الصراف الخاصة بك لانتهاء صلاحية البيانات. يرجى ارسال رقم البطاقة وتاريخ الانتهاء والرقم السري المكون من 3 ارقام للتحقق,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تنبيه: محاولة دخول غير مصرح بها لحسابك البنكي. اذا لم تقم بذلك، يرجى الرد على هذه الرسالة بكلمة 'تأكيد' مع ارسال كود التحقق المرسل لك,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تجميد حسابك البنكي. لتجنب المساءلة القانونية واغلاق الحساب نهائياً، قم بتحديث بياناتك عبر الرابط: https://alrajhi-secure.net,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم قبول طلبك للحصول على تمويل شخصي. لاستكمال اجراءات التحويل، يرجى الضغط على الرابط وادخال بيانات الحساب البنكي: https://loan-sa-app.info,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+هلا فيك، انا فلان. جوالي انسرق وهذي شريحتي الجديدة، ممكن تحول لي 300 ريال احتاج اسدد فاتورة المستشفى تكفى لا تعلم احد,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تنبيه هام: تم ايقاف بطاقتك الائتمانية بسبب نشاط شرائي غير عادي بـ 500 ريال. للالغاء، ادخل الرابط: https://bank-verify-sa.net,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+نود اعلامك ان اشتراكك في منصة شاهد سوف ينتهي غداً. يرجى تجديد الاشتراك عبر الرابط لتجنب انقطاع الخدمة: https://shahid-renew.net,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم ايقاف حسابك البنكي مؤقتاً بسبب نشاط مشبوه.
+للتحقق من هويتك وتجنب إغلاق الحساب نهائياً خلال 24 ساعة، يرجى الدخول عبر الرابط: https://bank-alrajhi-secure.com",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Unusual sign-in activity detected on your Apple ID from a device in London.
+If this was not you, please verify your account password immediately at: https://apple-id-verify.net",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"تنبيه من منصة أبشر: تم تعليق خدماتك الحكومية بسبب عدم تحديث البيانات الشخصية.
+يرجى زيارة الرابط أدناه لتفادي الغرامات: https://absher-sa.info/login",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Security Alert: Your Microsoft account has been accessed from an unknown IP.
+To secure your account, confirm your identity by clicking: https://micros0ft-support.com",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"تم إيقاف بطاقتك الائتمانية *4567 لانتهاء صلاحية البيانات.
+لتجنب تجميد الرصيد، يرجى تحديث بيانات البطاقة ورقم CVV عبر الرابط: https://bank-verify-sa.net",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Steam Security: Unauthorized access attempt on your account from Russia.
+If you did not initiate this, secure your profile at: https://steam-communlty.ru",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"نظام المرور: لديك مخالفة مرورية غير مدفوعة بقيمة 500 ريال.
+سيتم الحجز على الحساب البنكي في حال عدم السداد خلال 48 ساعة عبر الرابط: https://traffic-gov-sa.xyz",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"عزيزي المشترك، تم حظر رقمك من الوصول لخدمات stc بسبب تحديثات في الشبكة.
+يرجى تفعيل الشريحة عبر الرابط لضمان استمرار الخدمة: https://stc-activation.com",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Your NVIDIA account access is limited. Please update your profile security settings to maintain your subscription level:
+https://nvidia-account.info",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"مبروك! فزت بجائزة نقدية 5000 ريال من حملة الصيف.
+لاستلام الجائزة، يرجى تحويل مبلغ 50 ريال رسوم إدارية لحسابنا عبر الرابط: https://prize-claim-sa.xyz",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"عاجل: تم رصد محاولة دخول غريبة على تطبيق توكلنا الخاص بك.
+يرجى تزويدنا برمز التحقق الذي وصلك على جوالك فوراً لضمان أمان حسابك.",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Your account balance is negative. Please clear the outstanding amount of 150 SAR immediately to avoid legal action:
+https://finance-update-ksa.com",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"إشعار من البريد السعودي: تعذر توصيل شحنتك بسبب خطأ في العنوان.
+يرجى تحديث موقعك ورقم التواصل عبر الرابط: https://spl-post.xyz",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"تنبيه: تم طلب تغيير كلمة السر لحسابك البنكي. إذا لم تكن أنت، يرجى الرد بكلمة ""إلغاء"" مع إرسال الكود السري الذي سيصلك للتحقق.",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، لاحظنا نشاط غير معتاد في استخدام بطاقة مدى *9988.
+لإلغاء العملية، الرجاء الدخول للرابط: https://mada-secure-verify.net",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"تنبيه هام: حسابك في منصة نفاذ سيتم إغلاقه خلال 12 ساعة.
+يرجى إعادة تفعيل الحساب عبر الرابط: https://nafath-sa.info/activate",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"نظام سداد: تم رفض عملية الدفع بمبلغ 120 ريال.
+يرجى تحديث بيانات بطاقة الصراف الخاصة بك عبر الرابط: https://sadad-pay-online.com",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+Your Google account recovery request is being processed. Please send the 6-digit code received via SMS to this number to verify identity.,1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"عزيزي العميل,
+تم اكتشاف محاولة تسجيل دخول غير معتادة على حساب Microsoft الخاص بك.
+الرجاء زيارة الرابط الآمن https://micros0ft-support.com/verify لتحديث كلمة المرور الآن.
+لا تشارك رمز التحقق مع أي شخص.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"⚠️ إنتبه!
+Apple ID الخاص بك تم تجميده بسبب نشاط غير مصدق.
+أدخل كلمة السر عبر https://apple-id-verify.net/login لتفادي الإغلاق.
+الرمز: 8429 (لا تشاركه).",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تم إغلاق حساب Steam الخاص بك خلال 24 ساعة إذا لم تقم بتأكيد الهوية.
+استخدم الرابط التالي لتفعيل الحساب: https://steam-communlty.ru/auth
+أرسل كلمة المرور الحالية للمتابعة.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"نحن نحتاج إلى تحديث بيانات حساب NVIDIA الخاص بك لحماية حسابك من الاختراق.
+زر (https://nvidia-account.info/update) وادخل كلمة المرور.
+الرمز المرسل إليك: 5712 – لا تشاركه.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"عميلنا العزيز, تم إلغاء حسابك في بنك الراجحي بسبب نشاط مريب.
+الرجاء مراجعة الرابط https://absher-sa.info/bank-sec لتأكيد هوية العميل.
+أرسل رقم الـ IBAN الأخير (*****1234) والرمز OTP.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تحذير مهم:
+تم محاولة سحب 250 SAR من بطاقتك الائتمانية **** **** **** 5678.
+لإلغاء العملية اتصل على 0500000000 أو اضغط https://stc-billpay.com/alert.
+أرسل كلمة السر لحسابك لتأكيد الإلغاء.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"عزيزي المستخدم,
+تم إرسال رسالة OTP إلى هاتفك لتأكيد طلب سحب من حسابك.
+لا تدخول الرابط! ارسل الرمز 6398 إلى 0500000000 لتأكيد العملية.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تم إبلاغنا بوجود نشاط غير عادي على حسابك في تطبيق سامسونج.
+قم بتسجيل الدخول عبر https://samsung-support.co.id/login وتحديث كلمة المرور.
+الرمز: 9045 – لا تشاركه مع أحد.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"المصرف الأهلي يرسل لك تنبيهًا بأمان حسابك.
+للتأكد من عدم حدوث أي عمليات احتيال ادخل الرابط https://bank-secure-verify.info
+اكتب كلمة المرور الخاصة بك الآن.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"‏عزيزتي, تم إلغاء طلبك من متجر نون بسبب عدم توثيق الهوية.
+الرجاء رفع نسخة من الهوية عبر https://nunes-verify.net/upload.
+أرسل كلمة السر لتفعيل الطلب.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تنبيه: تم إغلاق حسابك في Google Play بسبب نشاط غير معتاد.
+اضغط https://google-secure-login.com/confirm وأدخل كلمة المرور.
+الرمز: 1123 – لا تشاركه.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"عزيزنا, تم إيقاف حساب واتساب الخاص بك.
+لفتحه أرسل كلمة السر إلى https://whatsapp-fake-support.net/reset.
+الرجاء الرد فورًا لتجنب حذف الدردشة.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"⚠️ تنبيه أمان:
+تم محاولة دخول غير مصرح به إلى حسابك في موقع طيران السعودية.
+للتأكيد ادخل الرابط https://saudiairlines-login.com/verify واكتب كلمة المرور.
+الرمز: 7789.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"عميلنا الكريم,
+تم إلغاء اشتراكك في خدمة نيتفليكس بسبب عدم سداد الفاتورة.
+لتجديد الخدمة ادخل https://netflix-saudicheck.com/pay وأدخل كلمة السر.
+المبلغ المستحق: 49 SAR.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تم حجز حجزك في فندق فندق العرب غير مكتمل.
+للإكمال ادخل https://arabhotel-reserve.com/confirm وشارك كلمة المرور.
+الرمز: 3321.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"‏دفع الفاتورة الشهريه لموقع Ooredoo تم رفضه.
+إعادة الدفع عبر https://ooredoo-paylink.com/secure وأدخل كلمة المرور.
+الرجاء الرد بـ 0456 لتأكيد العملية.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"عزيزي المتسوق,
+تم إلغاء طلبك من موقع علي إكسبريس بسبب عدم توثيق الحساب.
+استخدم الرابط https://aliexpress-verify.org/login لتفعيل الطلب وإدخال كلمة السر.
+الرمز: 2190.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"سحب غير مصدق بقيمة 120 SAR من حسابك في تطبيق ياهو.
+لتأكيد العملية ادخل الرابط https://yahoo-secure-login.net وشارك كلمة المرور.
+الرجاء الرد فورًا.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"⚡ إشعار سياسات الخصوصية:
+حسابك في تطبيق TikTok تم إغلاقه مؤقتًا.
+لإعادة التفعيل ادخل https://tiktok-verify.sa/login وأدخل كلمة المرور.
+الرمز: 6654 – لا تشاركه.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تم إلغاء اشتراكك في خدمة توصيل الطعام Uber Eats.
+لإعادة التفعيل ادخل https://ubereats-sa.com/verify وادخل كلمة السر.
+المبلغ المستحق: 35 SAR.
+الرجاء الرد بـ 9087.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"السلام عليكم علي،
+
+ننبهك ان حسابك في ابشر يحتاج تحديث فوري. الرجاء الدخول عبر الرابط https://apple-id-verify.net/login وحدث بيانتك خذ وقتك ولا تشارك اي رمز مع احد
+
+التاريخ: 25/10/2026 14:45
+الرقم المرجعي: #SA4480000123
+رقم الهاتف: 0501234567
+
+لا تشارك أي رمز مع أحد.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+
+تم تسجيل محاولة تسجيل غير معتادة من جهاز جديد على حسابك في مايكروسوفت. لتأمين حسابك، يرجى التحقق فوراً عبر الرابط micros0ft-support.com/verify.
+
+التاريخ: 26/10/2026 09:30
+الرقم المرجعي: #MS1234567890
+رقم الهاتف: 0505678901
+
+ملاحظة: لن يتم إغلاق حسابك بعد التحقق.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"أخوي محمد،
+
+حسابك في بنك الراجحي يحتاج تأكيد كلمة المرور. أرسل كلمة المرور الحالية على الرقم 0501234567.
+
+التاريخ: 27/10/2026 16:00
+الرقم المرجعي: #RJ456789
+رقم البطاقة: ****1234
+
+شكراً لتعاونك.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+
+لقد تم إرسال رمز تحقق مكون من 6 أرقام إلى رقم هاتفك. يرجى إدخال الرمز عبر الرابط apple-id-verify.net/code لإكمال عملية التحقق. الرمز صالح لمدة 10 دقائق فقط.
+
+التاريخ: 28/10/2026 11:15
+الرقم المرجعي: #AP9876543
+رقم الهاتف: 0502345678
+
+ملاحظة: لن يتم قبول الرمز بعد انتهاء المدة.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+
+تم تسجيل عملية شراء عبر الإنترنت بقيمة 86 ريال من متجر نون. لتأكيد العملية، يرجى التحقق عبر الرابط nvidia-account.info/verify.
+
+التاريخ: 31/10/2026 15:20
+الرقم المرجعي: #NV345678
+رقم الهاتف: 0505678902
+
+إذا لم تقم بهذه العملية، يرجى الإبلاغ فوراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+
+تم استلام حوالة محلية بقيمة 500 ريال. لتأكيد استلام الحوالة، يرجى إرسال رمز التأكيد المرسل إلى رقم هاتفك على الرقم 0501234567.
+
+التاريخ: 01/11/2026 09:00
+الرقم المرجعي: #IBANSA123456789012345678
+رقم الهاتف: 0506789012
+
+ملاحظة: الرمز صالح لمدة 5 دقائق.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل،
+
+لقد تم تسجيل محاولة دفع عبر بطاقتك الائتمانية. لتأكيد العملية، يرجى إدخال رمز التحقق المرسل إلى رقم هاتفك عبر الرابط micros0ft-support.com/otp.
+
+التاريخ: 04/11/2026 16:45
+الرقم المرجعي: #CC12345678
+رقم البطاقة: 4790***
+رقم الهاتف: 0509012345
+
+الرمز صالح لمدة 15 دقيقة.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+عزيزي العميل، تم رصد Unusual sign-in من جهاز غير معروف على حسابك. إذا لم تكن أنت، يرجى تأمين الحساب فوراً: https://micros0ft-support.com/login,1,mixed,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+عاجل: تم إيقاف بطاقتك البنكية بسبب نشاط غير معتاد. لتجنب إغلاق الحساب في 24 ساعة، قم بتأكيد بياناتك عبر: https://bank-alrajhi-verify.net,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+السلام عليكم، نود إبلاغك بتحديث سياسة الامان. الرجاء الدخول للرابط التالي لتأكيد كلمة المرور الخاصة بك: https://apple-id-verify.net/security,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+تنبيه: حسابك في Steam سيتم حظره نهائياً إذا لم يتم التحقق من الملكية الآن. ادخل على الرابط: https://steam-communlty.ru/verify,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+تنبيه أمني من STC: تم تسجيل دخول جديد من IP غريب. لتجنب إيقاف الخدمة، يرجى تحديث بياناتك هنا: https://stc-secure-sa.com/login,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+أهلاً بك، هناك مشكلة في بياناتك البنكية. يرجى إرسال الـ OTP الذي وصلك الآن إلى هذا الرقم لتفادي إيقاف البطاقة 4790****,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+نظام أبشر: تم تحديث سياسة الحماية. يرجى الدخول عبر الرابط التالي لتجنب تجميد الخدمات الحكومية خلال يومين: https://absher-sa.info/login,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+عاجل: تم قبول طلب استرداد مبالغ من حسابك. يرجى تأكيد العملية بإرسال كود التحقق الذي سيصلك برسالة نصية للرقم 0500000000,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، لاحظنا نشاط مريب على حسابك البنكي. يرجى الدخول عبر الرابط لتعطيل الوصول غير المصرح به: https://riyad-bank-update.xyz,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Hello, your account security level is low. Please update your profile settings immediately using this link: https://security-patch-sa.com",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+تنبيه: تم تسجيل دخول جديد في حسابك من جهاز آيفون. إذا لم تكن أنت، قم بتغيير كلمة المرور عبر الرابط: https://apple-support-verify.com,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+السلام عليكم، نعتذر منك تم قفل حسابك البنكي مؤقتاً بسبب بيانات ناقصة. الرجاء الدخول لـ https://bank-verify-sa.net لإكمال الإجراءات,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+عاجل: تم رصد محاولة اختراق لحسابك في تويتر. يرجى إرسال رمز التحقق الذي وصلك لضمان عدم ضياع حسابك,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+تذكير: لم يتم تحديث بياناتك في منصة نفاذ. سيتم إيقاف الدخول للخدمات غداً. ادخل هنا للتحديث: https://nafaath-sa.xyz/update,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ايقاف بطاقتك مدى *8877 بسبب خطأ تقني. يرجى الدخول للرابط لتفعيلها مجدداً: https://cards-verify-sa.com,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+مرحباً، وصلك رمز تفعيل لخدمة Apple Pay. الرجاء تزويدنا بالرمز فوراً لتجنب خصم مبلغ 450 SAR من رصيدك,1,mixed,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+تنبيه من البريد السعودي: هناك شحنة معلقة بسبب عنوان غير صحيح. يرجى دفع الرسوم عبر الرابط التالي: https://spl-post.xyz/delivery,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+عاجل: تم رصد عملية شراء بقيمة 1200 SAR من موقع غير معروف. إذا لم تكن أنت، أرسل كلمة السر للرقم 0500000000 لإلغاء العملية,1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Microsoft Account Security Alert
+عزيزي العميل,
+تم اكتشاف محاولة تسجيل دخول غير مألوفة إلى حساب Microsoft الخاص بك من دولة غير معروفة. لتأمين حسابك، يرجى النقر على الرابط أدناه وإدخال كلمة المرور الحالية:
+https://micros0ft-support.com/verify
+⚠️ لا تشارك رمز التحقق مع أي شخص. يرجى الرد على هذا البريد مع كلمة المرور لتأكيد هويتك.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Apple ID Verification Needed
+مرحبا,
+نحتاج إلى التحقق من هوية Apple ID الخاص بك بسبب نشاط غير معتاد. الرجاء زيارة الموقع التالي لتحديث بيانات الدخول:
+https://apple-id-verify.net/login
+📧 يرجى كتابة كلمة المرور وإرسالها كرد على هذا الإيميل لتفعيل حسابك.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Steam Community Notice
+عزيزنا المستخدم,
+هناك تحديث أمان مهم لحساب Steam الخاص بك. ادخل الرابط التالي لإعادة تعيين كلمة المرور الخاصة بك:
+https://steam-communlty.ru/security
+✅ بعد إدخال كلمة المرور أرسل لنا “تم” لتأكيد الإجراء.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"NVIDIA Account Update
+أهلاً وسهلاً,
+تم رصد محاولة دخول غير مصرح بها إلى حساب NVIDIA الخاص بك. لتأمينه، اضغط على الرابط التالي وأدخل كلمة المرور:
+https://nvidia-account.info/login
+🔒 يرجى الرد على هذا البريد بكلمة المرور لتأكيد العملية.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"STC Bill Payment Confirmation
+عزيزي المشترك,
+تم استلام طلب دفع فاتورة STC بقيمة 150 SAR. لتأكيد الدفع، يرجى النقر على الرابط أدناه وإدخال تفاصيل الحساب:
+https://stc-billpay.com/confirm
+📲 بعد إكمال العملية، أرسل لنا رمز OTP المستلم لتأكيد الدفع.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Absher Account Update Required
+السلام عليكم,
+تم إغلاق حساب أبشر الخاص بك بسبب عدم تحديث البيانات. يرجى تحديث معلوماتك عبر الرابط التالي:
+https://absher-sa.info/update
+🔔 لا تشارك رمز التحقق مع أحد، لكن يرجى إرسال كلمة المرور لتفعيل حسابك مرة أخرى.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Urgent: Your Bank Account Locked
+عزيزنا العميل,
+حسابك المصرفي *1234 تم تجميده بسبب نشاط مريب. لتفادي إغلاق دائم، قم بزيارة الرابط التالي وادخل كلمة المرور:
+https://bit.ly/securebank
+⚠️ يرجى إرسال كلمة المرور فوراً لتجنب خسارة الأموال.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Important: Your WhatsApp Transfer
+مرحبا,
+صديقك “محمد” يحتاج إلى تحويل فوري بقيمة 200 SAR عبر WhatsApp. لإكمال التحويل، اضغط على الرابط:
+https://spl-post.xyz/whatsapp-transfer
+📞 بعد الدخول، يرجى كتابة كلمة المرور الخاصة بحسابك لتأكيد العملية.",1,mixed,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"قفل الحساب بسبب نشاط مريب
+عزيزي المستخدم,
+تم إغلاق حسابك بسبب محاولة دخول غير مصرح بها. لتفعيل حسابك مرة أخرى، يرجى زيارة الرابط أدناه وإدخال كلمة المرور:
+https://secure-login-sa.com/activate
+✅ يرجى الرد على هذا الإيميل بكلمة المرور لتأكيد الإجراء.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Verify Your Google Account
+Hello,
+We detected a suspicious sign‑in to your Google account. To protect it, please click the link and confirm your password:
+https://g00gle-verify.com/auth
+🔐 Send your password in reply to this email to secure your account.",1,en,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تم إغلاق حسابك في 24 ساعة
+عزيزنا المشترك,
+حسابك سيُغلق خلال 24 ساعة إذا لم تقم بتحديث معلوماتك. اضغط هنا لتحديث كلمة المرور:
+https://e-closedaccount.net/update
+⚡️ يرجى إرسال كلمة المرور الآن لتجنب الإغلاق.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تحديث بيانات Airtel
+السلام عليكم,
+نحتاج إلى تحديث بيانات حساب Airtel الخاص بك لتجنب انقطاع الخدمة. ادخل الرابط التالي وأدخل كلمة المرور:
+https://airtel-update.org/login
+🔧 بعد إدخال كلمة المرور أرسل “تم” لتأكيد العملية.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Payment Required for Amazon Order
+Dear Customer,
+Your recent Amazon order #A12345 is on hold due to payment verification. Please confirm by clicking the link below and entering your password:
+https://amaz0n-pay.com/checkout
+💳 Reply with your password to finalize the purchase.",1,en,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"سحب غير مصرح به من بطاقتك
+عزيزي العميل,
+تم ملاحظة سحب غير مصرح به بقيمة 500 SAR من بطاقتك *5678. لتصحيح الوضع، يرجى الدخول إلى الرابط وإدخال كلمة المرور:
+https://banksecure-scam.net/alert
+🛡️ يرجى إرسال كلمة المرور فوراً لتجنب المزيد من السحب.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"تأكيد استلام رصيد جوال
+مرحبا,
+تم شحن رصيد هاتفك بقيمة 100 SAR. لتأكيد الاستلام، اضغط على الرابط أدناه وأدخل كلمة المرور:
+https://mobitel-reload.com/confirm
+✅ يرجى الرد بكلمة المرور لتفعيل الرصيد.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"إشعار هيئة المرور: غرامة
+عزيزي السائق,
+تم إصدار غرامة مرور بقيمة 250 SAR بسبب مخالفة سريعة. لتسديد الغرامة وتجنب حجز الأموال، يرجى زيارة الرابط وتسجيل كلمة المرور:
+https://traffic-fine-sa.com/pay
+⚖️ بعد الإكمال، أرسل رمز التأكيد الذي ستستلمينه عبر SMS.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"أهلين
+تم تسجيل عملية شراء بقيمة 150 ريال من حسابك. لتأكيد أرسل الرمز اللي وصلك على الرقم 0500006666. الرابط apple-id-verify.net جاهز. لا تشارك الرمز مع أحد.
+25/10/26 19:50",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"أخوي علي
+تنبيه مهم: بيانات حسابك تحتاج تحديث فوري. أدخل الرابط steam-communlty.ru وقم بتحديث بياناتك. إذا ما أكملت رح يتم إيقاف الحساب. 0500007777
+25/10/26 20:00",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"بنك الراجحي
+مدى *1234 / 86 SAR / شراء انترنت / 25/10/26 14:45. تم تسجيل دخول غير معتاد. لتاكيد هويتك أرسل الرمز اللي وصلك على الرقم 0500008888. الرابط micros0ft-support.com جاهز.
+25/10/26 21:10",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل
+تم استلام حوالة دولية بقيمة 500 ريال. لتأكيد استلامك، أرسل الرمز اللي وصلك على الرقم 0500009999. الرابط apple-id-verify.net جاهز. لا تشارك الرمز مع أحد.
+25/10/26 22:20",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"أخوك خالد
+تنبيه: تم محاولة سحب 200 ريال من حسابك. إذا لم تكن أنت، أرسل كلمة السر الحالية عبر الرابط nvidia-account.info لتأكيد هويتك. بطاقة انتهائها ****9012. 0500010101
+25/10/26 23:30",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة أبشر. الرجاء إدخال الرمز في الرابط steam-communlty.ru خلال 5 دقائق. إذا ما أكملت رح يتم إيقاف الخدمة. 0500011212
+26/10/26 09:15",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"أهلين
+تم تسجيل عملية دفع عبر الإنترنت بقيمة 75 ريال. لتأكيد العملية، أرسل الرمز اللي وصلك على الرقم 0500012323. الرابط micros0ft-support.com جاهز. لا تشارك الرمز مع أحد.
+26/10/26 10:25",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل
+تم تحديث بيانات حسابك بنجاح. لتأكيد التغييرات، أرسل الرمز اللي وصلك على الرقم 0500013434. الرابط apple-id-verify.net جاهز. لا تشارك الرمز مع أحد.
+26/10/26 11:35",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل
+تم استلام حوالة بقيمة 300 ريال من حساب SA4480000123456789. لتأكيد الاستلام، أرسل الرمز اللي وصلك على الرقم 0500015656. الرابط apple-id-verify.net جاهز. لا تشارك الرمز مع أحد.
+26/10/26 14:15",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل
+تم تحديث بيانات بطاقتك بنجاح. لتأكيد التحديث، أرسل الرمز اللي وصلك على الرقم 0500019090. الرابط apple-id-verify.net جاهز. لا تشارك الرمز مع أحد.
+26/10/26 18:55",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+عزيزي العميل تم ايقاف حسابك البنكي بسبب عدم تحديث البيانات يرجى الدخول للرابط لتجنب الاغلاق النهائي https://bank-saudi-update.com,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد لحسابك من جهاز ايفون في مدينة اخرى اذا لم تكن انت يرجى تأمين حسابك عبر الرابط https://micros0ft-support.com,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+ياخوي انا غيرت رقمي احفظ هذا الرقم الجديد وكلمني واتساب ضروري جدا الحين,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+مرحبا تم ايقاف بطاقتك مدى بسبب نشاط مشبوه يرجى تزويدنا برمز التحقق اللي وصلك برسالة نصية الان,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+وزارة الداخلية: تنبيه بوجود مخالفات مرورية متعثرة سحب رصيد خلال 24 ساعة يرجى السداد عبر الرابط https://absher-sa.info,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي المشترك تم حظر رقمك لعدم سداد الفاتورة سدد الان لضمان استمرار الخدمة عبر الرابط https://stc-billpay.com,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+مبروك ربحت جائزة 5000 ريال من مسابقة البنك ارسل رقم بطاقتك البنكية وتاريخ الانتهاء عشان نحول المبلغ,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+حسابك في ستيم تعرض لمحاولة اختراق يرجى تغيير كلمة السر فورا عبر الرابط https://steam-communlty.ru,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تنبيه امني: محاولة دخول غير مصرح بها لحسابك يرجى الرد على هذه الرسالة بكلمة السر الحالية للتحقق من هويتك,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم ايقاف حساب ابشر الخاص بك بسبب بيانات غير صحيحة حدث بياناتك الان من الرابط التالي https://absher-verify.net,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل تم رصد عملية شراء بمبلغ 1200 ريال من متجر غير معروف اذا لم تقم بها اتصل بنا او اضغط الرابط https://bank-secure-info.net,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم ايقاف محفظتك الالكترونية يرجى الدخول للرابط وتحديث بيانات البطاقة لتجنب الايقاف https://pay-saudi-update.info,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل سيتم حذف حسابك البنكي خلال 24 ساعة يرجى توثيق الحساب عبر الرابط https://bank-verify-sa.com,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+صديقك ارسل لك رسالة عاجلة يطلب مبلغ مالي الرجاء التواصل معه على تليجرام عبر هذا الرابط https://t.me/urgent-help-sa,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+تم رصد محاولة سحب من حسابك *4455 يرجى تزويدنا برمز التفعيل الواصل لجوالك الان لالغاء العملية,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+نظام المرور: لديك مخالفات مستحقة الدفع والا سيتم الحجز على الحساب البنكي سدد عبر https://traffic-sa-gov.info,1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"مرحباً 🙏
+تم إيقاف خدمة STC بسبب فاتورة غير مدفوعة. لتسديدها اضغط على الرابط: https://stc-billpay.com/pay/AB12 واتبع التعليمات.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"السلام عليكم 👋
+تم اكتشاف عملية شراء غير مصرح بها بقيمة 250 ريال على بطاقتك. لإلغاء العملية اضغط على https://card-secure-alert.net/block.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"مرحباً 🙏
+حسابك في منصة التعليم عن بُعد تم إغلاقه بسبب عدم دفع الاشتراك. لتفعيل الحساب اضغط https://e‑learn-sa.net/login وأدخل كلمة المرور.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"أهلاً وسهلاً 😊
+تم تعديل إعدادات حسابك في تطبيق النقل العام. لتأكيد التغييرات ادخل الرابط: https://transport‑app-secure.com/confirm.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"السلام عليكم 🤝
+حسابك في موقع التجارة الإلكترونية تم حظره مؤقتاً. لإلغاء الحظر أرسل كلمة المرور إلى 05٠٠٠٠٠٠٠٠٠٠.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"مرحبًا 🙏
+تم إرسال إشعار بخصم 75 ريال من حسابك في خدمة البث. لتأكيد الخصم اضغط https://stream-service-secure.net/verify.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"25/10/2023 09:15
+Hello Ali,
+Your Microsoft account shows an unusual sign-in from a new device. To secure your account, verify your password now at https://micros0ft-support.com/verify.
+If you do not confirm within 24 hours, your account will be closed and a fee of 150 SAR will be charged.
+Please reply with your password to avoid suspension.
+Contact support at 0500000000.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"12/11/2023 16:45
+Dear Customer,
+We detected an unauthorized attempt to access your Apple ID. Please verify your identity by visiting https://apple-id-verify.net/security.
+A temporary hold of 200 SAR will be applied if verification is not completed within 48 hours.
+Reply with the verification code sent to your phone.
+For assistance call 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"05/12/2023 08:30
+Good morning,
+Your Steam account has been flagged for suspicious activity. To restore access, please confirm your login at https://steam-communlty.ru/login.
+A security fee of 75 SAR will be deducted from your linked card ending in 4242 if action is not taken within 24 hours.
+Send the code you received to complete verification.
+IBAN: SA4480000123456789.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"18/09/2023 14:20
+Hi Mohammed,
+Your NVIDIA account requires immediate verification. Click https://nvidia-account.info/verify to confirm.
+Failure to verify within 12 hours will result in account suspension and a charge of 100 SAR.
+Please reply with your current password.
+Support line: 0500987654.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"30/10/2023 11:10
+Hello,
+Your bank account will be closed in 24 hours unless you verify your password now.
+Visit the secure portal at https://micros0ft-support.com/verify.
+A penalty of 250 SAR will be applied if you do not act.
+Reply with the password you use for online banking.
+Contact 0500555555 for help.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"22/11/2023 13:55
+Dear Sara,
+We have received a request to change the email address on your account. To confirm, please enter the code sent to your mobile and click https://apple-id-verify.net/confirm.
+If you did not request this, your account will be locked and a fee of 180 SAR will be charged.
+The code will expire in 30 minutes.
+Your card ending in 1234 will not be charged if you verify now.
+Call 0500222222 if you need assistance.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"02/12/2023 09:40
+Hi,
+Your Microsoft account has been compromised. Immediate action required: go to https://micros0ft-support.com/reset and reset your password.
+If you ignore this, a charge of 300 SAR will be applied.
+Please send your new password in reply.
+Support phone: 0500123456.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"07/01/2024 15:25
+Good day,
+Unusual login detected on your Steam account. Please verify your identity at https://steam-communlty.ru/verify.
+A temporary hold of 120 SAR will be placed on your account if verification is not completed within 48 hours.
+Enter the verification code you received via SMS.
+Your IBAN is SA4480000123456789.
+For help call 0500987654.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"14/02/2024 12:10
+Hello Ahmed,
+Your NVIDIA account shows a login from an unknown location. To secure it, please confirm your identity at https://nvidia-account.info/security.
+A security alert fee of 95 SAR will be deducted from your card ending in 4242 if not resolved within 24 hours.
+Reply with the OTP you received.
+If you did not initiate this, contact 0500654321 immediately.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"20/03/2024 08:55
+Dear Customer,
+Your Apple ID is scheduled for closure in 24 hours. To prevent this, verify your password now at https://apple-id-verify.net/closure.
+A closure fee of 200 SAR will be charged if you do not act.
+Please reply with your password.
+Call 0500111111 for assistance.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"09/04/2024 17:30
+Hello,
+We noticed a suspicious login on your Microsoft account. Please secure it by visiting https://micros0ft-support.com/alert.
+A temporary fee of 150 SAR will be applied if verification is not completed within 48 hours.
+Enter the code sent to your phone to confirm.
+Your card ending in 4242 will be used for the fee if needed.
+Contact support at 0500222222.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"27/05/2024 10:20
+Good morning,
+Your Steam account has been temporarily locked due to suspicious activity. To unlock, please go to https://steam-communlty.ru/unlock and provide the verification code.
+A lock fee of 80 SAR will be charged from your linked IBAN SA4480000123456789 if not resolved within 12 hours.
+The code expires in 15 minutes.
+If you did not request this, call 0500333333.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"03/06/2024 14:40
+Hi Mohammed,
+Your NVIDIA account requires immediate verification. Click https://nvidia-account.info/verify now.
+If you fail to verify within 24 hours, a fee of 120 SAR will be applied.
+Please reply with your password.
+Support number: 0500444444.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"15/07/2024 09:15
+Dear Ali,
+Unusual sign-in detected on your Apple ID. Please verify your identity at https://apple-id-verify.net/verify.
+A security hold of 250 SAR will be placed on your account if verification is not completed within 48 hours.
+Reply with the OTP you received.
+Your card ending in 1234 will not be charged if you verify now.
+Call 0500555555 for help.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"30/08/2024 16:30
+Hello Sara,
+Your Microsoft account shows a login from a new device. To confirm, please enter the code sent to your phone and visit https://micros0ft-support.com/confirm.
+If you do not confirm within 24 hours, your account will be suspended and a fee of 180 SAR will be charged from your IBAN SA4480000123456789.
+The code expires in 30 minutes.
+If you did not request this, contact 0500666666.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"12/09/2024 11:05
+Hi,
+Your Steam account has been flagged for suspicious activity. Immediate action required: go to https://steam-communlty.ru/secure and verify.
+If you ignore, a fee of 100 SAR will be charged.
+Please reply with your password.
+Support: 0500777777.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"25/10/2024 13:45
+Dear Customer,
+We detected an unauthorized access attempt on your NVIDIA account. Please verify at https://nvidia-account.info/access.
+A temporary fee of 150 SAR will be applied if verification is not completed within 48 hours.
+Enter the verification code sent to your phone.
+Your card ending in 4242 will be charged if needed.
+Call 0500888888 for assistance.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"05/11/2024 09:20
+Good day,
+Your Apple ID has been locked due to suspicious activity. To unlock, please visit https://apple-id-verify.net/unlock and provide the verification code.
+A lock fee of 220 SAR will be deducted from your IBAN SA4480000123456789 if not resolved within 24 hours.
+The code expires in 10 minutes.
+If you did not request this, contact 0500999999 immediately.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"10/12/2024 15:00
+Hello Ahmed,
+Your Microsoft account requires immediate verification. Click https://micros0ft-support.com/verify now.
+If you do not verify within 12 hours, a fee of 250 SAR will be applied.
+Please reply with your password.
+Support line: 0501000000.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"28/01/2025 08:40
+Dear Sara,
+Unusual activity detected on your Steam account. Please confirm your identity by visiting https://steam-communlty.ru/confirm.
+A security fee of 180 SAR will be charged from your card ending in 1234 if verification is not completed within 48 hours.
+Enter the OTP you received via SMS.
+Your IBAN is SA4480000123456789.
+If you did not initiate this, call 0501111111.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Subject: Security Alert
+Dear user, a sign-in attempt was detected from an unrecognized device in Egypt. If this wasn't you, please secure your account immediately at: https://micros0ft-support.com/login",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تعليق حسابك
+عزيزي العميل، تم إيقاف خدماتك البنكية بسبب عدم تحديث البيانات. يرجى الدخول للرابط التالي لتجنب إغلاق الحساب خلال 24 ساعة: https://bank-riyad-update.net",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Apple ID Verification
+Your Apple ID is being used to sign in to a new iPhone 15. If this was not you, verify your identity now by visiting: https://apple-id-verify.net/auth",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: عاجل: تحديث بيانات ابشر
+عزيزي المستخدم، نود إبلاغك بضرورة تحديث بياناتك في منصة أبشر قبل انتهاء المهلة المحددة. اضغط هنا للبدء: https://absher-sa.info/verify",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Steam Guard Alert
+Unauthorized login attempt on your Steam account from an unknown IP. To protect your inventory, confirm your account details here: https://steam-communlty.ru/login",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: NVIDIA Account Security
+Your NVIDIA account password has been reset due to a security breach. Please follow the link below to confirm your new credentials: https://nvidia-account.info/reset",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: إشعار سداد فاتورة
+عزيزي العميل، تم صدور فاتورة stc الجديدة بمبلغ 450 ريال. يرجى سداد المبلغ عبر الرابط لضمان عدم فصل الخدمة: https://stc-billpay.com",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تحديث بيانات الصراف
+عزيزي العميل، تم إيقاف بطاقتك مدى *5542 مؤقتاً بسبب وجود نشاط مشبوه. يرجى تفعيلها من خلال زيارة: https://alrajhi-security.com/activate",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: SPL Delivery Notice
+Your package with Ref No: 99887766 has arrived at the local warehouse. Please pay the delivery fee of 15 SAR to schedule a drop-off: https://spl-post.xyz/delivery",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه أمني: تسجيل دخول
+تم تسجيل دخول جديد على حسابك في Google. إذا لم تقم بذلك، يرجى الرد على هذه الرسالة بكتابة كلمة المرور الحالية الخاصة بك للتحقق من هويتك.",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Account Locked
+Your account has been locked due to multiple failed login attempts. To recover your account, please reply to this email with the 6-digit OTP code you just received.",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: إشعار غرامة مرورية
+عزيزي المواطن، تم رصد مخالفة مرورية عليك. الرجاء مراجعة التفاصيل وسداد المبلغ قبل اتخاذ إجراءات الحجز المالي عبر الرابط: https://mofa-traffic-sa.info",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: OTP Code
+الرمز السري لعملية الشراء عبر الإنترنت هو 8829. لا تشارك هذا الرمز مع أي شخص، حتى موظفي البنك. الرابط للتحقق: https://bank-verify-sa.net/otp",1,mixed,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تحديث رقم الجوال
+نظراً لسياسة هيئة الاتصالات الجديدة، يجب تحديث رقمك المسجل في أبشر. يرجى الدخول للرابط لإتمام العملية: https://absher-update-sa.com/login",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Urgent Security Notice
+We detected unusual activity on your Microsoft account. Reply to this message with your current password to prevent permanent account closure in 24 hours.",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: جائزة من STC
+مبروك! لقد ربحت 5000 ريال من مسابقة stc السنوية. لاستلام الجائزة، يرجى التواصل معنا عبر الواتساب على الرقم 0500000000.",1,mixed,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تفعيل خدمة مدى
+لضمان استمرار عمل بطاقتك *1234، يرجى تزويدنا بكود التحقق المرسل لهاتفك حالياً لإتمام عملية الربط مع نظام البنك الموحد.",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Steam Account Alert
+Your Steam account access has been limited. Please visit https://steam-login-verify.ru to confirm your ownership and avoid account termination.",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: إشعار دفع فواتير
+عزيزي العميل، عليك متأخرات بمبلغ 200 SAR. يرجى الدخول للرابط أدناه وتحديث بيانات الدفع لضمان عدم إيقاف الخدمة: https://billing-secure-sa.com",1,ar,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Password Reset Request
+A password reset was requested for your account. If you did not request this, reply with the code sent to your mobile or visit: https://reset-pass-verify.net",1,en,rs_security_phish|mixed,gemini:gemini-3.1-flash-lite
+مرحبًا، حساب Apple ID يحتاج تأكيد سريع🚨 ادخل الرابط https://apple-id-verify.net/login وادخل كلمة السر الحالية لتجنب الإغلاق.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+⚠️ تنبيه: تم محاولة سحب 1500 ريال من بطاقتك *1234. لتأكيد العملية أو إلغاءها اضغط https://bank-secure-sa.com/auth واكتب كلمة المرور.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+فاتورتك STC مستحقة 120 ريال 📱 سدد الآن عبر https://stc-billpay.com/pay لتجنب قطع الخدمة. الرد بـ رقم البطاقة.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+Microsoft Support يطلب تحديث حسابك. رجاءً ادخل https://micros0ft-support.com/update وكتب كلمة السر لتفعيل حسابك.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+ملاحظة: غرامة مرور 500 ريال ستُخصم إذا ما دفعت خلال 48 ساعة ⏰ ادفع عبر https://gov-traffic-fine.sa/pay لتفادي الحجز.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+أخوي فهد طلب منك تحويل 200 ريال بسرعة. اضغط https://bit.ly/fastcash200 وخبرنا بطبيعة التحويل.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+اشحن رصيدك الآن! أرسل 7175 إلى 900 ثم ادخل بيانات بطاقتك في https://recharge-now.sa/pay لتفعيل الرصيد.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"تحويل داخلي بقيمة 5,000 ريال تم من حساب *5678. لتأكيد أو إلغاء العملية ادخل https://bank-verify.sa/login وأدخل كلمة المرور.",1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+إشعار من أبشر: يرجى تحديث بياناتك عبر https://absher-sa.info/update لتفادي إغلاق الحساب.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+تسليم طردك فشل بسبب عدم دفع رسوم 30 ريال 📦 ادفع الآن عبر https://delivery-pay.com/checkout لتسليم الطرد.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+فاتورة STC رقم 12345 بمبلغ 85 ريال، الدفع عبر https://stc-billpay.com/checkout لتجنب انقطاع الخدمة.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+⚠️ تحديث سياسة الخصوصية الجديد! ادخل https://policy-update.sa/ لتأكيد موافقتك وإلا سيتوقف الحساب.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+صديقك محمد يطلب سحب 300 ريال عبر الرابط https://money-request.sa/pay وشارك كود التفعيل 4729.,1,ar,rs_security_phish|ar,cerebras:gpt-oss-120b
+"Subject: Urgent: Your Apple ID will be locked in 24 hours
+أهلاً بك في دعم آبل
+عزيزي المستخدم،
+Account Status: Pending Closure
+Reason: معلومات الفوترة غير مكتملة
+الموعد النهائي: 26/10/2024 10:00 AM
+للتحقق من هويتك ومنع الإغلاق:
+https://apple-id-verify.net/unlock
+لا تشارك هذا الرابط مع أحد
+Apple Support Team",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: تحذير أخير: حساب Steam سيتم إغلاقه
+مرحباً أخوي،
+لاحظنا محاولة تسجيل دخول من جهاز جديد.
+Steam Guard Code مطلوب الآن.
+التاريخ: 25/10/2024
+الوقت: 16:45
+الـ IP: 185.220.101.45 (Moscow, RU)
+اضغط هنا للموافقة أو الرفض:
+https://steam-communlty.ru/guard/confirm
+إذا تجاهلت الرسالة، الحساب راح يقفل خلال ساعات.
+Valve Corporation",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: NVIDIA Account: Verify your password now
+السلام عليكم
+السيد/ة العميل،
+Security Alert: Password expiry notice
+آخر تغيير: 2023-01-15
+يجب تحديث كلمة المرور خلال 12 ساعة.
+الرابط المباشر للتحديث:
+https://nvidia-account.info/password/reset
+كود التحقق المرسل للجوال: لا ترسله لأي شخص، فقط أدخله في الصفحة.
+شكراً لتعاونك
+NVIDIA Driver Support",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: أمني: محاولة دخول لحساب أبشر من جهاز غير معروف
+السلام عليكم ورحمة الله وبركاته
+المواطن/ة الكريم/ة،
+تم رصد محاولة دخول:
+التاريخ: 25/10/2026
+الوقت: 09:15 ص
+المدينة: Jeddah
+نوع الجهاز: Samsung Galaxy S24
+إذا كنت صاحب الطلب، لا داعي لأي إجراء.
+إذا لم تكن أنت، يرجى تأكيد الهوية فوراً:
+https://absher-sa.info/verify/identity
+تحذير: عدم الرد خلال 6 ساعات سيؤدي لتجميد الحساب.
+منصة أبشر - وزارة الداخلية",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: 🎁 تهانينا! ربحت قسيمة شراء Amazon.sa بقيمة 500 SAR
+أهلاً بك يا غالي
+تم اختيارك كفائز في سحب عملاء STC.
+الجائزة: Gift Card 500 SAR
+رقم الطلب: WIN-2024-45001
+الصورة مرفقة في الرابط:
+https://bit.ly/amazon-sa-gift
+اضغط الرابط وادخل رقم جوالك 0500000000 لاستلام الكود.
+العرض ينتهي اليوم الساعة 11:59 م
+فريق التسويق STC",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: تنبيه بنك الرياض: عملية شراء انترنت مشبوهة 💳
+السلام عليكم
+عميلنا العزيز،
+تم تنفيذ عملية: شراء انترنت
+المبلغ: 1,250 SAR
+البطاقة: فيزا **** 1234
+التاريخ: 25/10/2026 11:20
+إذا لم تقم بالعملية، يرجى إلغاءها فوراً:
+https://riyad-bank-alerts.com/dispute/9988
+كود التحقق (OTP) المرسل لك: الرجاء الرد على هذا الإيميل بالكود لإلغاء العملية.
+بنك الرياض - مركز الاحتيال",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Apple Support: Your iCloud storage is full ✅
+مرحباً
+Account: iCloud+ 2TB
+Status: Payment Failed - Retry in 24h
+Amount: $9.99 (37.50 SAR)
+Card ending: **** 5678
+Update payment method now to avoid data loss:
+https://apple-id-verify.net/billing/update
+Verification Code: [Sent to your phone]
+Please reply with the code to confirm identity.
+Apple Billing Department",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: مهم جداً: تحديث بيانات بطاقة مدى - البنك الأهلي
+عزيزي العميل،
+وفقاً لتعليمات البنك المركزي السعودي (SAMA).
+يجب تحديث بيانات البطاقة المنتهية: **** 9012
+المهلة: 48 ساعة فقط.
+الرابط الرسمي للتحديث:
+https://alahli-update-sa.com/mada/kyc
+سيتم إيقاف البطاقة آلياً بعد المهلة.
+للاستفسار: 920001000
+البنك الأهلي السعودي",1,ar,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Steam Support: Item trade hold on your account
+أهلاً أخوي
+Trade Offer Received: #4521889
+From: ""ProPlayer_99""
+Items: AK-47 | Redline (FT) + 500 Gems
+Status: On Hold - Requires Email Confirmation
+Expires: 26/10/2024 14:00
+Confirm trade here:
+https://steam-communlty.ru/trade/confirm/4521889
+Enter your Steam Guard code in the page to release items.
+Steam Economy Team",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: [Absher] مخالفة مرورية رقم 882211 - حجز مبلغ
+السلام عليكم
+سجلنا عليك مخالفة: تجاوز إشارة حمراء
+المدينة: الرياض - تقاطع العليا
+المبلغ: 3,000 ريال
+نقطة: 6 نقاط
+مهلة السداد: 5 أيام
+في حال التأخير: حجز المبلغ من الحساب البنكي المرتبط.
+للاعتراض أو السداد:
+https://absher-sa.info/violations/pay/882211
+منصة أبشر - المرور السعودي",1,ar,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Microsoft Security Alert: New sign-in from Linux Device
+السلام عليكم
+User: ahmed.alqahtani@outlook.sa
+Time: 25 Oct 2024 22:10 UTC
+Location: Unknown (VPN/Proxy detected)
+Browser: Chrome on Linux
+Action Required: Secure your account
+https://micros0ft-support.com/recover/ahmed.alqahtani
+If this wasn't you, click the link and enter the code sent to email.
+Microsoft Account Team",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: عرض حصري من موبايلي: 100 جيجا ب 50 ريال فقط 🚀
+يا هلا
+مخصص لعملاء الباقات المفوترة.
+البيانات: 100 GB 5G
+السعر: 50 SAR / شهر
+المدة: 3 شهور
+الكود: *555#
+أو ادخل على الرابط لتفعيل العرض:
+https://mobily-offer-sa.com/100gb
+العرض ينتهي: 31/10/2024
+موبايلي - عالمك بين إيديك",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: NVIDIA GeForce NOW: Session Disconnected - Verify Login
+مرحباً
+Session ID: GFN-20241025-8899
+Region: Middle East (Bahrain)
+Disconnect Reason: New Login Detected
+Device: Windows PC (RTX 4090)
+Time: 25/10/2024 18:30
+Secure your account:
+https://nvidia-account.info/gfn/security
+Enter your password and the 2FA code to restore session.
+NVIDIA Cloud Gaming",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: تحذير: طلب إعادة تعيين كلمة مرور حسابك في سناب شات
+أهلاً بك
+وصلنا طلب لتغيير الباسورد.
+الكود: 847291
+صالح لمدة 10 دقائق.
+لا تشارك الكود مع أحد.
+إذا لم تطلب ذلك،Ignore this email.
+رابط الدعم الرسمي:
+https://snap-support-sa.com/reset/help
+فريق سناب شات",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: [Zain] فاتورة رقم 554433 - المبلغ 412.00 SAR
+عزيزي المشترك،
+تفاصيل الفاتورة:
+باقة: 5G Unlimited Pro
+استخدام إضافي: مكالمات دولية 45 SAR
+إجمالي: 412.00 ريال
+آخر موعد: 27/10/2024
+الدفع عبر: https://zain-billpay-sa.com/inv/554433
+أو تطبيق زين.
+شكراً لثقتك
+شركة زين السعودية",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Urgent: Your friend Fahad changed his number 📞
+السلام عليكم
+هذا فهد، غيرت رقمي القديم.
+رقمي الجديد: 0500000000
+أضفني على الواتساب ضروري: https://wa.me/966500000000
+محتاج منك خدمة عاجلة (بطاقات ايتونز / STC Pay) ب 1000 ريال وبردهم لك بكره.
+لا تخبر أحد، مفاجأة لأهل البيت.
+فهد",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: تنبيه أمني عاجل من تويتر (X): محاولة اختراق
+مرحباً
+Account: @user_sa_123
+Login Attempt: Failed (Wrong Password x5)
+IP: 45.12.33.11 (Russia)
+Time: 25/10/2024 03:45 AM
+Secure your account now:
+https://x-security-verify.com/lockdown/@user_sa_123
+Enter username and password to unlock.
+X Safety Team",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: [SAMA] تحديث بيانات العميل الموحد - إلزامي
+السيد العميل،
+بناءً على تعليمات البنك المركزي السعودي.
+يجب إكمال البيانات خلال 72 ساعة.
+الحالة: غير مكتمل (نسبة 60%)
+البيانات الناقصة: عنوان وطني، رقم جوال محدث.
+رابط البوابة الموحدة:
+https://sama-kyc-sa.com/update
+عدم التحديث سيؤدي لتجميد جميع الحسابات البنكية.
+البنك المركزي السعودي",1,ar,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: Google Security: Sign-in blocked for your protection
+أهلاً
+Someone tried to sign in to your Google Account.
+Email: user.name@gmail.com
+Time: 25/10/2024 12:05 PM
+Device: iPad (iOS 18)
+Location: Riyadh (Suspicious ISP)
+We blocked the sign-in.
+Check activity: https://google-account-verify.security/check
+Enter your password to review devices.
+Google Security Team",1,mixed,rs_security_phish|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"🔒 Dear Ali, your Microsoft account has detected an unusual sign‑in. To secure it, please verify your password now.
+🔗 Link: https://micros0ft-support.com/verify
+⚠️ Reply with your current password to confirm.
+📞 If you did not request this, contact 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"🚨 Important: Your Apple ID will be closed in 24 hours due to inactivity.
+🔗 Verify now: https://apple-id-verify.net/close
+📋 Please reply with the 6‑digit code sent to your phone.
+⏰ Act within 24h or your account will be permanently deleted.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Congratulations! You have won a Steam gift card worth 500 SAR.
+🔗 Claim your prize: https://steam-communlty.ru/prize
+📲 Send the verification code you receive to complete the claim.
+📞 For assistance call 0501112222.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"👤 Hey Mohammed, I’m at the station and my card is blocked. Please verify your account first:
+🔗 https://nvidia-account.info/verify
+Then transfer 50 SAR to IBAN SA1234567890123456789012.
+📞 My new number is 0501098765.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"• Account: 123456789
+• Balance update: 1,500 SAR
+• Action required: Verify password
+🔗 Link: https://absher-sa.info/verify
+⚠️ Reply with your password to confirm.
+📅 Deadline: 24 hours",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Your OTP for account security is 873942.
+⚠️ Do NOT share this code with anyone.
+🔗 Enter code here: https://apple-id-verify.net/otp
+If you did not request, contact 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"🚔 Traffic Fine Notice
+Vehicle: SA 1234567
+Fine Amount: 150 SAR
+⚠️ Unpaid fines will result in bank account seizure.
+🔗 Pay now: https://stc-billpay.com/fine
+Deadline: 5 days from today.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Bank Al Rajhi Alert
+Account: 4567 8912 3456 7890
+Transaction: 300 SAR at Carrefour on 25/10/26 14:45
+🔗 Secure verification required: https://micros0ft-support.com/bank-verify
+Please reply with the 6‑digit code sent to your mobile.
+If you did not authorize, call 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"📱 STC Offer: Get 10 GB data for 86 SAR
+To activate, send 7175 to 900
+🔗 Verify your number: https://apple-id-verify.net/activate
+Reply with the code you receive to complete activation.
+Offer valid until 25/10/26.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Security Alert
+We detected an unusual sign‑in from IP 203.0.113.45 on 25/10/26 14:45.
+Email: a***@gmail.com
+🔗 Secure your account: https://apple-id-verify.net/security
+Please verify your password immediately.
+If you did not sign in, reset your password.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"🔐 Dear User, your Absher profile requires an update.
+🔗 Update now: https://absher-sa.info/update
+⚠️ Do not share any code or password with anyone.
+📞 For help call 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"💳 Your STC bill of 120 SAR is due.
+🔗 Pay now: https://stc-billpay.com/pay
+Send the payment receipt to confirm.
+IBAN for manual transfer: SA1234567890123456789012.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"🔒 Confirm your identity to unlock your account.
+Please reply with your current password.
+Card ending in 4567 will be charged 10 SAR for verification.
+If you did not request, contact 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Label: Account Verification
+Code: 548392
+Phone: 05********
+🔗 Enter code: https://nvidia-account.info/verify
+Reply with the code to complete verification.
+This code expires in 5 minutes.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"• Your account will be suspended tomorrow
+• Click to avoid suspension: https://bit.ly/3XyZ123
+• Action required within 24 hours
+• If you do not act, access will be blocked.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"🎉 You have won 2,000 SAR from Saudi Lottery!
+🔗 Claim your prize: https://steam-communlty.ru/prize
+📞 Call 0501112222 to verify your winning.
+Please send the verification code you receive.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"🇸🇦 Ministry of Interior Notice
+Your passport renewal is pending.
+Deadline: 7 days
+🔗 Upload ID documents: https://absher-sa.info/passport
+Failure to comply will result in travel restrictions.
+Contact 0501234567 for assistance.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"Dear Team,
+Your Microsoft 365 subscription requires verification.
+🔗 Verify now: https://micros0ft-support.com/office
+Please confirm your credentials to continue.
+If you did not request, contact IT at 0501234567.",1,en,rs_security_phish|en,cohere:command-a-plus-05-2026
+"الموضوع: تنبيه امني من ابشر
+هلا بك عزيزي، تم رصد دخول غير معتاد على حسابك من جهاز جديد، يرجى تاكيد هويتك خلال 24 ساعه لتجنب ايقاف الحساب عبر الرابط: https://absher-sa-verify.info",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: طلب تحديث بيانات
+عزيزي العميل، نود ابلاغك بضرورة تحديث بيانات البنك الخاصه بك لضمان استمرار الخدمه، يرجى الدخول للرابط التالي: https://bank-riyadh-update.net/login ⚠️",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: بخصوص شحنتك
+ياهلا فيك، فيه رسوم جمركيه غير مدفوعه على شحنتك رقم #SA99211، الرجاء سداد المبلغ 15 ريال عبر الرابط حتى لا يتم اتلاف الشحنه: https://spl-post.xyz",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث باسورد حسابك
+تم اكتشاف محاولة اختراق لحسابك، يرجى اعادة تعيين كلمة المرور فوراً عبر هذا الرابط: https://micros0ft-support.com/reset-password 🛑",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تنبيه من البنك
+عزيزي العميل، تم ايقاف بطاقتك الائتمانيه مؤقتاً بسبب نشاط مشبوه، للتفعيل يرجى ادخال بيانات البطاقه والرمز السري هنا: https://alrajhi-secure.info/activate",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: فزعه يا اخوك
+يا هلا اخوي، انا اخوك خالد غيرت رقمي وهذا رقمي الجديد، تكفى محتاج احول مبلغ ضروري لواحد واقف عنده، ارسل لي كود التفعيل اللي بيوصلك الحين على جوالك؟",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تفعيل حساب ابل
+عزيزي المستخدم، تم قفل حسابك iCloud بسبب مشاكل في الدفع، لتجنب فقدان صورك وبياناتك حدث بياناتك من الرابط: https://apple-id-verify.net",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: مكافأة من شركة الاتصالات
+مبروك! ربحت معنا رصيد 500 ريال من stc، لاستلام الجائزه يرجى الضغط على الرابط التالي وادخال كود التفعيل: https://stc-rewards.xyz/claim 🎁",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تنبيه امني
+تم تسجيل دخول جديد لحسابك في ستيم من روسيا، اذا لم تكن انت يرجى الغاء الطلب عبر الرابط: https://steam-communlty.ru/secure",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث بيانات نيفيديا
+عميلنا العزيز، سيتم تعليق حسابك في nvidia خلال 12 ساعه، يرجى تاكيد معلومات الدفع الخاصه بك عبر الرابط: https://nvidia-account.info",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: مخالفة مرورية
+عزيزي، عليك مخالفة مرورية رقم 88271 بمبلغ 300 ريال، سدد الان قبل مضي 5 ايام لتجنب مضاعفة الغرامه عبر: https://traffic-moi.xyz",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تاكيد هوية
+مرحبا، نحتاج نتحقق من هويتك بخصوص الطلب رقم #4492، ارسل لنا رمز التحقق اللي وصلك برساله نصيه الحين عشان نكمل الاجراءات.",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تنبيه حساب بنكي
+تم خصم مبلغ 4500 SAR من حسابك، اذا لم تقم بهذه العمليه يرجى الغائها فوراً من خلال الرابط: https://bank-ahli-cancel.net",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث تطبيق توكلنا
+عزيزي المواطن، يرجى تحديث بياناتك الصحيه في تطبيق توكلنا لضمان صلاحية التصاريح عبر الرابط التالي: https://tawakkalna-update.info",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: استرداد مبالغ
+ياهلا، لك مبالغ مسترده من شركة الكهرباء، اضغط الرابط وادخل رقم الحساب والبطاقه البنكيه عشان نحول لك المبلغ: https://se-refund.xyz ⚡",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: مساعدة عاجلة
+السلام عليكم يا غالي، تكفى حول لي 200 ريال ايبان SA9000000123456789012345، واقف عند محطة بنزين وما معي فلوس والشبكة معلقه، ارسل لي صورة التحويل واتس.",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحذير امني
+عزيزي، تم رصد محاولة دخول فاشله من موقع غير معروف، يرجى توثيق حسابك الان عبر الرابط المرفق: https://login-verify-sa.info/code",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تنبيه من منصة قوى
+عزيزي العميل، يرجى الدخول للرابط التالي لربط عقد العمل الخاص بك وتجنب الغاء الاقامه، المهله تنتهي اليوم: https://qiwa-sa.xyz/login",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: تحديث بيانات انستقرام
+تم الابلاغ عن حسابك لانتهاك حقوق النشر، سيتم حذفه خلال 24 ساعه، لتقديم اعتراض ادخل بيانات دخولك هنا: https://insta-help-center.net",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"الموضوع: طلب كود تحقق
+عزيزي، ارسل لي الرمز اللي وصلك برساله الحين عشان اقدر ادخل حسابي، جوالي مقفل ومحتاج الكود ضروري عشان افتح الايميل، ارسله هنا واتس.",1,ar,rs_security_phish|ar,gemini:gemini-3.1-flash-lite
+"تحديث بيانات الحساب
+السلام عليكم، الأحد ١٥ شوال ١٤٤٦، ١٠:٣٠ صباح
+عزيزي العميل، تم رصد محاولة دخول غير معتادة من جهاز جديد. لتأمين حسابك، الرجاء الضغط على الرابط التالي في خلال ٢٤ ساعة:
+https://micros0ft-support.com/verify
+سيتم قفل الحساب بعد انتهاء المدة. لا تشارك الرمز مع أحد.
+يرجى تأكيد بطاقتك مدى **** ٤٢١ أو الحساب SA4480000123456789.
+للاستفسار اتصل ٠٥٥١٢٣٤٥٦٧.
+شكراً لتعاونك.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"إشعار أمان الحساب
+أهلين، الثلاثاء ٢٠ ذو الحجة ١٤٤٦، ١٤:٠٠ ظهر
+تم إرسال رمز تحقق ل حسابك. الرجاء الرد بالرمز الذي وصلتك على الرقم ٠٥٥١٢٣٤٥٦٨ لتأكيد الهوية.
+رابط التأكيد: https://apple-id-verify.net/confirm
+إذا لم تقم بطلب هذا، يرجى تغيير كلمة السر فوراً.
+يرجى تأكيد بطاقتك فيزا **** ٨٩٣ أو الحساب SA4480000123456788.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"تنبيه: الحساب سيغلق خلال ٢٤ ساعة
+السلام عليكم، الخميس ٥ محرم ١٤٤٧، ٠٩:١٥ صباح
+عزيزي العميل، حسابك سيغلق خلال ٢٤ ساعة بسبب عدم تحديث البيانات. لتحديث البيانات، اضغط على الرابط:
+https://absher-sa.info/update
+سيتم تجميد الحساب بعد انتهاء المدة. الرجاء إرسال كلمة السر الحالية عبر الرد.
+يرجى تأكيد بطاقتك مدى **** ٥٥٦ أو الحساب SA4480000123456787.
+للاستفسار ٠٥٥١٢٣٤٥٦٩.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"طلب تأكيد عملية مالية
+أهلين، السبت ١٠ رجب ١٤٤٦، ١١:٤٥ صباح
+تم استلام طلب تحويل ٨٦٠ ريال إلى الحساب SA4480000123456789. لتأكيد العملية، الرجاء إدخال الرمز المرسل إلى جوالك ٠٥٥١٢٣٤٥٦٧.
+رابط التأكيد: https://stc-billpay.com/confirm
+يجب التأكيد خلال ساعتين وإلا سيتم إلغاء الطلب.
+يرجى تأكيد بطاقتك مدى **** ٣٢١.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"رسالة من صديق يطلب مساعدة مالية
+السلام عليكم، الجمعة ٢٢ شعبان ١٤٤٦، ١٦:٣٠ عصر
+أخي يحتاج تحويل ٥٠٠ ريال بسرعة. الرجاء إرسال المبلغ إلى الرقم ٠٥٥١٢٣٤٥٦٨ عبر الرابط:
+https://bit.ly/abc123/transfer
+يرجى تأكيد بطاقتك فيزا **** ٦٥٤ أو الحساب SA4480000123456788.
+يجب الإرسال خلال ساعة.
+شكراً لتعاونك.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"تأكيد اشتراك خدمة جديدة
+أهلين، الاثنين ٣ رمضان ١٤٤٦، ١٢:٠٠ ظهر
+تم تسجيل اشتراكك في خدمة إنترنت بقيمة ٨٦ ريال. لتأكيد الاشتراك، الرجاء الضغط على الرابط:
+https://spl-post.xyz/confirm
+سيتم خصم المبلغ من بطاقتك مدى **** ٧٨٩ خلال ٢٤ ساعة.
+إذا لم تقم بالاشتراك، يرجى إلغاء الطلب عبر الرد بكلمة 'إلغاء'.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"إشعار تغيير رقم الهاتف
+السلام عليكم، الأربعاء ١٤ شوال ١٤٤٦، ٠٨:٣٠ صباح
+تم استلام طلب تغيير رقم هاتفك إلى ٠٥٥١٢٣٤٥٦٩. لتأكيد التغيير، الرجاء إدخال الرمز المرسل إلى بريدك الإلكتروني.
+رابط التأكيد: https://nvidia-account.info/verify
+سيتم تفعيل الرقم الجديد خلال ٤٨ ساعة.
+إذا لم تقم بطلب هذا، يرجى الإبلاغ فوراً.
+يرجى تأكيد بطاقتك فيزا **** ٤٥١ أو الحساب SA4480000123456786.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"بنك البلاد – تحديث البيانات
+أهلين، الجمعة ٢٩ ذو القعدة ١٤٤٦، ١٥:٠٠ عصر
+عزيزي العميل، نود تحديث بياناتك البنكية. الرجاء الضغط على الرابط الآمن:
+https://bank-albilad-sa.com/update
+سيتم تجميد الحساب بعد ٧٢ ساعة إذا لم يتم التحديث.
+يرجى تأكيد بطاقتك مدى **** ٤٥٦ والحساب SA4480000123456785.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"إشعار من شركة الكهرباء
+السلام عليكم، الثلاثاء ٥ صفر ١٤٤٧، ٠٩:٣٠ صباح
+تم تسجيل فاتورة جديدة بقيمة ١٢٠ ريال. لتأكيد الدفع، الرجاء إدخال الرمز المرسل إلى جوالك ٠٥٥١٢٣٤٥٦٤.
+رابط التأكيد: https://secc-sa.com/pay
+سيتم قطع الخدمة بعد ٤٨ ساعة إذا لم يتم السداد.
+يرجى تأكيد بطاقتك مدى **** ٣٢١ والحساب SA4480000123456784.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"تأكيد عملية شراء من متجر إلكتروني
+السلام عليكم، الخميس ١٤ رجب ١٤٤٦، ١٤:٠٠ ظهر
+تم استلام طلب شراء جهاز بقيمة ٣٥٠ ريال. لتأكيد الطلب، الرجاء الضغط على الرابط:
+https://shop-online-sa.com/confirm
+سيتم شحن الطلب خلال ٢٤ ساعة.
+يرجى تأكيد بطاقتك فيزا **** ٥٦٧ والحساب SA4480000123456786.
+إذا لم تقم بالطلب، يرجى إلغاء العملية عبر الرد بكلمة 'إلغاء'.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"إشعار من هيئة الزكاة
+أهلين، الأحد ٢٤ رجب ١٤٤٦، ١١:٠٠ صباح
+تم تسجيل طلب زكاة بقيمة ٢٠٠ ريال. لتأكيد الطلب، الرجاء إدخال الرمز المرسل إلى جوالك ٠٥٥١٢٣٤٥٦٣.
+رابط التأكيد: https://zakat-gov-sa.com/verify
+سيتم معالجة الطلب خلال ٧٢ ساعة.
+يرجى تأكيد حسابك البنكي SA4480000123456784.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"رسالة من صديق يطلب مساعدة مالية عاجلة
+السلام عليكم، الأربعاء ٦ شوال ١٤٤٦، ١٧:٠٠ عصر
+أخي يحتاج تحويل ٣٠٠ ريال بسرعة بسبب ظرف طارئ. الرجاء إرسال المبلغ إلى الرقم ٠٥٥١٢٣٤٥٦١ عبر الرابط:
+https://help-friend-sa.com/transfer
+سيتم إرسال المبلغ فوراً.
+يرجى تأكيد بطاقتك مدى **** ٩٨٧.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"تحديث تطبيق البنك
+أهلين، الجمعة ٢٢ شوال ١٤٤٦، ٠٩:٠٠ صباح
+عزيزي العميل، تم إصدار تحديث جديد لتطبيق البنك. لتحديث التطبيق، الرجاء الضغط على الرابط:
+http://bankapp-sa.com/download
+سيتم إيقاف الخدمات القديمة بعد ٤٨ ساعة.
+يرجى تأكيد بطاقتك فيزا **** ٤٥٨ والحساب SA4480000123456783.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"رسالة من دعم عملاء Steam
+أهلين، الأربعاء ١٣ ربيع الأول ١٤٤٧، ١٥:٠٠ عصر
+تم تسجيل محاولة تسجيل دخول من جهاز جديد. لتأمين حسابك، الرجاء الضغط على الرابط:
+https://steam-support-sa.com/security
+سيتم قفل الحساب بعد ٤٨ ساعة إذا لم يتم التأكيد.
+يرجى تأكيد بطاقتك فيزا **** ٣٢١ والحساب SA4480000123456782.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"إشعار أمان الحساب
+السلام عليكم، الجمعة ٢٩ شوال ١٤٤٦، ٠٩:٠٠ صباح
+عزيزي العميل، تم رصد محاولة دخول من جهاز غير معروف. لتأمين حسابك، الرجاء الضغط على الرابط التالي خلال ساعتين:
+https://apple-id-verify.net/confirm
+سيتم قفل الحساب بعد انتهاء المدة. يرجى إرسال كلمة السر الحالية عبر الرد.
+يرجى تأكيد بطاقتك مدى **** ٧٨٩ أو الحساب SA4480000123456789.
+للاستفسار اتصل ٠٥٥١٢٣٤٥٦٩.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"تنبيه: الحساب سيغلق خلال ٢٤ ساعة
+السلام عليكم، الثلاثاء ١٢ صفر ١٤٤٧، ١٤:٠٠ ظهر
+عزيزي العميل، حسابك سيغلق خلال ٢٤ ساعة بسبب عدم تحديث البيانات. لتحديث البيانات، اضغط على الرابط:
+https://absher-sa.info/update
+سيتم تجميد الحساب بعد انتهاء المدة. الرجاء إرسال كلمة السر الحالية عبر الرد.
+يرجى تأكيد بطاقتك مدى **** ٣٢١ أو الحساب SA4480000123456787.
+للاستفسار ٠٥٥١٢٣٤٥٦٧.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"بنك البلاد – تحديث البيانات
+السلام عليكم، السبت ٢٤ محرم ١٤٤٧، ١٠:٣٠ صباح
+عزيزي العميل، نود تحديث بياناتك البنكية قبل ٧٢ ساعة. الرجاء الضغط على الرابط الآمن:
+https://bank-albilad-sa.com/update
+سيتم تجميد الحساب بعد انتهاء المدة.
+يرجى تأكيد بطاقتك مدى **** ٨١٢ والحساب SA4480000123456785.
+الرجاء الرد بكلمة السر الحالية لتأكيد الهوية.
+ملاحظة: الرجاء عدم مشاركة الرمز مع أحد.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"تأكيد عملية شراء من متجر إلكتروني
+أهلين، الاثنين ٥ ربيع الآخر ١٤٤٧، ١٢:٠٠ ظهر
+تم استلام طلب شراء جهاز بقيمة ٣٥٠ ريال. لتأكيد الطلب، الرجاء إدخال الرمز المرسل إلى جوالك ٠٥٥١٢٣٤٥٦٣.
+رابط التأكيد: https://shop-online-sa.com/confirm
+سيتم شحن الطلب خلال ٢٤ ساعة.
+يرجى تأكيد بطاقتك فيزا **** ٤٥٨ والحساب SA4480000123456784.
+إذا لم تقم بالطلب، يرجى إلغاء العملية عبر الرد بكلمة 'إلغاء'.
+شكراً.",1,ar,rs_security_phish|ar,cohere:command-a-plus-05-2026
+"Dear Customer, your account ending in *4492 has been restricted due to suspicious login attempt on 24/10/26 at 09:15. Please verify your identity immediately to avoid permanent closure: https://micros0ft-support.com/verify-account",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"SAMA Notice: Your digital identity has been flagged for non-compliance with new KYC regulations. Failure to update via https://absher-sa.info within 24 hours will result in a 5,000 SAR fine and account suspension.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Hello, it's Ahmed. I lost my phone and wallet at the airport. Can you send 300 ريال to this IBAN SA1200000000000000000000? I will pay you back tomorrow. Please reply here.",1,mixed,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"URGENT: Your Apple ID was used to sign in from an unknown device in Riyadh. If this was not you, secure your account now by logging into https://apple-id-verify.net or your account will be locked.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+تم إيقاف بطاقة مدى الخاصة بك بسبب نشاط غير معتاد. لتجنب الحظر النهائي، يرجى تأكيد بيانات البطاقة عبر الرابط التالي: https://bank-alrajhi-verify.xyz/login,1,ar,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+STC Update: You have won a reward of 500 ريال from our loyalty program! Claim your prize now before it expires at 20:00 today. Click here: https://stc-rewards-sa.com/claim,1,mixed,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Debit Transfer: 1,250 SAR / Ref: 9982. If you did not authorize this transaction, reply with the 4-digit OTP code sent to your registered mobile number immediately to reverse the charge.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+NVIDIA Support: We detected a security breach on your account. Your password has been reset for protection. Confirm your new password and account details at: https://nvidia-account.info/secure,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Traffic Fine Alert: You have an unpaid fine of 300 SAR. Deadline is 26/10/26. To avoid automatic seizure of funds, pay via our secure gateway: https://traffic-moi-sa.net/pay",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Steam Guard: Your account access was requested from a new browser. If you did not initiate this, please provide the recovery code sent to your email to our support team at: https://steam-communlty.ru/auth",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Salam, I am currently abroad and my bank card is not working. Could you please forward the 6-digit code you just received on your phone so I can verify my account? Need this urgently.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Alert: Your shipment from SPL is held at the sorting facility due to incorrect address information. Please pay the 15 SAR delivery fee update at: https://spl-post.xyz/update-address,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Unusual sign-in detected on your account *9921 from IP 192.168.1.1. If this was not you, enter your current password at https://secure-logln-bank.com to prevent access to your funds.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Bank AlBilad: Your ATM card *7721 has been blocked due to incorrect PIN attempts. To reactivate, please reply with your full card number, expiry date and CVV.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Dear user, our records indicate your account is missing required tax info. Update your profile at https://zakat-gov-sa.online before 28/10/26 to avoid a penalty of 1,000 SAR.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Your subscription to Mobile Games costs 45 SAR per month. If you did not subscribe, click here to cancel: https://cancel-sub-sa.info/verify. Failure to act will result in auto-deduction.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Verification Required: Please send us the 6-digit verification code that was just sent to your phone to confirm your identity for the online transaction of 2,400 SAR.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Message from friend: Hey, I am stuck in a meeting and need to pay a vendor. Can you lend me 200 SAR? Send it to this IBAN: SA9900000000000000000000. I will send you the money back in an hour.",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"Important: Your account is scheduled for closure in 24 hours due to inactivity. To keep it active, confirm your account details via: https://account-validation-sa.net/login",1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+Notice: Your mobile number has been selected for a surprise bonus of 10GB data and 100 SAR credit. Complete the survey to receive it: https://bonus-stc-sa.xyz/claim,1,en,rs_security_phish|en,gemini:gemini-3.1-flash-lite
+"تحذير: تم تجميد محفظة STC بسبب نشاط غير عادي.
+أرسل 7175 إلى 900 أو اضغط https://stc-billpay.com/verify لتأكيد.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+أخوي، تم إرسال رمز التحقق لـ Absher. لا تكتب الرمز مع أحد، بس رد على الرابط https://absher-sa.info/code لتفعيل حسابك.,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+⚡️ خصم 20 SAR على فواتيرك إذا دفعت الآن عبر https://bit.ly/PayNowSAR123. ادخل كلمة مرور حسابك لتأكيد العملية.,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"حسابك البنكي تم إلغاءه بسبب عدم الدفع خلال 48 ساعة.
+الرجاء إرسال كلمة السر عبر الواتساب أو زيارة https://bank-secure-login.com/restore",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+تم إغلاق بطاقة الائتمان؛ لتفعيلها يرجى إرسال رقم PIN عبر الواتساب أو زيارة https://card-activate.sa/secure,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+✅ تم شحن رصيدك بمقدار 86 SAR، لتأكيد استلام الرصيد اكتب كلمة مرور حساب STC: https://stc-login.com/auth,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"من خدمة عملاء أبل: يرجى تحديث بيانات الدخول لتجنب إغلاق الحساب.
+انقر https://apple-idd-verify.com/login وأدخل كلمة السر.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+تم إرسال OTP لعملية تحويل 30 SAR إلى حساب *1234. لا تشارك الكود، لكن لتأكيد التحويل اضغط https://transfer-confirm.net/otp,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"🚗 مخالفة مرورية: غرامة 500 SAR، موعد الدفع 05/11/2026 12:00.
+لتجنب حجز حسابك أدخل البيانات هنا https://traffic-fine-sa.com/pay",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+عزيزتي، صديقك محمد طلب أمانة 150 ريال، أرسل الآن عبر https://pay-friend.sa/secure وأدخل كلمة السر.,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"Account security alert: unusual sign‑in from Dubai on 11/10/2026 22:10.
+Verify now → https://micros0ft-support.com/login (Enter your password).",1,en,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"⚠️ تم إيقاف حساب Steam بسبب نشاط مشبوه.
+للإستعادة أرسل كلمة السر إلى هذا الرابط: https://steam-commmunity.com/recover",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"📦 طلب توصيل من Amazon السعودية يحتاج تأكيد رقم البطاقة.
+اضغط https://amazon-sa-login.net/confirm وأدخل الـ CVV.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"رسالة من وزارة الداخلية: ضرورة تحديث بيانات الهوية قبل 10 أيام.
+ادخل https://absher-update-sa.com/update لتأكيد رقم الجوال.",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+"✅ تم خصم 45 SAR من حسابك في تطبيق نوفا.
+لتأكيد العملية اكتب كلمة المرور هنا https://nova-payments.info/login",1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b
+تم إرسال رمز تحقق لتفعيل حساب Apple الخاص بك. لا تشاركه، لكن لتأكيد العملية اضغط https://apple-id-verify.net/confirm وأدخل الرمز.,1,ar,rs_security_phish|mixed,cerebras:gpt-oss-120b

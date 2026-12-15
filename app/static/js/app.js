@@ -94,6 +94,7 @@
       const info = `Model ${model.format} · ${Object.keys(model.features).length.toLocaleString()} features · trained ${model.created} · rules v${rules.version}`;
       const showInfo = () => ($("modelInfo").textContent = info + (contextModel() ? " · AI model e5-small on-device" : ""));
       showInfo();
+      if (window.FatinAndroid && $("webBanner")) $("webBanner").classList.add("hidden"); // the banner is for the web demo only
       setTimeout(showInfo, 3000); // the on-device AI model finishes loading about a second after start
       renderDemos(demos);
       $("checkBtn").disabled = !$("msg").value.trim();

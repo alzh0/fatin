@@ -65,14 +65,20 @@ public class FatinNotificationListener extends NotificationListenerService {
         if (n == null || (n.flags & Notification.FLAG_GROUP_SUMMARY) != 0 || sbn.isOngoing()) return;
 
         final String text = extractText(n, sbn.getPackageName());
-        if (text == null || text.trim().length() < MIN_LEN) return;
+        if (text == null || text.trim().length() < MIN_LEN) {
+            Log.d(TAG, "bg skip " + sbn.getPackageName() + ": no or short text (" + (text == null ? 0 : text.trim().length()) + " chars)");
+            return;
+        }
         // Same text AND same message time = the same message re-posted. A new message with the same words
         // (someone sends it again) has a new time, so it is checked again.
         String key = sbn.getPackageName() + "|" + messageTime(n) + "|" + text;
         long now = System.currentTimeMillis();
         synchronized (recent) {
             Long seen = recent.get(key);
-            if (seen != null && now - seen < 10 * 60 * 1000) return;
+            if (seen != null && now - seen < 10 * 60 * 1000) {
+                Log.d(TAG, "bg skip " + sbn.getPackageName() + ": same message re-posted");
+                return;
+            }
             recent.put(key, now);
         }
         final String source = sourceLabel(sbn, n);

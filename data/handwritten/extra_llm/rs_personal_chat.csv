@@ -1,0 +1,641 @@
+text,label,lang,category,source
+"Subject: العشاء
+هلا محمد، حولت لك ٥٠ ريال حق العشاء اللي طلبناه من هنقرستيشن، شيك على حسابك.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: الخبز
+يقول أبوي لا تنسى تجيب خبز معك وأنت جاي في طريقك للبيت ضروري.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Meeting
+يا فهد، غيرنا وقت الاجتماع، صار الساعة ٤:٣٠ العصر في المكتب، لا تتأخر.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Payment
+متى بترجع لي الـ ٢٠٠ ريال اللي استلفتها الأسبوع الماضي؟ محتاجها ضروري اليوم.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Link
+شوف هذا الفيديو، مت من الضحك 😂
+https://www.youtube.com/watch?v=dQw4w9WgXcQ",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Bill
+حساب العشاء طلع ٤٠٠ ريال، كل واحد يدفع ١٠٠، حولها لي على حسابي الراجحي.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Reminder
+ترا عندنا موعد مع الـ Dentist الساعة ٥:٠٠ المساء، لا تنسى.",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Family
+هلا يمه، أنا وصلت البيت، لا تشيلي هم، العيال بخير.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Work
+بليز أرسل لي الـ PDF حق التقرير، المدير يبي يشوفه الحين.",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Telecom Offer
+استمتع بباقة سوا الجديدة! مكالمات لا محدودة + ٥٠ قيقا بـ ١٥٠ ريال فقط. للاشتراك أرسل ٧١٧٥ إلى ٩٠٠. تفاصيل أكثر: https://www.stc.com.sa",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Bank Notification
+Debit Local transfer / 500SR / To: Ahmad *5566 / 12/11/24 10:20",0,en,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Bank Alert
+تمت عملية شراء عبر الانترنت / بـ ٨٦ SAR / بطاقة مدى *١٢٣٤ / بتاريخ ٢٥/١٠/٢٦ ١٤:٤٥",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: OTP
+رمز التحقق الخاص بك هو ٩٩٨٢. لا تشارك هذا الرمز مع أي شخص، حتى لو كان موظف البنك. البنك لا يطلب هذا الرمز أبداً.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Government Notice
+إشعار مخالفة مرورية: تجاوز السرعة المحددة. يجب سداد الغرامة خلال ٣٠ يوماً لتجنب الحجز التنفيذي. للاطلاع: https://www.absher.sa",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Urgent Work
+يا شباب، الـ Server طاح، الكل يرجع يفتح اللابتوب ونشتغل عليه الحين.",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Coffee
+خلاص الحساب عندي اليوم، لا أحد يحول لي شيء، استمتعوا بالـ Coffee بس.",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Appointment
+تم تأكيد موعدك في مستشفى الملك فيصل التخصصي بتاريخ ١٥/١١/٢٠٢٤ الساعة ٩:٠٠ صباحاً. يرجى الحضور مبكراً.",0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Flight
+رحلتك على الخطوط السعودية رقم SV123 في تاريخ ١٠/١٢/٢٠٢٤ تم تأكيدها. تفاصيل الحجز: https://www.saudia.com",0,mixed,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"أحمد: حولت لك فلوس العشاء 120 ريال ✅
+تحقق من stc pay يا حلو",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"أبوي يقول: جيب خبز وانت جاي 🍞
+محتاجين كمان حليب ندى كامل الدسم",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"سارة: استعجل تعال الحين 🚗
+الطلبية بتوصل خلال 10 دقايق والعنوان في الواتساب
+https://maps.google.com/?q=24.7136,46.6753",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"خالد (أخويا): يا رجل الفلوس اللي عليك 2,500 SAR
+حولها اليوم قبل ما أسوي تحويل الراتب 😅
+IBAN: SA0380000000608010123456",0,mixed,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"نورة: مبروك الترقية! 🎉
+استاهلت كل خير، العشاء عليكم الجمعة الجاية إن شاء الله
+مطعم تنورين - المنجف",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"فريق العمل: تذكير بالاجتماع الساعة 10:00 صباحاً
+رابط Teams: https://teams.microsoft.com/l/meetup-join/19%3a...
+جدول الأعمال مرفق في القناة",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"إبراهيم (المدير): عاجل - تقرير الميزانية مطلوب قبل 12 ظهراً ⏰
+أي تأخير يخصم من بدل النقل حسب السياسة
+ارفع الملف على: https://hr.mycompany.sa/upload",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC: عرض خاص لك! 🌟
+• 100 جيجا سوشيال ميديا
+• 500 دقيقة محلية
+• بـ 150 ريال فقط / شهر
+أرسل 7175 إلى 900 للتفعيل
+الموقع: https://www.stc.com.sa/offers",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"STC: فاتورتك لشهر أكتوبر 234.50 ريال 📄
+تاريخ الاستحقاق: 28/10/2024
+ادفع الآن وتجنب إيقاف الخدمة: https://my.stc.com.sa/bill
+أو اطلب *150# للسداد السريع",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"البنك الأهلي SNB:
+شراء انترنت / بـ 86 SAR
+مدى *1234 / 25/10/26 14:45
+مرجع: 452187
+للاعتراض: 920001000",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"بنك الراجحي:
+Debit Local Transfer / 3,500 SR
+Fees: 0.00 SR
+From: Ahmed Al-Qahtani
+To: ****4790 / 26/10/25 09:15
+Ref: 987654321",0,mixed,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"البنك السعودي للاستثمار:
+تنبيه: عملية شراء POS بمبلغ 4,500.00 ريال 🛍️
+بطاقة: 4790**** / تاجر: Jarir Bookstore
+الوقت: 26/10/2024 16:20
+غيرك؟ اتصل 8001248000 فوراً",0,mixed,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"كود التحقق الخاص بك في أبشر: 748291
+لا تشارك الكود مع أي شخص أبداً.
+فريق وزارة الداخلية",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"رمز تفعيل تطبيق توكلنا: 339911
+صالح لمدة 5 دقائق فقط.
+لا ترسله لأي جهة كانت، الدعم الفني لا يطلبه.",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"مرور السعودية: تم سداد المخالفة رقم 882211
+المبلغ: 300 ريال ✅
+شكراً لالتزامك، قيادة آمنة",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"وزارة الداخلية - أبشر:
+مخالفة مرورية غير مسددة: تجاوز إشارة حمراء 🚨
+المبلغ: 3,000 ريال | مهلة 15 يوماً
+في حال عدم السداد: حجز أموال المركبة وفق النظام
+السداد عبر: https://www.absher.sa/violations",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"ريم: قسم الفلوس بقى 180 ريال على بعضنا 😂
+حول لي 90 ريال على Apple Pay
+اللينك لقائمة المطعم الجديد: https://www.youtube.com/watch?v=dQw4w9WgXcQ",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"زين: هداياك الشهرية وصلت! 🎁
+• 20 جيجا بيانات
+• 100 دقيقة لكل الشبكات
+صفر ريال - تلقائي على خطك 0500000000
+تفاصيل أكثر: https://www.sa.zain.com/ar/offers",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"موبايلي: عرض 'مفوتر لايت' الجديد 📱
+300 دقيقة + 20 قيقا نت + سوشيال لا محدود
+بـ 175 ريال/شهر (شامل الضريبة)
+للاشتراك: أرسل 200 إلى 1100
+الشروط: https://www.mobily.com.sa/personal/plans",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"البريد السعودي - سبل: شحنتك رقم 9988776655 وصلت الفرع 📦
+الاستلام خلال 5 أيام عمل قبل الإرجاع
+الفرع: الرياض - العليا (كود 1234)
+تتبع: https://tracking.splonline.com.sa/9988776655",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"صندوق التنمية العقارية: إشعار بسداد القسط الشهري ✅
+القسط رقم: 42 | المبلغ: 2,150 ريال
+الرصيد المتبقي: 345,000 ريال
+تفاصيل حسابك: https://www.redf.gov.sa/portal",0,ar,rs_personal_chat|mixed,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Subject: العشاء
+هلا والله، حولت لك ٥٠ ريال حق العشاء اللي طلبناه امس، شيك على حسابك.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: خبز
+هلا يبه، ابوي يقول لا تنسى تجيب خبز وانت راجع من الدوام.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: وينك؟
+استعجل شوي تعال الحين، الشباب كلهم وصلوا والمكان زحمة.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: سلف
+هلا اخوي، متى تقدر ترجع لي الـ ٢٠٠ ريال اللي استلفتها مني الاسبوع اللي راح؟",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: فيديو
+شف الرابط ذا، ضحكني من قلب ههههههه
+https://www.youtube.com/watch?v=dQw4w9WgXcQ",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: موقع
+هذا موقع الاستراحة اللي بنجتمع فيها اليوم:
+https://maps.google.com/?q=24.7136,46.6753",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: موعدنا
+هلا، ترى غيرنا الموعد بيصير الساعة ٩ بدل ٨، يمديك تجي؟",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: مبروك
+الف مبروك الترقية يا بطل، تستاهل كل خير والله يوفقك في منصبك الجديد.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: فاتورة
+حولت لك نص مبلغ فاتورة الكهرباء ٤٥٠ ريال، الباقي عليك الشهر الجاي.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: غدا
+تبي نطلع نتغدى سوا اليوم؟ قولي عشان احجز طاولة قبل لا يزحم المكان.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: البنك
+تنبيه من البنك:
+عملية شراء عبر الانترنت
+المبلغ: ٨٦ SAR
+البطاقة: مدى *٤٥٦٧
+التاريخ: ٢٥/١٠/٢٠٢٤",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: رمز التحقق
+رمز التحقق الخاص بك هو ٨٨٣٢. لا تشارك هذا الرمز مع أي شخص، حتى لو كان موظف بنك. هذا الرمز للاستخدام الشخصي فقط.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: عرض
+استمتع بباقة الانترنت المفتوح من stc!
+اشترك الآن بـ ٩٩ ريال شهرياً.
+أرسل ٩٩٩ إلى ٩٠٠ للتفعيل.
+للمزيد: https://www.stc.com.sa",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: تحويل
+Debit Local transfer
+Amount: ٥٠٠ SR
+Fees: ٠.٥٨ SR
+تمت العملية بنجاح إلى الحساب المنتهي بـ ٠٠١٢",0,mixed,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: الاجتماع
+يا شباب، الاجتماع بكره الساعة ١٠ الصبح، لا احد يتأخر الله يعافيكم.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: اغراض البيت
+هلا يمه، وش ناقصنا من المقاضي؟ بمر السوبر ماركت بعد شوي قبل ارجع البيت.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: سيارة
+شفت السيارة اللي ارسلت لك صورتها؟ وش رايك فيها؟ سعرها مرة مغري صراحة.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: غداء العمل
+حولت لك حق الغدا، طلع المجموع ٧٠ ريال لكل واحد، ارسل لي رقم حسابك اذا ما وصلك التحويل.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه
+تذكير: موعد صيانة الجهاز في الفرع الرسمي يوم الاربعاء الساعة ٤. يرجى احضار الفاتورة الأصلية. للمعلومات: https://www.extra.com",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا سارة، حولت لك حق العشاء 75 SAR على حسابك الراجحي، وصلك؟,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+يا هلا، هذا رابط المطعم اللي تكلمنا عنه لجمعة بكرة: https://www.google.com/maps,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+تم إيداع مبلغ 500 ريال في حسابك رقم *4421 من قبل محمد، التاريخ 24/05/24 10:30 ص.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+أبوي يقول مر مخبز الميزان وأنت جاي، جيب معك خبز وعلبة حليب، لا تنسى.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+بدر، تكفى لا تنسى تحول لي باقي المبلغ 200 SAR اللي عليك عشان أخلص التزاماتي.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+يا جماعة، هذا رابط الفاتورة حق الاستراحة، كل واحد يدفع حصته 150 ريال: https://www.stc.com.sa/content/stc/sa/en/personal/support/payment-methods.html,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+السلام عليكم، ممكن ترسل لي الـ IBAN حقك بالواتس؟ بخلصك من دين الـ 300 ريال اللي عليك.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+تنبيه مروري: تم رصد مخالفة سرعة على المركبة رقم (أ ب ج 1234) بقيمة 300 ريال. سدد عبر القنوات البنكية الرسمية: https://www.moi.gov.sa,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+هلا عبدالله، استعجل تعال الحين، الشباب كلهم وصلوا والقهوة جاهزة.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+مبروك التخرج يا بطل! كفو والله، هذا رابط الهدية اللي طلبناها لك، شيك عليها: https://www.amazon.sa,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+صرافة الراجحي: عملية شراء عبر الإنترنت بمبلغ 120 SAR، بطاقة مدى *9981، التاريخ 25/10/26 14:45.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+يا أم خالد، لا تنسين موعد التطعيم بكرة الساعة 9 صباحاً في المركز الصحي، انتبهي للوقت.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+أخوي، هذا كود تفعيل تطبيق المساعدة، لا تشاركه مع أي أحد أبداً، الكود هو: 8821.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 45.99 ريال قيمة اشتراك شاهد الشهري، شكراً لثقتكم.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+يا نورة، أرسلت لك 150 ريال حق أغراض الجمعية، تأكدي وصلك الإشعار من البنك؟,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+تذكير: فاتورة الكهرباء رقم 1000223344 بقيمة 280 ريال، تاريخ الاستحقاق خلال 3 أيام، سدد عبر تطبيق البنك.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+هلا، صديقنا يوسف يسأل إذا تقدر تمر تاخذ الأوراق من المكتب قبل لا يقفلون الساعة 4؟,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+تم استلام طلبك رقم #99021، سيتم التوصيل خلال 24 ساعة، تتبع الطلب من موقعنا الرسمي: https://www.noon.com,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+يا فهد، عطني الـ IBAN حقك عشان أحول لك نص مبلغ إيجار الاستراحة 400 SAR.,0,ar,rs_personal_chat|mixed,gemini:gemini-3.1-flash-lite
+"Hey Ahmed, sent you 150 SAR for the dinner bill. Check your account.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hi Sarah, could you please send me your IBAN? Need to pay you back for the cinema tickets.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Mom says please pick up some fresh bread on your way back from work.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Urgent: Traffic violation #9988776655. Fine of 300 SAR. Pay via SADAD through your bank app or at https://www.moi.gov.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hey bro, can you transfer back the 200 SAR I lent you last week? Need it for rent.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hi, here is the location for the gathering tonight: https://maps.google.com/?q=24.7136,46.6753 See you soon!",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Stc: Enjoy your weekend! Get 50GB data for only 100 SAR. Reply 555 to 900 to activate or visit https://www.stc.com.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Debit Local transfer / 500 SAR / Ref: 44332211 / Fees 0.58 SAR / Success.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hurry up and come to the office, the meeting started 10 minutes ago!",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Your OTP is 8829. Do not share this code with anyone, including bank staff.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Shura Store: Order #884920 confirmed. Your package will arrive within 3 days. Track at https://www.shura.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hey, are we still meeting at the cafe at 8 PM? Let me know so I can leave now.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Congrats on the new job! Let me know when you're free for a celebration dinner.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Traffic fine #1122334455 is overdue. Please settle the amount of 150 SAR within 7 days to avoid further action. Check https://absher.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hey, sorry I'm running late. Traffic is crazy near the intersection. Be there in 20.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Purchase: SAR 120.00 / Mada *4499 / 25/10/24 19:30 / Authorized.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Can you check if you have my charger? Left it in your car yesterday. Thanks!,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Hi Khalid, please pay the remaining 500 SAR for the project by Tuesday. Thanks.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Your monthly invoice #990011 for utility services is ready. View details at https://www.se.com.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Brother, call me when you see this. Need to ask you something about the car repair.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+هلا محمد، حولت لك حق العشاء على حسابك الراجحي اللي ينتهي بـ 8821. شيك عليه.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا يبه، الوالدة تقول لا تنسى تجيب خبز وحليب معك وأنت جاي في طريقك للبيت.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"تم استلام طلبكم رقم 99281
+الحالة: جاري التجهيز
+سيتم التوصيل خلال ساعتين. شكراً لثقتكم.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+ياخي استعجل شوي وتعال الحين، الشباب كلهم وصلوا والمكان زحمة مرة.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"رسالة من البنك:
+تم خصم مبلغ 140 SAR من بطاقة مدى *4432
+بتاريخ 12/05/2024 الساعة 10:20
+الرصيد المتاح: 4,500.12 SAR",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"تنبيه مروري من أبشر:
+عزيزي المستفيد، نود إفادتكم بوجود مخالفة مرورية رقم (88776655) بقيمة 150 ريال. يرجى السداد عبر القنوات البنكية الرسمية لتجنب فرض عقوبات إضافية.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تكفى سلفني 200 ريال وأرجعها لك أول ما ينزل الراتب، والله انحشرت بمصاريف الشهر.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+شفت المقطع ذا؟ يضحك مرة هههههه https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تنبيه أمني: نود تذكيركم بعدم مشاركة رمز التحقق (OTP) الخاص ببنك البلاد مع أي جهة كانت، حتى لو ادعوا أنهم موظفو البنك. الرمز للاستخدام الشخصي فقط.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا نورة، ارسلي لي موقع الاستراحة على الواتس عشان لا نضيع، الشباب ينتظرون.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"عرض خاص من stc:
+احصل على 50 جيجا إضافية مجاناً عند تفعيل باقة بيتي بلس.
+أرسل 5500 إلى 900 للتفعيل.
+للمزيد: https://www.stc.com.sa",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+معليش يا اخوي، متى تقدر ترجع لي المبلغ اللي استلفته مني الأسبوع الماضي؟ محتاجه ضروري اليوم.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا شباب بخصوص الاجتماع، تم تأجيله لبكرة الساعة 9 صباحاً بسبب ظرف طارئ عند المدير. الرجاء التواجد في المكتب.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+مبارك يا أبو فهد على المولود الجديد، يتربى في عزكم ودلالكم يا رب.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تم إضافة مبلغ 500 ريال في محفظتك الرقمية stc pay من قبل المستخدم (0500000000).,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا دكتور، هذي نتائج التحاليل حقتي، هل تحتاج أشوفك في العيادة ولا الوضع سليم؟,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تذكير: موعد تجديد إيجار السكن هو 20/06/2024. يرجى تحويل مبلغ الدفعة الثانية للحساب البنكي المسجل في عقد 'إيجار' الرسمي.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+صديقي، عطني الآيبان حقك عشان أحول لك حصتك من فاتورة الكهرباء اللي سددتها الشهر اللي راح.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم إيداع الراتب في حسابك الجاري *9912.
+التاريخ: 25/05/2024
+المبلغ: 12,500.00 SAR
+شكراً لاختياركم مصرف الراجحي.",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Debit Local Transfer / 45.00 SAR / Fees 0.00 SAR / To: *4321
+14/12/26 13:05",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Credit Salary / 8,000.00 SAR / From: Company XYZ
+14/12/26 09:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"STC Data Package Purchase / 150 SAR / Code: 1234 / Valid till 31/12/26
+14/12/26 08:45",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Electricity Bill Paid / 320.00 SAR / Account: *7890
+14/12/26 06:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Passport Renewal Reminder / Expiry: 02/02/27 / Fee: 500 SAR
+14/12/26 07:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Dad: Please buy bread on your way home.
+14/12/26 17:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hey, I owe you 150 SAR from the ride. Sending now.
+14/12/26 16:45",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Reminder: Team lunch at 13:00 today.
+14/12/26 10:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Aramex Delivery / Tracking #: 7712-3456 / Expected: 15/12/26
+14/12/26 11:10",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Your OTP is 274931. Do not share it.
+14/12/26 12:20",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Card Purchase / 86 SAR / Merchant: Carrefour / Ref: *5678
+14/12/26 14:20",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Bill Payment Confirmation / 250 SAR / Ref: 9988
+14/12/26 09:55",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Zakat Due Notice / Amount: 1,200 SAR / Due: 30/12/26
+14/12/26 08:10",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Sure, my IBAN is SA03 8000 1234 5678 9012 3456. Let me know when you transfer.
+14/12/26 13:40",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Mom: Dinner at 19:00, please be home by 18:45.
+14/12/26 16:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Project deadline extended to 20/12/26.
+14/12/26 15:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"International Transfer / 300 SAR / To: *3456 / Exchange Rate: 1.00
+14/12/26 10:50",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"New Offer: 30% off on 5G plan. Visit stc.com.sa for details.
+14/12/26 07:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Vehicle Registration Renewal / Fee 200 SAR / Due 05/01/27
+14/12/26 09:10",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Mona: I sent you 200 SAR for dinner.
+14/12/26 12:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+Transfer sent for dinner last night. Total was 140 SAR.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Dad says pick up bread on your way home please.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Hurry up and get here now we are already at the restaurant.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Can you send me your IBAN? I need to pay you back for the ticket.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Just sent 250 SAR to your account for the shared petrol cost.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Check out this video my brother sent me: https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Are we still meeting at the office at 9 AM?,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Please transfer the 500 SAR you owe me for the electricity bill.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Congratulations on the new job! Very proud of you.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Debit Local Transfer
+Amount: 120 SAR
+Ref: *4455
+Date: 25/10/26",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Your monthly subscription of 45 SAR has been processed by STC successfully.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Traffic Fine Notice: A fine of 150 SAR is due. Please settle via SADAD at https://moi.gov.sa within 30 days.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+OTP: 882910 is your verification code. Do not share this code with anyone including bank staff.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Purchase: Panda Supermarket
+Amount: 340 SAR
+Card: *9988
+25/10/26 18:20",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Warning: Your account access is locked due to security. Reset at https://www.riyadbank.com if you did not request this.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Your salary of 8000 SAR has been deposited. Reference number 998273.,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Water bill payment received: 210 SAR. Thank you for using NWC services. Details at https://www.nwc.com.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+Urgent: You have an unpaid traffic violation. Check status on the official Absher portal at https://absher.sa,0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Transfer received: 80 SAR for dinner. Ref: TRX8392
+14/12/26 18:45",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hey, could you send me your IBAN so I can pay back the 150 SAR I owe you? Ref: PAY20231214
+14/12/26 09:12",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"أحول لك 120 ريال عشاء اليوم. Ref: 5567AB
+14/12/26 19:00",0,ar,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Dad says bring bread when you arrive. Order #BREAD42
+14/12/26 08:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Reminder: split the Riyadh restaurant bill – your share 45 SAR. Ref: SPLIT2023
+14/12/26 20:15",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Congrats on your promotion! 🎉 Bonus credited 500 SAR. Ref: BONUS001
+14/12/26 07:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"STC Offer: 20% off next data pack. Use code 7175. Valid till 20/12/26
+14/12/26 06:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Debit Local Transfer / 30 SAR / Fees 0.00 / Ref #3421
+14/12/26 13:20",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Your OTP is 839274. Do not share it with anyone. Valid for 5 minutes.
+14/12/26 10:05",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Electricity Bill Paid: 210 SAR. Ref: ELEC20231214
+14/12/26 11:45",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Top‑up successful: 50 SAR added to 05******. Ref: TOPUP987
+14/12/26 12:10",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Traffic Fine Notice: 500 SAR due by 30/12/26. Ref: TRAF‑1122
+14/12/26 15:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"You’ve received 250 SAR from Ahmed. Ref: REC‑A1234
+14/12/26 16:40",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Meeting at Café B, 6 pm today. Ref: MTG20231214
+14/12/26 09:55",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Watch the video I mentioned: https://www.youtube.com/watch?v=Zx9kL8
+14/12/26 14:20",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Location shared: https://maps.google.com/?q=24.7136,46.6753
+14/12/26 17:05",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+Your credit card purchase: 86 SAR at مدى *1234. 25/12/26 14:45,0,mixed,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Payment request: 70 SAR for grocery run. Ref: GROC‑5678
+14/12/26 08:50",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Your salary deposit: 6,500 SAR. Ref: SAL20231214
+14/12/26 08:00",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Family gathering tomorrow at 5 pm. RSVP by 12/12. Ref: FAM‑2023
+14/12/26 07:30",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+يا هلا، حولت لك ٥٠ ريال حق العشاء، شيك على حسابك.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+ابوي يقول لا تنسى تجيب خبز وانت راجع من الدوام.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا خوي نزل الرابط هذا وشوف المقطع يضحك هههه https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تم خصم مبلغ ٩٥ ريال من بطاقتك *٤٤٢١ في متجر نون، في حال لم تكن أنت يرجى التواصل مع البنك.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تكفى استعجل تعال الحين، الشباب ينتظرونك بالمقهى.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيقاف خدماتك المرورية، يرجى سداد المخالفات عبر تطبيق أبشر الرسمي: https://www.absher.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا رجال سددت عنك رسوم التوصيل، لا تنسى تحول لي ٤٠ ريال بالليل.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+مبارك المولود الجديد يا ابو فهد، يتربى بعزكم ويجعله من مواليد السعادة.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تنبيه: محاولة دخول جديدة لحسابك من جهاز آخر، إذا لم تكن أنت يرجى تجاهل هذه الرسالة.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+حبيبي لا تنسى تجيب معك شاحن الايفون اذا جيت عندنا.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عرض خاص من شركة الاتصالات: احصل على ٥٠ جيجا إضافية، أرسل ٧١٧٥ إلى ٩٠٠ لتفعيل العرض.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+استلمنا طلبك رقم ٩٩٠٢١، سيتم التوصيل خلال ٣ أيام عمل، تابع طلبك عبر موقعنا: https://www.splonline.com.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+خلاص لاترسل شي، سددت الفاتورة من حسابي.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا فلان وين موقع الاستراحة؟ ارسلي اللوكيشن الحين.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+اشعار من البنك: تم ايداع مبلغ ١٥٠٠ ريال في حسابك *٨٨٢٣.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا والله، متى بتمرني؟ ابيك بموضوع ضروري.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+رمز التحقق الخاص بك هو ٥٥٤٢، لا تقم بمشاركة هذا الرمز مع أي شخص، حتى موظفي البنك لن يطلبوه منك.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+ياخي نسييت محفظتي، حول لي ١٠٠ ريال ضروري وارجعها لك بكره.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+بخصوص التقديم على الوظيفة، تم تحديد موعد مقابلتك يوم الثلاثاء الساعة ٩ صباحاً بمقر الشركة.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"Good morning Sara,
+I’ve transferred 150 SAR for the lunch bill.
+Reference: *5678.
+Thanks for covering it earlier!",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hey Khalid,
+Just sent you 200 ريال via STC Pay.
+Details: Debit Transfer / 200 SAR / Fees 0.00 SAR.
+Let me know once you get it.",0,mixed,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hi Mom,
+Paid 350 SAR for the groceries.
+Transaction: Local Transfer / 350 SAR / 0.00 SAR fee.
+Balance will reflect shortly.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hello Ahmed,
+Your electricity bill of 92 SAR is due on 12/01/2027.
+Pay online at https://www.saudi-electric.com or through your banking app.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Good evening Fatima,
+I’ve split the concert tickets – 120 SAR each.
+Your share: 120 SAR.
+Please confirm when you receive the transfer.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hi Ali,
+Sent 75 ريال for the taxi fare.
+Reference: *4321.
+Thanks for the ride!",0,mixed,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Dear brother,
+You owe me 180 SAR from last month’s rent.
+Bank Transfer: 180 SAR to IBAN SA12345678901234567890.
+Appreciate the prompt payment.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Morning Omar,
+Your mobile top‑up of 50 SAR was successful.
+Details: Purchase / 50 SAR / 0.00 SAR fee.
+Enjoy the extra data!",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hi Noor,
+Shared the YouTube link you asked for:
+https://www.youtube.com/watch?v=example123
+Enjoy the video!",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hey Samir,
+Reminder: Water bill 68 SAR due by 05/02/2027.
+Pay at https://www.sa-water.com or via your bank.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Good day Laila,
+Your refund of 45 SAR has been credited.
+Reference: *9876.
+It may take up to 24 hrs to appear.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hi brother,
+Just transferred 250 SAR for the house cleaning.
+Transaction ID: 4790***.
+Thanks for handling the schedule.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hello Zain,
+Your internet package renewal of 85 SAR is confirmed.
+Next billing: 01/03/2027.
+Details at https://www.stc.com.sa.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hey Hana,
+Paid 30 ريال for the coffee shop today.
+Receipt: Purchase / 30 SAR / 0.00 SAR fee.
+Let’s catch up soon!",0,mixed,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hi Dad,
+Your credit card payment of 500 SAR was processed.
+Reference: *3456.
+Balance updated.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Good afternoon Maya,
+Your Uber ride cost 42 SAR.
+Trip ID: 1234ABCD.
+Thanks for the quick pickup!",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hello Jamal,
+Sent 90 SAR for the restaurant reservation.
+Details: Local Transfer / 90 SAR / Fees 0.00 SAR.
+See you tomorrow!",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hi sister,
+Your mobile data top‑up of 25 SAR is complete.
+Purchase ID: 5678EFGH.
+Enjoy browsing!",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Dear colleague,
+Your expense report has been approved.
+Reimbursement: 300 SAR will be deposited by 15/01/2027.
+Thank you for your submission.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Hey Yasir,
+Shared the location for tonight’s dinner:
+https://maps.google.com/?q=Al+Maqha+Al+Saeed
+See you at 7 pm.",0,en,rs_personal_chat|en,cerebras:gpt-oss-120b
+"Subject: Dinner
+Hey, I transferred 150 SAR to your account for the dinner last night. Please check your bank app.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Bread
+Dad called and asked you to pick up some bread on your way home today. See you at 8:00 PM.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Meeting
+We need to discuss the project update. Can you come to the office meeting room by 10:30 AM tomorrow?",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Repayment
+Hi Ahmed, could you please send your IBAN? I want to transfer back the 500 SAR I borrowed from you last week.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Link
+Check out this video I found on YouTube, it explains the new traffic regulations clearly: https://www.youtube.com/watch?v=example",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Congratulations
+Congratulations on your promotion! Let us celebrate properly this weekend once you are free.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Bill Split
+Hey, the bill for our lunch was 240 SAR. If you can send 120 SAR to my account, that would be great. Thanks.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Urgent
+I am stuck in traffic near the stadium. Please go ahead and start the presentation without me, I will be there in 20 minutes.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Car Service
+Your car service appointment is confirmed for 25/11/24 at 09:00 AM. Please bring your registration card with you.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Payment
+I have sent the 300 ريال to your account as promised. Please confirm once you receive the notification from the bank.",0,mixed,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Family
+Mom is asking if you are coming for lunch on Friday. Please let her know before Thursday evening.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Project
+Could you please send me the file for the Riyadh proposal? I need to review it before the client meeting.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Flight
+My flight arrives at 02:00 AM on Sunday. Please do not wait up, I will take a taxi home from the airport.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Fee
+I paid the remaining 75 SAR for the shared subscription. Let me know if you need the receipt for your records.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Doctor
+I have booked your check-up for 12/12/24 at 04:00 PM. Make sure you arrive 15 minutes early to complete the paperwork.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Documents
+I uploaded the scanned documents to our shared folder. You can access them through the official portal at https://www.saudigov.sa",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Invitation
+We are hosting a small gathering at our place this Thursday at 07:00 PM. Hope you can make it.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Office
+Can you please pass by the finance office before you leave today? They need you to sign the attendance sheet for last month.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"Subject: Update
+I updated the schedule for the team. Please log in to our company portal at https://mycompany.com to see the changes for next week.",0,en,rs_personal_chat|en,gemini:gemini-3.1-flash-lite
+"حولت لك 150 ريال عشان العشاء 😋
+تاريخ: 14/12/26 19:30",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+ابوي يقول جيب خبز وانت جاي من الدكان، ما تتأخر 🙏,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+استعجل تعال الحين، موعدنا 6:45 في مول النخيل,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+يا أخوي، تبغى ترجع 200 ريال اللي دفعته لك الليلة الماضية؟,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+ممكن تبعت لي IBAN عشان أقسم الفاتورة؟ SA12345678901234567890,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+شفت الفيديو هذا على يوتيوب، لينك: https://www.youtube.com/watch?v=abc123,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+موعدنا مع العيلة بكرة 12:00 في بيت جدتي، لا تنسى تجيب هدية 🎁,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"عروض stc: 50 ريال بيانات + 10 ريال شحن 🎉
+أرسل 7175 إلى 900",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"تم سحب 86 SAR من حسابك لشراء إنترنت
+بـ 86 SAR • مدى *1234 • 14/12/26 14:45",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+OTP: 874321. لا تشارك الرمز مع أحد.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+تنبيه: غرامة مرور 150 ريال، لازم تدفع قبل 30 يوم لتجنب حجز الرخصة.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+تذكير: موعد تجديد التأمين 20/01/27. التفاصيل عبر موقع الشركة https://www.tawuniya.com,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+صباح الخير! اليوم موعد الاجتماع 09:00 في القاعة الثالثة.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+يا سارة، لو تحبين تشاركي الفلوس، IBAN: SA00123456789012345678,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+عندي شغل صعب اليوم، أحتاج مساعدتك بعد الظهر، 3:30 في المكتب.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+دفعته لك 120 ريال على كرت شحن 20 ريال، استلمت الكرت؟,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+المدرسة تحتاج تقرير حضور للطالب أحمد، الموعد 15/12/26 10:00,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+لقيت محل بيتزا يوزع خصم 20% للطلب من 30 ريال. لينك: https://www.pizzahub.com/sa,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+أبغى أذكرك بدفع الفاتورة 250 ريال قبل نهاية الشهر لتجنب قطع الخدمة.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"شركة موبايلي تعلن عن باقة إنترنت 70 ريال/شهر 📱
+تفاصيل أكثر على موقعهم https://www.mobily.com.sa",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"Hey bro, sent 150 SAR for dinner split. Ref TXN987654. Pls confirm u got it. Thx!",0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Mom: ابوي يقول جيب خبز وانت جاي. Need 20 ريال cash back. Love u.,0,mixed,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"ALRAJHI: Debit Local Transfer / 350.00 SAR / Fees 0.00 SAR / Mada *4587 / 25/10/26 14:30 / Ref 11223344. Avlbl Bal 12,450 SAR.",0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+STC: Your bill 245 ريال due 28/10. Pay via mystc app or *155#. Details: stc.com.sa/bill. ارسال 7175 الى 900 للتفاصيل.,0,mixed,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Sara, here is my IBAN: SA0380000000608010167519 (Al Rajhi). Send the 500 SAR u owe me when u can. No rush.",0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Absher: Traffic violation 300 SAR recorded. Payment required within 30 days to avoid seizure of funds. Pay at absher.sa/violations Ref 55667788.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Meeting at 3:30 PM sharp at the office tower. Bring the quarterly report. Location: https://maps.google.com/?q=King+Fahad+Road+Riyadh. See u there.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+SNBA: OTP 778899 for adding beneficiary. Do NOT share this code with anyone. Bank never asks for it. Expires in 5 mins.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Congrats on the promotion Ahmed! 🎉 So happy for you. Let's celebrate this week. My treat next time.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Zain: Recharge 100 SAR successful for 0500000000. Order ID ZIN112233. Balance 45 SAR. More offers: zain.com/sa/offers 📶,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hey, YouTube link for the recipe we discussed: https://www.youtube.com/watch?v=dQw4w9WgXcQ. Ingredients cost ~80 ريال total.",0,mixed,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Tawakkalna: Your PCR result is Negative. Valid for 72 hrs. Download cert: ta.sdaia.gov.sa/cert/123456. Stay safe.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Mobily: 5G Unlimited 299 SAR/month. 3 months free for fiber customers. Dial *1100# or visit mobily.com.sa/5g. Offer ends 31/10.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Colleague: Expense claim approved. 1,250 SAR transferred to IBAN ending **7519. Ref EXP2024001. Check acct in 2 hrs.",0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"GOSI: Contribution payment 1,890 SAR due 05/11. Late fine applies. Pay via gosi.gov.sa/pay Bill 8899044. Employer: ABC Company Ltd.",0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+SNB: Purchase POS / 86 SAR / Visa ****1234 / 25/10/26 19:45 / Jarir Bookstore / Ref 33445566. Not you? Call 8001241212.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Bro, recieved the 1,000 SAR for rent. Ref 10203040. Thanks for being early. See u Friday inshallah.",0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+Saudi Post: Shipment SP998877 ready for pickup at Olaya Branch. 35 SAR COD. Open 8AM-10PM. Track: splonline.com.sa/track/SP998877. Bring ID.,0,en,rs_personal_chat|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+يا هلا محمد، الله يسعدك حولت لك حق العشاء على حسابك اللي آخره *9921، شيك عليه إذا وصلك.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+مرحبا، الوالد يقول لا تنسى تمر المخبز وتجيب خبز وتميس وانت جاي للبيت، انتبه تتاخر.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا سارة، ارسلي لي الايبان حقك عشان احول لك نص مبلغ الفاتورة اللي دفعناها امس بالمطعم.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا جماعة لا تنسون عندنا اجتماع بكره الساعة ٩ الصباح، ياليت الكل يلتزم بالوقت ولا يتأخر.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+مبارك المولود الجديد يا ابو خالد! يتربى بعزكم ويجعله من مواليد السعادة ان شاء الله.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا عبدالله، ترا نزل الراتب وفيه جزء بسيط باقي لي بذمتك، متى تقدر ترجعه؟,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 120 SAR مقابل اشتراك باقة الإنترنت، المتبقي في رصيدك 450 ريال. لمزيد من التفاصيل قم بزيارة موقعنا الرسمي https://www.stc.com.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"هلا والله، هذا موقع الاستراحة اللي بنجتمع فيها اليوم، لا تضيع العنوان: https://maps.google.com/?q=24.7136,46.6753",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+استعجل شوي وتعال الحين، الشباب كلهم وصلوا وقاعدين ننتظرك عشان نبدا اللعب.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تذكير: لديك مخالفة مرورية رقم 77218491 بمبلغ 300 ريال، يرجى السداد خلال 30 يوم لتجنب الحجز، السداد عبر منصة أبشر الرسمية https://www.absher.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+ياخي وينك؟ تأخرت علينا مرة، ارسل موقعك عشان نعرف وين صرت بالضبط.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، رمز التحقق الخاص بك هو 5582، نرجو عدم مشاركة هذا الرمز مع أي شخص، موظف البنك لن يطلب منك هذا الرمز أبداً.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا خالد، ارسلت لك مقطع يوتيوب يضحك، شف الرابط وقول لي رايك: https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"تمت عملية شراء:
+المتجر: متجر الكترونيات
+المبلغ: 450 SAR
+البطاقة: مدى *4492
+التاريخ: 24/10/26 18:20",0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، ممكن ترسل لي رقم الحساب عشان احول لك باقي مبلغ السيارة؟,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا هلا، لا تنسى تمر الصيدلية تجيب الدواء حق الوالدة، ضروري تجيبه اليوم قبل ما يقفلون.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم تسجيل دخول جديد لحسابك في منصة نفاذ، إذا لم تكن أنت يرجى تجاهل هذه الرسالة او التواصل مع الدعم الفني عبر الموقع الرسمي https://www.iam.gov.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا، معليش بتأخر شوي بالدوام اليوم، فيه شغل طارئ لازم اخلصه قبل ما امشي.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا رجال وين القطيّة؟ ترا نسيت تحول لي نص المبلغ حق حجز الملعب، تكفى حوله الحين.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود إعلامك بأن رصيد بطاقتك الائتمانية شارف على الانتهاء، يرجى مراجعة كشف الحساب عبر تطبيق البنك الرسمي.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا هلا، حولت لك مبلغ العشاء ٥٠ ريال، شيك على حسابك.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يقول الوالد لا تنسى تجيب خبز معك وأنت راجع للبيت.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تكفى استعجل، كلنا ننتظرك في الاستراحة الحين.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا محمد، عطني الآيبان حقك عشان أحول لك باقي مبلغ الطلبية.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تم خصم مبلغ ١٤٥ ريال من حسابك المنهي بـ *٤٤٢٢، عملية شراء من تطبيق هنقرستيشن. ٠٥/١١/٢٤ ١٨:٣٠,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يرجى العلم أن رمز التحقق الخاص بك هو ٨٨٢٣. لا تشارك هذا الرمز مع أي شخص. (بنك الراجحي),0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيداع الراتب في حسابك، تفضل بزيارة موقعنا الرسمي https://www.bankalbilad.com للاطلاع على التفاصيل.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+بخصوص فاتورة الكهرباء، يتبقى عليك ٩٨ ريال. سدد عبر تطبيق الشركة الرسمي أو موقعهم https://www.se.com.sa قبل تاريخ ٢٠/١١/٢٠٢٤.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+مبارك المولود الجديد يا أحمد! يتربى في عزكم، وتشوفونه بأعلى المناصب.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+أرسل الرقم ٧١٧٥ إلى ٩٠٠ لتفعيل باقة سوا الشهرية بـ ١١٥ ريال. للمزيد: https://www.stc.com.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هلا نورة، هذا موقع المطعم اللي قلت لك عنه، جداً لذيذ: https://www.google.com/maps,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تنبيه مروري: لديك مخالفة بقيمة ٣٠٠ ريال. يرجى سدادها خلال ٣٠ يوماً عبر منصة أبشر الرسمية https://www.absher.sa لتجنب الحجز.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+يا خوي، متى بترجع لي الـ ٢٠٠ ريال اللي استلفتها الأسبوع الماضي؟ محتاجها ضروري.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+شفت مقطع الفيديو هذا؟ يضحك مرة هههههه https://www.youtube.com/watch?v=dQw4w9WgXcQ,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+تم تحديث بيانات هويتك في سجلاتنا. يرجى مراجعة الرابط الرسمي لتأكيد الحالة: https://www.saudigov.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+الاجتماع بكرة الساعة ٩ صباحاً في المكتب الرئيسي، لا تتأخرون يا شباب.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+هل تقدر تحول لي مبلغ الحجز؟ ٤٠٠ ريال، وناقصنا ٥٠ ريال للضريبة، مشكور.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نشكر ثقتكم. تم تفعيل خدمة التجوال الدولي. لمزيد من المعلومات: https://www.mobily.com.sa,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+لا تنسى تمرني الساعة ٨ مساءً، بنروح المعرض مع بعض، لا تتأخر علي.,0,ar,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+Debit Local transfer / ٥٠٠ SAR / Fees ٠.٥٨ SAR / Ref: ٩٩٨٨٧٧ / تم التحويل بنجاح.,0,mixed,rs_personal_chat|ar,gemini:gemini-3.1-flash-lite
+"صباح الخير 😊
+حولت لك 120 ريال عشاء اليوم، راح يوصل لك في الفلوس الآن، IBAN: SA27 0000 0000 0000 0000 0012",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"هلا وسهلا 👋
+ابوي يقول جيب خبز وانت جاي، لا تنسى تجيب له صمون وساندوتش",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+يلا مستعجل تعال الحين، عندي شي مهم نحتاج نتناقش فيه 🚀,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+قسط الفلافل 45 ريال، أنا دفعت 30. باقي لك 15 ريال، رجّعهم قبل الجمعة 😅,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+يا أخوي، ما تنسى تسدد لي 200 ريال اللي طلبته منك الأسبوع اللي فات، حسابي: 1234567890,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"ممكن IBANك عشان أرسل لك الفلوس اللي طلبتها؟
+IBAN: SA38 0000 0000 0000 0000 0045",0,mixed,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"شوف الفيديو هذا 😂
+https://www.youtube.com/watch?v=abc123xyz",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"المكان قريب، هذي الخريطة:
+https://maps.google.com/?q=24.7136,46.6753",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+نقابل اليوم الساعة 7:30 في كافيتيريا المركز، لا تتأخر 🙏,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"مبروك على الترقيه 🎉
+إن شاء الله المزيد من النجاح.",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"تذكّر إنك تدفع فاتورة الكهرباء قبل 15 من الشهر لتجنب الغرامة.
+المبلغ: 340 ريال",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"تم تحويل 250 ريال لحسابك من حساب سَتْك.
+عملية: تحويل داخلي / 250 SR / بدون رسوم",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"عطلة نهاية الأسبوع جايه! 🚗
+خلنا نروح للبحر يوم الجمعة الساعة 9 الصبح.",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+أرسل لي تفاصيل حسابك البنكي لو تريد أن أرسل لك مبلغ 75 ريال لتقاسم الفاتورة.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"تذكير: موعد سداد القرض 30/12/2026، المبلغ المتبقي 1,200 ريال.
+لا تنساه.",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"أمسية حلوة 🎂
+جايين مع بعض للغداء اليوم، موعد الساعة 1:00 ظهرًا.",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"عندنا عرض من STC 📱
+خصم 20% على باقة الإنترنت، التفاصيل على الموقع الرسمي:
+https://www.stc.com.sa",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"الرسالة دي من بنك الراجحي:
+شراء انترنت / بـ 86 SAR / مدى *1234 / 15/12/26 10:22",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+يا صديقي، ادفع لي 60 ريال اللي طلبتو من باقي الفاتورة، IBAN: SA12 0000 0000 0000 0000 0099,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+تم تأكيد حجزك في فندق الرياض، رقم الحجز: 4779***، الموعد 20 ديسمبر، لا تنسى إحضار الهوية.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"Hello, your monthly data pack has been activated for 50 SAR. To confirm, send 7171 to 900. Reference: 123456. Please reply Y to continue. Visite mobily.com.sa for details.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Assalamu Alaikum, your banking OTP is 8423. Do not share this code with anyone. For security, delete this message after use. If you did not request, contact 05012345678.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Faisal, can you send me your IBAN so I can transfer my share of the dinner bill? My reference is DINNER456. Thanks!",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Maha, congratulations on your promotion! Your bonus of 2,500 SAR will be credited to your account ending *1234 on 30/10/2023. Reference: BONUS789. Visit adcb.com for details.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Dear Sara, your traffic fine of 150 SAR must be paid by 25/12/2023 or funds may be seized. Pay at absher.sa. Reference: FINE456. Note: ignore this message if already paid.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Faisal, reminder: the team meeting is at 10:00 AM tomorrow in Room 204. Please bring the report. Reference: MTG456.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Sara, I transferred 300 SAR to your account ending 5678 for the lunch bill. Reference: LUNCH789. Confirm receipt.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Dear Ali, your internet package has been renewed for 86 SAR. Your card ending 4567 was charged. Reference: NET456. For details visit stc.com.sa.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Assalamu Alaikum, your OTP for mobile banking is 9876. Do not share this code. If you did not request, call 05012345678. Reference: OTP789.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Sara, please find the YouTube link for the training session: https://www.youtube.com/watch?v=example123. Reference: TRN456.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Sara, your friend needs you to confirm the group chat link: https://chat.whatsapp.com/invite/abc123. Reference: GRP456.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Ali, your friend wants to share a YouTube video: https://www.youtube.com/watch?v=xyz789. Reference: VID456.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Ali, I transferred dinner money for tonight. Ref: 12345.",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hey Sara, can you bring bread when you come home? Dad. Ref: BREAD001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Mohammed, your share of the pizza bill is 30 SAR. Pay to my IBAN: SA0123456789012345678. Ref: PIZZA001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hey Fatima, congratulations on your new job! 🎉 Ref: CONGRAT001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Abdul, your STC bill of 86 SAR is due by 25/10/26 14:45. Pay at https://www.stc.com.sa. Ref: STC001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Yasser, your traffic fine 150 SAR must be paid by 30/11/2023 or funds may be seized. Pay at https://www.absher.sa. Ref: TRAFFIC001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hey Sara, OTP for your bank transaction is 789012. Do not share with anyone. Ref: OTP001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Ali, your order ORD-2023-4567 total 120 SAR is pending. Confirm receipt or contact support at https://www.sama.gov.sa. Ref: ORD-2023-4567",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Mohammed, your Mobily internet package is 86 SAR. Payment due 25/10/2023. Pay at https://www.mobily.com.sa. Ref: MOBILY001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hello Yasser, can you send me your IBAN so I can pay you back for the tickets? Thanks! Ref: IBANREQ001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Mohammed, watch this video: https://www.youtube.com/watch?v=example. It's helpful. Ref: YOUTUBE001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hey Abdul, I owe you 25 SAR from last week. Will transfer now. Ref: DEBT001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hi Yasser, can you pick up the groceries on your way? Thanks! Ref: GROCERY001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+"Hey Mohammed, your electricity bill for October is 150 SAR. Pay by 05/11/2023 at https://www.sec.com.sa. Ref: ELECTRICITY001",0,en,rs_personal_chat|en,cohere:command-a-plus-05-2026
+حولت لك 120 ريال لتغطية حسبة العشاء. 15/12/26 20:10,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+أبوي يقول: جيب خبز وانت جاي، 30 ريال. 15/12/26 18:45,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+استعجل تعال الحين، عندنا طلب توصيل طاولة. 20 ريال إضافي. 15/12/26 19:55,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+مجموع الفاتورة 250 ريال، نصّك 125 ريال. IBAN: SA44 0000 0000 1234 5678 90. 15/12/26 21:00,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+يا أخي، لسة عليك 80 ريال من قرض الجمعة الماضية. 15/12/26 22:15,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+عطيّني IBANك عشان أرجّع لك 45 ريال من الكوفي. 15/12/26 20:30,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+فيديو جديد للطبخ: https://www.youtube.com/watch?v=abc123 (مشاهدة مجانية). 15/12/26 09:00,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"نقطة التجمع اليوم: https://maps.google.com/?q=24.7136,46.6753 (الرياض). 15/12/26 08:45",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+موعد اجتماع المشروع: 16/12/26 10:00 ص عبر Teams. 15/12/26 07:30,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+مبروك على الترقية! تستاهل جائزة 500 ريال مكافأة. 15/12/26 12:00,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+شراء انترنت / بـ 86 SAR / مدى *1234 / 15/12/26 14:45,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+Debit Local transfer / 30 SR / Fees 0.58 SR / *5678 / 15/12/26 13:20,0,en,rs_personal_chat|ar,cerebras:gpt-oss-120b
+رمز التحقق هو 842931. لا تشاركه مع أحد. 15/12/26 11:05,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+وزارة الداخلية: تم تجديد رخصة القيادة رقم *5678 حتى 31/12/30. لا يُسمح بقيادة بدون تجديد.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+مخالفه مرورية: 150 ريال. موعد السداد 30/12/26. عدم السداد قد يترتب عليه حجز السيارة.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+فواتير الكهرباء: استهلاك 350 كيلواط ساعي / الفاتورة 210 ريال. تاريخ الاستحقاق 20/12/26.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+فواتير المياه: القراءة 120 متر مكعب / الفاتورة 85 ريال. الدفع قبل 18/12/26.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+"رصيد حسابك: 2,340.50 ريال. آخر عملية: إيداع 500 ريال / 15/12/26 10:00.",0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b
+أهلًا! رصيدك الآن 45 ريال بعد شحن 20 ريال. صالحة حتى 25/12/26.,0,ar,rs_personal_chat|ar,cerebras:gpt-oss-120b

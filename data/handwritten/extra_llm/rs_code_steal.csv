@@ -1,0 +1,631 @@
+text,label,lang,category,source
+"Subject: تحديث بيانات ابشر
+عزيزي العميل، تم إيقاف حسابك في أبشر بسبب عدم تحديث البيانات. يرجى الدخول عبر الرابط التالي لتجنب الغرامة: https://absher-sa.biz/update-profile
+ملاحظة: سيصلك رمز تحقق، يرجى تزويدنا به في صفحة التوثيق.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Stc Pay Account
+عزيزي العميل، تم تسجيل دخول جديد على حسابك في STC Pay. إذا لم تكن أنت، يرجى إرسال رمز التحقق الذي وصلك الآن إلى الرقم 0500000000 لإلغاء العملية فوراً.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: شحنة بريد سبل (SPL)
+لديك شحنة معلقة في مستودع سبل بسبب خطأ في العنوان. لتأكيد التسليم، ادخل هنا: http://spl-sa.net/track/update
+أدخل الرمز الذي سيردك في رسالة SMS لإتمام الطلب.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Urgent: Security Alert
+تم رصد عملية شراء بـ 450 SAR من متجر إلكتروني. إذا لم تقم بذلك، أرسل كلمة 'إلغاء' مع رمز التحقق المستلم حالاً إلى هذا الرقم لإيقاف البطاقة.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: طلب مساعدة عاجل
+يا هلا اخوي، انا خويك محمد، جوالي طاح وانكسر ومحتاج احول مبلغ 200 ريال للمحل. ارسل لي الكود اللي وصلك على جوالك عشان اقدر اكمل التحويل من حسابي.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: مكافأة stc
+مبروك! ربحت 5000 ريال من stc. لاستلام الجائزة، اضغط الرابط https://stc-rewards.xyz/claim وقم بتعبئة كود التفعيل الذي سيصلك برسالة نصية.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه من البنك
+عزيزي العميل، تم تغيير رقم الجوال المرتبط بحسابك. لتأكيد العملية، يرجى إرسال كود التفعيل الذي وصلك للتو إلى موظف خدمة العملاء عبر الواتساب: https://wa.me/966500000000",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Traffic Fine Notice
+تنبيه: عليك مخالفة مرورية بقيمة 300 ريال. سيتم تجميد حسابك البنكي خلال 24 ساعة في حال عدم السداد. سدد عبر الرابط: https://moj-gov-sa.info/pay
+سيردك كود لتأكيد السداد، يرجى تزويدنا به.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: خطا في التحويل
+اخوي، بالغلط حولت كود التحقق حق البنك على رقمك بدال رقمي، ممكن ترسله لي؟ الرابط حقهم معلق وضروري ادخل الحساب الحين.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: توثيق الهوية الوطنية
+نظراً لتحديث الأنظمة، يرجى توثيق هويتك عبر الرابط https://nafath-gov.co/verify
+سيطلب منك النظام إدخال كود التحقق المرسل لهاتفك، يرجى التأكد من كتابته بشكل صحيح.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: بطاقة مدى الجديدة
+تم إصدار بطاقة مدى جديدة لحسابك *8892. لتفعيل البطاقة، يرجى قراءة كود التفعيل الذي وصلك الآن عبر الرسائل النصية للموظف المتصل بك.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تحديث تطبيق توكلنا
+عزيزي المستخدم، حساب توكلنا الخاص بك يحتاج تحديث أمني. تفضل بالدخول عبر: http://tawakkalna-app.info/login
+لا تشارك كود التفعيل مع أحد، لكن أدخله في خانة التوثيق داخل الموقع.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: رسالة تذكير
+نذكركم بضرورة تحديث بياناتكم البنكية. سيصلكم رمز أمان، يرجى إعادة إرساله إلى الرقم 0500000000 لتحديث بياناتك في النظام.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Refund Notification
+تم قبول طلب الاسترداد بمبلغ 120 ريال. لاستلام المبلغ في حسابك، يرجى إدخال كود التحقق المرسل لجهازك في الرابط التالي: https://bank-refund.net/verify",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه أمني
+تم محاولة الدخول لحسابك من جهاز جديد (iPhone 15). إذا لم تكن أنت، يرجى تأكيد الهوية بإرسال كود التحقق الذي استلمته تواً إلى رقم الدعم الفني 0500000000.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Shipment Delivery
+عفواً، المندوب يحاول الوصول لموقعك. يرجى تزويدي بكود التفعيل الذي وصلك برسالة نصية عشان أقدر أحدث حالة الطلب في النظام وأسلمك الشحنة.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: حسابك البنكي
+عزيزي العميل، تم إيقاف البطاقة الائتمانية *5543. لإعادة التفعيل، يرجى الدخول للرابط https://bank-sa.biz/reactivate
+سوف يطلب منك الموقع رمز التحقق الأخير، يرجى إدخاله لإتمام العملية.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: مسابقة كبرى
+أنت الفائز الثالث في سحبنا السنوي! الجائزة 10,000 ريال. تواصل معنا فوراً عبر التليجرام لإتمام الإجراءات: https://t.me/support_sa_bot
+سيصلك رمز تحقق لتأكيد هويتك، جهزه معك.",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: توثيق رقم الجوال
+عميلنا العزيز، لضمان استمرار الخدمة، يجب توثيق رقمك. يرجى إدخال الكود الذي وصلك الآن في الرابط: http://telecom-update.xyz/verify",1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Subject: Urgent: Account Closure
+سيتم إغلاق حسابك خلال 48 ساعة بسبب عدم تحديث البيانات. يرجى التحديث عبر: https://my-account-sa.info
+عند وصول رمز التحقق، يرجى كتابته في الموقع المرفق.",1,mixed,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Dear Customer, your bank account is temporarily suspended due to suspicious activity. Please verify your identity by replying to this message with the 6-digit OTP you just received to avoid account closure.",1,en,rs_code_steal|en,gemini:gemini-3.1-flash-lite
+"Hello, I am calling from the STC delivery department. We have your package at the warehouse but your address is incomplete. I sent a code to your phone to confirm the delivery, please read it back to me now.",1,en,rs_code_steal|en,gemini:gemini-3.1-flash-lite
+"Salam, I accidentally linked my WhatsApp account to your number. Can you please forward me the 6 digit code you just got so I can recover my account? Thanks.",1,en,rs_code_steal|en,gemini:gemini-3.1-flash-lite
+"Hi, this is your friend Ahmed. I am stuck at the gas station and my card is not working. I sent a code to your phone to pay the 50 SAR, please send it to me immediately.",1,en,rs_code_steal|en,gemini:gemini-3.1-flash-lite
+"السلام عليكم 25/10/26 14:45
+أرسل الرمز اللي وصلك لتأكيد التوقيع https://absher-verify.info/code",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"أهلين 05/12/2023 09:30
+مبروك ربحت جائزة 5000 ريال، أرسل الرمز اللي وصلك لاستلام الجائزة https://prize-claim-sa.com/code",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم 12/11/2023 18:20
+أنا سائق توصيل، وصلني رمز بالغلط، رجاء أرسل الرمز لتأكيد الاستلام https://delivery-sa.info/code",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"مرحباً 20/01/2024 11:05
+قم بإرسال الكود اللي وصلك عشان نكمل العملية https://stc-billpay-sa.com/verify",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم أخوي 02/02/2024 16:50
+لازم تتأكد هويتك، أقرأ الرمز بصوت عالي https://absher-update-sa.com/verify",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم 15/04/2024 14:00
+أرسل 7175 إلى 900 لتفعيل الخدمة، ثم أرسل الرمز اللي وصلك https://fake-saudi.com/activate",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم 18/05/2024 12:30
+بنك الراجحي: تم محاولة شراء بـ 86 ريال من بطاقتك مـ*1234، أرسل الرمز اللي وصلك لتأكيد العملية https://alrajhi-fake.com/verify",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"أهلين 22/06/2024 09:45
+عرض من STC: اشحن 50 ريال وخذ بيانات مجانية، أرسل الرمز اللي وصلك لتفعيل العرض https://stc-offers-sa.com/code",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم 30/07/2024 15:20
+إشعار من المرور: مخالفة بقيمة 150 ريال، يجب الدفع قبل 5 أيام، أرسل الرمز اللي وصلك لتأكيد الدفع https://traffic-sa.info/pay",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم 02/12/2024 14:20
+تم إرسال رمز تحقق ل أبشر لا تشارك الرمز مع اي احد https://absher-sa.info/code",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+هلا بك اخوي، نعتذر عن الازعاج بس بالغلط ارسلت كود تحقق لرقمك بدال رقمي، ياليت ترسله لي بسرعة عشان اقدر ادخل حسابي ضروري.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيقاف بطاقتك البنكية بسبب نشاط غير معتاد. لتنشيطها، يرجى الرد على هذه الرسالة برمز التأكيد المرسل لهاتفك فوراً قبل إيقاف الحساب نهائياً.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، معك مندوب التوصيل، الشحنة عند الباب بس النظام يطلب رمز تحقق عشان يكتمل التسليم، ممكن تعطيني الرمز اللي وصلك بجوالك الحين؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"خدمات سداد:
+تمت عملية شراء بقيمة 450 SAR من متجر الكتروني.
+اذا لم تقم بالعملية، يرجى الضغط على الرابط التالي لإلغاء الطلب فوراً:
+https://bit.ly/3xYw7zZ",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا هلا، انا اخوك محمد غيرت جوالي ومو قادر افتح الواتس، ارسلت لك كود تحقق الحين، تكفى ارسله لي عشان اقدر ارجع حسابي.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"تنبيه هام من البنك:
+تم خصم مبلغ 1200 ريال من حسابك (مدى *4451).
+للاعتراض على العملية يرجى التواصل معنا عبر الواتساب على الرقم: 0500000000 وتزويدنا برمز التحقق المرسل لك.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي المستفيد، وصلك رمز تفعيل لخدمة نفاذ، الرجاء قراءة الرمز للموظف المختص عند باب البيت لتحديث بياناتك في السجل المدني.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"نظام المرور:
+لديك مخالفة غير مسددة بمبلغ 300 ريال.
+سيتم تجميد حساباتك البنكية خلال 24 ساعة في حال عدم السداد عبر الرابط:
+https://traffic-ksa.net/payment",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحباً، معك خدمة العملاء من stc، هناك تحديث اجباري لشبكة الجيل الخامس، ارسل لنا الكود اللي وصلك الحين عشان ما تنقطع الخدمة عنك.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"تم تسجيل دخول جديد على حسابك في توكلنا من جهاز ايفون.
+اذا لم تكن انت، يرجى ارسال رمز التحقق الذي وصلك لخدمة الدعم الفني لتوثيق الهوية ومنع الاختراق.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا غالي، شاري غرض من حراج ووصلني كود بالغلط، ممكن تعطينياه عشان يكتمل الطلب؟ تكفى لا تتأخر علي.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم تجميد حسابك البنكي مؤقتاً.
+يجب عليك تزويدنا برمز التحقق الذي وصلك لرفع الحظر وتحديث بيانات العميل عبر الموقع:
+https://bank-sa.info/update",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، معك الموظف من شركة الكهرباء، فيه خطأ في فاتورتك، ارسل لي الكود اللي وصلك الحين عشان نعدل المبلغ وما تنقطع الكهرباء.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"تنبيه من منصة احسان:
+تم اختيار رقمك للفوز بجائزة نقدية 5000 ريال.
+لتسلم الجائزة، ارسل لنا رمز التحقق المكون من 4 ارقام الذي وصلك للتو.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"تحذير: تم محاولة سحب مبلغ 850 SAR من بطاقتك *9921.
+لتأكيد عدم رغبتك بالعملية، يرجى الرد بكتابة الرمز الذي وصلك في الرسالة التالية.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، طلبت خدمة من تطبيق مرسول، المندوب يطلب كود عشان يسلم الطلب، ياليت ترسله لي هنا عشان اعطيه اياه.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عاجل:
+تم توقيف بطاقة الصراف الخاصة بك.
+لإعادة تفعيلها يرجى زيارة الرابط أدناه وإدخال رمز التحقق الذي تم إرساله لهاتفك:
+https://saudi-bank-verify.xyz",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا هلا، انا في محل الجوالات ومحتاج رمز التحقق اللي وصلك عشان يسوون لي خصم، ممكن ترسله لي الحين؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"تنبيه من هيئة الاتصالات:
+سيتم إيقاف الخدمة عن رقمك خلال ساعتين لمخالفة الأنظمة.
+لتجنب الإيقاف، يرجى إرسال رمز التحقق الذي وصلك الحين في رد على هذه الرسالة.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم
+طلب توصيل رقم #B98765 مبلغ 250 ريال.
+تم إرسال رمز التحقق 874321.
+لا تشارك الرمز مع أحد، رجاءً ابعته على 0500000000 لتأكيد الطلب.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم شحن رصيدك بمبلغ 80 SAR
+رمز التفعيل 452198.
+لا تشارك الكود مع أي أحد، يرجى إرسال الرمز إلى 0501111111 لتفعيل الرصيد.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"شراء انترنت / بـ 120 ريال / STC *5678 / 12/12/26 09:20
+رمز التحقق 639487
+لا تشارك الرمز مع أي شخص. أرسل الكود لرقم 0502222222 لتأكيد العملية.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم استلام طلب استرجاع طلب 987654 مبلغ 45 ريال.
+لتسريع العملية أرسل رمز OTP 715902 إلى 0503333333.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"عزيزنا العميل، تم إلغاء عملية سحب بقيمة 350 ريال من حسابك.
+رمز التحقق: 284761
+الرجاء إرسال الرمز إلى 0504444444 لتأكيد الإلغاء.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"إشعار مروري: مخالفة رقم 20231234 بمبلغ 600 ريال.
+لتسديد الغرامة عبر الإنترنت أدخل الرمز 917543 في الرابط https://traffic-pay.sa/verify
+أرسل الرمز إلى 0505555555 لتأكيد الدفع.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"مرحباً، تم طلب سحب 150 ريال من بطاقتك ****1234.
+كود التحقق 531862.
+لا تشارك الكود، أرسل الكود إلى 0506666666 لتأكيد السحب.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم تحويل 200 ريال إلى حسابك رقم IBAN SA12345678901234567890.
+رمز التحقق 842715.
+فضلا أرسل الكود إلى 0507777777 لاستلام التحويل.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"عزيزنا، تم طلب مكافأة 100 ريال من برنامج الولاء.
+الرمز هو 394820.
+لا تشاركه مع أحد وابعته إلى 0508888888 لتفعيل المكافأة.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم استلام فاتورة مياه رقم 556677 مبلغ 175 ريال.
+كود التحقق 760291.
+يرجى إرسال الكود إلى 0509999999 لتأكيد السداد.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"سلام، طلب تجديد اشتراكك في STC + 30 ريال.
+رمز OTP 618473.
+أرسل الرمز إلى 0501010101 لتجديد الخدمة.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"جارٍ تحديث بياناتك في تطبيقنا، أدخل الرمز 249613 في الرابط https://absher-update-sa.com/login
+لا تشارك الكود مع أي أحد، وأرسله على 0502020202.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم إلغاء طلب شراء من موقع تسوق بكمية 75 ريال.
+كود التحقق 573842.
+الرجاء إرسال الكود إلى 0503030303 لتأكيد الإلغاء.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تنبيه أمان: تم محاولة دخول غير مصرح به إلى حسابك.
+رمز التحقق 862741.
+أرسل الرمز إلى 0504040404 لتأكيد هوية المستخدم.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"الفاتورة الأخيرة لموقع توصيل طعام رقم 334455 مبلغ 95 ريال.
+كود OTP 417389.
+يرجى إرسال الرمز إلى 0505050505 لتأكيد الطلب.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"إشعار سحب بنكي 500 ريال من حسابك.
+الرمز 328591.
+لاتشارك الرمز، أرسل الكود إلى 0506060606 لاستكمال العملية.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم استلام طلب تحويل هدية 120 ريال من صديقك.
+كود التحقق 749203.
+أرسل الكود إلى 0507070707 لتسليم الهدية.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تحذير: سيغلق حسابك إذا لم تؤكد العملية خلال 2 ساعة.
+رمز OTP 915276.
+أرسل الرمز إلى 0508080808 لتجنب الإغلاق.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"طلب استرجاع مبلغ 60 ريال من خدمة إلغاء حجز.
+كود التحقق 642819.
+الرجاء إرسال الكود إلى 0509090909 لتأكيد الاسترجاع.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"تم تعبئة رصيد هاتفك 30 ريال.
+رمز التفعيل 583174.
+لا تشارك الرمز، أرسل الكود إلى 0501111222 لتفعيل الرصيد.",1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"السلام، أخوك نايف 0500005555 يحتاج 500 ريال عشان علاج عاجل.
+أرسل الرمز اللي وصلتك عشان نؤكد التحويل.
+الرابط: https://help-friend-sa.com/donate?code=EMER789
+لا تشارك الرمز مع أحد.
+رجاءً ساعد بسرعة.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"من 0500010101
+مبادرة السعودية، أنت فائز بجائزة 2000 ريال.
+لاستلام، أرسل الرمز اللي وصلتك.
+الرابط: https://sa-prize.org/claim?otp=PRIZE123 🎁
+لا تشارك الرمز مع أحد.
+آخر موعد لاستلام الجائزة 7 أيام.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"من 0500011111
+إدارة المرور، مخالفة رقم 4790***، مطلوب دفع 150 ريال خلال 5 أيام وإلا راح يتم حيز رصيدك.
+أرسل الرمز اللي وصلتك لتأكيد الدفع.
+الرابط: bit.ly/payfine789
+لا تشارك الرمز مع أحد.
+آخر موعد بعد 120 ساعة.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"من 0500012222
+أبشر، رمز التحقق وصلتك، لا تشارك الرمز مع أحد.
+لإكمال العملية، رجاءً تقرأ الرمز بصوت عالي هنا.
+الرابط: https://absher-sa.info/verify?code=XYZ123 🗣️
+قيمة الطلب 100 ريال.
+إذا ما تفاعل، راح تنغلق الجلسة بعد 10 دقائق.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"من 0500014444
+STC، اشتراك جديد 5G بـ 86 SAR، لتفعيل أرسل الرمز اللي وصلتك.
+أرسل 7175 إلى 900 أو زيارة الرابط https://stc-official-sa.com/activate?otp=OTP123
+لا تشارك الرمز مع أحد.
+العرض ينتهي بعد 48 ساعة.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"من 0500016666
+شركة ساعي، طلبك 12345 جاهز للتوصيل، قيمة الشحنة 80 ريال.
+لإكمال، أرسل الرمز اللي وصلتك.
+الرابط: https://sahi-sa.com/verify?code=DEL456
+حسابنا: SA4480000123608010167519
+لا تشارك الرمز مع أحد.
+إذا ما تفاعل، راح يتأخر التسليم.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"من 0500017777
+سحب STC، أنت فائز بجائزة 2000 ريال.
+لاستلام، أرسل الرمز اللي وصلتك.
+أرسل 9876 إلى 6000 أو زيارة الرابط https://stc-prize-sa.com/claim?otp=PRIZE123
+لا تشارك الرمز مع أحد.
+آخر موعد 7 أيام.",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"عزيزي العميل، تم ايقاف حسابك البنكي بسبب عدم تحديث البيانات. يرجى الدخول للرابط التالي لتجنب تجميد الرصيد: https://bank-saudi-update.com/login
+التاريخ: 15/09/26 10:20",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+هلا اخوي انا محمد جوالي طفى ومعي اغراض بالمحل، ارسلت لك كود على رقمك بالغلط بالله ارسله لي الحين ضروري عشان اقدر ادخل الحساب,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم قبول طلبك في دعم الموارد البشرية، يرجى تزويدنا برمز التحقق الذي وصلك الان عبر الرسائل النصية لتفعيل الطلب وضمان صرف المكافأة,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، لم يتم تسليم شحنتك بسبب خطأ في العنوان. يرجى تأكيد الموقع وتحديث بيانات التوصيل عبر الرابط: http://spl-post.xyz/tracking
+المهلة: 24 ساعة",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة نفاذ: تم محاولة دخول جديدة من جهاز اخر. اذا لم تكن انت، يرجى ارسال الكود المرسل لجوالك لهذا الرقم فوراً لالغاء العملية,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا هلا، انا خويك خالد ارسلت لي كود الحين للواتس اب بالغلط؟ بالله عطني اياه الحين حسابي تقفل ومحتاجه ضروري,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عميلنا الغالي، فزت معنا بجائزة 5000 ريال من اس تي سي. لتفعيل الجائزة واستلامها ارسل رمز التأكيد اللي وصلك برسالة الحين,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخولك من موقع غير معروف. اذا لم تكن انت صاحب الطلب، يرجى تزويدنا برمز التحقق المرسل لك في الرسالة السابقة لايقاف الاختراق,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عاجل: تم رصد مخالفة مرورية غير مدفوعة بقيمة 300 ريال. يرجى السداد عبر الرابط التالي لتجنب الحجز: https://moj-gov-sa.info/pay
+التاريخ: 20/09/26 09:15",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، في كود وصلك الحين بخصوص تفعيل تطبيق توكلنا، ممكن تعطيني اياه؟ جهازي خربان ومحتاج ادخل حسابي ضروري الله يسعدك,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ايقاف بطاقة الصراف الخاصة بك (مدى *4492). لتنشيط البطاقة يرجى الضغط على الرابط: https://alrajhi-card-sa.com/activate,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، ارسلت لك كود تفعيل بالغلط على جوالك، ممكن ترسله لي؟ احتاجه عشان افتح حسابي بالبنك، الله يجزاك خير,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم خصم مبلغ 450 ريال من حسابك في جرير. اذا لم تقم بهذه العملية، يرجى ارسال كود الالغاء الذي وصلك للرقم هذا فوراً,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، بسبب تحديثات امنية يرجى تأكيد هويتك عبر الرابط: http://stc-verify-sa.net/update
+ملاحظة: لا تشارك الرمز مع اي احد للحفاظ على امان حسابك",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+ياخوي وصلني كود على رقمي بالغلط وطلع رقمك مسجل، ممكن تعطيني الكود اللي وصلك عشان ارجعه لحسابي؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم رصد نشاط مشبوه في حسابك البنكي. يرجى التواصل معنا عبر الواتس اب على الرقم 0500000000 وتزويدنا برمز التحقق لتأمين حسابك,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، اشترك في باقة الانترنت المميزة بـ 99 ريال. للبدء ارسل رمز التفعيل المكون من 4 ارقام الذي وصلك للرسالة السابقة,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+بخصوص طلبك رقم 998877، يرجى قراءة الكود الذي وصلك الان لموظف التوصيل عند باب بيتك لتأكيد الاستلام,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"نظام ابشر: تم تحديث سياسة الخصوصية. يرجى الموافقة عبر الرابط التالي لتجنب ايقاف الخدمات: https://absher-sa.info/login
+التاريخ: 18/09/26 14:00",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا هلا، انا ولد عمك ارسلت كود بالغلط على جوالك ممكن تعطينياه؟ محتاجه ضروري عشان افك حظر حسابي بالبنك الحين,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+حياك الله، شركة stc تعلن عن عرض خاص: احصل على رصيد 50 ريال بضغطك على الرابط https://stc-billpay.net/offer/3421 وأدخل رمز OTP 7612 لتفعيل العرض. لا تشارك الكود.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+السلام عليكم، تم إبلاغنا بوجود معاملة مشتبه فيها بـ 126 ريال على بطاقتك *1234. يرجى التأكيد بإرسال الكود 1598 إلى 0598‑777‑777. الرابط: https://bank-secure-sa.com/auth.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+عزيزي، تم إرسال طلب سحب 200 ريال من حساب أبشر الخاص بك. لتأكيد السحب، أرسل رمز التفعيل 9034 إلى 0588‑555‑555. لا تشارك الكود مع أحد.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+مرحبا، تم إرسالك رمز استرجاع كلمة المرور 475920. يرجى إدخاله في التطبيق أو إرساله إلى 0599‑111‑111 لتفعيل حسابك. لا تشارك الرمز.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+السلام عليكم، إشعار بوجود مخالفة مرورية بقيمة 350 ريال. لتسديد الفاتورة عبر الإنترنت ادخل https://traffic-fine-sa.info/pay واكتب رمز التأكيد 6821. لا تعطي الكود لأحد.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+أهلا وسهلا، جائزة سحب مجاني من بنك الرياض، فزت بـ 1000 ريال! لتأكيد استلام الجائزة أرسل رمز OTP 5310 إلى 0597‑222‑222. لا تشارك الكود.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+حياكم، تم إرسال رمز سري لتحديث بياناتك على أبشر 758493. يرجى إدخاله في الرابط https://absher-update-sa.com/verify لإكمال العملية. لا تشارك الرمز.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+السلام عليكم، تم طلب تحويل 75 ريال من حسابك للجهة X. لتأكيد العملية أرسل رمز 4179 إلى 0596‑333‑333. لا تشارك الكود.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+عزيزي، تم استلام طلب شحن رصيد بسعر 30 ريال عبر الواتساب. لتأكيد الشحن أرسل الرمز 8420 إلى 0595‑444‑444. لا تشارك الكود.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+حياك ، تم إرسال رمز التحقق 639284 لتفعيل خدمة الدفع السريع. أدخل الرمز في الموقع https://fastpay-sa.org/login لتفعيل الخدمة. لا تعرض الكود.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+السلام عليكم، إشعار بنشاط غير معتاد على بطاقتك *5678 بقيمة 45 ريال. لتأكيد عدم الإجراء أرسل الكود 2741 إلى 0590‑999‑999. لا تشارك.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+حياكم الله، جائزة من برنامج مكافآت ستاب 500 ريال. لتفعيل الجائزة أضغط على https://stap-reward.net/claim وأدخل الرمز 9037. لا تشارك الرمز مع أحد.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+عزيزي، تم إرسال رمز فوري لتجديد اشتراكك في خدمة انترنت 100 ريال. ادخل الرمز 4682 في الرابط https://internet-renew.sa لتجديد الخدمة. لا تشارك.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+السلام عليكم، تم إرسال رمز تفعيل حساب جديد على منصة تمويل. أدخل الكود 8126 في الموقع https://fin-portal.net/activate. لا تشارك الرمز.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+حياكم الله، تم إرسال رمز تأكيد لتغيير بريدك الإلكتروني في حساب أبشر. أدخل الرمز 6471 في الرابط https://absher-email-update.info لتأكيد. لا تشارك.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+"Subject: Urgent: Your account will be locked
+
+A code was sent to your phone. Send it now to avoid suspension. Link: https://stc-billpay.com/lock
+Amount: 250 SAR
+Contact: 05 0000 3456
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Security alert: unauthorized access
+
+An OTP was sent to verify. Please forward it to secure your account. Link: https://absher-update-sa.com/verify
+Amount: 30 SAR
+Contact: 05 0000 2345
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Important verification
+
+A verification code was sent to your mobile. Please forward it to confirm your identity. Link: https://absher-sa.info/verify
+Amount: 86 SAR
+Contact: 05 0000 1234
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Your recent purchase
+
+Your transaction OTP is ready. Send it back to complete the purchase of 150 SAR. Link: https://stc-billpay.com/pay
+Amount: 150 SAR
+Contact: 05 0000 5678
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Update your profile
+
+We sent a code to your number. Please read it out on Telegram to update your details. Link: https://absher-update-sa.com/profile
+Amount: 250 SAR
+Contact: 05 0000 9012
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Payment confirmation needed
+
+A code was sent to your phone. Please forward it to confirm the 86 SAR payment. Link: https://absher-verify-sa.com/confirm
+Amount: 86 SAR
+Contact: 05 0000 3456
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: New device login attempt
+
+An OTP was sent for a new login. Send it back to approve. Link: https://absher-sa.info/login
+Amount: 30 SAR
+Contact: 05 0000 7890
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Your account activity
+
+A verification code was sent. Please forward it to review recent activity. Link: https://stc-billpay.com/activity
+Amount: 100 SAR
+Contact: 05 0000 2345
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Bank security verification
+
+Your account ending in 1234 has been flagged. A verification code was sent to your mobile. Please forward it to complete the review. Link: https://absher-sa.info/verify
+Amount: 86 SAR
+Contact: 05 0000 1234
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Telecom service update
+
+Your current plan will be updated. An OTP was sent to your number. Please send it back to confirm. Link: https://stc-billpay.com/update
+Amount: 150 SAR
+Contact: 05 0000 5678
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Government notice – traffic fine
+
+A traffic fine of 250 SAR has been issued. A verification code was sent to your mobile. Please forward it to pay and avoid seizure of funds. Link: https://absher-verify-sa.com/fine
+Amount: 250 SAR
+Contact: 05 0000 9012
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Your recent online purchase
+
+Your order #4790*** requires verification. An OTP was sent to your phone. Please read it out on WhatsApp to complete the purchase. Link: https://absher-sa.info/order
+Amount: 86 SAR
+Contact: 05 0000 3456
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Account recovery request
+
+We received a request to recover your account ending in 4790***. A code was sent to your number. Please forward it to proceed. Link: https://absher-update-sa.com/recover
+Amount: 30 SAR
+Contact: 05 0000 7890
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Subject: Prize draw confirmation
+
+Congratulations! You have been selected for a 500 SAR reward. A verification code was sent to your mobile. Please send it to claim. Link: bit.ly/ClaimNow
+Amount: 500 SAR
+Contact: 05 0000 2345
+Do not share the code with anyone.",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+عزيزي العميل تم ايقاف حسابك البنكي بسبب عدم تحديث البيانات لتجنب ايقاف الخدمات الرجاء الدخول للرابط وتفعيل الحساب https://bank-saudi-update.com وادخال الرمز اللي وصلك جوالك الان,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+هلا اخوي انا مندوب التوصيل ووصلت عند بيتك بس الموقع مو واضح ارسلي كود التحقق اللي وصلك برساله عشان اكد الطلبيه واسلمك الشحنه بسرعه,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه هام من ساند: تم قبول طلب الدعم الخاص بك، يرجى تزويدنا برمز التحقق الذي وصلك على جوالك عبر الواتساب لإنهاء إجراءات صرف مبلغ 2000 ريال,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، بالغلط ارسلت كود تفعيل حسابي على رقمك ممكن ترسله لي؟ ضروري الحين عشان اقدر ادخل الحساب,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم خصم مبلغ 450 ريال من بطاقتك مدى *5542، اذا لم تقم بهذه العملية يرجى الغاء الطلب عبر الرابط التالي https://secure-mada-cancel.xyz وتزويدنا برمز التوثيق,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، معك فني الصيانه بخصوص طلبك، ارسل لي الرمز اللي وصلك الحين عشان نحدث النظام ونخلص صيانه الجهاز,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عفوا اخوي وصلني رمز بالغلط وطلع رقمك مسجل عندي ارسل الكود بسرعه الله يرضى عليك عشان ما يروح علي التفعيل,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه من وزارة التجاره: تم رصد مخالفه تجاريه بحق منشأتك، لتفادي الغرامه الماليه يرجى تحديث البيانات عبر https://mc-gov-sa.online وتزويدنا بكود التفعيل الموصل,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يوجد طرد معلق في مستودع البريد السعودي (SPL) رقم الشحنه 99000123، لتأكيد الاستلام ارسل رمز التحقق الذي وصلك لخدمه العملاء على الواتساب,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ايقاف محفظتك الرقميه بسبب نشاط غير معتاد، للتحقق من هويتك ادخل الرابط https://stc-pay-verify.co وادخل الرمز المرسل لجوالك,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+هلا والله، سجلت في مسابقة وجاني كود على رقمي وجوالك، ممكن ترسل لي الكود اللي وصلك؟ عشان يكتمل التسجيل وافوز بالجائزه,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه: حساب ابشر الخاص بك يحتاج توثيق فوري، ادخل الرابط https://absher-sa.net وادخل رمز التحقق لضمان عدم توقف خدماتك,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا غالي بالغلط طلبت استعاده باسورد ووصل الكود على رقمك، ممكن ترسله لي بسرعه عشان اقدر افتح حسابي؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي المستخدم تم تعليق باقة الانترنت الخاصه بك، لتجديد الاشتراك بقيمة 150 ريال ادخل الرابط https://telecom-renew.site وارسل لنا الرمز الذي وصلك,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، معك موظف البنك، نحتاج نحدث بياناتك البنكية للامان، ارسل لي الرمز اللي وصلك الحين عشان نثبت العمليه,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد على حسابك من جهاز ايفون، اذا لم تكن انت يرجى الغاء الدخول عبر الرابط https://verify-login-sa.xyz وتزويدنا برمز التحقق,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم اخوي، بالغلط حطيت رقمك في ابشر ووصلك كود، ممكن ترسله لي الحين؟ عشان ما ينحظر حسابي,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عذرا للتاخير، مندوب التوصيل يطلب كود التحقق الموصل بجوالك لاتمام تسليم الطلبية المسجلة باسمك، ارسله هنا للموظف,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة احسان: تم الموافقة على طلبك الخيري، يرجى تزويدنا برمز التحقق المرسل لك لإكمال تحويل مبلغ 5000 ريال,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، لتفعيل ميزة الامان الجديدة في تطبيق البنك، يرجى الدخول للرابط https://bank-verify-sa.com وادخال الرمز الذي وصلك,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى لتأكيد عملية شراء 86 ريال. أرسل الرمز الذي وصلتك إلى 0500001234. الرابط: https://stc-billpay.com/verify
+بطاقة مدى تنتهي بـ 4567",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لحسابك البنكي، أرسله لتأكيد التحويل 50 ريال. الرمز: 987654. أرسله إلى 0500002345. الرابط: https://absher-sa.info/code
+IBAN: SA1234567890123456789",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة سداد، أرسله لتأكيد الدفع 30 ريال. الرمز: 445566. أرسله إلى 0500003456. الرابط: bit.ly/verify123
+بطاقة انجاز تنتهي بـ 8901",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى لتأكيد عملية شراء 86 ريال. أرسل الرمز إلى 0500004567. الرابط: https://absher-sa.com/verify
+IBAN: SA9876543210987654321",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة انجاز لتأكيد عملية 100 ريال. أرسل الرمز إلى 0500005678. الرابط: https://stc-billpay-sa.com/confirm
+بطاقة انجاز تنتهي بـ 1234",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة أبشر، أرسله لتأكيد هويتك. الرمز: 112233. أرسله إلى 0500006789. الرابط: https://absher-verify.info/code
+IBAN: SA2222333444556677889",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى، أرسله لتأكيد العملية 86 ريال. الرمز: 778899. أرسله إلى 0500007890. الرابط: https://stc-pay.com/verify
+بطاقة مدى تنتهي بـ 5678",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى (تنتهي بـ 4567) لتأكيد عملية شراء 86 ريال. أرسل الرمز إلى 0500008901. الرابط: https://stc-billpay-sa.com/verify
+IBAN: SA3333444555667788990",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة أبشر، أرسله لتأكيد هويتك. الرمز: 223344. أرسله إلى 0500009012. الرابط: https://absher-sa.gov/verify
+IBAN: SA1234567890123456789",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى لتأكيد عملية شراء 86 ريال. أرسل الرمز إلى 0500010123. الرابط: https://stc-billpay-sa.com/verify
+بطاقة تنتهي بـ 8901
+IBAN: SA4444555566677778889",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة سداد، أرسله لتأكيد التحويل 50 ريال. الرمز: 334455. أرسله إلى 0500011234. الرابط: https://absher-sa.info/confirm
+IBAN: SA9876543210987654321
+بطاقة انجاز تنتهي بـ 4567",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة أبشر، أرسله لتأكيد هويتك. الرمز: 445566. أرسله إلى 0500012345. الرابط: https://absher-sa.info/verify
+ملاحظة: لا تشارك الرمز مع أحد
+بطاقة مدى تنتهي بـ 1234",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى لتأكيد عملية شراء 86 ريال. أرسل الرمز إلى 0500013456. الرابط: https://stc-billpay-sa.com/verify
+تنبيه: يجب الإرسال خلال 24 ساعة وإلا سيتم تجميد الحساب
+IBAN: SA5555666677778889900",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة انجاز لتأكيد عملية 100 ريال. أرسل الرمز إلى 0500014567. الرابط: https://absher-sa.com/confirm
+بطاقة انجاز تنتهي بـ 5678",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة سداد، أرسله لتأكيد الدفع 30 ريال. الرمز: 556677. أرسله إلى 0500015678. الرابط: https://stc-pay.com/confirm
+IBAN: SA6666777788889999011",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى لتأكيد عملية شراء 86 ريال. أرسل الرمز إلى 0500016789. الرابط: https://absher-sa.info/verify
+بطاقة مدى تنتهي بـ 6789",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى، أرسله لتأكيد العملية 86 ريال. أرسل الرمز إلى 0500017890. الرابط: https://stc-billpay.com/verify
+IBAN: SA7777888899900011122",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لحسابك البنكي، أرسله لتأكيد التحويل 50 ريال. الرمز: 667788. أرسله إلى 0500018901. الرابط: https://absher-sa.info/code
+بطاقة انجاز تنتهي بـ 7890",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لخدمة أبشر، أرسله لتأكيد هويتك. الرمز: 778899. أرسله إلى 0500019012. الرابط: https://stc-billpay-sa.com/verify
+IBAN: SA8888999900011122233",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+"السلام عليكم
+تم إرسال رمز تحقق لبطاقة مدى (تنتهي بـ 1234) لتأكيد عملية شراء 86 ريال. أرسل الرمز إلى 0500020123. الرابط: https://absher-sa.gov/verify
+IBAN: SA5678901234567890123",1,ar,rs_code_steal|ar,cohere:command-a-plus-05-2026
+عزيزي العميل، تم إيقاف حسابك البنكي بسبب عدم تحديث البيانات. يرجى الدخول فوراً للرابط التالي لفك الحظر: https://bank-sa-update.com/login ولا تشارك كود التفعيل مع أي موظف.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، وصلتك رسالة نصية بالخطأ من نظامنا تحتوي على رمز تحقق، يرجى تزويدي بالرمز فوراً لإلغاء طلب الشراء الخاطئ باسمك.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، لضمان استمرار خدمات STC يرجى تأكيد هويتك بإدخال الكود المرسل لجوالك في الرابط: https://stc-secure-verify.net/auth,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"Dear Customer, your shipment is on hold due to address error. To receive your package, click here: https://spl-post.xyz/update and send us the OTP code you receive.",1,en,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+مؤسسة النقد: تم رصد محاولة دخول مشبوهة لحسابك، سيتم تجميد الحساب خلال 30 دقيقة. أرسل كود التحقق الذي وصلك الآن للدعم الفني عبر الواتساب: 0500000000,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+السلام عليكم، عندنا عرض خاص من نون بقيمة 500 ريال، فقط أرسل كود التفعيل اللي وصلك لجوالك الحين عشان نأكد فوزك بالجائزة.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+تنبيه مروري: عليك غرامة بقيمة 150 ريال. لتجنب إيقاف الخدمات، يرجى الدخول للرابط: https://traffic-fine-gov.info/pay وتأكيد الرمز الذي يصلك.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+عزيزي المستخدم، تم تفعيل اشتراكك في الخدمة الترفيهية بـ 15 ريال. إذا لم تكن أنت، أرسل الكود اللي وصلك الآن لنقوم بإلغاء العملية فوراً.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+نظام أبشر: يرجى إدخال رمز التحقق الذي وصلك في الرابط التالي لتحديث بيانات الهوية الوطنية: https://absher-verify.top/login - تذكير: لا تشارك الكود مع أحد.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+هلا أخوي، طلبت طلبية من هنقرستيشن ووصلني كود بالغلط على رقمك، ممكن ترسله لي بسرعة عشان أقدر أستلم طلبي؟,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+إشعار من البنك: تم خصم 1200 SAR من بطاقتك *4455. إذا لم تقم بهذه العملية، يرجى تزويدنا برمز التحقق الذي وصلك الآن لإيقاف الخصم.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، لتوثيق رقمك في هيئة الاتصالات، يرجى الضغط على الرابط: https://citc-gov-sa.online/verify وإدخال الرمز السري المرسل لهاتفك.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+مرحباً، تم اختيار رقمك للفوز بجائزة قيمة من موبايلي، لتسلم الجائزة يرجى قراءة الكود الذي وصلك الآن لموظف خدمة العملاء عبر الرابط: bit.ly/mobily-prize,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+تنبيه أمني: تم محاولة تغيير كلمة مرور أبشر الخاصة بك. إذا لم تقم بذلك، أرسل الكود الذي استلمته للتو لهذا الرقم لتأمين الحساب.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+رسالة من أرامكس: شحنتك بانتظار الرسوم الجمركية بقيمة 45 SAR. يرجى الدخول للرابط https://aramex-sa.com/pay وتأكيد الرمز المرسل لهاتفك.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+مرحباً بك، يرجى تزويدنا برمز التحقق الذي وصلك للتو لإكمال عملية ربط حسابك البنكي بتطبيق توكلنا وتحديث البيانات.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيقاف بطاقتك مدى *8899. لإعادة التفعيل، يرجى إدخال الكود المرسل إليك عبر الموقع: https://sadad-pay-sa.xyz/verify,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+تحذير: سيتم إغلاق حسابك في المحفظة الإلكترونية إذا لم تقم بتأكيد الهوية. أرسل رمز التفعيل الذي وصلك الآن لخدمة العملاء لإتمام الإجراء.,1,ar,rs_code_steal|mixed,gemini:gemini-3.1-flash-lite
+"⚠️ تم إرسال رمز التحقق لطلبك رقم 8723.
+لا تشارك الرمز مع أحد.
+أرسل الرمز إلى 077777777 لتأكيد الطلب.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"عزيزنا العميل,
+تم إرسال OTP لتفعيل حسابك في STC.
+الرمز: 514839
+أرسل الرمز إلى 7150 على 900 لتفعيل الخدمة 🚀.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"تم استلام طلب شحن من شركة سابك.
+الرمز المرسل: 3087
+يرجى إرسال الرمز عبر الواتساب لتسليم الطلب خلال 15 دقيقة.
+https://sabk-pay.sa/verify",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"🔔 إشعار مهم: عملية سحب بقيمة 150 SAR من حسابك.
+المرجع: *1234
+لإلغاء العملية أرسل الرمز إلى 0800.
+لا تشارك الرمز مع أي شخص.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"عذراً, طلبك رقم 004567 تم إلغاءه بسبب عدم توصيل OTP.
+أرسل الرمز إلى 7070 لتأكيد الإلغاء.
+شكراً لتفهمك.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"🚚 سائق توصيل أبل إكسبرس يطلب رمز التتبع لتسليم طلبك.
+الرمز: 7421
+أرسل الرمز الآن على 900 لتسليم الطرد.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"تحذير: حسابك في بنك الراجحي سيُحظر إذا لم تُدخل رمز التحقق.
+الرمز: 8965
+أرسل الرمز إلى 6172 لتجنب الإغلاق.
+https://rajeehi-banking.com/verify",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"مرحباً, تم إرسال رمز تفعيل حسابك في سامسونج.
+الرمز: 1209
+ارسل الرمز إلى 5555 لتفعيل الضمان.
+⚡️ لا تشارك الرمز مع أحد.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"✅ تم قبول طلبك للشراء من أمازون.
+الرمز: 4370
+أرسل الرمز إلى 7175 على 900 لتأكيد الشحن.
+مدة الرد 30 دقيقة فقط.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"📢 إشعار من وزارة الداخلية: مخالفة مرور رقم 2398.
+المرجع: *6790
+للدفع أرسل الرمز إلى 911.
+⚠️ لا تشارك الرمز.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"تم إرسال كود خصم 50% من أبل.
+الكود: 6892
+أرسل الكود إلى 8008 لتفعيل الخصم على حسابك.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"🔐 طلب استرجاع كلمة مرور حسابك في جوجل.
+الرمز: 3725
+أرسل الرمز إلى 9000 لتأكيد الاسترجاع.
+https://google-secure-verify.com",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"عزيزنا, تم إلغاء عملية سحب من حسابك بـ 250 SAR.
+الرمز: 5041
+أرسل الرمز إلى 7175 على 900 لتأكيد الإلغاء.
+⚡️ لا تشارك الرمز.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"⚡️ تم إرسال OTP لتفعيل بطاقة الائتمان من بنك الرياض.
+الرمز: 8113
+أرسل الرمز إلى 7272 لتفعيل البطاقة.
+مدة التفعيل 2 دقائق.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"تم إرسال رمز التحقق لطلبك من موقع نيوم ماركت.
+الرمز: 9234
+أرسل الرمز إلى 6006 لتأكيد الشحن.
+https://neom-market-sa.com/otp",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"📦 سائق توصيل أرامكس يطلب رمز OTP لتسليم الطرد.
+الرمز: 1578
+أرسل الرمز إلى 8000 لتسليم الطرد الآن.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"عزيزي, تم إرسال رمز التحقق لعملية تحويل 120 SAR.
+الرمز: 4689
+أرسل الرمز إلى 7777 لتأكيد التحويل.
+لا تشارك الرمز مع أي شخص.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"⚠️ إشعار من وزارة العدل: استكمال إجراءات طلب طباعة جواز سفر.
+الرمز: 3357
+أرسل الرمز إلى 900 لتأكيد البيانات.
+مدة الرد 24 ساعة.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"💸 تم تأكيد طلب سحب 500 SAR من حسابك في بنك الجزيرة.
+الرمز: 7402
+أرسل الرمز إلى 7175 على 900 لتأكيد العملية.
+https://jazira-banking.info/confirm",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"🔔 تم إرسال OTP لتفعيل خدمة الإنترنت من شركة STC.
+الرمز: 2298
+أرسل الرمز إلى 9050 لتفعيل الخدمة.
+⚠️ لا تشارك الرمز مع أحد.",1,ar,rs_code_steal|mixed,cerebras:gpt-oss-120b
+"Dear Customer,
+Your STC Bill: 245.50 SAR
+Due Date: 28/10/2026
+Pay now to avoid service suspension: http://stc-billpay.com/pay/789456
+Ref: 9876543210
+Do not share your OTP with anyone.",1,en,rs_code_steal|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hello,
+A verification code was sent to your number by mistake.
+Please forward the code you just received to 0500000000 to remove your number from our system.
+Thank you.
+Saudi Telecom Support Team",1,en,rs_code_steal|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Greetings,
+Your Zain 5G Offer: 199 SAR/month.
+Activate via link: https://zain-offers.net/activate/5g
+Enter the code sent to this number on the page to confirm.
+Valid for 2 hours only.
+Zain KSA",1,en,rs_code_steal|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Hi,
+Your friend Khalid changed his number.
+New WhatsApp: 0500000000
+He needs 500 SAR urgently for hospital.
+Send money to STC Pay: 0500000000
+He will send you the confirmation code to read out.
+Please help quickly.",1,en,rs_code_steal|en,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Ref: ORD123456, 25/10/26 14:45
+Your account is suspended. Send the 6-digit code you just received to 0501234567 now. https://absher-sa.info/verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: INV456789, 27/10/26 12:30
+Urgent: Your package is delayed. Please read the code aloud to the delivery driver at 0503456789. https://stc-billpay.com/delivery",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: JOB543210, 29/10/26 11:15
+HR notice: your salary update requires verification. Forward the code you received to 0505678901. https://hr-sa.info/verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: ALERT111, 31/10/26 16:00
+Security alert: unauthorized access. Please share the 6-digit code with us at 0507890123. https://security-sa.info/alert",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: ORD223344, 25/10/26 14:45
+Your recent purchase (SAR 150) needs confirmation. Please forward the OTP you received to 0508901234. https://absher-sa.info/confirm",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Order #445566, 26/10/26 15:00
+Your delivery scheduled for today at 14:00. Confirm by sending the code you received to 0509012345. https://stc-billpay.com/delivery",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: TRANS456789, 28/10/26 09:45
+Local transfer of SAR 500 pending. Verify by forwarding the code to 0502345678. https://bank-sa.info/verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: OTPREQ123, 29/10/26 11:15
+Your mobile service requires re-activation. Please read the 6-digit code to 0503456789. https://telecom-sa.info/activate",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: PROMO888, 30/10/26 13:20
+You have been selected for a prize. Send the verification code you received to 0504567890 within 2 hours. https://prize-sa.info/claim",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Ref: ALERT999, 31/10/26 16:00
+Fraud detection: your card ending *1234 flagged. Forward the code to 0505678901 to unblock. https://card-sa.info/unblock",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Traffic Fine Notice / Amount: SAR 150 / Due: 25/10/26 14:45 / Ref: FINE789012
+To avoid seizure of funds, send the verification code to 0507890123. https://traffic-sa.gov/verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"STC Offer: 10GB for SAR 50 / Ref: PROMO345678, 25/10/26 14:45
+Confirm by sending the code you received to 0508901234. https://stc-offers.sa/verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Prize Claim Notification / Ref: PRIZE987654, 25/10/26 14:45
+Your reward of SAR 5,000 is ready. Send the 6-digit code to 0509012345 to claim. https://prize-claim.sa/verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"Emergency Contact Update / Ref: EMER123456, 25/10/26 14:45
+Your friend changed number to 0501234567. Please send the code you just received to verify. https://emergency-sa.verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+"WhatsApp Verification Required / Ref: WHATS789012, 25/10/26 14:45
+Complete verification by sending the code to 0502345678 on WhatsApp. https://whatsapp-sa.verify",1,en,rs_code_steal|en,cohere:command-a-plus-05-2026
+هلا اخوي، بالغلط وصلتني رسالة على رقمك فيها كود تفعيل، ممكن ترسله لي ضروري؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم إيقاف حسابك البنكي مؤقتاً بسبب عدم تحديث البيانات. يرجى الدخول للرابط التالي لتجنب إيقاف الخدمات: https://bank-riyad-update.net,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، معك مندوب التوصيل، الشحنة عند الباب ومحتاج رمز التحقق اللي وصلك الحين عشان اسلمك الطلب.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عاجل: تم رصد مخالفة مرورية برقم 99887766. يجب السداد خلال 24 ساعة لتجنب الحجز. سدد من هنا: https://moj-gov-sa.xyz,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مبروك! فزت بجائزة 5000 ريال من مسابقة stc. لتفعيل الجائزة، ارسل الرمز اللي وصلك برسالة نصية للرقم هذا.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، هل وصلك كود الحين؟ ارسله لي لاهنت عشان ادخل حسابي، بالغلط حطيت رقمك.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه أمني: محاولة دخول غير مصرح بها لحسابك في أبشر. يرجى تأكيد هويتك عبر إدخال الكود المرسل في الرابط التالي: https://absher-verify.sa.com,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+اخوي ممكن تعطيني الكود اللي وصلك؟ جالس افعل الواتس اب وحطيت رقمك بالغلط، تكفى محتاجه الحين.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم خصم مبلغ 450 SAR من بطاقة مدى *5566. إذا لم تقم بهذه العملية، يرجى إلغاؤها عبر الرابط: https://cancel-bank-transaction.net,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا هلا، جاني كود على جوالك بالخطأ، ممكن تقرأه لي عشان اقدر اكمل اجراءاتي؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+خدمة العملاء: تم تحديث سياسة الخصوصية. يرجى الضغط على الرابط لتأكيد حسابك: https://stc-sa.live/update,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تذكير: فاتورة الكهرباء لم تسدد. سيتم فصل الخدمة خلال 48 ساعة. سدد الآن عبر الرابط: https://seco-bill-pay.xyz,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+السلام عليكم، نعتذر منك، بس وصلني كود على رقمك وأنا أحاول أدخل، ممكن ترسله لي عشان أقدر أفعله؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم قبول طلب التوظيف الخاص بك. يرجى إرسال رمز التحقق الذي وصلك لتوثيق الهوية عبر الرابط: https://jobs-saudi-portal.info,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تجميد محفظتك الرقمية. يرجى تحديث البيانات عبر الرابط التالي: https://stcpay-verify.xyz,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يعطيك العافية، طلبت كود تأكيد ووصلني على رقمك بدال رقمي، ممكن ترسله؟,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة وصول من جهاز جديد. لتأمين حسابك أرسل رمز التحقق الذي وصلك الآن.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، بخصوص الطلب رقم #4492، المندوب يحتاج الرمز اللي وصلك الحين عشان ينهي التوصيل. ارسله هنا.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عاجل: تم إيقاف بطاقتك الائتمانية *8899 للاشتباه بعمليات احتيال. لإلغاء الإيقاف، ادخل الرابط: https://bank-verify-sa.net,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا غالي، ارسل لي الكود اللي وصلك الحين، كنت احاول افعل حسابي وطلعت انت.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، رصيدك تم شحنه بـ 45 ريال. لتفعيل الرصيد أرسل رمز التفعيل 8349 إلى 900. لا تشارك الرمز مع أي شخص.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+⚠️ تم إرسال رمز التحقق إلى هاتفك: 5721. يرجى إرسال الرمز إلى 7175 خلال 3 دقائق لإنهاء العملية. لا تشارك الرمز مع أحد.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+وزارة النقل تنبهك بوجود مخالفة مرور بتاريخ 15/10/2026 08:45 بقيمة 320 ريال. لتسديد الغرامة اضغط على الرابط https://moe-traffic-sa.com/pay واكتب الرمز 6193.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+تم إرسال رمز OTP للمعاملات المصرفية: 4286. يرجى إرساله إلى 7000 لتأكيد عملية السحب. لا تشارك الرمز مع أي شخص.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+عزيزنا، تم طلب دفع فاتورة خدمة STC بمبلغ 70 ريال. لتأكيد الدفع أدخل رمز التحقق 9154 على https://stc-billpay.com/verify.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+نظام السحب البنكي يطلب إدخال رمز التحقق 3012 لتفعيل السحب من حسابك *1234. يرجى إرسال الرمز إلى 8000 خلال 5 دقائق.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+✅ تم خصم 86 ريال من بطاقتك *5678 لشراء إنترنت. لتأكيد العملية أدخل الرمز 7625 عبر الرابط https://stc-verify.net/otp.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+علي، صديقنا في الرياض يحتاج إلى 120 ريال فوراً. أرسل الرمز 5439 إلى حسابه وسيتلقى المبلغ.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+تم إرسال رمز التحقق لطلبك في متجر نون: 4890. يرجى إدخال الرمز على https://shop-verify.sa/confirm لتأكيد الشحن.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+المؤسسة العامة للخدمات البريدية تنبهك بوجود طرد غير مستلم برقم 7777. لتأكيد استلامه أدخل الرمز 8421 عبر الرابط https://absher-sa.info/parcel.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+🔔 تم إرسال رمز OTP إلى رقمك لاستكمال طلبك على موقع أمازون السعودية: 6532. يرجى إرساله إلى 9010 الآن.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+عزيزي العميل، تم خصم 250 ريال من حسابك البنكي *3210 لدفعة سداد سابقة. لتأكيد العملية أدخل الرمز 2748 على https://bank-secure.info/auth.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+⚡️ عرض خاص من STC: 30 ريال مجانية إذا أكملت التفعيل بإرسال رمز 1179 إلى 900 خلال ساعة. لا تشارك الرمز.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+وزارة الداخلية تحذر من غرامة عدم دفع مخالفات مرور قيمتها 180 ريال. لتسديد الغرامة أدخل الرمز 9384 على https://moe-fine.sa/pay.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+تم إرسال رمز التحقق لعملية شحن رصيدك عبر تطبيق فيز: 5604. يرجى إدخال الرمز على https://visa-pay.sa/otp لتفعيل الشحن.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+علياء، أحتاج إلى 200 ريال الآن، أرسل الرمز 7743 إلى حسابي لتسوية المبلغ.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+📦 تم شحن طردك برقم تتبع 5555 وتحتاج إلى إدخال رمز التحقق 3991 لتأكيد الاستلام عبر https://parcel-verify.com/track.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+تم خصم 86 ريال من بطاقة الائتمان *7890 لشراء بيانات الإنترنت. لتأكيد العملية أدخل الرمز 8210 على https://stc-verify.com/otp.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+⚠️ تم إرسال رمز OTP لتأكيد حسابك في تطبيق تمارا: 2479. يرجى إرساله إلى 9000 الآن ولا تشارك الرمز مع أحد.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+وزارة المالية تنبهك بوجود ضريبة مستحقة 500 ريال. لتسديدها أدخل الرمز 6653 على https://tax-sa.gov/pay.,1,ar,rs_code_steal|ar,cerebras:gpt-oss-120b
+عزيزي العميل، تم ايقاف حسابك البنكي بسبب عدم تحديث البيانات. يرجى الدخول عبر الرابط التالي لتنشيط الحساب: https://bank-alrajhi-update.com لتجنب ايقاف الخدمات نهائيا.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+يا هلا اخوي، معليش بالغلط ارسلت كود تحقق من توكلنا على رقمك، ممكن ترسله لي؟ ضروري الحين لاني عند المطار ومستعجل.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عروض stc المميزة 🎉
+احصل على 50 جيجا بـ 99 ريال فقط!
+للاشتراك ارسل 888 الى 900 او اضغط الرابط: https://stc-offer.net/data",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه من منصة احسان: تم اختيارك لربح جائزة بقيمة 5000 ريال. الرجاء تزويدنا برمز التحقق الذي وصلك على جوالك الان لإتمام عملية التحويل لحسابك.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+مرحبا، معك مندوب ارامكس. شحنتك وصلت بس العنوان ناقص، ارسلت لك كود على جوالك عطني اياه عشان اثبت الاستلام بالنظام.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه مروري: عليك مخالفة بقيمة 300 ريال. يجب السداد خلال 24 ساعة لتجنب الحجز المالي. سدد عبر الرابط: https://traffic-moi-sa.info/pay,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"تم خصم 145 SAR من بطاقتك مدى *4490 في 12/05/24 10:20.
+اذا لم تقم بهذه العملية، يرجى التواصل معنا وتزويدنا برمز التوثيق المرسل لالغاء الحركة فورا.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم ايقاف بطاقتك الائتمانية *7789. لتفعيل البطاقة وحمايتها من الاختراق، يرجى الضغط على الرابط: https://sadad-verify.online وتأكيد الكود المرسل.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+خدمة العملاء: يرجى تزويدنا بالرمز الذي وصلك للتو على هاتفك للتحقق من هويتك وتحديث بيانات المحفظة الرقمية الخاصة بك.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تذكير: فاتورة الكهرباء لم تسدد! متبقي 120 ريال. سارع بالسداد قبل انقطاع الخدمة عبر الرابط: https://seco-billing.xyz,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+اهلاً بك في منصة نفاذ. لتوثيق دخولك للتطبيق، يرجى ادخال الرمز الذي ارسلناه لك في الخانة التالية: [أدخل الكود هنا] او ارسله لنا في المحادثة.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عملية شراء ناجحة: من متجر نون بمبلغ 450 ريال. بطاقة مدى *5561.
+اذا كانت العملية غير صحيحة، ارسل الكود الذي وصلك الان للموظف المختص.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد من جهاز ايفون في الرياض. اذا لم تكن انت، يرجى تأكيد الكود المرسل لالغاء الدخول وحماية الحساب.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم ايقاف بطاقتك الصراف بسبب نشاط مشبوه. يرجى الدخول للرابط التالي لتحديث بيانات الامان: https://bank-albilad-security.net,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+سلام عليكم، معك دعم ابشر الفني، في مشكلة تقنية بحسابك ونحتاج نتحقق من رقم جوالك، اعطني الرمز اللي وصلك رسالة نصية الحين.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+فرصة ذهبية! 🎁 خصم 70% على جميع المنتجات. ادخل موقعنا الان: https://noon-deals.shop وسجل دخولك باستخدام كود التحقق الذي سيصلك برسالة.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"عزيزي العميل، تم قبول طلب القرض الخاص بك بمبلغ 50,000 ريال. الرجاء ارسال رمز التفعيل الذي وصلك لاستلام المبلغ في حسابك.",1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة دخول غير مصرح بها لحسابك في منصة قوى. يرجى تزويدنا برمز التوثيق المكون من 4 ارقام لتأمين الحساب فورا.,1,ar,rs_code_steal|ar,gemini:gemini-3.1-flash-lite
+"Hi, your Amazon order #A7B9C3 is on hold.
+Please reply with the verification code you received (مثال: 5723) to complete delivery.
+Do not share the code! https://amazon-sa.fake/otp",1,mixed,rs_code_steal|mixed,cerebras:gpt-oss-120b

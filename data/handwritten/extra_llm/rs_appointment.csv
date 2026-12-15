@@ -1,0 +1,1059 @@
+text,label,lang,category,source
+"Subject: Your Dr. Sulaiman Al-Habib appointment
+Dear Ahmed, your appointment is confirmed for Oct 25 at 10:00 AM. Please arrive 15 minutes early to the clinic. Ref: #88921.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Lab Results Available
+Your lab results from King Faisal Specialist Hospital are now available for viewing on your patient portal at https://www.kfshrc.edu.sa. Order ID: 44520.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Exam Schedule Update
+King Saud University: Your final exam for Calculus 101 is scheduled for Nov 05 at 08:00 AM in Hall 4B. Attendance is mandatory.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Vehicle Maintenance Reminder
+Your Toyota Camry with plate number 1234 ABC is due for its 40,000 KM service. Book your slot at https://www.toyota.com.sa to avoid engine warranty issues.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Gym Membership Expiry
+Your Fitness Time subscription expires in 3 days. Renew now at https://www.fitnesstime.com.sa to maintain your access, membership #99001.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Saudia Flight Check-in
+Check-in for flight SV123 to London is now open. Use your booking reference JKLM99 to select your seat at https://www.saudia.com.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Flynas Booking Confirmation
+Your flight XY456 to Dubai is confirmed. Booking reference: XY9876. Manage your trip at https://www.flynas.com.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Traffic Fine Notice
+MOI Traffic: A fine of 300 SAR has been issued for your vehicle *5678. Pay via SADAD or https://www.absher.sa before Nov 10 to avoid additional penalties.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Student Absence Alert
+Dear Parent, student ID 112233 has been marked absent from the morning session today. Please log in to the Noor portal for details.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Bank Transaction Notification
+Debit Local Transfer / 500 SAR / Fees 0.50 SAR / Ref *4455 / 24-10-26 15:20.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: OTP Verification
+Your verification code is 8821. Do not share this code with anyone. This code is valid for 5 minutes.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Electricity Bill Notice
+SEC: Your bill for account 100200300 has been issued. Total due: 250 SAR. Pay via official bank channels or https://www.se.com.sa.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Appointment Confirmation
+Dr. Sulaiman Al-Habib: Your consultation with Dr. Omar is scheduled for Oct 28 at 04:30 PM. Ref: 77651.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: University Notice
+King Saud University: Campus will be closed on Oct 27 for maintenance. All scheduled classes are postponed to next week.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Car Service Due
+Petromin Express: Your vehicle *9988 is due for an oil change. Visit our website at https://www.petromin.com to locate your nearest center.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Flight Check-in Open
+Flynas: Check-in for your flight to Riyadh is now open. Booking reference: ABC123. Visit https://www.flynas.com to complete.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Gym Renewal
+Your subscription at Body Masters expires on Nov 01. Visit https://www.bodymasters.com.sa to renew your plan, account ID: 554433.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Traffic Penalty
+MOI Traffic: Failure to settle fine *9012 of 150 SAR within 15 days may result in the seizure of funds as per regulations. Pay at https://www.absher.sa.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Lab Results Ready
+Your medical report for test #12399 is ready. Log in to the official patient app or visit https://www.moh.gov.sa to download.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Subject: Bank Security Alert
+Debit Purchase / 120 SAR / Saudi German Hospital / Ref *8877 / 25-10-26 09:12.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your lab results for the referral request are now available for viewing on the SEHA app. Please login to your profile to download the report. No action needed.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Dear student, your final exam schedule for the Fall semester has been uploaded to the university portal. Check your dashboard at https://ksu.edu.sa for room locations.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Reminder: Your vehicle with plate number 1234 ABC is due for periodic maintenance service at Petromin Express. Book your slot via https://petromin.com,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your gym membership at Fitness Time expires in 3 days. Renew your subscription through our official portal at https://fitnesstime.com.sa to avoid service interuption.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Saudia: Your flight SV123 to Riyadh is now open for online check-in. Please visit https://www.saudia.com to select your seat and issue your boarding pass.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Important: Your absence in Mathematics 101 has reached the limit. Please contact the registrar office if there is an error. See academic policy at https://uqu.edu.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Dear customer, your flynas booking reference FZ9876 is confirmed. Check-in opens 48 hours before departure. Manage your booking at https://www.flynas.com",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your clinical blood work at King Faisal Specialist Hospital is processed. View your electronic medical record securely at https://www.kfshrc.edu.sa using your ID number.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Public Prosecution Notice: Your traffic fine reference 99000123 has exceeded the 30 day payment period. Please settle via SADAD through your bank app to avoid enforcement.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Notification: Your car insurance policy number 556677 expires on 15/12/2024. Renew online at the official Najm portal: https://www.najm.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Ministry of Interior: A new traffic violation has been registered on your vehicle *5678. View full details and photos on the Absher portal: https://www.absher.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your university ID card is ready for collection at the Student Affairs office. Bring your national ID for verification. Info at https://iau.edu.sa/en/student-services,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Health Alert: Your prescription is ready for pickup at the pharmacy. Please present your health insurance card and ID at the counter. Details at https://moh.gov.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Notice: Your rental contract for the property in Al-Malqa expires in 15 days. Please update your Ejar agreement via the official link: https://www.ejar.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Update: Your semester tuition fee payment is due. Please use the billing reference 882233 through your bank. Do not pay via external links. See https://pnu.edu.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Flight update: Your Flynas booking reference XJ5544 has a schedule change. View your new flight details and confirm on our website https://www.flynas.com,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+هلا محمد، موعدك في عيادات الاسنان بكره الساعه 10:00 صباح. ياليت تجي قبل الموعد بـ 15 دقيقه. نتمنى لك السلامه.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود تذكيرك ان فحص سيارتك الدوري مستحق بتاريخ 15/05/2024. لتجنب المخالفات يرجى زيارة اقرب مركز فحص. من تيكرز.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+نتائج تحاليلك جاهزه في تطبيق صحتي. تقدر تدخل وتشوف التقرير من قسم السجلات الطبيه. شفاك الله.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه من جامعة الملك سعود: تم تحديث جدول الاختبارات النهائيه، يرجى الدخول على الرابط الرسمي https://ksu.edu.sa للتاكد من الاوقات والقاعات.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تجديد اشتراكك في النادي لمده شهر بقيمة 300 ريال. شكرا لاختيارك فتنس تايم 🏋️‍♂️.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير: رحلتك مع الخطوط السعوديه رقم الحجز SV9988 مفتوح لها الان تسجيل الوصول. يمكنك اتمام الاجراءات عبر الموقع الرسمي https://www.saudia.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم سداد فاتورة الكهرباء رقم 1000234567 بقيمة 185 ريال. شكرا لالتزامك.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+طالبنا العزيز، نود ابلاغك بوجود غياب في مادة الرياضيات بتاريخ 12/04/2024. الرجاء مراجعة شؤون الطلاب في حال وجود استفسار.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+رمز التحقق الخاص بك هو 5678. لا تشارك هذا الرمز مع اي شخص ابدا، حتى موظفي البنك لا يطلبونه منك.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، يرجى العلم ان بطاقتك الائتمانية المنتهية بـ *4455 مستخدمه الان في عملية شراء بقيمة 50 ريال. اذا لم تكن انت، اتصل بنا فورا.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير من طيران ناس: رحلتك XY123 متجهة الى دبي غدا الساعه 08:30 مساء. يرجى التواجد في المطار قبل الرحله بـ 3 ساعات ✈️.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل دخول جديد على حسابك في ابشر من جهاز ايفون في الرياض. اذا لم تكن انت، نوصي بتغيير كلمة المرور عبر الموقع الرسمي https://www.absher.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، متبقي على انتهاء تأمين سيارتك 7 ايام فقط. يمكنك التجديد عبر تطبيق شركة التأمين او موقعهم الرسمي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه مروري: لديك مخالفة سداد متاخرة بمبلغ 300 ريال. يرجى السداد خلال 5 ايام لتجنب الحجز على الحساب البنكي حسب النظام. سدد عبر سداد.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+يا هلا، اشتراكك في خدمة الانترنت المنزلي بينتهي بعد يومين. تقدر تجدد من تطبيق stc او موقعهم الرسمي stc.com.sa.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+نود ابلاغك ان نتيجة اختبار الهيئة السعودية للتخصصات الصحية اصبحت متاحه في حسابك على بوابة الممارس الصحي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عميلنا الغالي، تم خصم مبلغ 45 ريال مقابل رسوم تجديد بطاقة مدى *9900. شكرا لثقتك في بنك الراجحي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"تنبيه: اقترب موعد صيانة سيارتك (تغيير زيت وفلتر) حسب مسافة 60,000 كم. ننتظرك في مركز الصيانه يوم الثلاثاء الساعه 09:00.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي المستفيد، تم ايداع الدعم المالي في حسابك البنكي المنتهي بـ *1122. يرجى مراجعة كشف حسابك للاطلاع على التفاصيل.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير بخصوص موعدك في مستشفى التخصصي يوم 20/06/2024 الساعه 11:30. الرجاء احضار الهوية الوطنية.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: تذكير بموعدك في العيادة
+هلا عزيزنا،
+
+موعدك مع د. فهد في عيادة الصدر يوم 20/12/2026 الساعة 10:00 ص.
+يرجى الوصول قبل الميعاد بخمس دقايق.
+لإلغاء أو تعديل الموعد راسل 0500-000000.
+تحياتنا،
+مستشفى النور",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: موعد فحص بالمستشفى
+السلام عليكم،
+
+موعد فحص الرنين المغناطيسي في مستشفى الملك فهد بتاريخ 22/12/2026 الساعة 08:30 ص.
+الرجاء إحضار بطاقة التأمين الصحي.
+لاتتردد تسأل إذا كان عندك أي سؤال.
+مع تحيات إدارة الحجز",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: نتيجـة الفحص جاهزة في التطبيق
+يا هلا،
+
+نتيجة اختبار السكر الصباحي جاهزة في تطبيق مستشفى النور.
+النتيجة: 95 ملغ/دل (طبيعي).
+تقدر تشوف التفاصيل من خلال الرابط https://www.moh.gov.sa.
+تحياتنا،
+فريق المختبرات",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: جدول امتحانات الجامعة للطالب محمد
+عزيزي محمد،
+
+جدول الامتحانات للفصل الثاني:
+- 03/01/2027 09:00 ص: مادة الرياضيات
+- 05/01/2027 13:00 م: مادة الفيزياء
+- 07/01/2027 10:00 ص: مادة الكيمياء
+حظ موفّق وإن شاء الله النجاح.
+إدارة شؤون الطلبة",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: إشعار غياب من الجامعة
+السلام عليكم،
+
+تم تسجيل غيابك عن محاضرة مادة الإدارة يوم 15/12/2026 بدون سبب مقبول.
+يرجى التواصل مع عميد شؤون الطلبة لتوضيح السبب.
+تحياتنا،
+قسم شؤون الطلبة",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: تذكير صيانة سيارتك
+هلا وسهلا،
+
+صيانة سيارتك (مركبة 05-0000-1234) مستحقة يوم 28/12/2026.
+الوقت المقترح: 09:00 ص - 12:00 م.
+للحجز راسل 0500-000001 أو زور موقعنا https://www.saudiaauto.com.
+شكراً لاختياركم مركز الصيانة",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: تجديد تأمين سيارتك
+عزيزنا العميل،
+
+تأمين سيارتك ينتهي على 30/12/2026.
+قيمة التجديد 850 ريال.
+للتجديد عبر موقع الشركة https://www.tawuniya.com.sa أو اتصل 0500-000002.
+تحيات فريق التأمين",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: تجديد اشتراك الصالة الرياضية
+هلا فيك،
+
+اشتراكك في جيم الفيو يخلص 05/01/2027.
+قيمة التجديد 450 ريال.
+للتجديد اضغط على الرابط https://www.gym.com.sa.
+نستناك تكمل تمرينك!
+فريق الجيم",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: فتح باب تسجيل الوصول للرحلة SA123
+السلام عليكم،
+
+الرحلة SA123 إلى جدة (حجز 1234-5678) صارت جاهزة للتسجيل من 12/12/2026 18:00 م.
+تقدر تسجل عبر موقع الخطوط السعودية https://www.saudia.com.
+رحلة سعيدة!
+مكتب الحجز",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: تسجيل الوصول مفتوح للرحلة FN456
+يا هلا،
+
+الرحلة FN456 إلى الرياض (حجز 9876-5432) مفتوحة للتسجيل من اليوم 13/12/2026 09:00 ص.
+ادخل على https://www.flynas.com وسجل مكانك.
+نتمنى لك رحلة مريحة.
+فريق خدمة العملاء",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: عرض بيانات 30GB + 100 دقيقة
+أهلاً وسهلاً،
+
+عرض خاص من STC: 30GB بيانات + 100 دقيقة صالات محلية بـ 120 ريال فقط! 📱💥
+- أرسل 7175 إلى 900
+- أو زر https://www.stc.com.sa
+العرض ساري لغاية 31/12/2026.
+تحيات STC",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: إشعار سحب من حسابك
+شراء انترنت / بـ 80 SAR / مدى *1234 / 14/12/2026 14:45
+
+تم سحب 80 ريال من حسابك لشراء باقة إنترنت.
+إذا ما كنت انت السحب، راسل خدمة العملاء على 0500-000003.
+تحيات البنك",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: إيداع مبلغ 250 ريال في حسابك
+Debit Local transfer / 250 SR / Fees 0.00 SR / 14/12/2026 15:10
+
+تم إيداع 250 ريال في حسابك رقم *5678.
+شكراً لاستخدامك خدماتنا.
+تحيات البنك",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: رمز التحقق لتسجيل الدخول
+عزيزنا،
+
+رمز التحقق هو: 824365
+
+الرجاء عدم مشاركة الرمز مع أي أحد.
+يفضل إدخاله خلال 5 دقائق.
+تحيات فريق الأمان",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: غرامة مرور - ضرورة السداد
+السلام عليكم،
+
+تم تحرير غرامة مرور رقم 4790*** بتاريخ 13/12/2026 بمبلغ 500 ريال.
+يجب السداد خلال 15 يوم لتفادي حجز رخصة القيادة.
+سدد عبر موقع المرور https://www.moi.gov.sa.
+حكم الإدارة",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: تجديد جواز السفر
+هلا وسهلا،
+
+جواز سفرك رقم A1234567 سيستحق في 01/02/2027.
+رسوم التجديد 300 ريال.
+احجز موعد عبر https://www.passport.gov.sa.
+تحيات مصلحة الجوازات",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: فاتورة الكهرباء مستحقة
+عزيزنا العميل،
+
+فاتورة الكهرباء لشهر ديسمبر 2026 مستحقة 210 ريال.
+تاريخ الاستحقاق: 20/12/2026.
+ادفع عبر موقع الشركة https://www.se.com.sa.
+تحيات شركة الكهرباء",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: تأكيد شحن رصيدك
+يا هلا،
+
+تم شحن رصيدك 50 ريال بنجاح على رقم 0500-000004.
+رقم العملية: 8457-3210.
+شكرًا لاستخدامك خدماتنا.
+تحيات الشركة",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: فاتورة مياه شهر ديسمبر
+السلام عليكم،
+
+فاتورة مياهكم 220 ريال مستحقة الدفع قبل 25/12/2026.
+للدفع استخدم تطبيق الشركة أو زر https://www.mowater.com.
+تحيات مديرية المياه",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Subject: حالة طلب تعويض التأمين
+عزيزنا،
+
+طلب تعويض رقم 2026-1122 تمت معالجته، مبلغ 1,200 ريال سيُصرف خلال 3 أيام عمل.
+لمتابعة تفاصيل أكثر زور https://www.tawuniya.com.sa.
+تحيات فريق التعويض",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+عزيزي المراجع، نود تذكيرك بموعدك في عيادات الأسنان بمستشفى الملك فيصل التخصصي يوم غد الساعة 10:00 صباحاً. يرجى الحضور قبل الموعد بـ 15 دقيقة.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم صدور نتائج تحاليلك المخبرية، يمكنك الاطلاع عليها الآن عبر تطبيق صحتي الرسمي من خلال الرابط: https://www.sehhaty.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه من إدارة المرور: تم رصد مخالفة مرورية عليك بقيمة 300 ريال. يرجى السداد عبر القنوات البنكية الرسمية لتجنب الحجز التنفيذي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي الطالب، نود إبلاغك بأن جدول الاختبارات النهائية للفصل الدراسي الحالي متاح الآن عبر بوابة النظام الأكاديمي لجامعة الملك سعود: https://www.ksu.edu.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+اهلاً بك، نذكرك بانتهاء اشتراكك في النادي الرياضي بعد 3 أيام. يرجى زيارة مكتب الاستقبال لتجديد العضوية وتجنب إيقاف البطاقة.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم استلام طلب صيانة سيارتك وبلغت تكلفة تغيير الزيت والفلاتر 450 SAR. السيارة جاهزة للاستلام اليوم قبل الساعة 9 مساءً.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+رحلتك مع الخطوط السعودية برقم الحجز SV9876 متاحة الآن لإتمام إجراءات السفر عبر الموقع الرسمي: https://www.saudia.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي ولي الأمر، نود إحاطتكم بوجود غياب للطالب في حصة الرياضيات اليوم. يرجى مراجعة تطبيق نور لمتابعة الحضور والغياب.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير: موعد صيانة سيارتك الدورية لدى الوكالة غداً الساعة 8:30 صباحاً. نرجو إحضار الاستمارة الأصلية عند التسليم.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود إبلاغك بأن رصيد نقاطك في برنامج الولاء يوشك على الانتهاء. استخدمها قبل تاريخ 30/10 عبر تطبيقنا الموثق.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+لقد تم تسجيل موعد لك في مركز الرعاية الأولية بتاريخ 20 أكتوبر الساعة 1 ظهراً. في حال الرغبة في التعديل يرجى الدخول على حسابك في تطبيق صحتي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنويه من الجامعة: آخر موعد لتسليم مشاريع التخرج هو يوم الخميس القادم. يرجى رفع الملفات على البوابة الإلكترونية المعتمدة.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم إنجاز الفحص الدوري لمركبتك بنجاح. يمكنك استلام الشهادة من فرع الفحص أو تحميلها عبر منصة أبشر: https://www.absher.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي المسافر، فتحت بوابات إنهاء إجراءات السفر لرحلتك مع طيران ناس رقم XY123. للحجز والاستفسار زوروا موقعنا الرسمي: https://www.flynas.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+نود تذكيرك بأن اشتراك الجيم الخاص بك ينتهي غداً. التجديد متاح من خلال تطبيق النادي أو الحضور الشخصي للفرع.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+إشعار من البنك: تم خصم مبلغ 150 ريال من حسابك الجاري *8821 مقابل رسوم سنوية للبطاقة الائتمانية. تفاصيل العمليات متاحة في كشف الحساب.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي المريض، نتائج الأشعة الخاصة بك جاهزة الآن. يمكنك مراجعة الطبيب المعالج في العيادات الخارجية خلال أوقات العمل الرسمية.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عاجل: تم رصد عدم سداد فاتورة الكهرباء رقم 10002345 بقيمة 240 ريال. يرجى السداد عبر تطبيق البنك لتجنب فصل الخدمة.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+نذكركم بأن موعد الفحص الطبي للتوظيف قد تم تحديده في مستشفى قوى الأمن يوم الأربعاء القادم. يرجى الالتزام بالموعد المذكور في خطاب التوجيه.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير بخصم مبلغ 120 ريال من رصيد محفظتك الرقمية مقابل اشتراك باقة الإنترنت الشهرية. شكراً لاستخدامكم خدماتنا.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+👩‍⚕️ عيادة العائلة: موعدك يوم الخميس 15/12/2026 الساعة 10:30 ص. المرجو الحضور 10 دقائق قبل الموعد.,0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"نتائج فحص الدم جاهزة في تطبيق المستشفى.
+رقم الطلب 4752-2026. يمكنك الاطلاع الآن.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+⚙️ جامعة الملك سعود: جدول امتحانات الفصل الثاني من 20/12 إلى 28/12/2026. تفاصيل كل مادة في التطبيق.,0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+🔧 صيانة سيارتك (جنو 2080) تستحق فحصًا دوريًا. الموعد الموصى به قبل 10 أيام من 01/01/2027. احجز عبر التطبيق.,0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+🏋️‍♀️ تجديد اشتراكك في صالة الرياض الرياضية: 350 ريال / سنة. سيُجدد تلقائيًا في 05/01/2027. لتغيير خطة الدفع، افتح التطبيق.,0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"✈️ Saudia: فتح سجل الوصول للرحلة SA1234 من الرياض إلى جدة.
+رقم الحجز 9A7B3C. سجل الآن عبر تطبيق Saudia.",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"تم سحب 86 SAR من حسابك *1234 في 25/10/26 14:45 لشراء إنترنت. رصيدك المتبقي 2,450 SAR.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+🚦 مرآة المرور: تم إصدار مخالفة رقم 2026-0897 بسبب تجاوز السرعة. الغرامة 500 ريال. سدد قبل 15 يومًا لتجنب حجز الحساب.,0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"وزارة الداخلية: تجديد هوية مقيمك رقم 487654321 ينتهي في 30/12/2026.
+قم بتجديدها عبر أبوب من خلال الرابط https://www.moi.gov.sa.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"صيدلية النور: طلبك رقم 3311 جاهز للاستلام.
+المبلغ المدفوع 120 ريال. استلام قبل 03/12/2026.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"يا ولي أمر الطالب عبدالله، غياب اليوم من المدرسة لم يوضح.
+المرجو تأكيد الحضور عبر التطبيق.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"الطاقة الوطنية: فاتورة استهلاكك لشهر نوفمبر 2026 250 ريال.
+تاريخ الاستحقاق 15/12/2026. ادفع عبر تطبيقنا لتجنب الانقطاع.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"فندق الرياض: تم تأكيد حجزك رقم 7788 من 20/12 إلى 23/12/2026.
+المبلغ الإجمالي 1,200 ريال. تفاصيل الحجز في التطبيق.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"شركة التأمين العربية: تجديد بوليصة التأمين الصحي رقم 9056 ساري حتى 31/12/2026.
+القسط 650 ريال. لتجديد اضغط على الرابط https://www.tawuniya.com.sa.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"نقطة توصيل: طلبك 4455 تم شحنه من مستودع الرياض، سيصل خلال 2 أيام.
+تتبع الشحنة عبر التطبيق.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"STC: تم شحن رصيد 50 SAR إلى رقم 0500000000.
+الرصيد الحالي 120 SAR. شكرًا لاستخدامك خدماتنا.",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+مصلحة الأحوال المدنية: تم إصدار شهادة الميلاد رقم 2026-1122، جاهزة للتحميل من بوابة أبوب.,0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"Flynas: تم ترقية مقعدك إلى درجة رجال الأعمال على الرحلة FN567 من الرياض إلى دبي.
+لا تحتاج لإجراء أي شيء.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"مياه الرياض: فاتورة استهلاكك مارس 2026 180 ريال.
+استلمها عبر التطبيق وصرف قبل 10/12.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"مركز التطعيم: موعد جرعة تعزيز لقاح كورونا في 18/12/2026 الساعة 09:00 ص.
+المرجو الحضور مع بطاقة الهوية.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"الموضوع: تذكير بموعد العيادة
+
+عزيزي أحمد،
+
+📅 موعدك في عياده الدكتور خالد العتيبي
+- يوم: الأحد 15 محرم 1446 هـ
+- الوقت: 09:30 صباحًا
+- المكان: مركز صحي النسيم، جدة
+
+يرجى إحضار بطاقة الهوية الوطنية 😊
+
+لأي استفسار، اتصل على 0501234567
+
+شكرًا لكم،
+فريق مركز النسيم الصحي
+
+https://www.seha.sa/clinic/123",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: نتائج الفحص جاهزة في التطبيق
+
+عزيزي فاطمة،
+
+🔬 نتائج فحص الدم جاهزه الآن في تطبيق صحتك
+- عرض النتائج من خلال قائمة النتائج
+- لأي استفسار، اتصل على 0505678901
+
+شكرًا لاستخدامك خدماتنا 😊
+
+https://app.seha.sa/results/456",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: جدول امتحانات الفصل الدراسي الثاني
+
+عزيزي ولي الأمر،
+
+📚 جدول امتحانات الطلاب للصف العاشر
+- مادة الرياضيات: الأحد 20 محرم 1446 هـ،09:00 صباحًا
+- مادة الفيزياء: الثلاثاء 22 محرم 1446 هـ،10:00 صباحًا
+- مادة التاريخ: الخميس 24 محرم 1446 هـ،11:00 صباحًا
+
+يرجى التأكد من حضور الطلاب قبل 15 دقيقة من الموعد المحدد.
+
+لأي استفسار، تواصل مع المدرسة على 0502345678
+
+شكرًا لكم،
+إدارة مدرسة الملك فهد الثانوية",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: إشعار غياب في جامعة الملك سعود
+
+عزيزي الطالب أحمد ،
+
+⚠️ تم تسجيل غيابك في مادة نظم المعلومات الإدارية (مقرر 101) بتاريخ 12/10/2024.
+- عدد الغيابات الحالي: 3
+- النسبة المسموحة: 20%
+- الرصيد المتبقي: 0%
+
+يرجى تقديم عذر مقبول عبر البوابة خلال 48 ساعة لتجنب الحرمان.
+
+للمزيد من المعلومات، زيارة الموقع الرسمي:
+https://www.ksu.edu.sa/absence
+
+شكرًا لكم،
+إدارة شؤون الطلاب",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: تذكير: صيانة سيارتك فورد فوكوس 2022 مستحقه
+
+عزيزي مالك السيارة،
+
+🔧 حان وقت الصيانة الدورية لسيارتك فورد فوكوس 2022
+- المسافة المقطوعة:45,000 كم
+- التكلفة التقديرية: 350 SAR
+- رقم الشاسيه: *1234
+- الموعد النهائي للسداد: خلال 7 أيام
+
+⚠️ عدم الصيانة في الوقت المحدد قد يؤدي إلى إلغاء الضمان.
+
+يرجى حجز موعد عبر الرابط التالي:
+https://www.ford.sa/maintenance/booking
+
+للتواصل، اتصل على 0503456789
+
+شكرًا لكم،
+فريق خدمة فورد السعودية",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: اشتراكك في نادي صحي لايف فيت ينتهى في 3 أيام
+
+عزيزي عضو النادي،
+
+🏋️‍♂️ اشتراكك الحالي في لايف فيت ينتهى في 3 أيام
+- مبلغ التجديد:240 SAR
+- رقم العضوية: *7890
+- الموعد النهائي للدفع: 3 أيام من الآن
+
+⚠️ في حال عدم التجديد، سيتم إيقاف الوصول إلى المرافق.
+
+يرجى إتمام عملية الدفع عبر البوابة الآمنة:
+https://www.livefit.sa/renew
+
+لأي مساعدة، اتصل على 0504567890
+
+شكرًا لكم،
+فريق لايف فيت",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: سعودي: فتح تسجيل الرحلة إلى دبي 23/10
+
+عزيزي المسافر،
+
+✈️ تم فتح تسجيل الررحله من الرياض إلى دبي يوم 23/10/2024
+- رقم الحجز:ABC123
+- الرابط للتسجيل: https://www.saudia.com/checkin
+
+يرجى إكمال عملية التسجيل خلال 48 ساعة من الآن.
+
+شكرًا لاختياركم سعودي،
+فريق خدمة العملاء",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: فلاي ناس: تأكيد فتح تسجيل الرحلة إلى القاهره
+
+عزيزي المسافر،
+
+🛫 تم فتح تسجيل الرحلة من جدة إلى القاهره
+- رقم الحجز:XYZ789
+- الرابط للتسجيل: https://www.flynas.com/checkin
+
+يرجى إكمال عملية التسجيل خلال 24 ساعة.
+
+شكرًا لاختياركم فلاي ناس،
+فريق خدمة العملاء",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: عرض خاص من موبايلي: 10 جيجا بـ 86 SAR
+
+عزيزي العميل،
+
+📱 استفد من عرض موبايلي الأسبوعي
+- تفاصيل العرض:10 جيجا بيانات بـ 86 SAR
+- لتفعيل العرض، أرسل 7175 إلى 900
+- العرض ساري حتى 30/10/2024
+
+📞 للاتصال بخدمة العملاء: 900
+
+شكرًا لاختياركم موبايلي،
+فريق موبايلي",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: تنبيه: تحويل محلي 30 SR من حسابك
+
+عزيزي العميل،
+
+💰 تم تنفيذ تحويل محلي بقيمة 30 SR
+- تاريخ التحويل:12/10/2024 14:30
+- المرسل: أحمد علي
+- المستفيد: شركة خدمات السعودية
+- الحساب المصدر: *1234
+
+للمزيد من التفاصيل، يرجى زيارة البوابة الآمنة:
+https://www.bank.sa/secure
+
+إذا لم تقم بهذا التحويل، يرجى الإبلاغ فورًا على 8001234567
+
+شكرًا لكم،
+فريق خدمة العملاء",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: رمز التحقق الخاص بك لـ أبشر
+
+عزيزي المستخدم،
+
+🔐 تم إرسال رمز التحقق إلى هاتفك
+- الرمز:4790***
+- يرجى عدم مشاركة الرمز مع أي شخص
+- الرمز صالح لمدة 5 دقائق فقط
+
+للمزيد من المساعدة، اتصل على 8001234567
+
+شكرًا لكم،
+فريق أبشر",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: إشعار مخالفة مرورية - سداد خلال 15 يوم
+
+عزيزي المواطن،
+
+🚦 تم تسجيل مخالفة مرورية على مركبتك برقم اللوحة *4567
+- قيمة المخالفة:150 SAR
+- تاريخ المخالفة:05/10/2024
+- السبب: تجاوز السرعة المسموحة
+- الموعد النهائي للسداد: خلال 15 يوم من الآن
+
+⚠️ في حال عدم السداد، قد يتم الحجز على المركبة.
+
+يرجى السداد عبر الرابط الرسمي:
+https://www.moi.gov.sa/traffic/fine
+
+لأي استفسار، اتصل على 8001234567
+
+شكرًا لكم،
+فريق إدارة المرور",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: إلغاء موعدك في عيادة الأسنان بسبب عدم الحضور
+
+عزيزي المريض ،
+
+🦷 تم إلغاء موعدك المحدد ليوم السبت 14 محرم بسبب عدم الحضور
+- رقم الموعد:*5678
+- الموعد الجديد المقترح: الاثنين 16 محرم، 10:00 صباحًا
+
+يرجى تأكيد الموعد الجديد عبر الرابط:
+https://www.dentalclinic.sa/reschedule
+
+لأي استفسار، اتصل على 0502345678
+
+شكرًا لكم،
+فريق عيادة الأسنان",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: تذكير: الجرعة الثانية من لقاح كوفيد متاحه الآن
+
+عزيزي المواطن،
+
+💉 الجرعة الثانية من لقاح كوفيد متاحه الآن في مراكز التطعيم
+- المراكز المتاحة:مركز صحي النسيم، مركز صحي السليمي
+- الرابط للحجز: https://www.seha.sa/vaccine
+- الموعد النهائي للحجز: 7 أيام من الآن
+
+يرجى إحضار بطاقة الهوية الوطنية عند الحضور 😊
+
+لأي استفسار، اتصل على 8001234567
+
+شكرًا لكم،
+فريق وزارة الصحة",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: تجديد تأمين سيارتك التأميني مطلوب قبل 30/10
+
+عزيزي مالك السيارة،
+
+🚗 تم اقتراب موعد تجديد تأمين سيارتك
+- مبلغ التأمين:800 SAR
+- رقم الوثيقة: *9012
+- الموعد النهائي للدفع: 30/10/2024
+
+⚠️ عدم تجديد التأمين في الوقت المحدد قد يؤدي إلى إيقاف التأمين.
+
+يرجى إتمام عملية الدفع عبر البوابة الآمنة:
+https://www.insurance.sa/renew
+
+للتواصل، اتصل على 8001234567
+
+شكرًا لكم،
+فريق التأمين الوطني",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: فاتورة الكهرباء لشهر سبتمبر - السداد قبل 5 أيام
+
+عزيزي المشترك،
+
+⚡ فاتورة الكهرباء لشهر سبتمبر جاهزة للسداد
+- المبلغ المستحق:120 SAR
+- الحساب: *3456
+- تاريخ الاستحقاق: 20/10/2024
+- السداد قبل 5 أيام لتجنب غرامة تأخير
+
+يرجى السداد عبر الرابط الرسمي:
+https://www.sec.sa/bill
+
+لأي استفسار، اتصل على 8001234567
+
+شكرًا لكم،
+فريق شركة الكهرباء السعودية",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: تغيير كلمة المرور لمنصة أبشر مطلوب
+
+عزيزي المستخدم،
+
+🔐 تم اكتشاف أن كلمة المرور الخاصة بك ستنتهي خلال 48 ساعة
+- يرجى تغيير كلمة المرور عبر الرابط الآمن: https://www.absher.sa/password/change
+- الموعد النهائي للتغيير:48 ساعة من الآن
+
+⚠️ عدم تغيير كلمة المرور قد يؤدي إلى قفل الحساب.
+
+للمزيد من المساعدة، اتصل على 8001234567
+
+شكرًا لكم،
+فريق أبشر",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+"الموضوع: دعوة لحضور محاضرة عن الأمن السيبراني
+
+عزيزي السيد ،
+
+📅 تدعوكم شركة الأمن السيبراني لحضور محاضرة مجانية
+- التاريخ:22/10/2024
+- الوقت: 18:00 مساءً
+- المكان: مركز الملك فهد للمؤتمرات، الرياض
+- رابط التسجيل: https://www.cyber.sa/seminar
+
+نرحب بحضوركم 😊
+
+لأي استفسار، اتصل على 0503456789
+
+شكرًا لكم،
+فريق شركة الأمن السيبرياني",0,ar,rs_appointment|mixed,cohere:command-a-plus-05-2026
+مرحبا محمد، نذكرك بموعد عيادة الاسنان بكره الساعه ٤ العصر في مستشفى الملك فيصل التخصصي، ننتظرك.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم جاهزية نتايج التحاليل الخاصة فيك، تقدر تطلع عليها الحين من خلال تطبيق صحتي الرسمي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي الطالب، نبلغك ان جدول اختبارات الفاينل نزل في البوابة الالكترونية لجامعة الملك سعود، يرجى الاطلاع عليه.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه: سيارتك وصلت مسافة الـ ٥٠ الف كم، نذكرك بضرورة حجز موعد صيانة دورية لدى وكالة تويوتا لضمان سلامتك.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+اشتراكك في نادي وقت اللياقة بينتهي بعد يومين، تقدر تجدد من التطبيق او بزيارة الفرع، شاكرين لك.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+رحلتك على طيران ناس رقم XY123 جاهزة للتشيك ان، تقدر تختار مقعدك وتصدر البوردينق من موقعنا الرسمي flynas.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، فاتورة موبايلي رقم 0500000000 بلغت ١٥٠ ريال، يرجى السداد عبر تطبيق البنك او موقعنا الرسمي mobily.com.sa لتجنب الفصل.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم تسجيل غيابك في مادة الرياضيات اليوم، يرجى مراجعة شؤون الطلاب اذا كان عندك عذر طبي خلال ٢٤ ساعه.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير من مستشفى الحبيب: عندك موعد اشعه يوم الخميس القادم الساعه ٩ صباحا، يرجى التواجد قبل الموعد بـ ١٥ دقيقه.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+الخطوط السعودية: تم فتح بوابه اصدار بطاقة صعود الطائرة لرحلتك المتجهة للرياض، احجز مقعدك عبر saudia.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي المشترك، تم تجديد باقة الانترنت بنجاح بمبلغ ٨٠ ريال، شكرا لاختيارك اس تي سي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عاجل: يرجى سداد المخالفة المرورية رقم ٩٩٠٠٠ خلال ٣٠ يوم لتجنب الحجز على الحسابات البنكية حسب نظام التنفيذ، سدد عبر سداد.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه من البنك: تم خصم مبلغ ٤٥٠ ريال من حسابك بطاقة مدى *١٢٣٤ مقابل عملية شراء الكترونية، اذا لم تقم بها اتصل بمركزنا.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم قبول طلبك في الجامعة، يرجى الدخول على حسابك في نظام القبول الموحد لتاكيد القبول قبل يوم الثلاثاء.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+وصلتك نتايج الفحص الدوري، السيارة اجتازت الفحص بنجاح، تقدر تستلم الشهادة من مركز الفحص بالرياض.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عرض خاص من فيرجن: استمتع ببيانات مفتوحة لمدة شهر بـ ١٠٠ ريال، اشترك الان عبر تطبيق فيرجن موبايل الرسمي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+نذكرك ان موعد تطعيم الاطفال في مركز الرعاية الاولية هو يوم الاحد القادم، يرجى احضار كرت العائلة.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم رصد تاخير في تسليم شحنتك، يرجى الدخول على موقع سبل splonline.com.sa للتاكد من العنوان وتحديث البيانات.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Reminder: Your appointment at Riyadh Care Hospital is on 20/12 at 10:30 AM.
+Call 0500000000 to confirm.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Lab results are available in the HealthPlus app.
+Tap to view your report now.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Exam schedule posted:
+Math 101 on 22 Dec 09:00, Physics 202 on 23 Dec 13:00. Check portal for details.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Your Toyota service is due on 25 Dec.
+Book at 0500000000 or visit https://www.toyota-sa.com.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Gym renewal: 150 SAR due by 31 Dec.
+Pay via the MyFit app to continue access.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Saudia flight SA1234 (Booking Ref: ABCD123) check‑in open.
+Visit https://www.saudia.com/checkin.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Follow‑up visit at Al-Majid Clinic on 21 Dec, 2:00 PM.
+Reply YES to confirm.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Your blood test result are ready in the MedLab app.
+Log in to review.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Reminder: You have 3 unexcused absences in CS 101.
+Meet your advisor by 28 Dec.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"🚗 Service due for your Nissan on 24 Dec.
+Book now at 0500000000.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Gym memebership renewal: 120 SAR.
+Pay before 01/01 to avoid interruption.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+✈️ Flynas flight FN5678 (Ref: XYZ789) check‑in opens 24h before departure.,0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Appointment at King Fahd Hospital on 22 Dec 14:45.
+Arrive 15 mins early.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Your X‑ray is ready.
+View it at https://patientportal.saudihealth.com.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Exam for History 101 moved to 24 Dec, 10:00 AM.
+Update your calendar.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Your vehicle service is overdue since 10 Dec.
+Schedule today to avoid penalties.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"🏋️‍♂️ Your membership expires 03 Jan.
+Renew now to keep access.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Saudia flight SA9876 (Ref: LMN456) check in open.
+Please visit https://www.saudia.com/checkin.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Your appointement at Al-Noor Clinic is 23 Dec at 11:15 AM.
+Call 0500000000 if needed.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Results for your cholesterol test are now in the HealthTrack app.
+Securely view them.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Clinic reminder: Appointment on 25/10/26 at 10:00 AM
+ID 123456. Open app for details.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Lab results ready: Report ID LAB2025001 available in the app. View now.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+School notice: Schedule ID SCH2025 posted. Final exam dates and rooms in app.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Car service due: Service ID SVC2025005 due on 01/11/26. Book via app.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Gym renewal: Membership ID MEM2025007 ending 31/10/26. Renew now in app to continue access.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Flight check-in open: Saudia flight SV123, booking ref A1B2C3. Check-in now at saudia.com.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+STC offer: Offer ID OFF2025 – 10GB data for SAR 86. Send 7175 to 900. Visit stc.com.sa.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Hospital appointment: 27/10/26, 14:30, Ref *8421. Confirm in app or call 0501234567.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Bank alert: Transaction ID TXN2025008 – SAR 500 transfer from account ****1234 on 25/10/26 12:45. No action needed.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+University notice: Absence ID ABS2025009 recorded for course CS101 on 23/10/26. Review in app.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Car service reminder: Oil change due by 02/11/26. Service ID SVC2025006. Book now.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Gym alert: Invoice ID INV2025010 – Membership overdue since 28/09/26. Pay SAR 150 via app to reactivate.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Flight reminder: Flynas flight FZ456, booking ref D4E5F6. Check-in opens 3 hours before departure. Visit flynas.com.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Traffic fine: Fine ID FIN2025011 – SAR 150 issued on 20/10/26. Pay within 3 days or funds may be seized. Visit absher.sa.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Bank OTP: Transaction ID TXN2025012 – Your one-time code for transaction 4790*** is 123456. Do not share. Expires in 5 min.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Government notice: Notice ID NOT2025013 – Deadline to update ID information is 31/10/26. Failure may result in service suspension. Visit gov.sa/id.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Urgent: Lab result LAB2025002 shows high glucose. Please contact clinic within 48 hours. Call 0501234568.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Card transaction: Transaction ID TXN2025014 – SAR 75 at Carrefour on 24/10/26 09:15. Card ending ****4790. Dispute? Visit alahli.com.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Boarding pass ready: Saudia SV123, departure 27/10/26 08:00. Download at saudia.com using booking ref A1B2C3.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+Exam reminder: Exam ID EX2025015 – Final exam tomorrow 26/10/26 at 09:00. Late entry not allowed. See schedule in app.,0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Subject: موعدك في عيادات الأسنان
+عزيزي المراجع، نود تذكيركم بموعدكم القادم في عيادات المستشفى التخصصي يوم الثلاثاء الموافق 2024/11/12 الساعة 10:00 صباحاً. يرجى الحضور قبل الموعد بـ 15 دقيقة. لخدمتكم بشكل أفضل يرجى زيارة الموقع الرسمي للمستشفى للمزيد من التفاصيل.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: نتائج الفحوصات المخبرية
+عميلنا العزيز، تم الانتهاء من مراجعة نتائج فحوصاتك المخبرية. يمكنك الآن الاطلاع على التقرير المفصل عبر تطبيق المستشفى الرسمي على جوالك. نتمنى لك دوام الصحة والعافية.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: إشعار غياب طالب
+ولي أمر الطالب خالد، نود إبلاغكم بأنه تم رصد غياب الطالب عن حصتين دراسيتين اليوم. يرجى مراجعة بوابة نور التعليمية الرسمية لمتابعة سجل الحضور والغياب الخاص بابنكم.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: جدول الاختبارات النهائية
+أعزائي الطلاب، تم اعتماد جدول الاختبارات النهائية للفصل الدراسي الأول. يمكنكم الاطلاع على الجدول المعتمد عبر الدخول إلى حسابكم في منصة مدرستي الرسمية. بالتوفيق للجميع.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: صيانة السيارة الدورية
+عزيزي العميل، نشكر اختياركم لمركزنا. نود تذكيركم بأن سيارتكم من نوع تويوتا تحتاج إلى صيانة دورية عند قطع مسافة 80,000 كم. يمكنكم حجز موعد عبر موقع الوكالة الرسمي.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: تجديد اشتراك النادي
+عزيزي المشترك، بقي 3 أيام على انتهاء اشتراكك في نادي وقت اللياقة. يمكنك تجديد الاشتراك بسهولة عبر زيارة موقعنا الرسمي أو من خلال تطبيق النادي على هاتفك.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: رحلتك مع طيران ناس
+عزيزي المسافر، نود إبلاغك بأن خدمة اختيار المقاعد وإنهاء إجراءات السفر لرحلتك رقم XY123 أصبحت متاحة الآن. يرجى الدخول عبر موقع flynas.com الرسمي لإتمام الإجراءات.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: تأكيد حجز الرحلة
+عميلنا العزيز، تم تأكيد حجز رحلتك على الخطوط السعودية برقم مرجع YZ4567. يرجى زيارة موقع saudia.com الرسمي لمراجعة تفاصيل الرحلة وتعديل البيانات عند الحاجة.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: تنبيه سداد مخالفة
+عزيزي المواطن، نود إحاطتكم بوجود مخالفة مرورية مستحقة بقيمة 300 ريال. يرجى سداد المبلغ عبر القنوات البنكية الرسمية تفادياً لتطبيق الإجراءات النظامية والحجز على الحساب البنكي.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: رمز التحقق OTP
+رمز التحقق الخاص بك هو 88291. يرجى عدم مشاركة هذا الرمز مع أي شخص آخر، علماً بأن موظفي البنك لن يطلبوا منك هذا الرمز أبداً.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: عملية شراء بنكية
+تم خصم مبلغ 450 SAR من بطاقتك *7788 مقابل عملية شراء لدى نون. إذا لم تقم بهذه العملية يرجى الاتصال فوراً بمركز خدمة العملاء عبر الرقم الموجود خلف بطاقتك.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: تحديث بيانات الحساب
+عزيزي العميل، يرجى ملاحظة أن صلاحية هويتك الوطنية المسجلة لدينا في النظام على وشك الانتهاء. يرجى تحديث بياناتك من خلال زيارة فرع البنك الأقرب إليك أو عبر تطبيقنا الرسمي.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: إيداع راتب
+عزيزي العميل، تم إيداع الراتب في حسابك الجاري المنتهي بـ *9900. نشكر لكم تعاملكم مع مصرفنا.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: تذكير بموعد المستشفى
+عزيزي المراجع، ننتظرك في عيادة العيون غداً الساعة 9 صباحاً. يرجى إحضار بطاقة الهوية الأصلية. للاستفسارات تواصل معنا عبر موقع المستشفى الرسمي.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: نتيجة الاختبار
+عزيزي الطالب، تم رصد درجاتك في مادة الرياضيات. يمكنك الدخول الآن إلى نظام الجامعة الإلكتروني الرسمي للاطلاع على نتيجتك النهائية.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+يا هلا فيك، نذكرك إن موعد فحص السيارة بالورشة بكرا الساعة 8 الصبح. لا تتأخر عشان نخلص شغلك بدري. الموقع موجود بخرائط جوجل تحت اسم مركز الصيانه الرسمي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+هلا والله، نبهك إن اشتراكك بالنادي بيخلص بعد يومين. تقدر تجدد من موقعنا الرسمي وتستفيد من العروض الحالية قبل لا يقفل النظام.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+يعطيك العافية، نبلغك إن طيارتك بكرا، وتقدر الحين تسوي تشيك ان وتختار كرسيك من موقع الخطوط الرسمي. رحلة سعيدة.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم رصد عملية دخول جديدة لحسابك من متصفح غير معروف. إذا لم تكن أنت، يرجى تغيير كلمة المرور فوراً عبر الموقع الرسمي للبنك.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، نود إبلاغكم بصدور فاتورة الكهرباء لهذا الشهر بقيمة 150 ريال. يمكنكم سداد الفاتورة عبر تطبيق البنك الرسمي أو موقع شركة الكهرباء الرسمي.,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Subject: University Exam Schedule – Fall 2024
+Dear Student,
+Please review the upcoming exam timetable:
+- CS101: 20/11/2024 09:00 – 12:00
+- MATH203: 22/11/2024 14:00 – 17:00
+- ENGL150: 24/11/2024 09:00 – 12:00
+Location: Main Campus, Building A, Room 101
+📌 Note: Bring your student ID (****1234).
+Good luck!",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: Gym Membership Renewal – Action Required
+Hello Member,
+Your gym membership expires on 05/12/2024.
+🔔 Renewal fee: 250 SAR (incl. taxes)
+🗓️ Renewal deadline: 04/12/2024
+Visit the club desk or renew online at https://www.fitnesshub.com/renew.
+Your member ID: *5678.
+See you soon! 💪",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: Saudia Flight Check‑In Open – Ref: SAU1234567
+Dear Traveler,
+Online check‑in for your Saudia flight is now available.
+✈️ Flight: SA 102
+🗓️ Date: 20/12/2024
+⏰ Departure: 15:45 GMT+3
+📍 Booking Reference: SAU1234567
+Check‑in via the Saudia app or at https://www.saudia.com/checkin.
+Safe travels! 🌍",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: 🌟 STC Data Offer – 30 GB for 45 SAR 🌟
+Dear Customer,
+Upgrade your mobile data now:
+📱 30 GB extra data
+💰 45 SAR only (valid until 31/12/2024)
+To activate, send ""DATA30"" to 900 or dial *123#.
+Enjoy uninterrupted browsing! 📶",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: OTP Verification – Do Not Share
+Your one‑time password is: 482931
+It expires in 5 minutes.
+Never share this code with anyone.
+If you did not request a verification, ignore this message.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: Security Notice – New Login Attempt
+Dear User,
+A login to your SaudiBank online account was detected from a new device.
+📍 Location: Riyadh, KSA
+🕒 Time: 12/11/2024 08:20 AM
+If this was you, no action is needed.
+If not, please secure your account at https://www.saudi-bank.com/security.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: Upgrade Offer – Flynas Premium Seat
+Hello Traveler,
+Upgrade to Premium for your upcoming Flynas flight.
+🛫 Flight: NS 456
+📅 Date: 18/12/2024
+💺 Upgrade fee: 150 SAR
+To accept, log in to your Flynas account at https://www.flynas.com.
+Enjoy extra comfort! ✈️",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: Electricity Bill Ready – Account 9876543210
+Dear Customer,
+Your electricity bill for October 2024 is now available.
+🔢 Account No: 9876543210
+💰 Amount Due: 420 SAR
+📅 Due Date: 20/11/2024
+Pay via the official portal: https://www.se.com.sa/pay.
+Thank you for your timely payment.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: Prescription Ready for Pickup
+Hi,
+Your prescription for Amoxicillin 500 mg is ready at Al‑Faisal Pharmacy.
+📅 Pickup Date: 14/11/2024
+⏰ Time: 09:00 – 18:00
+Present your ID (****3456) at the counter.
+Thank you for choosing us! 😊",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Subject: 🎉 Ramadan Promotion – 20 GB for 40 SAR 🎉
+Dear Subscriber,
+Celebrate Ramadan with extra data:
+📱 20 GB additional data
+💰 40 SAR only (valid until 30/04/2025)
+Activate by sending ""RAMADAN20"" to 900.
+Stay connected with loved ones! 🌙",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+تذكير: موعدك في عيادة الأسنان - مجمع الشفاء الطبي غداً 15/10 الساعة 10:00 ص. مرجع الحجز: 88214. للإلغاء أو التعديل تواصل على 920000000. صحة لكم 🦷,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"نتائج تحاليلك جاهزة في تطبيق ""صحة"" برقم الطلب: LAB-2024-04551. ادخل على seha.sa/results أو تطبيق موعد. استشارة الطبيب متاحة عبر الخدمة الإلكترونية. شفاك الله 🩸",0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+جامعة الملك سعود - عمادة القبول: جداول الاختبارات النهائية للفصل الأول متاحة في بوابة الطالب (my.ksu.edu.sa). رقم الجامعة: 20210556. آخر موعد للاعتراض 5 أيام. بالتوفيق 📚,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+رسالة من مدرسة النور الأهلية: الطالب عبدالله (الصف الثالث متوسط) غاب اليوم 14/10 بدون عذر. يرجى مراجعة شؤون الطلاب غداً أو الدخول على منصة مدرستي. تعاونكم مقدر 🏫,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"مركز خدمة تويوتا السريع: سيارتك كامري (لوحة 4790***) صيانة دورية 60 ألف كم مستحقة. التكلفة المتوقعة 1,250 ريال. احجز موعدك: toyota.com.sa/service أو اتصل 920012345 🚗",0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+نادي فيتنس تايم: عضويتك (رقم 334455) تنتهي خلال 3 أيام. جدد الآن من 299 ريال/شهر واحصل على شهر مجاناً. ادفع عبر التطبيق أو 링ك الدفع الرسمي: fitnesstime.sa/renew 💪,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+الخطوط السعودية: تسجيل الوصول مفتوح لرحلة SV305 جدة - الرياض 20/10 الساعة 08:00. مرجع الحجز: XYZ789. أنهِ إجراءاتك على saudia.com أو التطبيق. بطاقة الصعود ستصلك على الجوال ✈️,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+طيران ناس: رحلتك XY123 من الدمام إلى القصيم غداً 15:30. مرجع الحجز: FLY456. تفقد الأمتعة المسموحة وسجل دخولك على flynas.com. بوابة الصعود تغلق قبل 40 دقيقة 🛄,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+STC عرض حصري: 100 جيجا + مكالمات لا محدودة 3 شهور بـ 199 ريال فقط! 🎁 أرسل 7175 إلى 900 للتفعيل. التفاصيل على stc.com.sa/offers. العرض ينتهي 31/10 📶,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+موبايلي: فاتورتك لشهر أكتوبر 234.50 ريال. ادفع الآن عبر التطبيق أو *123*رقم الفاتورة#. تجنب فصل الخدمة. رابط الدفع الرسمي: mobily.com.sa/pay 📱,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"بنك الراجحي: شراء انترنت / بـ 149.00 SAR / مدى *4567 / 25/10/26 14:22. رصيدك المتاح: 12,450 SAR. للاستفسار: 920003344. تطبيق الراجحي مرجعك الآمن 💳",0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"البنك الأهلي السعودي: Debit Local Transfer / 5,000 SAR / Fees 0.00 SR / Ref: 987654321 / 25 Oct 14:30. Available Bal: 45,200 SAR. SNB App for details 🏦",0,mixed,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+كود التحقق المؤقت (OTP) لتطبيق توكلنا: 654321. صالح لمدة 5 دقائق. لا تشاركه مع أي شخص أبداً. الدعم الفني لا يطلب الكود. توكلنا - هويتك الرقمية 🔐,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"أمانة منطقة الرياض: مخالفة رمي مخلفات بناء بقيمة 5,000 ريال (رقم 998877). مهلة السداد 15 يوماً تجنباً لإيقاف الخدمات وحجز المركبة. السداد عبر absher.sa أو تطبيق بلدي ⚠️",0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+مرور الرياض: مخالفة تجاوز السرعة 120 كم/س (الحد 100) قيمة 300 ريال. رقم المخالفة: 554433. السداد خلال 30 يوماً عبر أبشر أو سداد لتجنب تراكم الغرامات. سلامتكم تهمنا 🚦,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+زاجل: شحنتك رقم ZJL-2024-112233 وصلت فرع حي الملز. استلمها خلال 3 أيام عمل وإحضار الهوية. للاستفسار: 920000123. تتبع الشحنة: zajel.com.sa/track 📦,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+البريد السعودي (سبل): طردك الدولي CP123456789SA وصل مركز جمرك الرياض. مطلوب سداد رسوم جمركية 187 ريال لإخلاء الطرود. ادفع عبر splonline.com.sa/customs قبل 10 أيام 📬,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+وزارة الصحة: جرعة تنشيطية لفيروس كورونا متاحة لك. احجز موعدك في أقرب مركز عبر تطبيق موعد أو seha.sa/vaccine. المرجع الصحي: 778899. صحتكم أولوية 💉,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+شركة الكهرباء: فاتورة حساب 1029384756 لشهر أكتوبر 450.00 ريال. آخر موعد للسداد 10/11 لتجنب انقطاع الخدمة. ادفع عبر تطبيق الكهرباء أو se.com.sa. مرجع السداد: 556677 ⚡,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+هيئة الزكاة والضريبة: إقرارك الضريبي للفترة Q3 مستحق التقديم خلال 10 أيام. تجنب الغرامات (1% شهرياً). قدم الآن على zatca.gov.sa/returns. رقم المنشأة: 300400500 📊,0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"صندوق تنمية الموارد البشرية (هدف): تم إيداع دعم برنامج طاقات (1,500 ريال) في حسابك البنكي المنتهي بـ *8901. للاستفسار: 920020301. هدف يدعم استقرارك الوظيفي 💰",0,ar,rs_appointment|ar,openrouter:nvidia/nemotron-3-ultra-550b-a55b:free
+"Dear Patient, your appointment at Dr. Sulaiman Al-Habib Hospital is confirmed for 22/11/2024 at 10:30 AM. Please arrive 15 minutes early. 🏥",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your lab results for the routine check-up are now available. View them securely by logging into your account at https://www.hmg.com,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Reminder: Your vehicle's periodic maintenance (Fahas) is due. Visit https://www.vsrp.sa to schedule your appointment at the nearest station. 🚗,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Absher Notification: A new traffic violation has been registered against vehicle plate 4790. Access your dashboard at https://www.absher.sa for details.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your Flynas flight XY204 to Riyadh is open for check-in. Manage your booking at https://www.flynas.com using ref: JX92KL. ✈️,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Exam Alert: Your Midterm schedule for King Saud University has been updated. Check the student portal at https://ksu.edu.sa for room assignments.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Gym Membership Notice: Your subscription at Fitness Time expires on 30/11/2024. Renew via the official app to avoid service interuption.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Debit Local transfer / 150 SAR / Fees 0.58 SAR. Your account *5521 has been debited. Thank you for using Al Rajhi Bank. 🏦,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Important: Your KSU attendance record shows 3 absences in Calculus. Please consult your academic advisor before the 25th of November.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Saudia Airlines: Flight SV123 check-in is now open. Confirm your seat and print your boarding pass at https://www.saudia.com. Booking: A5B8C9.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+MOJ Notification: A judicial notice has been issued regarding case ref 12345678. Review the document status at https://www.moj.gov.sa.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Laboratory Update: Your requested medical reports are ready for pickup at the King Faisal Specialist Hospital reception. Please bring your ID. 🩺,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"OTP: 882914 is your verification code. Do not share this code with anyone, including bank employees. STC Pay.",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your monthly subscription for Jawwy 100GB plan has been renewed successfully. Amount: 140 SAR. Manage your account at https://www.jawwy.sa.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Gym Renewal: Your Gold membership at Body Masters is due for payment on 01/12/2024. Visit our branch or pay via https://www.bodymasters.com.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"Dear Customer, your stc internet bill for October is 250 SAR. Pay now through the official MySTC app or website https://www.stc.com.sa",0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+University Notice: The library will be closed for maintenance on 18/11/2024. Please ensure all borrowed books are returned to the drop-box.,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+Your appointment at the dental clinic is scheduled for 25/11/2024 at 04:00 PM. Please confirm by logging into the patient portal at https://www.care.med.sa,0,en,rs_appointment|en,gemini:gemini-3.1-flash-lite
+"ملاحظة: موعدك عند عيادة الأسرة اليوم 15/12/26 10:30 ص.
+المكان: مستشفى المدينة - الطابق الثاني
+⚕️ لا تنسى بطاقة التأمين
+رابط الحجز: https://www.moh.gov.sa/appointments",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"نتيجة فحص الدم جاهزة في التطبيق.
+• اسم المريض: محمد
+• التاريخ: 14/12/26
+• النتيجة: طبيعية ✅
+تقدر تشوفها عبر تطبيق موك.
+https://www.moh.gov.sa/labresults",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"📚 جدول امتحانات جامعة الرياض:
+- مادة الرياضيات: 20/12/26 08:00
+- مادة الفيزياء: 22/12/26 13:00
+- مادة الكيمياء: 24/12/26 10:00
+حظ موفق!",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🚗 سيارتك تحتاج صيانة.
+التاريخ المقترح: 30/12/26
+الموضع: ورشة الصيانة - الرياض
+التكلفة المتوقعة: 350 ريال
+الرجاء تأكيد الحجز بالرد.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🏋️‍♂️ تجديد عضوية الجيم:
+مدة التجديد: 6 شهور
+السعر: 500 SAR
+الدفع عبر حسابك STC Pay أو على https://www.stc.com.sa/gym
+تاريخ الانتهاء: 15/06/27",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"✈️ فحص تسجيل رحلة SA 123 من السعودية إلى دبي.
+✅ فتح باب تسجيل الدخول من الآن حتى 24/12/26 12:00.
+رقم الحجز: AB12CD34
+تقدر تسجّل عبر موقع السعودية: https://www.saudia.com/checkin
+🛫 رحلة سعيدة!",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"شراء انترنت / بـ 86 SAR / مدى *1234 / 25/10/26 14:45
+رصيدك الجديد: 214 SAR
+شكراً لاستخدامكم STC.",0,mixed,rs_appointment|ar,cerebras:gpt-oss-120b
+"Debit Local transfer / 30SR / Fees 0.58SR
+To: *5678
+Date: 26/12/26 09:30
+Balance: 1,235.42 SR",0,en,rs_appointment|ar,cerebras:gpt-oss-120b
+"⚠️ مخطط غرامة مرور:
+المخالفة: تجاوز السرعة 20 كلم/س
+المبلغ: 800 ريال
+أخر موعد السداد: 10/01/27
+لو ما تدفع قبل التاريخ قد يتم حجز حسابك.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"رمز التحقق: 842931
+لا تشاركه مع أحد.
+مدة الصلاحية 5 دقائق.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"📢 إشعار غياب طالب:
+اسم الطالب: علي
+التاريخ: 13/12/26
+سبب الغياب: مرض
+الرجاء تقديم تقرير طبي خلال 3 أيام.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"📦 وصفة صيدلية جاهزة للالتقاط.
+اسم المريض: فاطمة
+الصيدلية: الصيدلية المركزية - جدة
+يمكنك استلامها من 14/12/26 09:00 ص.",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"فاتورة كهرباء شهر ديسمبر:
+المبلغ المستحق: 420 ريال
+رقم الفاتورة: 202312-00123
+تاريخ الاستحقاق: 20/12/26
+دفع عبر https://www.saudiarabiagov.sa/electric",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🔔 تذكير دفع فاتورة المياه.
+المبلغ: 180 ريال
+الفاتورة رقم: WTR-202312-045
+تاريخ السداد الأخير: 18/12/26
+موقع الدفع: https://www.moi.gov.sa/water",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🛡️ تجديد تأمين مركبتك:
+المؤمن: أليانز السعودية
+القيمة: 1,200 ريال
+تاريخ الانتهاء الحالي: 01/01/27
+لتجديد عبر الموقع: https://www.allianz.com.sa/renew",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"📄 تجديد تأشيرة إقامة:
+الرقم: 987654321
+المبلغ المطلوب: 1,500 ريال
+الموعد النهائي: 05/01/27
+رابط التجديد: https://www.moi.gov.sa/visa",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🛒 طلبك من موقع نون متجه للشحن:
+رقم الطلب: N123456789
+المبلغ: 275 ريال
+من المتوقع الوصل: 28/12/26
+تتبع الشحنة: https://www.noon.com/track",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"✅ تم إصدار التأشيرة الإلكترونية.
+رقم التأشيرة: V-202312-7890
+صلاحية: 6 أشهر
+يمكنك تحميلها من https://www.saudi.gov.sa/evisa",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🌟 شكراً لتبرعك لجمعية الإحسان.
+المبلغ: 250 ريال
+رقم العملية: TX-202312-789
+التبرع يُستخدم لدعم الأطفال المحتاجين.
+موقع الجمعية: https://www.ehsan.org",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"🚗 حجز موقف سيارات بالمطار:
+المدة: 3 أيام
+المبلغ: 150 ريال
+رقم الحجز: PKG-202312-321
+يمكنك تعديل الحجز عبر https://www.saudiairport.com/parking",0,ar,rs_appointment|ar,cerebras:gpt-oss-120b
+"مستشفى الملك فيصل التخصصي:
+عزيزي المراجع، نود تذكيرك بموعدك يوم 25/11/2024 الساعة 10:00 صباحاً. يرجى الحضور قبل الموعد بـ 15 دقيقة.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Saudia Airlines:
+Your flight SV123 to Jeddah is open for check-in. Manage your booking at https://www.saudia.com using reference: ABC789.",0,en,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"وزارة الداخلية - المرور:
+تم رصد مخالفة مرورية على المركبة التي تنتهي لوحتها بـ 1234. قيمة المخالفة 150 ريال. يرجى السداد عبر تطبيق أبشر الرسمي.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"جامعة الملك سعود:
+تذكير: موعد اختبار مادة الحاسب الآلي يوم الثلاثاء 20/11/2024 الساعة 08:30 صباحاً في القاعة رقم 402.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"تنبيه بنكي:
+تم خصم مبلغ 450 ريال من بطاقتك المنتهية بـ *5678 بتاريخ 22/10/2024 الساعة 14:20. عملية شراء من متجر إلكتروني.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Flynas Alert:
+Your booking XY999 is confirmed. Check-in starts 24 hours before departure at https://www.flynas.com. Have a safe flight!",0,en,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"مختبرات البرج الطبية:
+نتائج فحوصاتك المخبرية أصبحت جاهزة الآن. يمكنك الاطلاع عليها عبر تطبيقنا الرسمي باستخدام رقم المرجع: LAB-998877.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"صالة وقت اللياقة:
+عزيزي المشترك، انتهت فترة عضويتك الحالية. جدد اشتراكك الآن عبر الموقع الرسمي https://www.fitness-time.com لتجنب توقف الخدمة.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"صيانة سيارتك:
+عميلنا العزيز، حان موعد صيانة الـ 40,000 كم لسيارتك. احجز موعدك الآن عبر تطبيق الوكيل الرسمي. تكلفة الخدمة التقديرية 850 ريال.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"نظام أبشر:
+تم إيداع مبلغ مسترد في حسابك البنكي المرتبط بالهوية الوطنية. يرجى مراجعة كشف حسابك للتأكد من وصول المبلغ.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"رمز التحقق (OTP):
+رمز التحقق الخاص بك لعملية الدفع هو 4492. لا تشارك هذا الرمز مع أي شخص، موظفو البنك لن يطلبوه منك أبداً.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"تنبيه الغياب:
+عزيزي ولي أمر الطالب (محمد)، نود إبلاغك بتسجيل غياب الطالب يوم الأحد 18/11/2024. يرجى مراجعة منصة مدرستي لمزيد من التفاصيل.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"مركز الرعاية الأولية:
+تم تأكيد موعد تطعيم الطفل (سارة) ليوم 05/12/2024 الساعة 09:00 صباحاً. يرجى إحضار بطاقة العائلة.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"الخطوط السعودية:
+تنبيه: تم تغيير بوابة المغادرة لرحلتك رقم SV550 إلى البوابة C12. يرجى التوجه للمطار في الوقت المحدد.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"إشعار بنكي:
+عزيزي العميل، تم إيداع راتبك الشهري في حسابك الذي ينتهي بـ *9900. شكراً لثقتكم بالبنك.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"مكتب العمل:
+تذكير: تنتهي صلاحية رخصة العمل الخاصة بك خلال 15 يوماً. يرجى تجديدها عبر بوابة الخدمات الإلكترونية الرسمية لوزارة الموارد البشرية.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"تطبيق الراجحي:
+عملية تحويل دولي بمبلغ 1200 ريال تمت بنجاح من حسابك *4432 إلى المستفيد 0500000000 بتاريخ 19/10/2024.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"إدارة الجامعة:
+تم رصد غياب الطالب في مادة الرياضيات. مجموع أيام الغياب لهذا الفصل هو 3 أيام. يرجى مراجعة لوائح الحضور.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"تأكيد موعد طبي:
+عزيزي المريض، موعدك في عيادة الأسنان يوم الخميس 24/11/2024 الساعة 02:00 مساءً. رقم المرجع: 77123.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"مركز صيانة تويوتا:
+تم الانتهاء من صيانة مركبتك. يمكنك استلامها اليوم قبل الساعة 06:00 مساءً. المبلغ المستحق: 320 ريال.",0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+"Al-Med Clinic: Your appointment with Dr. Ahmed is scheduled for 12 Oct 2026 at 10:30 AM.
+Ref: CLN-20261012. Please arrive 10 minutes early.
+0500000000",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Makkah Lab: Your blood test results are now available in the Health App. Log in to view.
+Lab ID: LAB-4790***.
+0500000000",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"King Saud University: Final exam schedule for CS101 has been posted. Check portal for dates.
+Ref: EXAM-2026-FALL.
+0500000000",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Al-Futtaim Auto Service: Your vehicle (Plate 1234) is due for its 10,000 km service on 20 Oct 2026.
+Book at https://www.afautofix.com or call 0500000001.",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Gold's Gym Riyadh: Membership renewal of SAR 250 is due on 15 Oct 2026.
+Renew online at https://www.goldsgym.com/sa.
+Ref: GYM-2026-15.
+0500000002",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Saudia: Online check‑in open for booking reference PK123456.
+Check‑in closes 24 hrs before departure.
+https://www.saudia.com/checkin.
+0500000003",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"King Fahd Hospital: Reminder – Outpatient appointment on 18 Oct 2026 at 09:00 with Dr. Lina.
+Appointment ID: *5678.
+0500000004",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Al Rajhi Bank: Debit purchase at Mall Riyadh SAR 86.
+Card ****1234. Balance 5,432 SAR.
+05-10-26 14:45.
+0500000005",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Your verification code is 482931.
+Do NOT share this code with anyone. Valid for 5 minutes.
+0500000006",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Riyadh International School 📚: Parent‑teacher meeting on 22 Oct 2026, 14:00‑16:00 in Hall A.
+Please confirm attendance.
+Ref: PTM-20261022.
+0500000007",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"STC: Data bundle 30 GB for SAR 99 🌐.
+Activate by sending 7175 to 900.
+Offer valid till 31 Oct 2026.
+0500000008",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Traffic Authority: Unpaid fine SAR 520 for speeding (Ticket 4790***).
+Pay before 30 Oct 2026 to avoid collection.
+https://www.moi.gov.sa/en/traffic.
+0500000009",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Bupa Saudi: Health insurance policy #IB2026-001 expires on 25 Oct 2026.
+Renewal premium SAR 1,200. Pay via the MyBupa app.
+0500000010",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"KAUST: Congratulations! You have been awarded the 2026 Research Fellowship.
+Acceptance deadline 05 Nov 2026.
+Details in your portal.
+Ref: SCH-2026-RA.
+0500000011",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Hertz Saudi: Rental contract #HRZ-20261015 due for return on 19 Oct 2026.
+Extend online at https://www.hertz.com/sa.
+0500000012",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Flynas: Your flight NS123 from DMM to JED is delayed by 45 minutes.
+New departure: 14:30.
+Check updates at https://www.flynas.com.
+Ref: NS123-20261014.
+0500000013",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Riyadh City Lab: Please fast for 12 hours before your glucose test on 21 Oct 2026 at 08:00.
+Appointment ID: *9012.
+0500000014",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Fitness First: Yoga class on 23 Oct 2026 at 07:00 is cancelled due to maintenance.
+We apologize for inconvenience.
+Ref: YG-20261023.
+0500000015",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"UofC Library: Book 'Data Science Essentials' is overdue since 10 Oct 2026.
+Fine SAR 15 per day. Return ASAP to avoid further charges.
+Ref: LIB-20261010.
+0500000016",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Absher: Your passport renewal application (Ref: PR2026-007) is ready for collection.
+Collect at the nearest passport office before 31 Oct 2026.
+0500000017",0,en,rs_appointment|en,cerebras:gpt-oss-120b
+"Dear Sara,
+Mathematics exam scheduled for 2025-12-10 at 9:00 AM in Hall B.
+Please bring your student ID and a calculator.
+Exam fee: 50 SAR. Any questions? Email exams@school.sa.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"⚠️ Notice for Ali,
+An unrecorded absence has been recorded in CS101.
+Please submit your justification by 2025-12-07 to avoid academic penalty.
+Upload documentation at https://www.university.sa/absence.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Dear Ahmed,
+Saudia check-in is now open for your flight.
+Booking reference: A1B2C3.
+Check in at https://www.saudia.com/checkin by 2025-12-08.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"✈️ Flynas check-in alert,
+Your flight check-in is open with booking reference X9Y8Z7.
+Visit https://www.flynas.com/checkin to complete check-in.
+Deadline: 2025-12-07.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"📱 Special STC offer:
+- 10GB data for 86 ريال per month
+- Unlimited calls to STC numbers
+- Activation: Send 7175 to 900
+Details: https://www.stc.com.sa/offers
+Offer valid until 2025-12-31.",0,mixed,rs_appointment|en,cohere:command-a-plus-05-2026
+"Debit transaction alert:
+Purchase: 150 SAR at Amazon
+Card ending: 4567
+Balance: 2,500 SAR
+If not authorized, call 800 123 456.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"🔐 Your OTP for app login is 845732.
+Do not share this code with anyone.
+Code expires in 5 minutes.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Traffic Fine Notice
+Fine amount: 300 SAR for violation on 2025-11-20.
+Payment deadline: 2025-12-01. Failure to pay may result in fund seizure.
+Pay at https://www.moi.gov.sa/fines.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"💊 Prescription refill reminder,
+Your Metformin prescription is ready for refill at Al-Riyad Pharmacy.
+Cost: 45 SAR.
+Bring your ID and prescription number 4790***.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Dear Sara,
+Your health insurance renewal is due on 2025-12-20.
+Premium: 1,200 SAR.
+Renew via the Bupa app at https://www.bupa.sa.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"⚡ Electricity bill reminder,
+November bill: 180 SAR.
+Due by 2025-12-05.
+Pay online at https://www.sec.gov.sa/pay.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Dear Ali,
+You are enrolled in the Digital Marketing course starting 2025-12-10.
+Access course materials at https://www.udacity.sa/course.
+Login with your student ID.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"📅 Event reminder,
+Saudi Tech Expo will be held on 2025-12-12 at Riyadh Convention Center.
+Register at https://www.techxpo.sa/register.
+Early bird discount: 200 SAR off.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+"Salary deposit notification,
+Amount: 12,500 SAR has been deposited into your account ending *1234.
+Transaction reference: 4790***.
+For queries, call the bank helpline at 800 123 456.",0,en,rs_appointment|en,cohere:command-a-plus-05-2026
+هلا محمد، نذكرك بموعدك في عيادة الاسنان بكره الساعه ٤ العصر. يرجى الحضور قبل الموعد بـ ١٥ دقيقه. مستشفى دله,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه من مرور الرياض: عليه مخالفات مروريه بقيمة ١٥٠٠ ريال. سدادها خلال ١٥ يوم ضروري لتجنب الحجز على الحسابات البنكية. سدد عبر تطبيق ابشر الرسمي https://www.absher.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+مساء الخير، نتائج تحاليلك جاهزه وتقدر تشوفها الحين من خلال تطبيق صحتي. لا تتردد بالتواصل لو عندك اي استفسار 🏥,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير: اشتراكك في نادي وقت اللياقة بينتهي بعد يومين. جدد الحين عن طريق تطبيقنا الرسمي او بزيارة الفرع عشان لا يروح عليك العرض 🏋️‍♂️,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم قبول طلبك لخدمة الياف بصريه من stc. الفني بيوصلك يوم الثلاثاء بين ٩ و ١٢ ظهر. للمتابعه ادخل الرابط https://www.stc.com.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+مرحبا نورة، جدل الاختبارات النهائي نزل في البوابة الالكترونيه للجامعة. تأكدي من مراجعة الجدول في موقع https://www.ksu.edu.sa بالتوفيق,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير من طيران ناس: رحلتك XY123 الى دبي بعد ٢٤ ساعه. تقدر تسوي تشيك ان الحين من موقعنا الرسمي https://www.flynas.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+صيانة سيارتك تويوتا (رقم اللوحة ٤٤٥٥) مستحقه الحين. احجز موعدك للصيانه الدوريه عبر الرابط https://www.toyota.com.sa او اتصل على ٩٢٠٠٠٠٠٠٠,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم اصدار فاتورة الكهرباء لشهر اكتوبر. المبلغ المطلوب ١٨٤ ريال. رقم الحساب ٨٨٧٧٦٦٥٥٤٤. سدد عبر تطبيق البنك او تطبيق الكهرباء الرسمي,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تنفيذ عملية شراء عبر الانترنت بـ ٤٥٠ ريال / بطاقة مدى *٥٥٤٤ / في ٢٠٢٤/١٠/٢٥. اذا لم تقم بهذه العملية اتصل ببنكك فوراً,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+يا هلا، نعتذر عن ابلاغك بوجود غياب في مادة الرياضيات لولدك احمد. يرجى مراجعة نظام نور لمتابعة الحضور والغياب https://noor.moe.gov.sa 🏫,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه بنكي: رمز التحقق OTP الخاص بك هو ٩٨٢٣. لا تشارك هذا الرمز مع اي شخص حتى موظف البنك. الرمز صالح لمدة ٥ دقائق,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+الخطوط السعودية: تم فتح بوردينج رحلتك SV١٠٥ المتجهه للرياض. يرجى التوجه للبوابة قبل الاقلاع بساعه. تابع تفاصيل رحلتك https://www.saudia.com ✈️,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، رصيدك الحالي في المحفظة هو ٥٠ ريال. تنتهي صلاحية النقاط في ٣٠ نوفمبر. استبدلها الحين من خلال موقعنا https://www.nura.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تذكير بخصوص موعد المستشفى: دكتور خالد بانتظارك يوم الاربعاء الساعه ١٠ صباحا. الرجاء احضار الهوية الوطنية معك,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تم ايقاف بطاقتك الائتمانية *١٢٣٤ مؤقتاً للاشتباه في عملية غير مصرح بها. للتحقق من هويتك يرجى زيارة اقرب فرع للبنك او الاتصال بالرقم الموحد,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+يا هلا، سيارتك جاهزه للاستلام بعد تغيير الزيت والفلاتر. التكلفة الاجمالية ٣٥٠ ريال. نتمنى لك قيادة امنه 🚗,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنبيه: تم رصد محاولة دخول لحسابك من جهاز جديد. اذا لم تكن انت، يرجى تغيير كلمة المرور فوراً من موقعنا الرسمي https://www.riyadbank.com,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+تنويه من جامعة الامام: تم رفع درجات اعمال السنه لجميع المقررات. يمكنك الاطلاع عليها عبر الرابط الرسمي https://imamu.edu.sa,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite
+عزيزي العميل، تم تحويل مبلغ ٥٠٠ ريال الى حسابك *٩٩٨٨ في ٢٠٢٤/١٠/٢٥. الرصيد المتاح ٨٧٠٠ ريال. شكراً لاختياركم مصرف الراجحي,0,ar,rs_appointment|ar,gemini:gemini-3.1-flash-lite

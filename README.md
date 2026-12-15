@@ -11,6 +11,10 @@ warning signs, explains each one in plain Arabic, and says what to do now.
 
 ![«فَطِن» in light and dark mode: home screen and a scam result with highlighted warning signs](docs/screens.png)
 
+**Try it:** [web demo](https://alzh0.github.io/fatin/) (paste a message; it is checked in your browser, nothing is sent)
+· [Android app (APK)](https://github.com/alzh0/fatin/releases/latest/download/fatin.apk).
+The web demo uses the rules and the word model; the Android app adds the on-device AI model and automatic alerts.
+
 ## What it does
 
 | Feature | Where |
@@ -118,6 +122,34 @@ trusted, even when it spells an official address. Empty, invisible-only and 20,0
 arrives by SMS from a personal phone number is flagged (in Saudi Arabia they send from registered names), and so is
 an unknown number in SMS or WhatsApp asking for money, a code or account details. A sender name can be faked, so
 the sender can only raise the risk, never lower it.
+
+### Final model (v3, "round 2" of the overnight training)
+
+Trained on ~1,400 more AI-written Saudi/Gulf messages (graded by a second AI judge and spot-checked by a person)
+and the team's own anonymized real messages (training split only). Compared with v2, on the same frozen sets
+(word + AI model + rules, as on the phone):
+
+| Test set | v2 | **v3 (shipped)** |
+|---|---|---|
+| Team's real messages, held out (62 safe, 2 scams) | 8/62 false alarms, 1/2 caught | **4/62 false alarms, 2/2 caught** |
+| Held-out test (1,118) | 425/431 caught, 17/687 false alarms | **425/431 caught, 9/687 false alarms** |
+| Saudi Arabic part of it (646) | 289/289 caught, 14/357 false alarms | 288/289 caught, **2/357 false alarms** |
+| SMS Phishing Dataset, unseen part (854) | **378/390 caught, 6/464 false alarms** | 375/390 caught, 15/464 false alarms |
+| Golden set (119) | 97% | 97% |
+| Red-team tricks (worst → best) | 97.5–100% | 97.5–100% |
+
+| Version | Golden (119) | Real msgs: false alarms · caught | Arabic | English | Mixed | Adversarial | Out of scope | Red-team worst |
+|---|---|---|---|---|---|---|---|---|
+| v0 rules only | 93% | 2/62 · 1/2 | 95% | 91% | 92% | 88% | 100% | 90% |
+| v1 word model | 94% | 5/62 · 2/2 | 93% | 94% | 100% | 88% | 93% | 100% |
+| v2 word + AI | 97% | 8/62 · 1/2 | 96% | 100% | 100% | 94% | 100% | 98% |
+| v3 round 2 | 97% | 4/62 · 2/2 | 96% | 100% | 100% | 94% | 100% | 98% |
+
+Honesty notes: v3 is a trade-off, not a win everywhere. It halves false alarms on our own and Saudi messages but
+misses 3 more of the English smishing set and raises its false alarms; the team chose it because the app is for
+Saudi users. The golden set and the real held-out messages have now been scored more than once (each version
+once), so their numbers are slightly optimistic. Models were picked by validation accuracy only. A privacy scan
+found no word in the model that comes only from the team's private messages.
 
 **Run log** ([results/RUNS.md](results/RUNS.md)): every training and test run (date, commit, model, data, settings,
 test set, scores) is added to one table automatically.

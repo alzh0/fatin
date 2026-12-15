@@ -180,6 +180,11 @@ public final class FatinApp {
         // Urgency on its own ("hurry, come quickly") is normal between friends, so it isn't evidence.
         if (!force && "suspicious".equals(r.verdict) && !hasEvidence(r)) r.verdict = "safe";
         FatinStats.record(ctx, source, r.verdict, r.score, text, true);
+        // Diagnostic: app (no sender name), verdict, score, first rule and the first 20 characters only.
+        String app = source == null ? "?" : source.replaceAll("\\s*\\(.*\\)\\s*", "");
+        String head = text.length() > 20 ? text.substring(0, 20) : text;
+        android.util.Log.d("Fatin", "bg check " + app + ": " + r.verdict + " " + r.score
+                + (r.hits != null && !r.hits.isEmpty() ? " rule=" + r.hits.get(0).ruleId : "") + " text20=" + head);
         if (!"safe".equals(r.verdict)) postAlert(ctx, source, text, r);
         else if (engine(ctx).hasUncheckedLink(text)) postLinkNotice(ctx, source, text);
     }

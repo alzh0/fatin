@@ -1,5 +1,5 @@
 /* فَطِن service worker: caches the whole app so it works fully offline. */
-const CACHE = "fatin-v3";
+const CACHE = "fatin-v4";
 const ASSETS = [
   "./", "index.html", "style.css", "manifest.webmanifest",
   "js/rules.js", "js/classifier.js", "js/scorer.js", "js/app.js", "js/theme.js",

@@ -1,10 +1,10 @@
 {
-  "w_classifier": 0.5,
+  "w_classifier": 1.0,
   "critical_floor": 70,
   "official_cap": 30,
   "suspicious_at": 35,
   "scam_at": 65,
-  "veto_below": 0.1,
+  "veto_below": 0.0,
   "vetoable": [
     "otp_share_request",
     "credential_request",
