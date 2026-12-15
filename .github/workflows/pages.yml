@@ -22,11 +22,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Leave out files the demo does not need
-        run: rm -f app/static/model/fatin_model_base.json
+      - name: Build the site (landing page at the root, full app at /try/)
+        run: |
+          mkdir _site
+          cp -r web/. _site/
+          cp -r app/static _site/try
+          rm -f _site/try/model/fatin_model_base.json
+          touch _site/.nojekyll
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: app/static
+          path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
