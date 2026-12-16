@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="bg">#0A1F17</color>
-    <color name="bar">#10291F</color>
-    <color name="accent">#5FD0A3</color>
-    <color name="scam">#F0827A</color>
+    <color name="bg">#141716</color>
+    <color name="bar">#141716</color>
+    <color name="accent">#7FE0B8</color>
+    <color name="scam">#FF8A80</color>
 </resources>

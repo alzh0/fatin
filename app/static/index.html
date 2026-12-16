@@ -6,7 +6,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>فَطِن – كاشف رسائل الاحتيال</title>
   <meta name="description" content="Offline scam and phishing message checker for Arabic and English. Runs 100% on your device.">
-  <meta name="theme-color" content="#ffffff">
+  <meta property="og:title" content="فَطِن – Fatin, the offline scam message checker">
+  <meta property="og:description" content="Paste an SMS, WhatsApp or email message and see in seconds if it is a scam. Nothing leaves your device.">
+  <meta property="og:image" content="https://fatin.alialzhrani.com/og.png">
+  <meta property="og:url" content="https://fatin.alialzhrani.com/try/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#E8EDEA">
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="icons/icon-192.png">
@@ -14,164 +19,224 @@
   <script src="js/theme.js"></script>
 </head>
 <body>
+  <!-- One icon set (24px grid, 1.75 stroke), used with <use href="#i-…">. -->
+  <svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3z"/></symbol>
+    <symbol id="i-shield-check" viewBox="0 0 24 24"><path d="M12 3 4.5 6v5.5c0 4.6 3.2 8.4 7.5 9.5 4.3-1.1 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m8.8 12.2 2.2 2.2 4.4-4.6"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+    <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="8" y="3" width="8" height="4" rx="1"/><path d="M16 5h2a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h2"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 4.1 2.6 17.5a2 2 0 0 0 1.7 3h15.4a2 2 0 0 0 1.7-3L13.7 4.1a2 2 0 0 0-3.4 0z"/><path d="M12 9.5v4M12 17h.01"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><path d="M8.1 3h7.8L21 8.1v7.8L15.9 21H8.1L3 15.9V8.1z"/><path d="m9.5 9.5 5 5M14.5 9.5l-5 5"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10h18M5.5 10v7.5M10 10v7.5M14 10v7.5M18.5 10v7.5M3 20h18M12 3.5 20.5 8h-17z"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="7.5" cy="15.5" r="3.5"/><path d="m10 13 8.5-8.5M15.5 7.5 18 10M18.5 4.5 20.5 6.5"/></symbol>
+    <symbol id="i-package" viewBox="0 0 24 24"><path d="M20.5 7.5 12 3 3.5 7.5v9L12 21l8.5-4.5z"/><path d="M3.5 7.5 12 12l8.5-4.5M12 12v9"/></symbol>
+    <symbol id="i-id" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.5 1.7-2.3 3-2.3s2.4.8 3 2.3M14.5 10h4M14.5 14h3"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v8h14v-8M12 8v12M12 8S10.6 4 8.5 4a2 2 0 0 0 0 4M12 8s1.4-4 3.5-4a2 2 0 0 1 0 4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M20.5 12a8.5 8.5 0 0 1-12.3 7.6L3.5 21l1.4-4.6A8.5 8.5 0 1 1 20.5 12z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5.5A1.5 1.5 0 0 1 10.5 4h3A1.5 1.5 0 0 1 15 5.5V7M3 13h18"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M2.5 12h2M19.5 12h2M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6.5 2.5 8 2.5 8h-17S6 15.5 6 9"/><path d="M10.3 20.5a2 2 0 0 0 3.4 0"/></symbol>
+    <symbol id="i-rules" viewBox="0 0 24 24"><path d="M11 6h9M11 12h9M11 18h9M3.5 6l1.5 1.5L7.5 5M3.5 12l1.5 1.5L7.5 11M3.5 18l1.5 1.5L7.5 17"/></symbol>
+    <symbol id="i-text" viewBox="0 0 24 24"><path d="M4 6h16M4 12h11M4 18h7"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3.5V7M14 3.5V7M10 17v3.5M14 17v3.5M3.5 10H7M3.5 14H7M17 10h3.5M17 14h3.5"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="M3.8 17.5a9 9 0 1 1 16.4 0"/><path d="m12 14 4-4.5"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 4v11M7.5 10.5 12 15l4.5-4.5M4.5 19.5h15"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+  </svg>
+
   <!-- All visible strings come from the I18N table in js/app.js (Arabic by default, English toggle). -->
   <header class="top">
-    <div class="top-inner">
-      <div class="brand">
-        <div>
-          <h1 lang="ar">فَطِن</h1>
-          <p class="tagline" data-i18n="tagline">كاشف رسائل الاحتيال</p>
-        </div>
+    <div class="brand">
+      <img class="logo" src="icons/icon.svg" alt="" width="40" height="40">
+      <div>
+        <h1 lang="ar">فَطِن</h1>
+        <p class="tagline" data-i18n="tagline">كاشف رسائل الاحتيال</p>
       </div>
-      <div class="top-right">
-        <span class="badge" id="offlineBadge" data-i18n-title="badgeTitle" title="">
-          <svg viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
-          <span data-i18n="badge">على جهازك · خاص</span>
-        </span>
-        <button id="themeBtn" class="ghost theme-btn" type="button" data-i18n-title="themeTitle" title="">
-          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        </button>
-        <button id="langBtn" class="ghost lang-btn" type="button">EN</button>
-      </div>
+    </div>
+    <div class="top-right">
+      <button id="themeBtn" class="round-btn" type="button" data-i18n-title="themeTitle" title="">
+        <svg class="ic icon-moon" aria-hidden="true"><use href="#i-moon"/></svg>
+        <svg class="ic icon-sun" aria-hidden="true"><use href="#i-sun"/></svg>
+      </button>
+      <button id="langBtn" class="round-btn lang-btn" type="button">EN</button>
     </div>
   </header>
 
-  <div class="web-banner" id="webBanner">
-    <p><strong>Try فَطِن:</strong> paste a message below. It is checked in your browser; nothing is sent anywhere.
-      <span lang="ar" dir="rtl"> · جرّب فَطِن: الصق رسالة بالأسفل، والفحص يتم في متصفحك فقط.</span></p>
-    <p class="small">This web demo uses the rules and the word model. The Android app adds the on-device AI model and automatic alerts.
-      <a href="https://github.com/alzh0/fatin/releases/download/v1.0-final/fatin.apk">Download the Android app (APK)</a> · <a href="../">About فَطِن</a></p>
-  </div>
-
   <main>
-    <section class="card protect hidden" id="protectCard">
-      <div class="protect-head">
-        <h2 class="card-title" data-i18n="pTitle">الحماية التلقائية</h2>
-        <span class="status-chip"><span class="dot" id="protectDot"></span><span id="protectChip"></span></span>
+    <!-- View: check -->
+    <section class="view" data-view="check">
+      <div class="hero">
+        <svg class="hero-mark" aria-hidden="true"><use href="#i-shield-check"/></svg>
+        <p class="eyebrow"><svg class="ic" aria-hidden="true"><use href="#i-lock"/></svg><span data-i18n="heroEyebrow">يعمل على جهازك فقط</span></p>
+        <h2 data-i18n="heroTitle">افحص الرسالة قبل أن تضغط على أي رابط</h2>
+        <p class="hero-body" data-i18n="heroBody">الصق رسالة SMS أو واتساب أو بريد، ويخبرك «فَطِن» خلال ثوانٍ هل هي آمنة أو مشبوهة أو احتيال.</p>
+        <button id="pasteBtn" class="gold" type="button">
+          <svg class="ic" aria-hidden="true"><use href="#i-clipboard"/></svg>
+          <span data-i18n="paste">الصق وافحص</span>
+        </button>
       </div>
-      <p id="protectStatus" class="protect-status"></p>
-      <p class="hint" data-i18n="pBody"></p>
-      <div class="actions">
-        <button id="protectBtn" class="primary" type="button" data-i18n="pEnable">فعّل الحماية</button>
-      </div>
-      <div class="sub hidden" id="keepAlive">
-        <p class="sub-title" data-i18n="kaTitle">لتصلك التنبيهات دائماً</p>
-        <p class="hint" data-i18n="kaBody"></p>
-        <ol class="steps">
-          <li class="step" id="kaStep1">
-            <span class="step-mark" aria-hidden="true"></span>
-            <span class="step-text"><b data-i18n="ka1">اسمح لفَطِن بالعمل في الخلفية</b><span class="step-state" id="kaState1"></span></span>
-            <button id="kaBtn1" class="primary" type="button" data-i18n="kaAllow">سماح</button>
-          </li>
-          <li class="step hidden" id="kaStep2">
-            <span class="step-mark" aria-hidden="true"></span>
-            <span class="step-text"><b data-i18n="ka2">تأكد أن فَطِن ليس في «التطبيقات النائمة»</b><span class="step-state" id="kaState2" data-i18n="ka2Hint"></span></span>
-            <button id="kaBtn2" class="ghost" type="button" data-i18n="kaOpen">فتح</button>
-          </li>
-        </ol>
-      </div>
-      <div class="sub">
-        <p class="sub-title" data-i18n="pTest">جرّب تنبيهاً تجريبياً</p>
-        <div class="segmented">
-          <button type="button" data-sim="sms" data-i18n="simSms">SMS</button>
-          <button type="button" data-sim="wa" data-i18n="simWa">واتساب</button>
-          <button type="button" data-sim="mail" data-i18n="simMail">بريد</button>
+
+      <div class="card clip hidden" id="clipCard">
+        <span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-link"/></svg></span>
+        <div class="clip-text">
+          <p class="sub-title" data-i18n="clipTitle">نسخت رابطاً</p>
+          <p class="hint clip-link" id="clipLink" dir="ltr"></p>
         </div>
-        <p class="sent-note hidden" id="simSent" data-i18n="pTestSent"></p>
+        <button id="clipBtn" class="primary" type="button" data-i18n="clipBtn">افحصه</button>
       </div>
-    </section>
 
-    <section class="card clip hidden" id="clipCard">
-      <div class="clip-text">
-        <p class="sub-title" data-i18n="clipTitle">نسخت رابطاً</p>
-        <p class="hint clip-link" id="clipLink" dir="ltr"></p>
+      <div class="card input-card">
+        <label for="msg" class="sr-only" data-i18n="inputLabel">نص الرسالة</label>
+        <textarea id="msg" maxlength="5000" dir="auto" rows="5" data-i18n-placeholder="placeholder"></textarea>
+        <div class="actions">
+          <button id="checkBtn" class="primary" disabled data-i18n="check">افحص الرسالة</button>
+          <button id="clearBtn" class="ghost" type="button" data-i18n="clear">مسح</button>
+        </div>
       </div>
-      <button id="clipBtn" class="primary" type="button" data-i18n="clipBtn">افحصه</button>
-    </section>
 
-    <section class="card input-card">
-      <label for="msg" class="label" data-i18n="inputLabel">الصق الرسالة (SMS أو واتساب أو بريد). عربي أو إنجليزي.</label>
-      <textarea id="msg" maxlength="5000" dir="auto" rows="6" data-i18n-placeholder="placeholder"></textarea>
-      <div class="actions">
-        <button id="checkBtn" class="primary" disabled data-i18n="check">افحص الرسالة</button>
-        <button id="pasteBtn" class="ghost" type="button" data-i18n="paste">لصق</button>
-        <button id="clearBtn" class="ghost" type="button" data-i18n="clear">مسح</button>
-      </div>
-      <details class="demos">
-        <summary data-i18n="demos">جرّب رسالة تجريبية</summary>
+      <section id="result" class="card result hidden" aria-live="polite">
+        <div class="result-head">
+          <span class="badge" id="verdictPill"></span>
+          <div class="score-row">
+            <p class="score" dir="ltr"><b id="scoreNum">0</b><small>/100</small></p>
+            <p class="score-label" data-i18n="riskLabel">درجة الخطر</p>
+          </div>
+          <div class="risk" id="riskBar" role="presentation"><span class="risk-cover" id="riskCover"></span></div>
+          <p id="summary" class="summary"></p>
+        </div>
+        <div class="result-body">
+          <h3 class="section-title" data-i18n="hTips">ماذا تفعل الآن؟</h3>
+          <ul id="tips" class="tips"></ul>
+
+          <h3 class="section-title" data-i18n="hMessage">الرسالة</h3>
+          <div id="highlighted" class="highlighted" dir="auto"></div>
+          <p class="hint tap-hint" id="tapHint" data-i18n="hint">اضغط على أي جزء مظلل لتعرف السبب.</p>
+          <div id="spanReason" class="span-reason hidden"></div>
+
+          <div id="warningsBlock">
+            <h3 class="section-title" data-i18n="hWhy">لماذا؟</h3>
+            <div id="warnings" class="rows"></div>
+          </div>
+          <details id="reassureBlock" class="fold hidden">
+            <summary><span data-i18n="hReassure">علامات مطمئنة</span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div id="reassure" class="rows"></div>
+          </details>
+
+          <details class="tech fold">
+            <summary><span data-i18n="hTech">كيف قرر «فَطِن»؟</span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+            <div id="techBody"></div>
+          </details>
+        </div>
+      </section>
+
+      <details class="card demos">
+        <summary>
+          <span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-chat"/></svg></span>
+          <span class="demos-text"><b data-i18n="demos">رسائل تجريبية</b><small data-i18n="demosSub">عشرة أمثلة حقيقية الشكل للتجربة</small></span>
+          <svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+        </summary>
         <div id="demoList" class="demo-list"></div>
       </details>
+      <div class="web-banner" id="webBanner">
+        <p data-i18n="webBanner">هذه نسخة الويب. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي والتنبيهات التلقائية.</p>
+        <p class="links">
+          <a href="https://github.com/alzh0/fatin/releases/download/v1.0-final/fatin.apk"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="webApk">تحميل التطبيق (APK)</span></a>
+          <a href="../" data-i18n="webAbout">عن فَطِن</a>
+        </p>
+      </div>
     </section>
 
-    <section id="result" class="card result hidden" aria-live="polite">
-      <div class="result-head">
-        <div class="gauge" id="gauge" dir="ltr">
-          <svg viewBox="0 0 120 120" aria-hidden="true">
-            <circle cx="60" cy="60" r="52" class="gauge-bg"/>
-            <circle cx="60" cy="60" r="52" class="gauge-fg" id="gaugeArc"/>
-          </svg>
-          <div class="gauge-num"><span id="scoreNum">0</span><small>/100</small></div>
+    <!-- View: automatic protection (Android app only) -->
+    <section class="view hidden" data-view="protect">
+      <div class="card protect hidden" id="protectCard">
+        <div class="protect-head">
+          <span class="chip chip-lg" aria-hidden="true"><svg class="ic"><use href="#i-shield"/></svg></span>
+          <div class="protect-title">
+            <h2 class="card-title" data-i18n="pTitle">الحماية التلقائية</h2>
+            <span class="status"><span class="dot"></span><span id="protectChip"></span></span>
+          </div>
         </div>
-        <div class="verdict-text">
-          <span class="pill" id="verdictPill"></span>
-          <p id="summary"></p>
-          <p class="meta" id="timing"></p>
+        <p id="protectStatus" class="protect-status"></p>
+        <p class="hint" data-i18n="pBody"></p>
+        <div class="actions">
+          <button id="protectBtn" class="primary" type="button" data-i18n="pEnable">فعّل الحماية</button>
         </div>
-      </div>
-      <div class="result-body">
-
-      <h2 class="section-title" data-i18n="hMessage">الرسالة</h2>
-      <p class="hint" data-i18n="hint">الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.</p>
-      <div id="highlighted" class="highlighted" dir="auto"></div>
-      <div id="spanReason" class="span-reason hidden"></div>
-
-      <div id="warningsBlock">
-        <h2 class="section-title" data-i18n="hWhy">لماذا؟</h2>
-        <div id="warnings" class="warnings"></div>
-      </div>
-      <div id="reassureBlock" class="hidden">
-        <h2 class="section-title" data-i18n="hReassure">علامات مطمئنة</h2>
-        <div id="reassure" class="warnings"></div>
-      </div>
-
-      <h2 class="section-title" data-i18n="hTips">ماذا تفعل الآن؟</h2>
-      <ul id="tips" class="tips"></ul>
-
-      <details class="tech">
-        <summary data-i18n="hTech">كيف قرر «فَطِن»؟</summary>
-        <div id="techBody"></div>
-      </details>
+        <div class="sub hidden" id="keepAlive">
+          <p class="sub-title" data-i18n="kaTitle">لتصلك التنبيهات دائماً</p>
+          <p class="hint" data-i18n="kaBody"></p>
+          <ol class="steps">
+            <li class="step" id="kaStep1">
+              <span class="step-mark" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="step-text"><b data-i18n="ka1">اسمح لفَطِن بالعمل في الخلفية</b><span class="step-state" id="kaState1"></span></span>
+              <button id="kaBtn1" class="primary small" type="button" data-i18n="kaAllow">سماح</button>
+            </li>
+            <li class="step hidden" id="kaStep2">
+              <span class="step-mark" aria-hidden="true"><svg class="ic"><use href="#i-check"/></svg></span>
+              <span class="step-text"><b data-i18n="ka2">تأكد أن فَطِن ليس في «التطبيقات النائمة»</b><span class="step-state" id="kaState2" data-i18n="ka2Hint"></span></span>
+              <button id="kaBtn2" class="ghost small" type="button" data-i18n="kaOpen">فتح</button>
+            </li>
+          </ol>
+        </div>
+        <details class="sub fold">
+          <summary><span class="sub-title"><svg class="ic inline" aria-hidden="true"><use href="#i-bell"/></svg><span data-i18n="pTest">جرّب تنبيهاً تجريبياً</span></span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <div class="segmented">
+            <button type="button" data-sim="sms" data-i18n="simSms">SMS</button>
+            <button type="button" data-sim="wa" data-i18n="simWa">واتساب</button>
+            <button type="button" data-sim="mail" data-i18n="simMail">بريد</button>
+          </div>
+          <p class="sent-note hidden" id="simSent" data-i18n="pTestSent"></p>
+        </details>
       </div>
     </section>
 
-    <section class="card stats" id="statsCard">
-      <h2 class="card-title" data-i18n="sTitle">حمايتك</h2>
-      <div class="stat-grid">
-        <div class="stat"><b id="stChecked">0</b><span data-i18n="sChecked">رسائل فُحصت</span></div>
-        <div class="stat scam"><b id="stScam">0</b><span data-i18n="sScam">احتيال</span></div>
-        <div class="stat sus"><b id="stSus">0</b><span data-i18n="sSus">مشبوهة</span></div>
+    <!-- View: history -->
+    <section class="view hidden" data-view="history">
+      <div class="card stats" id="statsCard">
+        <h2 class="card-title" data-i18n="sTitle">حمايتك</h2>
+        <div class="stat-grid">
+          <div class="stat"><b id="stChecked">0</b><span data-i18n="sChecked">رسائل فُحصت</span></div>
+          <div class="stat scam"><b id="stScam">0</b><span data-i18n="sScam">احتيال</span></div>
+          <div class="stat sus"><b id="stSus">0</b><span data-i18n="sSus">مشبوهة</span></div>
+        </div>
+        <h3 class="section-title" data-i18n="sLatest">آخر التنبيهات</h3>
+        <ul id="stAlerts" class="alerts"></ul>
+        <div class="stats-foot"><p class="hint" data-i18n="sPrivate"></p><button id="stReset" class="linkish" type="button" data-i18n="sReset">تصفير</button></div>
       </div>
-      <h3 class="section-title" data-i18n="sLatest">آخر التنبيهات</h3>
-      <ul id="stAlerts" class="alerts"></ul>
-      <div class="stats-foot"><p class="hint" data-i18n="sPrivate"></p><button id="stReset" class="linkish" type="button" data-i18n="sReset">تصفير</button></div>
     </section>
 
-    <details class="card about how">
-      <summary><h2 class="card-title" data-i18n="hHow">كيف يعمل؟</h2></summary>
-      <ol>
-        <li data-i18n-html="how1"></li>
-        <li data-i18n-html="how2"></li>
-        <li data-i18n-html="howAi"></li>
-        <li data-i18n-html="how3"></li>
-      </ol>
-    </details>
+    <!-- View: about -->
+    <section class="view hidden" data-view="about">
+      <div class="card how">
+        <h2 class="card-title" data-i18n="hHow">كيف يعمل؟</h2>
+        <ol class="how-list">
+          <li><span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-rules"/></svg></span><p data-i18n-html="how1"></p></li>
+          <li><span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-text"/></svg></span><p data-i18n-html="how2"></p></li>
+          <li><span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-cpu"/></svg></span><p data-i18n-html="howAi"></p></li>
+          <li><span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-gauge"/></svg></span><p data-i18n-html="how3"></p></li>
+        </ol>
+      </div>
+      <footer>
+        <p data-i18n="footer"></p>
+        <details class="fold model-fold">
+          <summary><span data-i18n="hModel">معلومات النموذج</span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p class="small" id="modelInfo" dir="ltr"></p>
+        </details>
+      </footer>
+    </section>
   </main>
 
-  <footer>
-    <p data-i18n="footer"></p>
-    <p class="small" id="modelInfo" dir="ltr"></p>
-  </footer>
+  <nav class="tabbar" aria-label="Fatin">
+    <button type="button" class="tab" data-tab="check" aria-current="page"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><span data-i18n="navCheck">فحص</span></button>
+    <button type="button" class="tab hidden" data-tab="protect" id="protectTab"><svg class="ic" aria-hidden="true"><use href="#i-shield"/></svg><span data-i18n="navProtect">الحماية</span></button>
+    <button type="button" class="tab" data-tab="history"><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><span data-i18n="navHistory">السجل</span></button>
+    <button type="button" class="tab" data-tab="about"><svg class="ic" aria-hidden="true"><use href="#i-info"/></svg><span data-i18n="navAbout">عن فَطِن</span></button>
+  </nav>
 
   <script src="js/rules.js"></script>
   <script src="js/classifier.js"></script>

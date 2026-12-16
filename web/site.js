@@ -1,4 +1,4 @@
-/* فَطِن website: language and theme toggles, and the try-it box (rules + word model, all in the browser). */
+/* فَطِن website: language toggle, the try-it box (rules + word model, all in the browser), reveal on scroll and the dock. */
 (function () {
   "use strict";
   const $ = (id) => document.getElementById(id);
@@ -19,14 +19,8 @@
     html.lang = l; html.dir = l === "ar" ? "rtl" : "ltr";
     document.querySelectorAll("[data-en]").forEach((el) => { el.textContent = el.dataset[l] || el.dataset.en; });
     document.querySelectorAll("[data-ph-en]").forEach((el) => { el.placeholder = l === "ar" ? el.dataset.phAr : el.dataset.phEn; });
-    $("langBtn").textContent = l === "ar" ? "EN" : "عربي";
     try { localStorage.setItem("fatin-site-lang", l); } catch (e) {}
     if (lastText) check(lastText);
-  }
-
-  function setTheme(dark) {
-    document.documentElement.classList.toggle("dark", dark);
-    try { localStorage.setItem("fatin-site-theme", dark ? "dark" : "light"); } catch (e) {}
   }
 
   async function loadJSON(url) { const r = await fetch(url); if (!r.ok) throw new Error(url); return r.json(); }
@@ -79,7 +73,18 @@
     try { saved = localStorage.getItem("fatin-site-lang"); } catch (e) {}
     setLang(saved === "ar" ? "ar" : "en");
     $("langBtn").addEventListener("click", () => setLang(lang === "ar" ? "en" : "ar"));
-    $("themeBtn").addEventListener("click", () => setTheme(!document.documentElement.classList.contains("dark")));
+    // Reveal cards as they scroll in, and mark the dock item for the section in view (as on alialzhrani.com).
+    if ("IntersectionObserver" in window) {
+      const io = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+      }), { threshold: 0.08 });
+      document.querySelectorAll("main .card, .sec > .label, .sec > h2, .sec > .lead-s").forEach((el) => { el.classList.add("reveal"); io.observe(el); });
+      const links = [...document.querySelectorAll(".dock a")];
+      const spy = new IntersectionObserver((es) => es.forEach((e) => {
+        if (e.isIntersecting) links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
+      }), { rootMargin: "-45% 0px -50% 0px" });
+      ["try", "how", "results", "why"].forEach((id) => spy.observe($(id)));
+    }
     document.querySelectorAll("[data-sample]").forEach((b) => b.addEventListener("click", () => {
       $("msg").value = SAMPLES[+b.dataset.sample]; check($("msg").value);
     }));

@@ -14,7 +14,7 @@
     var dark = t ? t === "dark" : systemDark();
     if (dark) root.setAttribute("data-dark", ""); else root.removeAttribute("data-dark");
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", dark ? "#10291f" : "#ffffff");
+    if (meta) meta.setAttribute("content", dark ? "#141716" : "#e8edea");
     if (window.FatinAndroid && window.FatinAndroid.setDarkBars) {
       try { window.FatinAndroid.setDarkBars(dark); } catch (e) {}
     }
