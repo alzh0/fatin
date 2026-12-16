@@ -48,6 +48,7 @@
   }
 
   function check(text) {
+    text = String(text).slice(0, 5000); // same per-message limit as the app; keeps every regex fast
     if (!engine || !text.trim()) return;
     lastText = text;
     const rules = engine.analyze(text);

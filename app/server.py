@@ -11,7 +11,7 @@ import socket
 
 from fastapi import FastAPI
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 
 from pathlib import Path
 
@@ -20,7 +20,7 @@ app = FastAPI(title="فَطِن", docs_url="/api/docs", redoc_url=None)
 
 
 class AnalyzeIn(BaseModel):
-    text: str
+    text: str = Field(max_length=100_000)  # reject huge bodies; only the first MAX_TEXT chars are analyzed
 
 
 _clf = None
@@ -32,12 +32,13 @@ def api_analyze(body: AnalyzeIn):
     import joblib
 
     from model.scoring import combine, window_prob
-    from rules.engine import analyze
+    from rules.engine import MAX_TEXT, analyze
 
+    text = body.text[:MAX_TEXT]
     if _clf is None:
         _clf = joblib.load(Path(__file__).resolve().parents[1] / "model/artifacts/fatin_clf.joblib")
-    prob = window_prob(body.text, lambda t: float(_clf["pipeline"].predict_proba([t])[0, 1]))
-    rules = analyze(body.text)
+    prob = window_prob(text, lambda t: float(_clf["pipeline"].predict_proba([t])[0, 1]))
+    rules = analyze(text)
     return {**combine(prob, rules["hits"], _clf["params"]), "hits": rules["hits"], "urls": rules["urls"]}
 
 

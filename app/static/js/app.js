@@ -12,8 +12,8 @@
       hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
       hTips: "ماذا تفعل الآن؟", hTech: "كيف قرر «فَطِن»؟", hHow: "كيف يعمل؟",
       how1: "<b>محرك القواعد والروابط</b> يكتشف طلب رموز التحقق، وطلب البطاقة أو كلمة المرور، والاستعجال، والتهديد، والجوائز، والرسوم المزيفة، واحتيال الوظائف، والروابط المختصرة أو المقلدة.",
-      how2: "<b>نموذج الكلمات</b> <bdi dir='ltr' style='white-space:nowrap'>(TF-IDF + Logistic Regression)</bdi> مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً من كلماتها.",
-      howAi: "<b>نموذج ذكاء اصطناعي يفهم السياق</b> <bdi dir='ltr' style='white-space:nowrap'>(multilingual e5-small)</bdi> يعمل داخل الهاتف، ويفرّق مثلاً بين رسالة رمز حقيقية تقول «لا تشارك الرمز» ورسالة تطلب منك إرسال الرمز.",
+      how2: "<b>نموذج الكلمات</b> <bdi dir='ltr' class='nowrap'>(TF-IDF + Logistic Regression)</bdi> مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً من كلماتها.",
+      howAi: "<b>نموذج ذكاء اصطناعي يفهم السياق</b> <bdi dir='ltr' class='nowrap'>(multilingual e5-small)</bdi> يعمل داخل الهاتف، ويفرّق مثلاً بين رسالة رمز حقيقية تقول «لا تشارك الرمز» ورسالة تطلب منك إرسال الرمز.",
       how3: "تُدمج كلها في <b>درجة خطر</b> واحدة مع شرح السبب. كل شيء يعمل داخل التطبيق، حتى في وضع الطيران.",
       footer: "رسالتك لا تغادر جهازك أبداً. «فَطِن» أداة مساعدة وليست ضماناً. إذا شككت، تواصل مع الجهات المختصة.",
       timing: (ms) => `درجة الخطر · تم التحليل على جهازك خلال ${ms} ملي ثانية`,
@@ -112,6 +112,7 @@
   }
 
   function analyze(text) {
+    text = String(text).slice(0, MAX_TEXT); // keeps every regex fast on huge crafted input
     const t0 = performance.now();
     const ruleResult = state.engine.analyze(text);
     let clf = state.clf.predict(text);
@@ -162,8 +163,10 @@
     return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
   }
 
+  const MAX_TEXT = 5000; // characters analyzed per message (same limit in rules/engine.py and FatinEngine.java)
+
   function run() {
-    const text = $("msg").value;
+    const text = $("msg").value.slice(0, MAX_TEXT);
     if (!text.trim() || !state.engine) return;
     const rep = analyze(text);
     render(text, rep);

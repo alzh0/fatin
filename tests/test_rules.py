@@ -169,3 +169,18 @@ def test_every_rule_has_category_metadata():
         assert v["category"] in cats, k
     for c in ENGINE.combo_rules:
         assert c["category"] in cats, c["id"]
+
+
+# ---------------------------------------------------------------- slow-input safety (ReDoS)
+@pytest.mark.parametrize("chunk", ["a-", "ab-", "a.", "ا ", "1"])
+def test_huge_crafted_input_stays_fast(chunk):
+    import time
+
+    text = chunk * 30000  # far longer than any real message
+    t = time.perf_counter()
+    analyze(text)
+    assert time.perf_counter() - t < 1.0
+
+
+def test_obfuscated_link_still_caught_after_regex_bound():
+    assert "obfuscated_link" in fired("حدث بياناتك على stc-pay . com الآن")

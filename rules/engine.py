@@ -173,6 +173,7 @@ _URL_RE = re.compile(
     r"|(?<![a-z0-9@._-])(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+" + _TLD_HINT + r"(?![a-z0-9-])(?:[/?#][^\s<>\"'،]*)?"
 )
 _TRAIL = ".,;:!?)]}>،؟»\"'*"
+MAX_TEXT = 5000  # characters analyzed per message (same limit in app.js and FatinEngine.java)
 
 
 def _levenshtein(a: str, b: str) -> int:
@@ -295,6 +296,7 @@ class RulesEngine:
     def analyze(self, text: str, channel: str | None = None, sender: str | None = None) -> dict:
         """channel ("sms", "whatsapp", ...) and sender (number or sender name) come from the phone's background
         check; sender rules can only ADD risk, because a sender name can be faked."""
+        text = text[:MAX_TEXT]  # scam signs come early; a cap keeps every regex fast on huge crafted input
         norm, idx = normalize_with_map(text)
         hits: dict[str, Hit] = {}
 

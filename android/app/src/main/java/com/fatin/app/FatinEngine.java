@@ -417,6 +417,7 @@ public final class FatinEngine {
 
     /** channel ("sms", "whatsapp", ...) and sender come from the background check; sender rules only ADD risk. */
     public List<Hit> analyzeRules(String text, String channel, String sender) {
+        text = cap(text);
         Norm n = normalizeWithMap(text);
         LinkedHashMap<String, Hit> hits = new LinkedHashMap<>();
         for (int r = 0; r < rules.size(); r++) {
@@ -558,7 +559,13 @@ public final class FatinEngine {
 
     public Result analyze(String text) { return analyze(text, null, null); }
 
+    /** Characters analyzed per message (same limit in rules/engine.py and app.js): keeps every regex fast on huge crafted input. */
+    public static final int MAX_TEXT = 5000;
+
+    static String cap(String text) { return text != null && text.length() > MAX_TEXT ? text.substring(0, MAX_TEXT) : text; }
+
     public Result analyze(String text, String channel, String sender) {
+        text = cap(text);
         Result r = new Result();
         r.hits = analyzeRules(text, channel, sender);
         Map<String, Object> prm = params;

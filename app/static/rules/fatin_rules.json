@@ -329,7 +329,7 @@
       "patterns": [
         "hxxps?:?/?/?",
         "\\[\\.\\]|\\(\\.\\)|\\[dot\\]|\\(dot\\)|\\{\\.\\}",
-        "(?<![a-z0-9])[a-z0-9-]+ ?(\\. | \\.)(com|net|org|sa|ly|top|xyz|info|cc|me|co|site|online|shop|live|click|vip)(?![a-z])"
+        "(?<![a-z0-9])[a-z0-9-]{1,63} ?(\\. | \\.)(com|net|org|sa|ly|top|xyz|info|cc|me|co|site|online|shop|live|click|vip)(?![a-z])"
       ]
     },
     {
