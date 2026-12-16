@@ -2,6 +2,8 @@
 <html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
+<!-- The hash allows only the small theme script below; change it if that script changes. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self' 'sha256-fHdvyp9fJJFs7xQLcXmIM6xgpmr2wI59XN5SNtl9DQ4='">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>فَطِن Fatin · Offline scam detector for Arabic messages</title>
 <meta name="description" content="فَطِن (Fatin) checks Arabic and English SMS, WhatsApp and email for scams on your phone, with no internet. It explains every warning sign in plain Arabic.">
@@ -83,7 +85,7 @@
       <p class="muted" data-en="Paste a message or pick a sample. It is checked here in your browser with the same rules and word model as the app; nothing is sent anywhere. The Android app also runs the on-device AI model and checks who sent the message." data-ar="الصق رسالة أو اختر مثالاً. الفحص يتم هنا في متصفحك بنفس القواعد ونموذج الكلمات المستخدمة في التطبيق، ولا يُرسل شيء. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي على الجهاز ويفحص المُرسل.">Paste a message or pick a sample. It is checked here in your browser with the same rules and word model as the app; nothing is sent anywhere. The Android app also runs the on-device AI model and checks who sent the message.</p>
       <div class="try-grid">
         <div class="card">
-          <textarea id="msg" rows="6" dir="auto" placeholder="Paste a message here…" data-ph-en="Paste a message here…" data-ph-ar="الصق الرسالة هنا…"></textarea>
+          <textarea id="msg" maxlength="5000" rows="6" dir="auto" placeholder="Paste a message here…" data-ph-en="Paste a message here…" data-ph-ar="الصق الرسالة هنا…"></textarea>
           <div class="samples">
             <button class="chip" type="button" data-sample="0" data-en="Bank code scam" data-ar="احتيال رمز بنكي">Bank code scam</button>
             <button class="chip" type="button" data-sample="1" data-en="Fake delivery fee" data-ar="رسوم توصيل مزيفة">Fake delivery fee</button>

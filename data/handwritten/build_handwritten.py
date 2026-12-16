@@ -120,6 +120,16 @@ SCAM = [
     ("انا من الدعم الفني لمايكروسوفت، ارسل لي الكود اللي وصل ايميلك عشان نأمن حسابك", "ar-sa"),
     ("Microsoft support here. Please reply with the sign-in code we just sent so we can secure your account.", "en"),
     ("This is Google security. Read me the verification code on your screen to stop the hacker.", "en"),
+    # --- real Gulf-dialect scam messages a friend received (16 Dec 2026), split one message per row
+    ("اسمع حول المبلغ بسرعه عشان ماتفوتك فرصه الفوز", "ar-sa"),
+    ("اسمع في رساله رمز بتجيك بس خش الرابط ذا www.Ggghfgff.com", "ar-sa"),
+    ("بيجيك رمز في الرسايل النصيه اعطني", "ar-sa"),
+    ("الايميل تم اختراقه بيجيك رمز على الرقم اعطني عشان يرجع لك", "ar-sa"),
+    ("عشان بيجيك القرض برسل رابط وسجل وهات الرمز", "ar-sa"),
+    ("تبي اشتراكات منصات مجانا بس سجل هنا واعطني البيانات الاتيه", "ar-sa"),
+    ("تستقدم خادمه منزليه من مختلف الجنسيات رسوم رمزيه سجل الان", "ar-sa"),
+    ("معك مكتب خدمات لازم تحدث بياناتك البنكيه والوطنيه", "ar-sa"),
+    ("زودنا برقم الهويه", "ar-sa"),
 ]
 
 SAFE = [
@@ -252,6 +262,11 @@ SAFE = [
     ("Reminder: team meeting moved to 2 PM, room B12.", "en"),
     ("Your Noon order of SAR 129 has been confirmed. Estimated delivery: Thursday.", "en"),
     ("Al Rajhi Bank: Transfer of SAR 500 to Fahad was completed successfully.", "en"),
+    # --- real genuine messages that were wrongly flagged (reported 16 Dec 2026); names, numbers and links changed
+    ("Re: [sara-dev/portfolio] Fix the frozen black hole on PC (PR #4)\nvercel[bot] left a comment (sara-dev/portfolio#4)\nThe latest updates on your projects. Learn more about Vercel for GitHub.\nProject Deployment Actions Updated\nportfolio Ready Preview Dec 16, 2026 12:32pm UTC\nReply to this email directly, view it on GitHub or unsubscribe.\nYou are receiving this email because you were assigned.", "en"),
+    ("$108.00 payment to Anthropic, PBC was unsuccessful\nWe weren't able to charge the credit card you provided.\nWe were unable to charge your Mastercard ending in 4417 for your Anthropic, PBC subscription. Please update your billing information to continue your subscription.", "en"),
+    ("🔗 PBL-3 | https://canva.link/k3r8wq2mzt5vb هذا التصميم للي عنده صور ويبغى يشرح على البرنامج", "ar-sa"),
+    ("Thanks 'Fahad  Sawa Like Plus has been successfully activated on your number ..  Establishment", "en"),
 ]
 
 

@@ -292,3 +292,5 @@ html[dir="ltr"] :root, html[dir="ltr"] body { line-height: 1.6; }
 .web-banner p { margin: 0; }
 .web-banner .small { font-size: 13px; margin-top: 4px; }
 .web-banner a { color: var(--accent-ink); font-weight: 600; }
+
+.nowrap { white-space: nowrap; }
