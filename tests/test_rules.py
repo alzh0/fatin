@@ -184,3 +184,42 @@ def test_huge_crafted_input_stays_fast(chunk):
 
 def test_obfuscated_link_still_caught_after_regex_bound():
     assert "obfuscated_link" in fired("حدث بياناتك على stc-pay . com الآن")
+
+
+# ---------------------------------------------------------------- real reports (16 Dec 2026)
+def test_frozen_in_normal_text_is_not_a_threat():
+    assert "threat_phrase" not in fired("Re: [sara-dev/portfolio] Fix the frozen black hole on PC (PR #4)")
+    assert "threat_phrase" not in fired("Dear student, the library will close at 8 PM during the exam period.")
+
+
+@pytest.mark.parametrize("text", [
+    "Your account has been suspended. Verify now.",
+    "We have blocked a suspicious transfer of 4500 SAR",
+    "Your parcel is currently blocked by local customs.",
+    "Failure to confirm will suspend your service.",
+    "حسابك في البنك مقفول، حدث بياناتك",
+])
+def test_real_threats_still_fire(text):
+    assert "threat_phrase" in fired(text)
+
+
+def test_canva_share_link_is_known():
+    r = analyze("🔗 PBL-3 | https://canva.link/k3r8wq2mzt5vb هذا التصميم للي عنده صور")
+    assert r["urls"][0]["flags"] == ["url_present", "url_official"]
+
+
+def test_panda_is_not_a_canva_lookalike():
+    assert analyze("عرض خاص panda.com.sa/of")["urls"][0]["flags"] == ["url_present", "url_official"]
+
+
+@pytest.mark.parametrize("text,rule", [
+    ("عشان بيجيك القرض برسل رابط وسجل وهات الرمز", "otp_share_request"),
+    ("تستقدم خادمه منزليه من مختلف الجنسيات رسوم رمزيه سجل الان", "fee_payment"),
+    ("تبي اشتراكات منصات مجانا بس سجل هنا واعطني البيانات الاتيه", "account_details_request"),
+])
+def test_friend_reported_scams(text, rule):
+    assert rule in fired(text)
+
+
+def test_hat_inside_a_word_is_not_give():
+    assert "otp_share_request" not in fired("عرض كارفور: 20% خصم على الإلكترونيهات. استخدم الكود CAR20.")
