@@ -173,9 +173,9 @@ public class MainActivity extends Activity {
         public void setDarkBars(boolean dark) {
             runOnUiThread(() -> {
                 android.view.Window w = getWindow();
-                w.setStatusBarColor(dark ? 0xFF10291F : 0xFFFFFFFF);
-                w.setNavigationBarColor(dark ? 0xFF0A1F17 : 0xFFF4F6F4);
-                web.setBackgroundColor(dark ? 0xFF0A1F17 : 0xFFF4F6F4);
+                w.setStatusBarColor(dark ? 0xFF141716 : 0xFFE8EDEA);
+                w.setNavigationBarColor(dark ? 0xFF141716 : 0xFFE8EDEA);
+                web.setBackgroundColor(dark ? 0xFF141716 : 0xFFE8EDEA);
                 int f = w.getDecorView().getSystemUiVisibility();
                 int light = android.view.View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | android.view.View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
                 w.getDecorView().setSystemUiVisibility(dark ? (f & ~light) : (f | light));

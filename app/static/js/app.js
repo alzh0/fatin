@@ -6,9 +6,12 @@
 
   const I18N = {
     ar: {
-      tagline: "كاشف رسائل الاحتيال", badge: "على جهازك · خاص", badgeTitle: "كل التحليل يتم على هذا الجهاز. لا يتم رفع أي شيء.", themeTitle: "الوضع الليلي / النهاري",
-      inputLabel: "الصق رسالة SMS أو واتساب أو بريد، بالعربي أو الإنجليزي", placeholder: "الصق الرسالة هنا…",
-      check: "فحص الرسالة", paste: "لصق", clear: "مسح", demos: "رسائل تجريبية",
+      tagline: "كاشف رسائل الاحتيال", themeTitle: "الوضع الليلي / النهاري",
+      heroEyebrow: "يعمل على جهازك فقط", heroTitle: "افحص الرسالة قبل أن تضغط على أي رابط", heroBody: "الصق رسالة SMS أو واتساب أو بريد، ويخبرك «فَطِن» خلال ثوانٍ هل هي آمنة أو مشبوهة أو احتيال.",
+      navCheck: "فحص", navProtect: "الحماية", navHistory: "السجل", navAbout: "عن فَطِن", riskLabel: "درجة الخطر", demosSub: "عشرة أمثلة للتجربة، عربي وإنجليزي",
+      webBanner: "نسخة الويب التجريبية: تستخدم القواعد ونموذج الكلمات. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي والتنبيهات التلقائية.", webApk: "تطبيق أندرويد (APK)", webAbout: "عن فَطِن",
+      inputLabel: "نص الرسالة", placeholder: "الصق الرسالة هنا…",
+      check: "فحص الرسالة", paste: "الصق وافحص", clear: "مسح", demos: "رسائل تجريبية",
       hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
       hTips: "ماذا تفعل الآن؟", hTech: "كيف قرر «فَطِن»؟", hHow: "كيف يعمل؟",
       how1: "<b>محرك القواعد والروابط</b> يكتشف طلب رموز التحقق، وطلب البطاقة أو كلمة المرور، والاستعجال، والتهديد، والجوائز، والرسوم المزيفة، واحتيال الوظائف، والروابط المختصرة أو المقلدة.",
@@ -16,7 +19,7 @@
       howAi: "<b>نموذج ذكاء اصطناعي يفهم السياق</b> <bdi dir='ltr' class='nowrap'>(multilingual e5-small)</bdi> يعمل داخل الهاتف، ويفرّق مثلاً بين رسالة رمز حقيقية تقول «لا تشارك الرمز» ورسالة تطلب منك إرسال الرمز.",
       how3: "تُدمج كلها في <b>درجة خطر</b> واحدة مع شرح السبب. كل شيء يعمل داخل التطبيق، حتى في وضع الطيران.",
       footer: "رسالتك لا تغادر جهازك أبداً. «فَطِن» أداة مساعدة وليست ضماناً. إذا شككت، تواصل مع الجهات المختصة.",
-      timing: (ms) => `درجة الخطر · تم التحليل على جهازك خلال ${ms} ملي ثانية`,
+      timing: (ms) => `حُلّلت على جهازك خلال ${ms} ملي ثانية`,
       noWarnTitle: "لم نجد علامات خطر", noWarnBody: "محرك القواعد لم يجد أنماط احتيال معروفة في هذه الرسالة.",
       tClf: "احتمال الاحتيال حسب المصنّف", tRules: "درجة محرك القواعد", tFinal: "الدرجة النهائية",
       tFinalHow: (w) => `${w}% مصنّف + ${100 - w}% قواعد (+ حدود أمان)`, tCues: "أقوى مؤشرات المصنّف", tModel: "النموذج", mTx: "نموذج ذكاء اصطناعي يفهم السياق (على الجهاز)", mTfidf: "نموذج الكلمات", tLink: "الرابط", tChecks: "الفحوصات", tNoLinks: "لا توجد روابط",
@@ -26,14 +29,17 @@
       pEnable: "تفعيل الحماية", kaTitle: "لتصلك التنبيهات دائماً", kaBody: "بعض الجوالات توقف التطبيقات في الخلفية وهي غير موصولة بالشاحن. خطوة أو خطوتان وتنتهي.", ka1: "اسمح لفَطِن بالعمل في الخلفية", ka2: "تأكد أن فَطِن ليس في «التطبيقات النائمة»", ka2Hint: "إذا ظهر فَطِن في القائمة، أزِله منها.", ka2Done: "تم الفحص ✓", kaAllow: "سماح", kaOpen: "فتح", kaDone: "تم ✓", kaTodo: "مطلوب", pManage: "إعدادات الحماية", pTest: "جرّب تنبيهاً تجريبياً", pTestSent: "سيصلك تنبيه تجريبي خلال 3 ثوانٍ…",
       simSms: "SMS", simWa: "واتساب", simMail: "بريد",
       clipTitle: "نسخت رابطاً. هل تريد فحصه؟", clipBtn: "افحصه",
-      sTitle: "حمايتك", sChecked: "رسائل فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
+      sTitle: "حمايتك", sChecked: "فُحصت", sScam: "احتيال", sSus: "مشبوهة", sLatest: "آخر التنبيهات",
       sNone: "لا توجد تنبيهات بعد.", sPrivate: "هذه الأرقام محفوظة على جهازك فقط.", sReset: "تصفير",
       vScam: "احتيال", vSuspicious: "مشبوهة", sAuto: "تلقائي", sManual: "يدوي",
     },
     en: {
-      tagline: "Scam message checker", badge: "On-device · Private", badgeTitle: "All analysis happens on this device. Nothing is uploaded.", themeTitle: "Dark / light mode",
-      inputLabel: "Paste an SMS, WhatsApp or email message, in Arabic or English", placeholder: "Paste the message here…",
-      check: "Check message", paste: "Paste", clear: "Clear", demos: "Demo messages",
+      tagline: "Scam message checker", themeTitle: "Dark / light mode",
+      heroEyebrow: "Runs on your device only", heroTitle: "Check a message before you tap any link", heroBody: "Paste an SMS, WhatsApp or email message and «فَطِن» tells you in seconds if it is safe, suspicious or a scam.",
+      navCheck: "Check", navProtect: "Protection", navHistory: "History", navAbout: "About", riskLabel: "Risk score", demosSub: "Ten examples to try, Arabic and English",
+      webBanner: "Web demo: uses the rules and the word model. The Android app adds the on-device AI model and automatic alerts.", webApk: "Android app (APK)", webAbout: "About فَطِن",
+      inputLabel: "Message text", placeholder: "Paste the message here…",
+      check: "Check message", paste: "Paste & check", clear: "Clear", demos: "Demo messages",
       hMessage: "Message", hint: "Highlighted parts are warning signs. Tap one to see why.", hWhy: "Why", hReassure: "Reassuring signs",
       hTips: "What to do now", hTech: "How «فَطِن» decided", hHow: "How it works",
       how1: "<b>Rules &amp; link engine</b> spots OTP requests, card/password requests, urgency, threats, prizes, fake fees, job scams and look-alike or shortened links.",
@@ -41,7 +47,7 @@
       howAi: "<b>Context-aware AI model</b> (multilingual e5-small) runs on the phone and tells, for example, a real code SMS that says “never share this code” from a message asking you to send the code.",
       how3: "All of them are combined into one <b>risk score</b> with the reasons shown. Everything runs inside this app, even in airplane mode.",
       footer: "Your message never leaves this device. «فَطِن» is a decision aid, not a guarantee. When in doubt, contact the competent authorities.",
-      timing: (ms) => `Risk score · analyzed on this device in ${ms} ms`,
+      timing: (ms) => `Analyzed on this device in ${ms} ms`,
       noWarnTitle: "No warning signs found", noWarnBody: "The rules engine did not find known scam patterns in this message.",
       tClf: "AI classifier scam probability", tRules: "Rules engine score", tFinal: "Final score",
       tFinalHow: (w) => `${w}% classifier + ${100 - w}% rules (+ safety floors)`, tCues: "Strongest AI cues", tModel: "Model", mTx: "On-device context AI model", mTfidf: "Word model", tLink: "Link", tChecks: "Checks", tNoLinks: "No links found",
@@ -51,7 +57,7 @@
       pEnable: "Turn on protection", kaTitle: "Keep alerts coming", kaBody: "Some phones pause apps in the background when unplugged. One or two steps and you're done.", ka1: "Let فَطِن run in the background", ka2: "Make sure فَطِن isn't in \"Sleeping apps\"", ka2Hint: "If فَطِن is in the list, remove it.", ka2Done: "Checked ✓", kaAllow: "Allow", kaOpen: "Open", kaDone: "Done ✓", kaTodo: "Needed", pManage: "Protection settings", pTest: "Send a test alert", pTestSent: "A test alert will arrive in 3 seconds…",
       simSms: "SMS", simWa: "WhatsApp", simMail: "Email",
       clipTitle: "You copied a link. Check it?", clipBtn: "Check",
-      sTitle: "Your protection", sChecked: "Messages checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
+      sTitle: "Your protection", sChecked: "Checked", sScam: "Scams", sSus: "Suspicious", sLatest: "Latest alerts",
       sNone: "No alerts yet.", sPrivate: "These numbers are stored on this phone only.", sReset: "Reset",
       vScam: "Scam", vSuspicious: "Suspicious", sAuto: "automatic", sManual: "manual",
     },
@@ -149,7 +155,7 @@
     for (const d of demos) {
       const b = document.createElement("button");
       b.type = "button";
-      b.innerHTML = `${escapeHtml(lang === "ar" ? d.title_ar || d.title : d.title)}<small dir="auto">${escapeHtml(d.text.slice(0, 48))}…</small>`;
+      b.innerHTML = `${icon(demoIcon(d), "chip")}<span>${escapeHtml(lang === "ar" ? d.title_ar || d.title : d.title)}<small dir="auto">${escapeHtml(d.text.slice(0, 48))}…</small></span>`;
       b.addEventListener("click", () => {
         $("msg").value = d.text;
         $("checkBtn").disabled = false;
@@ -158,6 +164,36 @@
       list.appendChild(b);
     }
   }
+
+  // Inline SVG icons from the sprite in index.html.
+  function icon(name, chipClass) {
+    const svg = `<svg class="ic" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+    return chipClass ? `<span class="${chipClass}" aria-hidden="true">${svg}</span>` : svg;
+  }
+  function demoIcon(d) {
+    const t = (d.title || "").toLowerCase();
+    if (/otp|code/.test(t)) return "key";
+    if (/bank/.test(t)) return "bank";
+    if (/deliver|post/.test(t)) return "package";
+    if (/absher|renewal/.test(t)) return "id";
+    if (/prize/.test(t)) return "gift";
+    if (/job/.test(t)) return "briefcase";
+    return "chat";
+  }
+
+  // ---- Views and the bottom navigation ----
+  function showView(name) {
+    document.querySelectorAll("[data-view]").forEach((v) => v.classList.toggle("hidden", v.dataset.view !== name));
+    document.querySelectorAll("[data-tab]").forEach((t) => {
+      if (t.dataset.tab === name) t.setAttribute("aria-current", "page"); else t.removeAttribute("aria-current");
+    });
+  }
+  document.querySelectorAll("[data-tab]").forEach((t) =>
+    t.addEventListener("click", () => {
+      showView(t.dataset.tab);
+      window.scrollTo({ top: 0 });
+    })
+  );
 
   function escapeHtml(s) {
     return s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -169,6 +205,7 @@
     const text = $("msg").value.slice(0, MAX_TEXT);
     if (!text.trim() || !state.engine) return;
     const rep = analyze(text);
+    showView("check");
     render(text, rep);
     recordCheck(rep.verdict, rep.score, text);
   }
@@ -248,7 +285,7 @@
     const res = $("result");
     res.classList.remove("hidden", "v-safe", "v-suspicious", "v-scam");
     res.classList.add("v-" + rep.verdict);
-    $("verdictPill").textContent = rep.label;
+    $("verdictPill").innerHTML = icon(rep.verdict === "scam" ? "stop" : rep.verdict === "suspicious" ? "alert" : "shield-check") + `<span>${escapeHtml(rep.label)}</span>`;
     $("summary").textContent = rep.summary;
     $("timing").textContent = T("timing")(rep.ms < 1 ? "<1" : Math.round(rep.ms));
     animateScore(rep.score);
@@ -279,17 +316,18 @@
     // warning cards
     const wrap = $("warnings");
     wrap.innerHTML = "";
-    if (!rep.warnings.length) wrap.innerHTML = `<div class="warn safe"><h3>${T("noWarnTitle")}</h3><p>${T("noWarnBody")}</p></div>`;
+    if (!rep.warnings.length) wrap.innerHTML = `<div class="row safe">${icon("shield-check", "chip")}<h4>${T("noWarnTitle")}</h4><p>${T("noWarnBody")}</p></div>`;
     for (const w of rep.warnings) {
       const div = document.createElement("div");
-      div.className = "warn sev-" + sevFromWeight(w.weight);
-      div.innerHTML = `<h3>${escapeHtml(w.title)}</h3><p>${escapeHtml(w.explanation)}</p><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`;
+      const sev = sevFromWeight(w.weight);
+      div.className = "row sev-" + sev;
+      div.innerHTML = `${icon(sev === "low" ? "info" : "alert", "chip")}<h4>${escapeHtml(w.title)}</h4><p>${escapeHtml(w.explanation)}</p><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`;
       wrap.appendChild(div);
     }
     const rb = $("reassureBlock");
     if (rep.reassurances.length && rep.verdict !== "scam") {
       rb.classList.remove("hidden");
-      $("reassure").innerHTML = rep.reassurances.map((w) => `<div class="warn safe"><h3>${escapeHtml(w.title)}</h3><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul></div>`).join("");
+      $("reassure").innerHTML = rep.reassurances.map((w) => `<div class="row safe">${icon("check", "chip")}<h4>${escapeHtml(w.title)}</h4><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul></div>`).join("");
     } else rb.classList.add("hidden");
 
     $("tips").innerHTML = rep.tips.map((t) => `<li>${escapeHtml(t)}</li>`).join("");
@@ -312,10 +350,8 @@
   }
 
   function animateScore(target) {
-    const arc = $("gaugeArc");
-    const C = 2 * Math.PI * 52;
-    arc.style.strokeDasharray = C;
-    arc.style.strokeDashoffset = C * (1 - target / 100);
+    // The bar's cover shrinks to reveal the scale up to the score (transform only, so it stays smooth).
+    $("riskCover").style.transform = `scaleX(${(100 - target) / 100})`;
     const num = $("scoreNum");
     const start = performance.now();
     const step = (t) => {
@@ -361,6 +397,7 @@
   function refreshProtection() {
     if (!native) return;
     const on = native.isProtectionOn();
+    $("protectTab").classList.remove("hidden");
     const card = $("protectCard");
     card.classList.remove("hidden", "on", "off");
     card.classList.add(on ? "on" : "off");
@@ -370,6 +407,7 @@
     $("protectBtn").classList.toggle("primary", !on);
     $("protectBtn").classList.toggle("ghost", on);
     $("protectBtn").parentElement.classList.toggle("hidden", false);
+    $("protectCard").querySelector(".chip").innerHTML = icon(on ? "shield-check" : "shield");
     const canCheck = !!native.isBatteryFree;
     $("keepAlive").classList.toggle("hidden", !on || !canCheck);
     if (on && canCheck) {
