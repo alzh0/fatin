@@ -2,6 +2,6 @@
 # CPU build of torch is enough:  pip install torch --index-url https://download.pytorch.org/whl/cpu
 torch>=2.3
 transformers>=4.44
-tokenizers>=0.19
+tokenizers>=0.19,<1     # 1.0 removed enable_truncation, used by model/tx_infer.py
 onnx>=1.16
 onnxruntime>=1.18
