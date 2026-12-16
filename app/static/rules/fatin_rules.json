@@ -1205,6 +1205,11 @@
       "fees",
       "id",
       "portal"
+    ],
+    "brand_safe_words": [
+      "riyadh",
+      "riyadhseason",
+      "alriyadh"
     ]
   },
   "sender_rules": [

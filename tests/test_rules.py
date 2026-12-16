@@ -277,3 +277,8 @@ def test_screenshot_vehicle_inspection_scam_scores_scam():
     from model.scoring import DEFAULTS, combine
     text = "نفيدك بعدم اجتياز المركبة للفحص الفني الدوري\nللتفاصيل:\nwww.site.google.dash72635.com\nRef: 955781496"
     assert combine(0.0, analyze(text)["hits"], DEFAULTS)["verdict"] == "scam"  # even with a classifier that says safe
+
+
+def test_riyadh_city_name_is_not_riyad_bank():
+    assert "url_lookalike" not in flags("burgerhouse-riyadh.com")
+    assert "url_lookalike" in flags("riyad-update.vercel.app")

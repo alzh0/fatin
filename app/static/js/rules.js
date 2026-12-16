@@ -147,6 +147,7 @@
       this.freeHosting = ud.free_hosting || [];
       this.baitWords = new Set(ud.bait_words || []);
       this.brandAffixes = new Set(ud.brand_affixes || []);
+      this.brandSafe = [...(ud.brand_safe_words || [])].sort((a, b) => b.length - a.length);
       this.longKws = Object.values(this.brands).flat().filter((kw) => kw.length >= 5);
     }
 
@@ -179,6 +180,10 @@
     }
 
     brandHit(host, reg) {
+      for (const w of this.brandSafe) {
+        host = host.split(w).join("-");
+        reg = reg.split(w).join("-");
+      }
       const tokens = host.split(/[.\-_]/);
       for (const brand of Object.keys(this.brands)) {
         for (const kw of this.brands[brand]) {

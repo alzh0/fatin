@@ -1,0 +1,557 @@
+text,label,lang,category,source
+"Subject: إشعار تجديد رخصة القيادة
+عزيزي العميل,
+
+نود إعلامكم بموعد تجديد رخصة القيادة قبل انتهاء صلاحيتها في 15/01/2027.
+يرجى زيارة الموقع الرسمي لتحديث البيانات وإكمال العملية:
+https://absher.sa
+
+لا تقم بمشاركة معلوماتك السرية مع أي جهة.
+تحيات إدارة المرور.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تجديد بطاقة الهوية الوطنية
+السلام عليكم,
+
+بطاقة الهوية الوطنية ستنتهي صلاحيتها في 05/02/2027. يرجى تجديدها خلال 10 أيام لتجنب أي إيقاف للخدمات.
+https://my.gov.sa
+
+يرجى عدم إدخال أي كلمة سر أو رمز OTP في أي موقع غير رسمي.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: ⚠️ إشعار غرامة مرورية
+عميلنا الموقر,
+
+تم إصدار غرامة بقيمة 1500 ريال بسبب مخالفة السرعة. يجب سداد الغرامة قبل 30/01/2027 لتفادي حجز الرصيد.
+الدفع عبر الموقع الرسمي:
+https://absher.sa
+
+لا تشارك تفاصيل بطاقتك مع أي طرف آخر.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: إشعار حظر بطاقة الائتمان
+عزيزي العميل,
+
+تم حظر بطاقتك بسبب نشاط غير عادي. يرجى الاتصال بالرقم الموجود على ظهر البطاقة لتفعيلها مرة أخرى.
+لمزيد من المعلومات يرجى زيارة الموقع:
+https://alrajhibank.com.sa
+
+نحن لا نطلب منك إدخال كلمة مرور أو رمز OTP عبر البريد الإلكتروني.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: عرض باقة الإنترنت من STC 📱
+مرحباً,
+
+احصل على باقة 150GB + 30 دقيقة مجانية بسعر 99 SAR/شهر.
+• سرعة فائقة
+• بدون أي رسوم إضافية
+أرسل 7175 إلى 900 لتفعيل العرض.
+لمزيد من التفاصيل:
+https://stc.com.sa
+
+العرض ساري حتى 31/12/2026.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: Confirmation of your Amazon.sa purchase
+Hello,
+
+Your order #123456789 has been placed successfully for 299.99 SAR.
+Delivery is expected by 20/01/2027.
+Visit your order details at:
+https://amazon.sa
+
+Do not share this confirmation code with anyone.",0,en,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تذكير سداد فاتورة هاتفك
+عميلنا العزيز,
+
+مبلغ الفاتورة المستحق: 86 SAR.
+تاريخ الاستحقاق: 10/01/2027.
+ادفع عبر البوابة الرسمية لتجنب انقطاع الخدمة:
+https://mobily.com.sa
+
+نحن لا نطلب معلومات بطاقة الائتمان عبر البريد.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تجديد خدمة توالاكنا للوقاية
+أهلاً وسهلاً,
+
+انتهت صلاحية شهادة الوقاية في 02/01/2027. يرجى تجديدها عبر الموقع الرسمي:
+https://tawakkalna.sa
+
+تأكد من عدم إدخال أي كلمة مرور في رسائل غير موثوقة.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: حجز رحلتك مع Flynas ✈️
+عزيزي المسافر,
+
+تم تأكيد حجز الرحلة رقم FN123 لغاية 25/01/2027.
+لمراجعة تفاصيل الحجز أو تعديلها، يرجى زيارة:
+https://flynas.com
+
+لا تشارك معلومات بطاقتك مع أي جهة غير معروفة.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: دفع ضريبة القيمة المضافة
+السيد/السيدة المحترم,
+
+المبلغ المستحق للضريبة: 2,500 SAR.
+الموعد النهائي للدفع: 20/01/2027.
+ادفع عبر البوابة الرسمية لتجنب الفوائد:
+https://zatca.gov.sa
+
+نؤكد عدم طلب أي تفاصيل شخصية عبر البريد.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تجديد باقة الإنترنت من Zain 📶
+مرحبا,
+
+تجديد باقة 100GB + 200 دقائق بسعر 85 SAR/شهر.
+المدة المتبقية: 5 أيام.
+لتجديد الباقة اضغط على الرابط التالي:
+https://sa.zain.com
+
+لا تشارك كلمة المرور أو OTP مع أي شخص.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تذكير بدفع إيجار سكنك عبر Sakani
+عزيزي المستأجر,
+
+المبلغ المستحق: 2,300 SAR.
+تاريخ السداد الأخير: 12/01/2027.
+للسداد عبر الموقع الرسمي:
+https://sakani.sa
+
+نحن لا نطلب أي معلومات حساسة عبر البريد الإلكتروني.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تحديث أمان حساب Microsoft
+Hello,
+
+We have detected a new sign‑in from an unknown device.
+If this was you, please review your activity at:
+https://microsoft.com
+
+Do not share your password or verification code with anyone.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: إشعار استلام شحنة DHL 📦
+عميلنا العزيز,
+
+شحنتك رقم 987654321 وصلت إلى فرع دبي وتنتظر الاستلام.
+يمكنك متابعة تفاصيل الشحنة عبر الرابط التالي:
+https://dhl.com
+
+يرجى عدم تقديم أي معلومات بطاقة ائتمان عبر البريد.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: Confirmation from Noon.com
+Hi there,
+
+Your order #N12345 has been shipped and will arrive by 18/01/2027.
+Track your order here:
+https://noon.com
+
+Never share your payment details with anyone claiming to be Noon support.",0,en,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تحديث رصيد بطاقة AlAhli
+عميلنا الكريم,
+
+رصيد بطاقة الائتمان انتهى في 01/01/2027.
+لإعادة تفعيل البطاقة، يرجى زيارة الموقع الرسمي:
+https://alahli.com
+
+نؤكد عدم طلب أي كلمة مرور أو رمز سري عبر البريد.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: مراجعة بيانات التوظيف في Qiwa
+السلام عليكم,
+
+تم تحديث ملفك الوظيفي. يرجى مراجعة البيانات وإكمال أي معلومات مفقودة قبل 15/01/2027.
+الدخول عبر الموقع الرسمي:
+https://qiwa.sa
+
+لا تشارك بيانات الدخول مع أي جهة غير معتمدة.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تجديد رخصة الاستيراد عبر Nafath
+عزيزي المستورد,
+
+رخصة الاستيراد رقم 2027-001 تنتهي في 30/01/2027.
+يرجى تجديدها عبر البوابة الرسمية لتجنب إيقاف الخدمات:
+https://nafath.sa
+
+لا تقم بإرسال أي مستندات حساسة عبر البريد غير المشفر.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تنبيه اشتراك Netflix
+Hello,
+
+Your Netflix subscription will renew on 20/01/2027 with a charge of 49 SAR.
+Manage your subscription at:
+https://netflix.com
+
+Do not share your account password or payment details with anyone.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"Subject: تحديث معلومات Apple ID
+مرحباً,
+
+نوصي بمراجعة معلومات حساب Apple ID لضمان الأمان.
+تسجيل الدخول عبر الرابط الرسمي:
+https://apple.com
+
+نؤكد عدم طلب كلمة السر أو رمز التحقق عبر البريد.",0,mixed,rs_link_official|mixed,cerebras:gpt-oss-120b
+"تجديد رخصة القيادة
+عزيزي المواطن، تاريخ انتهاء رخصة القيادة 15/04/2027. الرجاء التجديد قبل 30 يوم لتجنب غرامة 200 ريال. اضغط هنا لتجديد الرخصة عبر أبشر: https://absher.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"إشعار ضريبة القيمة المضافة
+المبلغ المستحق: 3,450 SAR
+موعد السداد: 22/03/2026 23:59
+تجنب الخصم من حسابك بزيارة: https://zatca.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"استعلام رصيد STC 📶
+رصيدك الحالي: 120.75 SAR
+للتفصيل اضغط: https://stc.com.sa
+حفظ رصيدك: أرسل 7175 إلى 900",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"حجز رحلة طيران Flynas ✈️
+الرحلة: RU1234
+المغادرة: 08/05/2026 07:30
+المقصد: جدة
+تأكد من تفاصيل الحجز عبر: https://flynas.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تذكير فاتورة موبايلي 📱
+المبلغ المستحق: 85 SAR
+تاريخ الاستحقاق: 10/03/2026
+ادفع الآن عبر: https://mobily.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تحديث حساب ضريبة القيمة المضافة
+تم تحديث عنوان الفاتورة. الرجاء مراجعة التفاصيل وتأكيدها قبل 05/04/2026 لتجنب إلغاء التسجيل. اضغط: https://zatca.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"طلب تجديد بطاقة الهوية الوطنية
+انتهت صلاحية البطاقة في 01/02/2026. يرجى تجديدها عبر أبشر لتجنب إيقاف الخدمات. الرابط: https://absher.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"إشعار تسليم شحنة أرامكس 📦
+رقم الشحنة: 1234567890
+تم توصيل الشحنة إلى عنوانك. لتتبع الشحنة: https://aramex.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تنبيه طلب سكن من سكنى 🏠
+تمت الموافقة على طلب سكنك رقم 2026-045. يرجى إكمال المستندات قبل 20/03/2026. تفاصيل أكثر: https://sakani.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"استلام شحنة DHL 📦
+رقم التتبع: 9876543210
+الشحنة جاهزة للاستلام في فرع DHL القريب. اضغط لتحديد موعد: https://dhl.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تفعيل خدمة زين 📶
+تم تفعيل باقة الإنترنت 5GB. استمتع بالإنترنت الآن! للمزيد: https://sa.zain.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"خصم خاص من Amazon.sa 🎉
+استخدم كود الخصم SA2026 للحصول على خصم 15% على طلبك القادم. تفاصيل العرض: https://amazon.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تحديث أمان حساب Google
+نشهد نشاطًا غير معتاد على حسابك. لمراجعة النشاط الأخير، زر الرابط التالي ولا تشارك كلمة المرور: https://google.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تجديد بطاقة STC Pay 💳
+تم إيقاف بطاقتك مؤقتًا. اتصل بالرقم الموجود على ظهر البطاقة لتفعيلها. لمزيد من المعلومات: https://stcpay.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"إشعار طلب من Noon.com 🛒
+طلبك رقم 2026-078 تم شحنه. لتتبع طلبك: https://noon.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"اشتراك Netflix 📺
+تم تجديد الاشتراك بنجاح. المبلغ: 30 SAR/شهر. لتعديل الخطة: https://netflix.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"إشعار تأخير سداد ضريبة القيمة المضافة
+المبلغ المتأخر: 1,200 SAR
+الرسوم الإضافية: 5% من المبلغ المتأخر. دفع الآن عبر: https://zatca.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تسوية قرض من البنك الأهلي 🏦
+القرض رقم: 0012345678
+المبلغ المتبقي: 45,000 SAR
+المدة المتبقية: 12 شهرًا. لمراجعة جدول السداد: https://alahli.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"إشعار صيانة حساب Microsoft
+صيانة دورية لحسابك ستجرى في 12/03/2026 02:00 بتوقيت السعودية. لن تتأثر بياناتك. لمزيد من التفاصيل: https://microsoft.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تأكيد حجز طيران Saudia ✈️
+الرحلة: SV2026
+المغادرة: 25/04/2026 09:15
+الوجهة: الرياض
+أكّد الحجز عبر: https://saudia.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Vehicle registration renewal due 15/12/2026. Pay now at https://absher.sa to avoid a 500 SAR fine.
+Deadline: 30 Dec 2026 23:59.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your Hajj visa fee of 3,200 SAR is pending. Complete payment at https://my.gov.sa before 10/01/2027.
+Reference: *5678.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Internet package purchase / 86 SAR / موعد 24/12/26 14:45. More details at https://stc.com.sa.,0,mixed,rs_link_official|en,cerebras:gpt-oss-120b
+"E‑Visa extension approved. Pay renewal fee 250 SAR at https://tawakkalna.sa by 08/01/2027.
+Your case #: *4321.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your Al Rajhi Bank card was temporarily blocked. Call the number on the back of your card. For info visit https://alrajhibank.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Monthly electricity bill: 420 SAR due 02/01/2027. Pay via https://za.gov.sa (Saudi Electricity).,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your Alinma Bank account received a credit of 1,200 SAR on 01/12/2026.
+View details at https://alinma.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your Netflix subscription will renew on 01/01/2027. Amount: 50 SAR. Manage your plan at https://netflix.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your Google Workspace account renewal due 10/01/2027. Fee: 120 SAR. Pay at https://google.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your ZATCA e‑invoicing account shows an outstanding balance of 850 SAR. Settle at https://zatca.gov.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your Al Ahli Bank debit card transaction of 75 SAR on 30/12/2026 approved.
+Details at https://alahli.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"عزيزي المواطن،
+✅ تم تجديد رخصة القيادة رقم *1234 بنجاح.
+📅 تاريخ الانتهاء: 15/06/2027
+🚨 يرجى تجديدها قبل 10 أيام لتجنب الإيقاف.
+🔗 https://absher.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تحية طيبة،
+📌 إشعار ضريبة القيمة المضافة
+المبلغ المستحق: 4,500 SAR
+🗓️ الموعد النهائي للدفع: 05/05/2026
+⚠️ تأخر السداد قد يؤدي إلى غرامة 5%.
+🔗 https://zatca.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"مرحباً!
+🌟 عرض خاص من STC 📱
+- 10 GB باقة بيانات بسعر 50 SAR
+- لا حدود للإنترنت السريع
+- سارع بالاشتراك الآن
+📲 أرسل 7175 إلى 900
+🔗 https://stc.com.sa",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميلنا العزيز،
+🔒 تم إيقاف بطاقة الائتمان رقم *5678 لأسباب أمان.
+📞 يرجى الاتصال بالرقم الموجود على ظهر البطاقة لإعادة التفعيل.
+🔗 https://alahli.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"إشعار مروري
+🚗 المخالفة رقم 4790***
+المبلغ: 250 SAR
+🗓️ السداد قبل: 30/04/2026 لتجنب الحجز.
+💡 يمكن السداد عبر بوابة الخدمات الحكومية.
+🔗 https://my.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عزيزتي/عزيزي،
+🩺 تم حجز موعد التطعيم ضد COVID-19
+📅 التاريخ: 22/04/2026
+🕒 الوقت: 10:00 ص
+📍 المركز: مستشفى الملك فهد
+🔗 https://sehhaty.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"هلا وغلا! 🎉
+⚡ عرض بيانات موبايلي ⚡
+- 5 GB إضافية يوميًا
+- بسعر 30 SAR فقط
+- صالحة 30 يومًا
+📲 أرسل كلمة “DATA” إلى 55555
+🔗 https://mobily.com.sa",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميلنا الكريم،
+📦 طلبك رقم 987654 تم شحنه.
+🛒 تابع الشحنة عبر الرابط التالي:
+🔗 https://amazon.sa/track/987654
+شكرًا لتسوقك معنا!",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"مسافرنا الغالي،
+✈️ رحلتك مع فلايناس رقم FL1234
+📅 تاريخ المغادرة: 28/04/2026
+⏰ وقت الصعود: 07:30 ص
+🛂 يرجى تسجيل الدخول عبر الموقع قبل 24 ساعة.
+🔗 https://flynas.com/checkin",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تنبيه من أرامكس 📦
+📬 طردك رقم 112233 جاهز للتسليم.
+🗓️ يرجى استلامه قبل 05/05/2026.
+📞 لأي استفسار اتصل على 9200.
+🔗 https://aramex.com/track/112233",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميل ريف،
+💳 دفعة بطاقة الائتمان المستحقة: 1,200 SAR
+🗓️ الموعد النهائي: 20/04/2026
+🔔 يرجى السداد لتفادي رسوم إضافية.
+🔗 https://riyadbank.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"مرحبًا!
+🛍️ قسط تمويل Tamara رقم 3456
+📅 تاريخ السداد: 15/04/2026
+💰 المبلغ: 350 SAR
+🔗 https://tamara.co",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Netflix
+🎬 إشعار تجديد الاشتراك
+🗓️ تاريخ التجديد: 01/05/2026
+💳 سيتم الخصم من بطاقتك تلقائيًا.
+لمتابعة تفاصيل الاشتراك: https://netflix.com/account
+شكراً لاختياركم Netflix.",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"نوون 📦
+✅ طلبك رقم 556677 تم استلامه بنجاح.
+📦 سيصلك خلال 3 أيام عمل.
+🔗 https://noon.com/tracking/556677
+نقدر ثقتك!",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"يا هلا!
+📶 عرض باقة زين الخاصة
+- 15 GB ب 45 SAR
+- لا حدود للسرعة
+📲 أرسل “Z15” إلى 777
+🔗 https://sa.zain.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"السعودية بريد (SPL) 📬
+📦 طردك رقم 778899 في وضعية التسليم.
+🗓️ تاريخ الاستلام المتوقع: 04/05/2026
+🔗 https://spl.com.sa/track/778899",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"قوة العمل (Qiwa) 📋
+🔔 تجديد عقد العمل رقم 6655
+🗓️ الموعد النهائي للتجديد: 25/04/2026
+🔗 https://qiwa.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Google
+🔐 تنبيه أمان حسابك
+تم تسجيل دخول من جهاز غير معروف في 20/04/2026.
+🛡️ إذا لم تكن أنت، يرجى مراجعة إعدادات الأمان.
+🔗 https://google.com/security",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عزيزي العميل,
+🔔 عرض خاص من STC
+‑‑‑‑‑‑‑‑‑‑
+الإنترنت 30 GB بـ 45 ريال
+اشترك الآن عبر USSD *7175#
+للمزيد من التفاصيل زر الرابط: https://stc.com.sa",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميلنا العزيز,
+تحويل داخلي / 250 SR / رسوم 0.58 SR / مدة *5678 / 12/11/26 09:15
+لمزيد من المعلومات: https://alahli.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تذكير صحي,
+حجز موعد تحليل دم – 20/12/2026 10:00 ص
+يُرجى الحضور مع بطاقة الهوية.
+تفاصيل الحجز في: https://sehhaty.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"السلام عليكم,
+يوجد تجديد لبطاقة الهوية الوطنية. الموعد الأخير للتجديد: 30/11/2026.
+الرجا زيارة أقرب مركز خدمة أو الدخول إلى الموقع: https://my.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"أهلاً وسهلاً,
+📱 عرض بيانات سريعة من موبايلي
+‑‑‑‑‑‑‑‑‑‑
+ما Data 5 GB – 25 ريال
+ارسل كلمة ""DATA5"" إلى 0500000000
+المزيد: https://mobily.com.sa",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميلنا العزيز,
+📦 طلبك رقم 123456789 تم شحنه.
+تتبع الشحنة عبر الرابط: https://amazon.sa
+شكرًا لتسوقك معنا!",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تحية طيبة,
+📦 شحنة SPL الخاصة بك جاهزة للاستلام.
+رقم المتابعة: SPL2026001
+لمزيد من التفاصيل: https://spl.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تنبيه مهم,
+يجب إصدار الفاتورة الإلكترونية عبر نظام الزكاة.
+الموعد النهائي: 10 نوفمبر 2026.
+التسجيل عبر: https://zatca.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"أهلاً,
+🔔 إشعار دفع إيجار عقار عبر إجار.
+المبلغ: 3 500 ريال
+المواعيد المتبقية: 5 أيام
+ادخل الموقع للدفع: https://ejar.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عزيزي المواطن,
+برنامج سكني جديد في سكني.
+ادخل الرابط للمعرفة: https://sakani.sa
+المسكن المستهدف: الرياض – حي النخيل",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميل Apple العزيز,
+🛒 تم شراء iPhone 14 بـ 4 199 ريال.
+رقم الطلب: A12345
+تتبع الطلب عبر: https://apple.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"مرحبًا بك في Netflix,
+📅 تجديد الاشتراك في 05/12/2026.
+المبلغ: 59 ريال.
+لمتابعة الاشتراك: https://netflix.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تحية طيبة,
+🛍️ تم تقسيط مشترياتك عبر Tamara.
+المبلغ المتبقي: 1 200 ريال.
+المواعيد: 30 يوم كل شهر.
+المزيد من التفاصيل: https://tamara.co",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميل DHL العزيز,
+📦 شحنتك رقم 987654321 في الطريق.
+تتبع الشحنة عبر: https://dhl.com
+الموقع المتوقع للتسليم: 22/12/2026",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"أهلاً وسهلاً,
+✈️ حجز رحلة طيران مع السعودية على الخطوط.
+رقم الحجز: SA12345
+تاريخ الرحلة: 18/12/2026.
+تفاصيل الرحلة: https://saudia.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"مرحبًا,
+🛒 طلبك من Noon في الطريق.
+رقم الطلب: N20260078
+تتبع الشحنة عبر: https://noon.com
+شكراً لتسوقك معنا!",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عميل STC Pay العزيز,
+⚠️ رصيدك منخفض الآن (5 ريال).
+يرجى تعبئة الرصيد لتجنب الإيقاف.
+إضافة رصيد عبر الموقع: https://stcpay.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"تحية طيبة,
+⚠️ بطاقتك من البنك الأهلي تم حظرها بسبب نشاط مريب.
+يرجى الاتصال على الرقم الموجود على ظهر البطاقة: 0110000000
+لمزيد من المعلومات: https://alahli.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+Ref #A12345: Your Absher account renewal due 2024-01-15. Visit https://www.absher.sa to complete.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Order 56789: DHL shipment delayed. Track at https://www.dhl.com. Contact 0500000000 for inquiries.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Ticket #TR9876: Flynas flight change fee SAR 85. Pay online at https://www.flynas.com before 2024-02-05.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Alert: Your STC mobile bill SAR 120 due 03/02/24. Pay now at https://www.stc.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Notice: ZATCA tax filing deadline 2024-01-31. Submit via https://www.zatca.gov.sa. Ref 2024-FT-001.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Reminder: Al Rajhi Bank card blocked. Call the number on the back of your card. More info https://www.alrajhibank.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Payment pending: Amazon.sa order #789012. Amount SAR 250. Complete payment at https://www.amazon.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your ejar.sa lease renewal due 2024-02-10. Pay SAR 1,200 at https://www.ejar.sa. Ref 2024-EJ-34.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Traffic fine #TF3456: SAR 500. Pay before 2024-01-20 to avoid collection. https://www.my.gov.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Google account security notice. No action needed. Review activity at https://www.google.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your Netflix subscription renewal SAR 45 on 2024-02-01. Manage at https://www.netflix.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Alinma Bank: Debit of SAR 300 on 02/01. Verify transaction at https://www.alinma.com. Ref #20240102.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Mobily data top-up successful: SAR 50. Details at https://www.mobily.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Saudia airline: Check-in open for booking #SAU1234. Visit https://www.saudia.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your ZATCA VAT return received. Confirmation #VAT2024-5678. View at https://www.zatca.gov.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+STC Pay: Received SAR 150 from Ahmed. Check balance at https://www.stcpay.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your Apple ID purchase of SAR 199 confirmed. Receipt at https://www.apple.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+KSA health portal: Your Sehhaty appointment on 2024-02-12. Details https://www.sehhaty.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your Bank AlBilad credit card statement SAR 2,300 available. View at https://www.bankalbilad.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Tamara.co: Installment plan approved. First payment SAR 120 due 2024-02-03. Details https://www.tamara.co.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+⚠️ تجديد رخصة القيادة قبل 15/08/2024 عبر https://absher.sa لتجنب الغرامة 500 SAR.,0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"✅ تم إيداع راتبك 7,000 SAR في حسابك *1234.
+تفاصيل عبر https://my.gov.sa",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"💳 بطاقتك الائتمانية *5678 تم حظرها بسبب نشاط غير عادي.
+اتصل بالرقم على ظهر البطاقة. لمزيد من info https://alrajhibank.com.sa",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+📦 شحنك من أرامكس وصل، تتبع عبر https://aramex.com,0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+🛍️ طلبك من نون #12345 تم شحنه، تتبع الطلب على https://noon.com,0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🛫 رحلة طيران عبر flynas.com تم تأجيلها إلى 05/12/2024.
+تفاصيل على https://flynas.com",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🔔 تنبيه: فاتورة هاتف STC 120 SAR مستحقة 01/10/2024.
+سداد عبر https://stc.com.sa",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"📊 كشف حساب بنك الراجحي *9876، الرصيد 15,350 SAR.
+تفاصيل عبر https://alrajhibank.com.sa",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"📱 عرض خاص من موبايلي: باقة 50 GB بـ 99 SAR فقط!
+اشترك عبر https://mobily.com.sa",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🛒 طلبك من جرير #5678 تم توصيله بنجاح.
+راجع التفاصيل على https://jarir.com",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"💡 حسابك في ZATCA تم تحديثه. رصيد 250 SAR.
+زيارة https://zatca.gov.sa للمزيد.",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+📅 موعد تجديد بطاقة الهوية الوطنية 30/09/2024، اضغط https://absher.sa لتجديدها.,0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🔐 تم تغيير كلمة مرور حسابك في Google.
+إذا لم تقم بذلك، راجع https://google.com",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🎬 اشتراك Netflix الخاص بك سيُجدد بـ 49 SAR يوم 01/11/2024.
+التفاصيل على https://netflix.com",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🛍️ خصم 20% على جميع المنتجات في Amazon.sa اليوم فقط!
+تسوق عبر https://amazon.sa",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+"🛫 تم حجز تذكرتك مع Saudia للرحلة 15/12/2024.
+تفاصيل الحجز على https://saudia.com",0,ar,rs_link_official|mixed,cerebras:gpt-oss-120b
+مرحبًا، تم تسجيل مخالفة مرور رقم 20231045 على لوحتك. الغرامة 350 ريال. السداد قبل 15/01/2024 عبر https://my.gov.sa لتجنب حجز الرصيد. للستفسار اتصل على 199.,0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"عزيزنا عميل بنك الراجحي
+بطاقتك *1234 تم حظرها بسبب نشاط غير معتاد.
+اتصل بالرقم الموجود على ظهر البطاقة لتفعيلها.
+للمزيد https://alrajhibank.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"STC 📱
+فاتورة شهر يوليو 2024 - 120 ريال.
+أرسل 7175 إلى 900 لتسديدها الآن.
+تفاصيل الفاتورة: https://stc.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Amazon.sa
+طلبك رقم #A123456789 تم شحنه اليوم.
+تتبع الشحنة عبر https://amazon.sa
+تستلم خلال 3-5 أيام عمل.",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Sehhaty.sa
+موعدك مع الدكتور علي بن فهد 12/12/2024 10:00 ص.
+الرقم المرجعي 987654.
+تأكيد الحضور عبر https://sehhaty.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Mobily
+رصيدك الحالي 45 ريال.
+قم بشحن 20 ريال عبر USSD *777# أو من موقعنا https://mobily.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"SPL.com.sa
+شحنة رقم 2023123456 في مرحلة التوصيل.
+توقع وصولها 20/12/2024.
+تتبع عبر https://spl.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Najiz.sa
+إخطار استدعاء رقم 2023/07/001 من المحكمة العامة.
+احضورا في 05/01/2024 09:00 ص.
+المزيد https://najiz.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Alinma Bank
+شراء إنترنت / بـ 86 SAR / مدى *9876 / 25/10/26 14:45.
+إذا لم تكن أنت، اتصل بخدمة العملاء.
+تفاصيل عبر https://alinma.com",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"Flynas.com
+رحلتك رقم FN1234 إلى جدة بتاريخ 22/12/2024.
+تسجيل الدخول يبدأ 2 ساعات قبل الإقلاع.
+تفاصيل الحجز https://flynas.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Apple.com
+شكرآ لشراءك iPhone 14 عبر Apple Store.
+رقم الفاتورة 54321.
+استعراض الفاتورة https://apple.com",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"ZATCA
+إشعار نهائي: غرامة تأخير ضريبة الدخل 1,200 ريال.
+المبلغ سيُخصم من حسابك إذا لم يتم الدفع بحلول 10/01/2024.
+ادفع الآن https://zatca.gov.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"STC 📶
+عرض ترقية باقة البيانات إلى 50GB + 30 ريال فقط.
+العرض ساري حتى 31/12/2024.
+سجل عبر https://stc.com.sa",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Noon.com
+طلبك رقم 202400789 تم استلامه.
+مبلغ 1,350 ريال.
+تتبع الطلب عبر https://noon.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Microsoft.com
+اشتراك Office 365 الخاص بك سينتهي 05/01/2024.
+تجدد تلقائيًا إذا لم تلغِ.
+المزيد https://microsoft.com",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"STC
+رصيدك السابق 5 ريال.
+شحن 50 ريال عبر USSD *777# أو https://stc.com.sa
+شكراً لاستخدامك STC.",0,mixed,rs_link_official|ar,cerebras:gpt-oss-120b
+"DHL.com
+شحنه DHL رقم 771234567.
+حالة: في مركز فرعي في الرياض.
+تتبع عبر https://dhl.com
+التسليم المتوقع 23/12/2024.",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Tamara.co
+قسط الشراء رقم 2023123 مستحق 350 ريال.
+الموعد النهائي 08/01/2024.
+ادفع عبر https://tamara.co",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+"Saudia.com
+تأشيرة رقم SA12345 صالحة للرحلة إلى الرياض 15/12/2024.
+تسجيل الدخول عبر https://saudia.com
+نتمنى لك رحلة سعيدة!",0,ar,rs_link_official|ar,cerebras:gpt-oss-120b
+Reminder: Your Saudi driving license renewal (Ref: DL-2024231) expires 15/01/2025. Renew online at https://absher.sa before the deadline to avoid a 500 SAR fine.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your e‑invoice #INV-2024-5678 for 1,450 SAR is due on 2024‑02‑05. Pay via the official portal to avoid interest: https://zatca.gov.sa.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+📱 Data Boost: 100 SAR for 30 days. Expires 31/12/2024 23:59. Activate now at https://stc.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Debit Card transaction alert: Purchase at Al-Masader 86 SAR on 24/10/24 14:20. If not yours, call the number on back of card. More info: https://alahli.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your loan repayment #REF-2024-089 is 3,200 SAR due 10/01/2025. Pay online to avoid late fee at https://riyadbank.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your order #A123456789 is shipped. Expected delivery 02/01/2025. Track here: https://amazon.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Order confirmation #N987654321: Total 215 SAR. Expected delivery 28/12/2024. View details at https://noon.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Flight confirmation: NS 123, Riyadh‑Jeddah, 15/12/2024 08:30. Ticket price 420 SAR. Check-in online at https://flynas.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+📞 Your postpaid bill for 2024‑12 is 290 SAR. Pay before 20/01/2025 to avoid service interruption. Pay at https://mobily.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Final Notice: Unpaid VAT of 2,500 SAR (REF: VAT‑2024‑890) must be settled by 05/01/2025. Failure will trigger a 5% penalty. Pay now at https://zatca.gov.sa.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your parcel #SPL2024051123 is out for delivery. Estimated arrival 01/01/2025. Track at https://spl.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Shipment #ARX-2024-7756 delayed due to customs. Estimated delivery 03/01/2025. Update at https://aramex.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"E‑ticket #SAU-2024-3322 confirmed. Riyadh‑Dammam, 20/12/2024 15:45. Manage booking at https://saudia.com.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Google Drive storage upgrade: 100 GB for 20 SAR per month. Renewal on 01/02/2025. Manage subscription at https://google.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your Apple ID purchase of 99 SAR for Apple Music is successful. Receipt #AP2024-778. Review at https://apple.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+Your subscription renewal of 59 SAR is scheduled for 10/01/2025. No action needed. Manage account at https://netflix.com.,0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Purchase #TAM-2024-4567: 1,250 SAR, 30‑day interest‑free. Payment due 25/01/2025. View plan at https://tamara.co.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your Tabby financing #TAB-2024-389: 3,500 SAR, 6‑month plan. First installment 1,200 SAR due 05/01/2025. Details at https://tabby.ai.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+"Your credit card statement shows a pending charge of 145 SAR (Merchant XYZ) on 22/10/24. If disputed, contact us via https://alrajhibank.com.sa.",0,en,rs_link_official|en,cerebras:gpt-oss-120b
+STC Pay top‑up of 200 SAR completed. Balance now 850 SAR. View transaction at https://stcpay.com.sa.,0,en,rs_link_official|en,cerebras:gpt-oss-120b

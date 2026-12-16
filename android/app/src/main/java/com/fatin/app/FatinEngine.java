@@ -238,6 +238,7 @@ public final class FatinEngine {
     private final Map<String, Object> brands;
     private final Set<String> knownSites, freeHosting, baitWords, brandAffixes;
     private final List<String> longKws = new ArrayList<>();
+    private final List<String> brandSafe;
 
     // ------------------------------------------------------------ model data
     private final Map<String, double[]> features = new HashMap<>();
@@ -273,6 +274,8 @@ public final class FatinEngine {
         freeHosting = strSet(ud.get("free_hosting"));
         baitWords = strSet(ud.get("bait_words"));
         brandAffixes = strSet(ud.get("brand_affixes"));
+        brandSafe = new ArrayList<>(strList(ud.get("brand_safe_words")));
+        brandSafe.sort((x, y) -> y.length() - x.length());
         for (Object kws : brands.values()) for (String kw : strList(kws)) if (kw.length() >= 5) longKws.add(kw);
 
         Map<String, Object> m = (Map<String, Object>) MiniJson.parse(modelJson);
@@ -374,6 +377,7 @@ public final class FatinEngine {
     }
 
     String brandHit(String host, String reg) {
+        for (String w : brandSafe) { host = host.replace(w, "-"); reg = reg.replace(w, "-"); }
         String[] tokens = host.split("[.\\-_]", -1);
         for (Map.Entry<String, Object> e : brands.entrySet()) {
             for (String kw : strList(e.getValue())) {

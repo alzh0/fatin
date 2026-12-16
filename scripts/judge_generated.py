@@ -69,10 +69,11 @@ def provider(label):
 
 def grade(a):
     eps = endpoints([m for m in (a.model or "").split(",") if m], load_key(), dict(x.split("=", 1) for x in a.use.split(",") if "=" in x))
+    eps = [e for e in eps if provider(e[0]) not in a.skip.split(",")]
     if not eps:
         sys.exit("no judge model")
     done = load_grades()
-    todo = [r for _, r in rows() if rid(r["text"]) not in done]
+    todo = [r for path, r in rows() if rid(r["text"]) not in done and path.stem.startswith(a.files)]
     print("to grade:", len(todo), "judges:", ", ".join(e[0] for e in eps))
     JUDGE.mkdir(parents=True, exist_ok=True)
     new_file = not GRADES.exists()
@@ -194,7 +195,7 @@ def calibrate(a):
 def apply(a):
     grades = load_grades()
     kept = dropped = ungraded = 0
-    for path in sorted(OUT.glob("rs_*.csv")):
+    for path in sorted(OUT.glob(a.files + "*.csv")):
         rs = list(csv.DictReader(open(path, encoding="utf-8")))
         keep, gone = [], []
         for r in rs:
@@ -223,6 +224,8 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--use", default="")
     ap.add_argument("--model", default="")
+    ap.add_argument("--files", default="rs_", help="only files whose name starts with this, e.g. rs_link")
+    ap.add_argument("--skip", default="", help="providers not to use as judges, e.g. groq,mistral")
     ap.add_argument("--batch", type=int, default=20)
     ap.add_argument("--max-requests", type=int, default=300)
     ap.add_argument("--sample", type=int)

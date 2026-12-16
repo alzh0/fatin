@@ -209,6 +209,8 @@ class RulesEngine:
         self.free_hosting = set(ud.get("free_hosting", []))
         self.bait_words = set(ud.get("bait_words", []))
         self.brand_affixes = set(ud.get("brand_affixes", []))
+        # place names that contain a brand (riyadh holds "riyad", the bank): taken out before the brand check
+        self.brand_safe = sorted(ud.get("brand_safe_words", []), key=len, reverse=True)
         self.long_kws = [kw for kws in self.brands.values() for kw in kws if len(kw) >= 5]
 
     # ---------------- URL analysis ----------------
@@ -244,6 +246,8 @@ class RulesEngine:
         return rest.isdigit() or rest in self.brand_affixes
 
     def _brand_hit(self, host: str, reg: str) -> str | None:
+        for w in self.brand_safe:
+            host, reg = host.replace(w, "-"), reg.replace(w, "-")
         tokens = re.split(r"[.\-_]", host)
         for brand, kws in self.brands.items():
             for kw in kws:

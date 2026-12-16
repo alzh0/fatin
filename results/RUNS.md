@@ -58,5 +58,9 @@ Every training and test run, newest last. Written by `scripts/runlog.py` (called
 | 2026-12-16 16:19 | d9c2509+changes | train | word model + rules | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9759 | 421/434 | 14/688 | 0.9689 |  |
 | 2026-12-16 16:23 | d9c2509+changes | train | word model | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9456 | 423/434 | 50/688 | 0.9327 |  |
 | 2026-12-16 16:23 | d9c2509+changes | train | word model + rules | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9759 | 421/434 | 14/688 | 0.9689 |  |
+| 2026-12-16 19:02 | a9028c3+changes | train | word model | train 14593 msgs | test split (1,118 style held-out) | 1122 | 0.9545 | 389/434 | 6/688 | 0.9385 |  |
+| 2026-12-16 19:02 | a9028c3+changes | train | word model + rules | train 14593 msgs | test split (1,118 style held-out) | 1122 | 0.9804 | 420/434 | 8/688 | 0.9745 |  |
+| 2026-12-16 19:09 | a9028c3+changes | train | AI model int8 |  | test split | 1122 | 0.984 | 422/434 | 6/688 | 0.9791 | tx_links |
+| 2026-12-16 19:09 | a9028c3+changes | train | AI model + rules |  | test split | 1122 | 0.9848 | 423/434 | 6/688 | 0.9803 | tx_links |
 
 Settings for each run are in the `settings` column of `results/runs.csv`.
