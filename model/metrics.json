@@ -1,6 +1,6 @@
 {
   "params": {
-    "w_classifier": 0.65,
+    "w_classifier": 0.55,
     "critical_floor": 70,
     "official_cap": 30,
     "suspicious_at": 35,
@@ -13,58 +13,58 @@
     ]
   },
   "C": 8,
-  "cv_f1_classifier": 0.9297,
-  "train_size": 10200,
-  "test_size": 1118,
+  "cv_f1_classifier": 0.933,
+  "train_size": 13068,
+  "test_size": 1122,
   "overall": {
     "classifier": {
-      "n": 1118,
-      "accuracy": 0.9454,
-      "precision": 0.9744,
-      "recall": 0.8817,
-      "f1": 0.9257,
+      "n": 1122,
+      "accuracy": 0.9456,
+      "precision": 0.8943,
+      "recall": 0.9747,
+      "f1": 0.9327,
       "confusion_matrix": [
         [
-          677,
-          10
+          638,
+          50
         ],
         [
-          51,
-          380
+          11,
+          423
         ]
       ]
     },
     "rules": {
-      "n": 1118,
-      "accuracy": 0.8694,
-      "precision": 0.9155,
-      "recall": 0.7285,
-      "f1": 0.8114,
+      "n": 1122,
+      "accuracy": 0.869,
+      "precision": 0.9159,
+      "recall": 0.7281,
+      "f1": 0.8113,
       "confusion_matrix": [
         [
-          658,
+          659,
           29
         ],
         [
-          117,
-          314
+          118,
+          316
         ]
       ]
     },
     "combined": {
-      "n": 1118,
-      "accuracy": 0.9741,
-      "precision": 0.9631,
-      "recall": 0.9698,
-      "f1": 0.9665,
+      "n": 1122,
+      "accuracy": 0.9759,
+      "precision": 0.9678,
+      "recall": 0.97,
+      "f1": 0.9689,
       "confusion_matrix": [
         [
-          671,
-          16
+          674,
+          14
         ],
         [
           13,
-          418
+          421
         ]
       ]
     }
@@ -72,53 +72,53 @@
   "by_source": {
     "fatin_handwritten": {
       "classifier": {
-        "n": 73,
-        "accuracy": 0.9726,
+        "n": 77,
+        "accuracy": 0.987,
         "precision": 1.0,
-        "recall": 0.9394,
-        "f1": 0.9688,
+        "recall": 0.9722,
+        "f1": 0.9859,
         "confusion_matrix": [
           [
-            40,
-            0
-          ],
-          [
-            2,
-            31
-          ]
-        ]
-      },
-      "rules": {
-        "n": 73,
-        "accuracy": 0.9863,
-        "precision": 1.0,
-        "recall": 0.9697,
-        "f1": 0.9846,
-        "confusion_matrix": [
-          [
-            40,
+            41,
             0
           ],
           [
             1,
-            32
+            35
+          ]
+        ]
+      },
+      "rules": {
+        "n": 77,
+        "accuracy": 0.974,
+        "precision": 1.0,
+        "recall": 0.9444,
+        "f1": 0.9714,
+        "confusion_matrix": [
+          [
+            41,
+            0
+          ],
+          [
+            2,
+            34
           ]
         ]
       },
       "combined": {
-        "n": 73,
+        "n": 77,
         "accuracy": 1.0,
         "precision": 1.0,
         "recall": 1.0,
         "f1": 1.0,
         "confusion_matrix": [
           [
-            40,
+            41,
             0
           ],
           [
             0,
-            33
+            36
           ]
         ]
       }
@@ -126,18 +126,18 @@
     "saudi_smishing": {
       "classifier": {
         "n": 606,
-        "accuracy": 0.9307,
-        "precision": 0.9831,
-        "recall": 0.8598,
-        "f1": 0.9173,
+        "accuracy": 0.9274,
+        "precision": 0.8603,
+        "recall": 1.0,
+        "f1": 0.9249,
         "confusion_matrix": [
           [
-            331,
-            4
+            291,
+            44
           ],
           [
-            38,
-            233
+            0,
+            271
           ]
         ]
       },
@@ -160,18 +160,18 @@
       },
       "combined": {
         "n": 606,
-        "accuracy": 0.9785,
-        "precision": 0.964,
-        "recall": 0.9889,
-        "f1": 0.9763,
+        "accuracy": 0.9835,
+        "precision": 0.9644,
+        "recall": 1.0,
+        "f1": 0.9819,
         "confusion_matrix": [
           [
             325,
             10
           ],
           [
-            3,
-            268
+            0,
+            271
           ]
         ]
       }
@@ -179,18 +179,18 @@
     "uci_sms_spam": {
       "classifier": {
         "n": 439,
-        "accuracy": 0.9613,
-        "precision": 0.9508,
-        "recall": 0.9134,
-        "f1": 0.9317,
+        "accuracy": 0.9636,
+        "precision": 0.9512,
+        "recall": 0.9213,
+        "f1": 0.936,
         "confusion_matrix": [
           [
             306,
             6
           ],
           [
-            11,
-            116
+            10,
+            117
           ]
         ]
       },
@@ -213,18 +213,18 @@
       },
       "combined": {
         "n": 439,
-        "accuracy": 0.9636,
-        "precision": 0.9512,
-        "recall": 0.9213,
-        "f1": 0.936,
+        "accuracy": 0.9613,
+        "precision": 0.9661,
+        "recall": 0.8976,
+        "f1": 0.9306,
         "confusion_matrix": [
           [
-            306,
-            6
+            308,
+            4
           ],
           [
-            10,
-            117
+            13,
+            114
           ]
         ]
       }
@@ -232,14 +232,14 @@
   },
   "verdict_counts": {
     "safe_messages": {
-      "safe": 671,
-      "suspicious": 15,
+      "safe": 675,
+      "suspicious": 12,
       "scam": 1
     },
     "scam_messages": {
-      "safe": 14,
-      "suspicious": 106,
-      "scam": 311
+      "safe": 13,
+      "suspicious": 137,
+      "scam": 284
     }
   }
 }

@@ -54,5 +54,9 @@ Every training and test run, newest last. Written by `scripts/runlog.py` (called
 | 2026-12-15 08:44 | 567c367+changes | eval | v2 word + AI |  | golden_v1 | 119 | 0.9748 | 50/51 | 2/68 |  | evidence table |
 | 2026-12-15 08:44 | 567c367+changes | eval | v3 overnight best (round 2) |  | real held-out (private, counts only) | 64 |  | 2/2 | 4/62 |  | evidence table |
 | 2026-12-15 08:44 | 567c367+changes | eval | v3 overnight best (round 2) |  | golden_v1 | 119 | 0.9748 | 50/51 | 2/68 |  | evidence table |
+| 2026-12-16 16:19 | d9c2509+changes | train | word model | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9456 | 423/434 | 50/688 | 0.9327 |  |
+| 2026-12-16 16:19 | d9c2509+changes | train | word model + rules | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9759 | 421/434 | 14/688 | 0.9689 |  |
+| 2026-12-16 16:23 | d9c2509+changes | train | word model | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9456 | 423/434 | 50/688 | 0.9327 |  |
+| 2026-12-16 16:23 | d9c2509+changes | train | word model + rules | train 13068 msgs | test split (1,118 style held-out) | 1122 | 0.9759 | 421/434 | 14/688 | 0.9689 |  |
 
 Settings for each run are in the `settings` column of `results/runs.csv`.
