@@ -3,7 +3,8 @@
 (function (root) {
   "use strict";
   const R = root.FatinRules || (typeof require !== "undefined" ? require("./rules.js") : null);
-  const RISKY_LINK_RULES = new Set(["url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"]);
+  const RISKY_LINK_RULES = new Set(["url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains",
+    "url_at_trick", "url_brand_in_path", "url_free_hosting", "url_random_domain", "url_bait_words"]);
 
   function combine(prob, hits, params) {
     const rs = R.ruleScore(hits);

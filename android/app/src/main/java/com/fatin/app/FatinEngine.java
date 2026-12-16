@@ -236,6 +236,9 @@ public final class FatinEngine {
     private final Set<String> shorteners, suspiciousTlds, multiSuffixes, officialDomains, officialLabels = new HashSet<>();
     private final List<String> officialSuffixes;
     private final Map<String, Object> brands;
+    private final Set<String> knownSites, freeHosting, baitWords, brandAffixes;
+    private final List<String> longKws = new ArrayList<>();
+    private final List<String> brandSafe;
 
     // ------------------------------------------------------------ model data
     private final Map<String, double[]> features = new HashMap<>();
@@ -267,6 +270,13 @@ public final class FatinEngine {
         officialSuffixes = new ArrayList<>(strList(ud.get("official_suffixes")));
         brands = (Map<String, Object>) ud.get("brands");
         for (String dom : officialDomains) officialLabels.add(dom.split("\\.")[0]);
+        knownSites = strSet(ud.get("known_sites"));
+        freeHosting = strSet(ud.get("free_hosting"));
+        baitWords = strSet(ud.get("bait_words"));
+        brandAffixes = strSet(ud.get("brand_affixes"));
+        brandSafe = new ArrayList<>(strList(ud.get("brand_safe_words")));
+        brandSafe.sort((x, y) -> y.length() - x.length());
+        for (Object kws : brands.values()) for (String kw : strList(kws)) if (kw.length() >= 5) longKws.add(kw);
 
         Map<String, Object> m = (Map<String, Object>) MiniJson.parse(modelJson);
         if (!"fatin-tfidf-lr-v1".equals(m.get("format"))) throw new IllegalArgumentException("Unknown model format");
@@ -351,12 +361,28 @@ public final class FatinEngine {
         return prev[b.length()];
     }
 
+    private static boolean endsWithAny(String host, Set<String> domains) {
+        for (String d : domains) if (host.equals(d) || host.endsWith("." + d)) return true;
+        return false;
+    }
+
+    /** A short name (stc, spl, sab...) counts only alone or glued to digits or a bait affix (stcpay, mystc). */
+    private boolean shortKwHit(String t, String kw) {
+        if (t.equals(kw)) return true;
+        String rest;
+        if (t.startsWith(kw)) rest = t.substring(kw.length());
+        else if (t.endsWith(kw)) rest = t.substring(0, t.length() - kw.length());
+        else return false;
+        return rest.matches("\\d+") || brandAffixes.contains(rest);
+    }
+
     String brandHit(String host, String reg) {
+        for (String w : brandSafe) { host = host.replace(w, "-"); reg = reg.replace(w, "-"); }
         String[] tokens = host.split("[.\\-_]", -1);
         for (Map.Entry<String, Object> e : brands.entrySet()) {
             for (String kw : strList(e.getValue())) {
                 if (kw.length() <= 4) {
-                    for (String t : tokens) if (t.equals(kw) || t.startsWith(kw) || t.endsWith(kw)) return e.getKey();
+                    for (String t : tokens) if (shortKwHit(t, kw)) return e.getKey();
                 } else if (host.contains(kw)) return e.getKey();
             }
         }
@@ -365,7 +391,27 @@ public final class FatinEngine {
             for (String off : officialLabels)
                 if (off.length() >= 5 && !label.equals(off) && levenshtein(label, off) <= 2) return off;
         }
+        for (String t : tokens) {
+            if (t.length() < 5) continue;
+            for (String kw : longKws)
+                if (Math.abs(t.length() - kw.length()) <= 1 && levenshtein(t, kw) == 1) return kw;
+        }
         return null;
+    }
+
+    /** Throwaway-looking name: many digits (dash72635) or letters and digits mixed (qw7k2x). */
+    static boolean randomLabel(String label) {
+        int digits = 0, switches = 0, prev = -1;
+        for (char c : label.toCharArray()) {
+            boolean dig = c >= '0' && c <= '9';
+            boolean let = (c >= 'a' && c <= 'z') || (c >= 'A' && c <= 'Z');
+            if (!(dig || let)) continue;
+            if (dig) digits++;
+            int k = dig ? 1 : 0;
+            if (prev >= 0 && prev != k) switches++;
+            prev = k;
+        }
+        return digits >= 4 || (digits >= 2 && switches >= 3);
     }
 
     List<String> analyzeUrl(String raw) {
@@ -373,21 +419,45 @@ public final class FatinEngine {
         flags.add("url_present");
         if (raw.startsWith("http://")) flags.add("url_no_https");
         String s = raw.replaceFirst("^https?://", "");
-        String host = s.split("[/?#]", 2)[0];
-        String[] at = host.split("@", -1);
-        host = at[at.length - 1].split(":", -1)[0];
+        int cut = s.length();
+        for (int i = 0; i < s.length(); i++) { char c = s.charAt(i); if (c == '/' || c == '?' || c == '#') { cut = i; break; } }
+        String authority = s.substring(0, cut), path = s.substring(cut).toLowerCase(Locale.ROOT);
+        // https://absher.sa@evil.com: the browser goes to evil.com, the part before @ is only decoration
+        String[] at = authority.split("@", -1);
+        boolean atTrick = at.length > 1 && at[0].contains(".");
+        String host = at[at.length - 1].split(":", -1)[0];
         host = host.replaceAll("^\\.+|\\.+$", "");
         if (host.startsWith("www.")) host = host.substring(4);
         String reg = registeredDomain(host);
         if (host.matches("\\d{1,3}(\\.\\d{1,3}){3}")) {
             boolean ok = true;
             for (String o : host.split("\\.")) if (Integer.parseInt(o) > 255) ok = false;
-            if (ok) { flags.add("url_ip_host"); return flags; }
+            if (ok) { flags.add("url_ip_host"); if (atTrick) flags.add("url_at_trick"); return flags; }
         }
         if (isOfficial(host)) { flags.add("url_official"); return flags; }
+        boolean ascii = !nonAscii(host);
+        if (!atTrick && ascii && endsWithAny(host, knownSites)) { flags.add("url_known_site"); return flags; }
+        if (atTrick) flags.add("url_at_trick");
         if (shorteners.contains(host) || shorteners.contains(reg)) { flags.add("url_shortener"); return flags; }
-        if (host.contains("xn--") || nonAscii(host)) flags.add("url_punycode");
+        if (host.contains("xn--") || !ascii) flags.add("url_punycode");
         if (brandHit(host, reg) != null) flags.add("url_lookalike");
+        boolean free = endsWithAny(host, freeHosting);
+        if (free) flags.add("url_free_hosting");
+        String siteLabel;
+        if (free && !host.equals(reg)) {
+            String sub = host.substring(0, host.length() - reg.length() - 1);
+            siteLabel = sub.substring(sub.lastIndexOf('.') + 1);
+        } else siteLabel = reg.split("\\.")[0];
+        if (randomLabel(siteLabel)) flags.add("url_random_domain");
+        for (String t : host.split("[.\\-_]", -1)) if (baitWords.contains(t)) { flags.add("url_bait_words"); break; }
+        if (!path.isEmpty()) {
+            for (String d : officialDomains) {
+                if (Pattern.compile("(?<![a-z0-9-])" + Pattern.quote(d) + "(?![a-z0-9-])").matcher(path).find()) {
+                    flags.add("url_brand_in_path");
+                    break;
+                }
+            }
+        }
         String tld = host.substring(host.lastIndexOf('.') + 1);
         if (suspiciousTlds.contains(tld)) flags.add("url_suspicious_tld");
         int dots = 0, hy = 0;
@@ -553,7 +623,8 @@ public final class FatinEngine {
     }
 
     // ------------------------------------------------------------ final verdict
-    private static final Set<String> RISKY_LINK = new HashSet<>(Arrays.asList("url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"));
+    private static final Set<String> RISKY_LINK = new HashSet<>(Arrays.asList("url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains",
+            "url_at_trick", "url_brand_in_path", "url_free_hosting", "url_random_domain", "url_bait_words"));
 
     private static double p(Map<String, Object> prm, String k) { return ((Number) prm.get(k)).doubleValue(); }
 

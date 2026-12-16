@@ -27,7 +27,8 @@ def window_prob(text: str, prob) -> float:
     """prob: text -> probability."""
     return max(prob(t) for t in windows(text))
 
-RISKY_LINK_RULES = {"url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains"}
+RISKY_LINK_RULES = {"url_shortener", "url_ip_host", "url_punycode", "url_lookalike", "url_suspicious_tld", "url_many_subdomains",
+                    "url_at_trick", "url_brand_in_path", "url_free_hosting", "url_random_domain", "url_bait_words"}
 
 DEFAULTS = {
     "w_classifier": 0.5,      # tuned by model/train.py

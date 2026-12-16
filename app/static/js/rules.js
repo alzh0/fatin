@@ -143,6 +143,12 @@
       this.officialDomains = new Set(ud.official_domains);
       this.brands = ud.brands;
       this.officialLabels = new Set(ud.official_domains.map((d) => d.split(".")[0]));
+      this.knownSites = ud.known_sites || [];
+      this.freeHosting = ud.free_hosting || [];
+      this.baitWords = new Set(ud.bait_words || []);
+      this.brandAffixes = new Set(ud.brand_affixes || []);
+      this.brandSafe = [...(ud.brand_safe_words || [])].sort((a, b) => b.length - a.length);
+      this.longKws = Object.values(this.brands).flat().filter((kw) => kw.length >= 5);
     }
 
     registeredDomain(host) {
@@ -159,12 +165,30 @@
       return this.officialSuffixes.some((s) => host === s || host.endsWith("." + s));
     }
 
+    endsWith(host, domains) {
+      return domains.some((d) => host === d || host.endsWith("." + d));
+    }
+
+    shortKwHit(t, kw) {
+      // A short name (stc, spl, sab...) counts only alone or glued to digits or a bait affix (stcpay, mystc).
+      if (t === kw) return true;
+      let rest;
+      if (t.startsWith(kw)) rest = t.slice(kw.length);
+      else if (t.endsWith(kw)) rest = t.slice(0, t.length - kw.length);
+      else return false;
+      return /^\d+$/.test(rest) || this.brandAffixes.has(rest);
+    }
+
     brandHit(host, reg) {
+      for (const w of this.brandSafe) {
+        host = host.split(w).join("-");
+        reg = reg.split(w).join("-");
+      }
       const tokens = host.split(/[.\-_]/);
       for (const brand of Object.keys(this.brands)) {
         for (const kw of this.brands[brand]) {
           if (kw.length <= 4) {
-            if (tokens.some((t) => t === kw || t.startsWith(kw) || t.endsWith(kw))) return brand;
+            if (tokens.some((t) => this.shortKwHit(t, kw))) return brand;
           } else if (host.includes(kw)) return brand;
         }
       }
@@ -174,7 +198,22 @@
           if (off.length >= 5 && label !== off && levenshtein(label, off) <= 2) return off;
         }
       }
+      for (const t of tokens) {
+        if (t.length < 5) continue;
+        for (const kw of this.longKws) {
+          if (Math.abs(t.length - kw.length) <= 1 && levenshtein(t, kw) === 1) return kw;
+        }
+      }
       return null;
+    }
+
+    static randomLabel(label) {
+      const digits = (label.match(/[0-9]/g) || []).length;
+      if (digits >= 4) return true;
+      const kinds = [...label].filter((c) => /[a-z0-9]/i.test(c)).map((c) => /[0-9]/.test(c));
+      let switches = 0;
+      for (let i = 1; i < kinds.length; i++) if (kinds[i] !== kinds[i - 1]) switches++;
+      return digits >= 2 && switches >= 3;
     }
 
     analyzeUrl(raw) {
@@ -182,24 +221,42 @@
       const flags = ["url_present"];
       if (s.startsWith("http://")) flags.push("url_no_https");
       s = s.replace(/^https?:\/\//, "");
-      let host = s.split(/[/?#]/)[0];
-      host = host.split("@").pop().split(":")[0].replace(/^\.+|\.+$/g, "");
+      const m = /^([^/?#]*)([\s\S]*)$/.exec(s);
+      const authority = m[1];
+      const path = m[2].toLowerCase();
+      // https://absher.sa@evil.com: the browser goes to evil.com, the part before @ is only decoration
+      const atTrick = authority.includes("@") && authority.split("@")[0].includes(".");
+      let host = authority.split("@").pop().split(":")[0].replace(/^\.+|\.+$/g, "");
       if (host.startsWith("www.")) host = host.slice(4);
       const reg = this.registeredDomain(host);
       if (/^\d{1,3}(\.\d{1,3}){3}$/.test(host) && host.split(".").every((o) => +o <= 255)) {
         flags.push("url_ip_host");
+        if (atTrick) flags.push("url_at_trick");
         return { host, reg: host, flags };
       }
       if (this.isOfficial(host)) {
         flags.push("url_official");
         return { host, reg, flags };
       }
+      const ascii = !/[^\x00-\x7f]/.test(host);
+      if (!atTrick && ascii && this.endsWith(host, this.knownSites)) {
+        flags.push("url_known_site");
+        return { host, reg, flags };
+      }
+      if (atTrick) flags.push("url_at_trick");
       if (this.shorteners.has(host) || this.shorteners.has(reg)) {
         flags.push("url_shortener");
         return { host, reg, flags };
       }
-      if (host.includes("xn--") || /[^\x00-\x7f]/.test(host)) flags.push("url_punycode");
+      if (host.includes("xn--") || !ascii) flags.push("url_punycode");
       if (this.brandHit(host, reg)) flags.push("url_lookalike");
+      const free = this.endsWith(host, this.freeHosting);
+      if (free) flags.push("url_free_hosting");
+      const siteLabel = free && host !== reg ? host.slice(0, host.length - reg.length - 1).split(".").pop() : reg.split(".")[0];
+      if (RulesEngine.randomLabel(siteLabel)) flags.push("url_random_domain");
+      if (host.split(/[.\-_]/).some((t) => this.baitWords.has(t))) flags.push("url_bait_words");
+      if (path && [...this.officialDomains].some((d) => new RegExp("(?<![a-z0-9-])" + d.replace(/\./g, "\\.") + "(?![a-z0-9-])").test(path)))
+        flags.push("url_brand_in_path");
       const tld = host.split(".").pop();
       if (this.suspiciousTlds.has(tld)) flags.push("url_suspicious_tld");
       if ((host.match(/\./g) || []).length >= 3 || (host.match(/-/g) || []).length >= 2) flags.push("url_many_subdomains");

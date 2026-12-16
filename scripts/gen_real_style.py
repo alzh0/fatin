@@ -167,6 +167,45 @@ KINDS = [
      "account' with a look-alike link."),
 ]
 
+# Link session (Dec 2026): messages whose verdict depends on reading WHO REALLY OWNS a link. Each scam kind names
+# trick families; each request also gets a random theme, so tricks and topics mix. Genuine kinds use the real official
+# addresses or everyday sites people share, so the model does not learn "every link is bad".
+LINK_THEMES = ["a traffic fine or Saher speed camera notice", "a periodic vehicle inspection (الفحص الفني الدوري) result or booking",
+               "a bank account, card or transfer alert", "an Absher, Nafath or Tawakkalna notice", "a parcel delivery or customs fee",
+               "a prize, lucky draw or loyalty points", "a job offer or government support payment", "a telecom bill or line suspension",
+               "an Apple, Google, Microsoft, WhatsApp or Netflix account alert", "an electricity, water or Sadad bill",
+               "a tax or zakat refund", "an online store order (Noon, Amazon, Jarir, Shein)"]
+OFFICIAL_LINKS = ("absher.sa, my.gov.sa, nafath.sa, najiz.sa, qiwa.sa, moi.gov.sa, zatca.gov.sa, sehhaty.sa, tawakkalna.sa, "
+                  "ejar.sa, sakani.sa, spl.com.sa, splonline.com.sa, aramex.com, smsaexpress.com, dhl.com, alrajhibank.com.sa, "
+                  "alahli.com, riyadbank.com, alinma.com, bankalbilad.com, stc.com.sa, stcpay.com.sa, mobily.com.sa, sa.zain.com, "
+                  "noon.com, amazon.sa, jarir.com, saudia.com, flynas.com, apple.com, google.com, microsoft.com, netflix.com, tabby.ai, tamara.co")
+LINK_RULE = ("Every message MUST contain exactly one link written the way the trick needs (with or without https://, www.). "
+             "Invent every fake address yourself; never reuse an address from these instructions. ")
+LINK_KINDS = [
+    ("rs_link_brand_sub", 1, "scams whose link puts a trusted name FIRST but really belongs to another site: the brand as a "
+     "subdomain (absher.sa.verify-id.com, site.google.dash61233.com, alrajhibank.com.sa.client-help.net), an official address "
+     "only in the path (help-center.net/absher.sa/login), or the @ trick (https://absher.sa@secure-check.com). " + LINK_RULE),
+    ("rs_link_brand_combo", 1, "scams whose link glues a brand to extra words or misspells it: spl-delivery-fee.net, "
+     "mada-reactivate.com, alrajhl-bank.com, absber.sa, amazom-help.com, nafaht.sa, or uses look-alike letters / punycode "
+     "(xn--...). " + LINK_RULE),
+    ("rs_link_throwaway", 1, "scams with throwaway links: random names with digits (trk-8812734.com, qw7k2x.com), cheap endings "
+     "(.top .xyz .icu .cfd .sbs .click .online), free hosting and site builders (name.web.app, name.vercel.app, name.netlify.app, "
+     "name.pages.dev, name.github.io, name.blogspot.com, name.wixsite.com) or a bare IP address (http://185.x.x.x/pay). " + LINK_RULE),
+    ("rs_link_short_obf", 1, "scams that hide the link: shorteners (bit.ly, cutt.ly, t.ly, tinyurl.com, rb.gy), links broken on "
+     "purpose to dodge filters (name[.]com, name . com, hxxps://, a line break inside the address, '(dot)'), or bait words in "
+     "the address (secure-login-update.com, refund-confirm-portal.net, verify-account-help.com). " + LINK_RULE),
+    ("rs_link_official", 0, "GENUINE notices that contain a link to the REAL official site of the sender, written plainly "
+     "(e.g. " + OFFICIAL_LINKS + "). Include hard ones: deadlines, amounts, fines, 'renew before', 'your card was blocked, call "
+     "the number on the back of your card', with a link to the real site. They never ask for a code, password or card details."),
+    ("rs_link_everyday", 0, "GENUINE personal or group chats where someone shares an everyday link: YouTube (youtube.com, "
+     "youtu.be), Google Maps (maps.app.goo.gl, maps.google.com), Instagram, TikTok, X, Snapchat, a WhatsApp group invite "
+     "(chat.whatsapp.com/...), wa.me/9665..., t.me/..., Google Docs, Drive or Forms (forms.gle/...), Zoom or Meet, a news site, "
+     "Wikipedia, a friend's online shop (name.salla.sa). Casual and natural; some ask to watch, join, vote or fill a form."),
+    ("rs_link_small_business", 0, "GENUINE messages from small real businesses with their own plain website: a clinic booking "
+     "confirmation, a restaurant order, a gym renewal, a school newsletter, a salon reminder, a local shop sale. The domain is "
+     "the business name (almaha-dental.com, burgerhouse-riyadh.com, nada-gym.sa). No brand impersonation, no code or card request."),
+]
+
 # Paired requests: a genuine message and its scam twin with the same format, so the model learns the small detail
 # that differs instead of the topic.
 TWIN_TOPICS = ["a telecom bill reminder", "a bank one-time code", "a traffic fine notice", "a parcel delivery update",
@@ -196,6 +235,8 @@ def axes(rng):
 def prompt_for(desc, label, n, rng):
     channel, lang, tag, quirks = axes(rng)
     kind = "SCAM" if label else "GENUINE (safe, not a scam)"
+    if label and "link" in desc and "MUST contain exactly one link" in desc:
+        desc += f"Theme for this set: {rng.choice(LINK_THEMES)}. "
     return (f"You help build an offline anti-scam app for people in Saudi Arabia. Write {n} different {kind} messages.\n"
             f"Kind: {desc}\nChannel: {channel}. Language: {lang}. Across the set use: {quirks}.\n"
             f"{COMMON}\n{DIFFICULTY}\n{STYLE_EXAMPLES if label else ''}{RULES_TEXT}"
@@ -234,6 +275,13 @@ def sane(text, label):
         if urls and all(eng.is_official(u["host"]) for u in urls) and not SHARE_CODE.search(text):
             return False  # a scam that only links to the real site teaches the model that the real site is a scam
     return True
+
+
+def has_link(text):
+    """Link-session rows must really contain a link (or a link broken on purpose, which the rules see)."""
+    from rules.engine import analyze
+    r = analyze(text)
+    return bool(r["urls"]) or any(h["rule_id"] == "obfuscated_link" for h in r["hits"])
 
 
 def lang_of(text):
@@ -295,6 +343,7 @@ def main():
     ap.add_argument("--seed", type=int, default=2026, help="change it each round so prompts sample new mixes")
     ap.add_argument("--kinds", default="", help="only these kinds, e.g. rs_friend_money,rs_personal_chat,rs_twins")
     ap.add_argument("--per-request", type=int, default=20)
+    ap.add_argument("--skip", default="", help="providers not to use, e.g. gemini,cohere (kept for judging)")
     a = ap.parse_args()
     if a.clean:
         for path in sorted(OUT.glob("rs_*.csv")):
@@ -330,7 +379,7 @@ def main():
         return
     models = [m.strip() for m in (a.model or "").split(",") if m.strip()]
     assert all(m.endswith(":free") for m in models), "free OpenRouter models only"
-    eps = endpoints(models, key, overrides)
+    eps = [e for e in endpoints(models, key, overrides) if e[0].split(":")[0] not in a.skip.split(",")]
     if not eps:
         sys.exit("no model: give --model <openrouter id>:free and/or put provider keys in .env")
     print("using:", ", ".join(e[0] for e in eps))
@@ -341,7 +390,7 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     # Each round: every single kind once, plus a twin request after every fourth kind.
     rnd = []
-    for i, k in enumerate(KINDS):
+    for i, k in enumerate(KINDS + (LINK_KINDS if a.kinds else [])):  # link kinds only when asked for by name
         rnd.append(k)
         if i % 4 == 3:
             rnd.append(("rs_twins", None, None))
@@ -402,7 +451,7 @@ def main():
             if any(len(g & h) / len(g | h) > 0.8 for h in mine):
                 close += 1  # same template with new numbers: adds little
                 continue
-            if not sane(t, lab):
+            if not sane(t, lab) or (name.startswith("rs_link") and not has_link(t)):
                 insane += 1
                 continue
             seen.add(t)

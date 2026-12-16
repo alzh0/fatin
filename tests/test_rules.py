@@ -223,3 +223,62 @@ def test_friend_reported_scams(text, rule):
 
 def test_hat_inside_a_word_is_not_give():
     assert "otp_share_request" not in fired("عرض كارفور: 20% خصم على الإلكترونيهات. استخدم الكود CAR20.")
+
+
+# ---------------------------------------------------------------- link session (Dec 2026): who really owns the link
+def flags(url):
+    return set(ENGINE.analyze_url(url)[2])
+
+
+@pytest.mark.parametrize("url,flag", [
+    ("www.site.google.dash72635.com", "url_lookalike"),          # brand as a subdomain of an unrelated site
+    ("www.site.google.dash72635.com", "url_random_domain"),
+    ("absher.sa.mukhalafat-pay.com", "url_lookalike"),
+    ("amazom-delivery.com", "url_lookalike"),                    # one letter off a brand
+    ("https://absher.sa@verify-id-center.com/login", "url_at_trick"),
+    ("https://order-help.net/amazon.sa/orders/7781", "url_brand_in_path"),
+    ("absher-renew.web.app", "url_free_hosting"),
+    ("jarir-gift.pages.dev", "url_free_hosting"),
+    ("qw7k2x.com", "url_random_domain"),
+    ("trk-8812734.com", "url_random_domain"),
+    ("snb-login-secure.com", "url_bait_words"),
+    ("refund-confirm-portal.com", "url_bait_words"),
+])
+def test_link_tricks_are_flagged(url, flag):
+    assert flag in flags(url)
+
+
+@pytest.mark.parametrize("url", [
+    "wa.me/966501234567", "t.me/ksa_cs_students", "chat.whatsapp.com/Kx81PqLmN2a", "maps.app.goo.gl/Xy7Qp2aBcD",
+    "youtu.be/aBcD1234xyz", "sabq.org/technology/abc123", "forms.gle/7Gh2KpLx9",
+])
+def test_everyday_links_are_known_not_risky(url):
+    f = flags(url)
+    assert "url_known_site" in f
+    assert not f & {"url_lookalike", "url_suspicious_tld", "url_shortener", "url_random_domain"}
+
+
+@pytest.mark.parametrize("url", ["sabq.org", "absher.sa/x", "alrajhibank.com.sa", "salla.sa", "my365shop.com", "github.com/sara"])
+def test_short_brand_names_inside_words_are_not_lookalikes(url):
+    assert "url_lookalike" not in flags(url)
+
+
+def test_known_site_with_at_trick_is_not_trusted():
+    f = flags("https://youtube.com@evil-site.net/watch")
+    assert "url_at_trick" in f and "url_known_site" not in f
+
+
+def test_sentence_ending_with_shop_is_not_an_obfuscated_link():
+    assert "obfuscated_link" not in fired("Jarir: The White Friday sale starts tomorrow. Shop at jarir.com")
+    assert "obfuscated_link" in fired("Your bank card is locked. Unlock: secure-mada . com/unlock")
+
+
+def test_screenshot_vehicle_inspection_scam_scores_scam():
+    from model.scoring import DEFAULTS, combine
+    text = "نفيدك بعدم اجتياز المركبة للفحص الفني الدوري\nللتفاصيل:\nwww.site.google.dash72635.com\nRef: 955781496"
+    assert combine(0.0, analyze(text)["hits"], DEFAULTS)["verdict"] == "scam"  # even with a classifier that says safe
+
+
+def test_riyadh_city_name_is_not_riyad_bank():
+    assert "url_lookalike" not in flags("burgerhouse-riyadh.com")
+    assert "url_lookalike" in flags("riyad-update.vercel.app")

@@ -205,6 +205,13 @@ class RulesEngine:
         self.official_domains = set(ud["official_domains"])
         self.brands = ud["brands"]
         self.official_labels = {d.split(".")[0] for d in self.official_domains}
+        self.known_sites = set(ud.get("known_sites", []))
+        self.free_hosting = set(ud.get("free_hosting", []))
+        self.bait_words = set(ud.get("bait_words", []))
+        self.brand_affixes = set(ud.get("brand_affixes", []))
+        # place names that contain a brand (riyadh holds "riyad", the bank): taken out before the brand check
+        self.brand_safe = sorted(ud.get("brand_safe_words", []), key=len, reverse=True)
+        self.long_kws = [kw for kws in self.brands.values() for kw in kws if len(kw) >= 5]
 
     # ---------------- URL analysis ----------------
     def registered_domain(self, host: str) -> str:
@@ -222,12 +229,30 @@ class RulesEngine:
             return True
         return any(host == s or host.endswith("." + s) for s in self.official_suffixes)
 
+    def _ends_with(self, host: str, domains: set[str]) -> bool:
+        return any(host == d or host.endswith("." + d) for d in domains)
+
+    def _short_kw_hit(self, t: str, kw: str) -> bool:
+        # A short name (stc, spl, sab...) counts only alone or glued to digits or a bait affix (stcpay, mystc,
+        # spl-fee), so ordinary words that merely start with it (sabq, splash) are not taken for the brand.
+        if t == kw:
+            return True
+        if t.startswith(kw):
+            rest = t[len(kw):]
+        elif t.endswith(kw):
+            rest = t[:-len(kw)]
+        else:
+            return False
+        return rest.isdigit() or rest in self.brand_affixes
+
     def _brand_hit(self, host: str, reg: str) -> str | None:
+        for w in self.brand_safe:
+            host, reg = host.replace(w, "-"), reg.replace(w, "-")
         tokens = re.split(r"[.\-_]", host)
         for brand, kws in self.brands.items():
             for kw in kws:
                 if len(kw) <= 4:
-                    if any(t == kw or t.startswith(kw) or t.endswith(kw) for t in tokens):
+                    if any(self._short_kw_hit(t, kw) for t in tokens):
                         return brand
                 elif kw in host:
                     return brand
@@ -237,29 +262,54 @@ class RulesEngine:
             for off in self.official_labels:
                 if len(off) >= 5 and label != off and _levenshtein(label, off) <= 2:
                     return off
+        # one letter off a brand inside a longer address: amazom-delivery.com
+        for t in tokens:
+            if len(t) >= 5:
+                for kw in self.long_kws:
+                    if abs(len(t) - len(kw)) <= 1 and _levenshtein(t, kw) == 1:
+                        return kw
         return None
+
+    @staticmethod
+    def _random_label(label: str) -> bool:
+        """Throwaway-looking name: many digits (dash72635, trk-8812734) or letters and digits mixed (qw7k2x)."""
+        kinds = [c in "0123456789" for c in label if c in "0123456789abcdefghijklmnopqrstuvwxyz"]
+        digits = sum(kinds)
+        if digits >= 4:
+            return True
+        switches = sum(1 for a, b in zip(kinds, kinds[1:]) if a != b)
+        return digits >= 2 and switches >= 3
 
     def analyze_url(self, raw: str) -> tuple[str, str, list[str]]:
         s = raw
-        has_scheme = s.startswith(("http://", "https://"))
         flags: list[str] = ["url_present"]
         if s.startswith("http://"):
             flags.append("url_no_https")
         s = re.sub(r"^https?://", "", s)
-        host = re.split(r"[/?#]", s, maxsplit=1)[0]
-        host = host.split("@")[-1].split(":")[0].strip(".")
+        m = re.match(r"([^/?#]*)(.*)", s, re.S)
+        authority, path = m.group(1), m.group(2).lower()
+        # https://absher.sa@evil.com: the browser goes to evil.com, the part before @ is only decoration
+        at_trick = "@" in authority and "." in authority.split("@")[0]
+        host = authority.split("@")[-1].split(":")[0].strip(".")
         if host.startswith("www."):
             host = host[4:]
         reg = self.registered_domain(host)
         try:
             ipaddress.ip_address(host)
             flags.append("url_ip_host")
+            if at_trick:
+                flags.append("url_at_trick")
             return host, host, flags
         except ValueError:
             pass
         if self.is_official(host):
             flags.append("url_official")
             return host, reg, flags
+        if not at_trick and host.isascii() and self._ends_with(host, self.known_sites):
+            flags.append("url_known_site")
+            return host, reg, flags
+        if at_trick:
+            flags.append("url_at_trick")
         if host in self.shorteners or reg in self.shorteners:
             flags.append("url_shortener")
             return host, reg, flags
@@ -267,12 +317,22 @@ class RulesEngine:
             flags.append("url_punycode")
         if self._brand_hit(host, reg):
             flags.append("url_lookalike")
+        free = self._ends_with(host, self.free_hosting)
+        if free:
+            flags.append("url_free_hosting")
+        site_label = host[: -len(reg) - 1].split(".")[-1] if free and host != reg else reg.split(".")[0]
+        if self._random_label(site_label):
+            flags.append("url_random_domain")
+        tokens = re.split(r"[.\-_]", host)
+        if any(t in self.bait_words for t in tokens):
+            flags.append("url_bait_words")
+        if path and any(re.search(r"(?<![a-z0-9-])" + re.escape(d) + r"(?![a-z0-9-])", path) for d in self.official_domains):
+            flags.append("url_brand_in_path")
         tld = host.rsplit(".", 1)[-1]
         if tld in self.suspicious_tlds:
             flags.append("url_suspicious_tld")
         if host.count(".") >= 3 or host.count("-") >= 2:
             flags.append("url_many_subdomains")
-        _ = has_scheme
         return host, reg, flags
 
     def extract_urls(self, norm: str, idx: list[int], text: str = "") -> list[UrlInfo]:
