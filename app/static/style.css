@@ -192,8 +192,10 @@ button.gold { position: relative; margin-top: 20px; display: inline-flex; align-
 button.gold:hover { background: var(--gold-hover); border-color: var(--gold-hover); }
 
 /* Web version note (hidden inside the Android app): quiet text, not a card */
-.web-banner { padding: 4px 4px 0; font-size: 14px; line-height: 1.6; color: var(--muted); text-align: center; }
-.web-banner .links { display: flex; justify-content: center; flex-wrap: wrap; gap: 4px 16px; margin-top: 4px; }
+.web-banner { display: flex; align-items: flex-start; gap: 12px; font-size: 14px; line-height: 1.6; color: var(--text-2); }
+.web-banner .chip { flex: none; }
+.web-banner p { margin: 0; }
+.web-banner .links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 6px; }
 .web-banner a { display: inline-flex; align-items: center; gap: 4px; font-weight: 600; text-decoration: none; }
 .web-banner a:hover { text-decoration: underline; }
 .web-banner a .ic { width: 16px; height: 16px; }

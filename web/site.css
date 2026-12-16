@@ -107,7 +107,9 @@ mark { background: rgba(255, 138, 128, 0.14); color: inherit; border-bottom: 2px
 .reasons li { color: var(--text-2); font-size: 14px; }
 .reasons b { display: block; color: var(--text); font-size: 15px; }
 .tip { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: var(--mint); font-size: 14px; }
-.more { margin: 18px 0 0; font-size: 14px; }
+.more { margin: 18px 0 0; font-size: 14px; display: flex; flex-wrap: wrap; gap: 10px 24px; }
+.web-note { margin: -12px 0 28px; max-width: 640px; font-size: 14px; color: var(--text-2); display: flex; align-items: baseline; gap: 10px; }
+.web-note .dot { flex: none; position: relative; top: -2px; }
 .more a { color: var(--text-2); border-bottom: 1px solid var(--line-2); padding-bottom: 2px; transition: color 0.2s, border-color 0.2s; }
 .more a:hover { color: var(--text); border-color: var(--mint); }
 html[dir="rtl"] .arrow { display: inline-block; transform: scaleX(-1); }
