@@ -316,10 +316,10 @@
       "severity": "low",
       "reason": "Uses the name of a bank, government service or courier.",
       "patterns": [
-        "(ابشر|توكلنا|نفاذ|ناجز|⟨قوى⟩|مساند|حساب المواطن|وزاره الداخليه|الامن العام|الاداره العامه للمرور|⟨ساهر⟩|هيئه الزكاه|الزكاه والضريبه|وزاره الصحه|صحتي|التامينات الاجتماعيه|منصه ايجار)",
+        "(ابشر|توكلنا|نفاذ|ناجز|⟨قوى⟩|مساند|حساب المواطن|وزاره الداخليه|الامن العام|الاداره العامه للمرور|⟨ساهر⟩|هيئه الزكاه|الزكاه والضريبه|وزاره الصحه|صحتي|التامينات الاجتماعيه|منصه ايجار|الفحص الفني|الفحص الدوري|المرور السعودي|مرور السعوديه|المخالفات المروريه|مخالفه مروريه|وزاره الموارد البشريه|الموارد البشريه)",
         "(مصرف الراجحي|الراجحي|البنك الاهلي|بنك الرياض|⟨ساب⟩|البنك السعودي الفرنسي|بنك الانماء|مصرف الانماء|⟨الانماء⟩|بنك البلاد|بنك الجزيره|العربي الوطني|stc pay|اس تي سي|موبايلي|(شركه|شريحه|شريحتك|عملاء|عميل|خدمه|باقه|فاتوره|رصيد) زين|زين السعوديه|⟨مدى⟩|⟨ساما⟩|البنك المركزي)",
         "(البريد السعودي|⟨سبل⟩ ?(اكسبرس|البريد)|ارامكس|سمسا|⟨ناقل⟩|دي اتش ال|فيديكس|⟨زاجل⟩|⟨امازون⟩)",
-        "\\b(absher|tawakkalna|nafath|najiz|qiwa|zatca|saher|al ?rajhi|alahli|snb|riyad ?bank|sabb?|alinma|albilad|bank albilad|stc|stc ?pay|mobily|zain|mada|sama|saudi post|spl|aramex|smsa|naqel|dhl|fedex|amazon|noon|paypal|netflix|apple id|microsoft)\\b"
+        "\\b(absher|tawakkalna|nafath|najiz|qiwa|zatca|saher|al ?rajhi|alahli|snb|riyad ?bank|sabb?|alinma|albilad|bank albilad|stc|stc ?pay|mobily|zain|mada|sama|saudi post|spl|aramex|smsa|naqel|dhl|fedex|amazon|noon|paypal|netflix|apple id|microsoft|google|whatsapp|sadad|vehicle inspection|traffic violation|muroor)\\b"
       ],
       "reason_ar": "يستخدم اسم بنك أو جهة حكومية أو شركة شحن."
     },
@@ -333,7 +333,7 @@
       "patterns": [
         "hxxps?:?/?/?",
         "\\[\\.\\]|\\(\\.\\)|\\[dot\\]|\\(dot\\)|\\{\\.\\}",
-        "(?<![a-z0-9])[a-z0-9-]{1,63} ?(\\. | \\.)(com|net|org|sa|ly|top|xyz|info|cc|me|co|site|online|shop|live|click|vip)(?![a-z])"
+        "(?<![a-z0-9])[a-z0-9-]{1,63} ?(\\. | \\.)(com|net|org|sa|ly|xyz|cc|icu|cfd|sbs)(?![a-z])"
       ]
     },
     {
@@ -486,6 +486,48 @@
       "severity": "safe",
       "reason": "Link goes to a known official domain.",
       "reason_ar": "الرابط يذهب لنطاق رسمي معروف."
+    },
+    "url_at_trick": {
+      "category": "link",
+      "weight": 60,
+      "severity": "critical",
+      "reason": "The link hides its real address after an @ sign: everything before the @ is decoration.",
+      "reason_ar": "الرابط يخفي عنوانه الحقيقي بعد علامة @: كل ما قبلها مجرد تمويه."
+    },
+    "url_brand_in_path": {
+      "category": "link",
+      "weight": 35,
+      "severity": "high",
+      "reason": "An official address appears only in the path, but the link really goes to another site.",
+      "reason_ar": "يظهر عنوان رسمي في آخر الرابط فقط، لكن الرابط يذهب فعلياً إلى موقع آخر."
+    },
+    "url_free_hosting": {
+      "category": "link",
+      "weight": 35,
+      "severity": "high",
+      "reason": "Link is on a free hosting or website-builder service, which anyone can use to make a fake page.",
+      "reason_ar": "الرابط على استضافة مجانية أو منشئ مواقع، ويمكن لأي شخص صنع صفحة مزيفة عليها."
+    },
+    "url_random_domain": {
+      "category": "link",
+      "weight": 30,
+      "severity": "high",
+      "reason": "The site name looks random (letters mixed with many numbers), typical of throwaway scam sites.",
+      "reason_ar": "اسم الموقع يبدو عشوائياً (حروف مع أرقام كثيرة)، وهذا شائع في مواقع الاحتيال المؤقتة."
+    },
+    "url_bait_words": {
+      "category": "link",
+      "weight": 20,
+      "severity": "medium",
+      "reason": "The address uses bait words like login, verify, secure or refund to look trustworthy.",
+      "reason_ar": "العنوان يستخدم كلمات طُعم مثل login أو verify أو secure أو refund ليبدو موثوقاً."
+    },
+    "url_known_site": {
+      "category": "safe_signal",
+      "weight": -5,
+      "severity": "safe",
+      "reason": "Link goes to a well-known everyday site.",
+      "reason_ar": "الرابط يذهب إلى موقع معروف يستخدمه الناس يومياً."
     }
   },
   "combo_rules": [
@@ -504,7 +546,12 @@
           "url_punycode",
           "url_lookalike",
           "url_suspicious_tld",
-          "url_many_subdomains"
+          "url_many_subdomains",
+          "url_at_trick",
+          "url_brand_in_path",
+          "url_free_hosting",
+          "url_random_domain",
+          "url_bait_words"
         ]
       ],
       "reason_ar": "اسم جهة موثوقة مع رابط خطير."
@@ -623,7 +670,12 @@
         "url_lookalike",
         "url_suspicious_tld",
         "url_many_subdomains",
-        "obfuscated_link"
+        "obfuscated_link",
+        "url_at_trick",
+        "url_brand_in_path",
+        "url_free_hosting",
+        "url_random_domain",
+        "url_bait_words"
       ],
       "reason_ar": "رسالة رمز عادية: تعطيك رمزاً وتنبهك ألا تشاركه، ولا تطلب منك شيئاً."
     }
@@ -928,8 +980,232 @@
       ],
       "tabby": [
         "tabby"
+      ],
+      "google": [
+        "google",
+        "gmail"
+      ],
+      "microsoft": [
+        "microsoft",
+        "outlook",
+        "office365",
+        "hotmail"
+      ],
+      "whatsapp": [
+        "whatsapp"
+      ],
+      "meta": [
+        "facebook",
+        "instagram"
+      ],
+      "snapchat": [
+        "snapchat"
+      ],
+      "tiktok": [
+        "tiktok"
+      ],
+      "telegram": [
+        "telegram"
+      ],
+      "sadad": [
+        "sadad"
+      ],
+      "muroor": [
+        "muroor",
+        "moroor"
+      ],
+      "noon": [
+        "noon"
+      ],
+      "jarir": [
+        "jarir"
+      ],
+      "careem": [
+        "careem"
+      ],
+      "jahez": [
+        "jahez"
+      ],
+      "hungerstation": [
+        "hungerstation"
+      ],
+      "namshi": [
+        "namshi"
+      ],
+      "saudia": [
+        "saudia"
+      ],
+      "flynas": [
+        "flynas"
+      ],
+      "sehhaty": [
+        "sehhaty"
+      ],
+      "ehsan": [
+        "ehsan"
+      ],
+      "sakani": [
+        "sakani"
+      ],
+      "ejar": [
+        "ejar"
+      ],
+      "mudad": [
+        "mudad"
       ]
-    }
+    },
+    "known_sites": [
+      "youtube.com",
+      "youtu.be",
+      "instagram.com",
+      "facebook.com",
+      "fb.com",
+      "x.com",
+      "twitter.com",
+      "tiktok.com",
+      "snapchat.com",
+      "linkedin.com",
+      "github.com",
+      "gitlab.com",
+      "wikipedia.org",
+      "whatsapp.com",
+      "wa.me",
+      "t.me",
+      "telegram.org",
+      "zoom.us",
+      "forms.gle",
+      "booking.com",
+      "airbnb.com",
+      "reddit.com",
+      "medium.com",
+      "spotify.com",
+      "anghami.com",
+      "mbc.net",
+      "sabq.org",
+      "arabnews.com",
+      "alarabiya.net",
+      "aljazeera.net",
+      "aawsat.com",
+      "okaz.com.sa",
+      "bbc.com",
+      "cnn.com",
+      "office.com",
+      "live.com",
+      "icloud.com",
+      "maps.app.goo.gl"
+    ],
+    "free_hosting": [
+      "web.app",
+      "firebaseapp.com",
+      "vercel.app",
+      "netlify.app",
+      "pages.dev",
+      "workers.dev",
+      "github.io",
+      "gitlab.io",
+      "blogspot.com",
+      "wixsite.com",
+      "weebly.com",
+      "000webhostapp.com",
+      "glitch.me",
+      "ngrok.io",
+      "ngrok-free.app",
+      "ngrok.app",
+      "herokuapp.com",
+      "onrender.com",
+      "replit.app",
+      "repl.co",
+      "appspot.com",
+      "azurewebsites.net",
+      "square.site",
+      "carrd.co",
+      "webflow.io",
+      "framer.website",
+      "godaddysites.com",
+      "mystrikingly.com",
+      "jimdosite.com",
+      "surge.sh",
+      "r2.dev",
+      "ipfs.io",
+      "typedream.app",
+      "wordpress.com",
+      "sites.google.com",
+      "forms.app",
+      "jotform.com"
+    ],
+    "bait_words": [
+      "login",
+      "signin",
+      "logon",
+      "verify",
+      "verification",
+      "secure",
+      "security",
+      "update",
+      "account",
+      "confirm",
+      "refund",
+      "redeem",
+      "reward",
+      "rewards",
+      "gift",
+      "prize",
+      "billing",
+      "payment",
+      "unlock",
+      "reactivate",
+      "activate",
+      "activation",
+      "support",
+      "helpdesk",
+      "wallet",
+      "bonus",
+      "claim",
+      "auth",
+      "validate",
+      "recover",
+      "recovery",
+      "unblock",
+      "suspend",
+      "renew",
+      "points"
+    ],
+    "brand_affixes": [
+      "pay",
+      "online",
+      "app",
+      "ksa",
+      "sa",
+      "bank",
+      "login",
+      "secure",
+      "update",
+      "verify",
+      "my",
+      "web",
+      "help",
+      "care",
+      "service",
+      "services",
+      "support",
+      "gov",
+      "net",
+      "card",
+      "cards",
+      "plus",
+      "sms",
+      "express",
+      "delivery",
+      "track",
+      "post",
+      "ship",
+      "shipping",
+      "parcel",
+      "fee",
+      "fees",
+      "id",
+      "portal"
+    ]
   },
   "sender_rules": [
     {
