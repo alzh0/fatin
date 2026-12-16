@@ -29,6 +29,10 @@
 | ✈️ **Prove it's offline** | Turn on airplane mode after the page or app has loaded. Checking still works. |
 | 💻 **On your computer** | `pip install -r requirements.txt` then `python -m app.server`, and open http://localhost:8000. |
 
+> [!NOTE]
+> **The browser version is a lighter demo.** It uses the same rules and word model, but not the on-device AI model or
+> the automatic alerts. **For the full performance, use the Android app.**
+
 The [10 demo messages](demo/demo_messages.json) mix Arabic and English, scam and safe.
 
 ## The problem
