@@ -13,7 +13,7 @@
 ![Tests](https://img.shields.io/badge/tests-109_passing-0B7A5A)
 ![License: MIT](https://img.shields.io/badge/license-MIT-555)
 
-**Digital Security and Safety track (الأمن والسلامة الرقمية) · Al Baha University AI Hackathon**
+**Digital Security and Safety track (الأمن والسلامة الرقمية) · Al Baha University AI Hackathon**<br>
 **Team ذكاء المستقبل · Future Intelligence:** علي حسن (team leader) · احمد فيصل (member)
 
 ![The «فَطِن» website: a dark page with the app shown on two phones](docs/banner.jpg)
