@@ -9,10 +9,10 @@
       tagline: "كاشف رسائل الاحتيال", themeTitle: "الوضع الليلي / النهاري",
       heroEyebrow: "يعمل على جهازك فقط", heroTitle: "افحص الرسالة قبل أن تضغط على أي رابط", heroBody: "الصق رسالة SMS أو واتساب أو بريد، ويخبرك «فَطِن» خلال ثوانٍ هل هي آمنة أو مشبوهة أو احتيال.",
       navCheck: "فحص", navProtect: "الحماية", navHistory: "السجل", navAbout: "عن فَطِن", riskLabel: "درجة الخطر", demosSub: "عشرة أمثلة للتجربة، عربي وإنجليزي",
-      webBanner: "نسخة الويب التجريبية: تستخدم القواعد ونموذج الكلمات. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي والتنبيهات التلقائية.", webApk: "تطبيق أندرويد (APK)", webAbout: "عن فَطِن",
+      webBanner: "هذه نسخة الويب. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي والتنبيهات التلقائية.", webApk: "تحميل التطبيق (APK)", hModel: "معلومات النموذج", tTime: "زمن التحليل", webAbout: "عن فَطِن",
       inputLabel: "نص الرسالة", placeholder: "الصق الرسالة هنا…",
       check: "فحص الرسالة", paste: "الصق وافحص", clear: "مسح", demos: "رسائل تجريبية",
-      hMessage: "الرسالة", hint: "الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
+      hMessage: "الرسالة", hint: "اضغط على أي جزء مظلل لتعرف السبب.", hWhy: "لماذا؟", hReassure: "علامات مطمئنة",
       hTips: "ماذا تفعل الآن؟", hTech: "كيف قرر «فَطِن»؟", hHow: "كيف يعمل؟",
       how1: "<b>محرك القواعد والروابط</b> يكتشف طلب رموز التحقق، وطلب البطاقة أو كلمة المرور، والاستعجال، والتهديد، والجوائز، والرسوم المزيفة، واحتيال الوظائف، والروابط المختصرة أو المقلدة.",
       how2: "<b>نموذج الكلمات</b> <bdi dir='ltr' class='nowrap'>(TF-IDF + Logistic Regression)</bdi> مدرّب على رسائل سعودية وخليجية وإنجليزية، يقدّر احتمال أن تكون الرسالة احتيالاً من كلماتها.",
@@ -37,10 +37,10 @@
       tagline: "Scam message checker", themeTitle: "Dark / light mode",
       heroEyebrow: "Runs on your device only", heroTitle: "Check a message before you tap any link", heroBody: "Paste an SMS, WhatsApp or email message and «فَطِن» tells you in seconds if it is safe, suspicious or a scam.",
       navCheck: "Check", navProtect: "Protection", navHistory: "History", navAbout: "About", riskLabel: "Risk score", demosSub: "Ten examples to try, Arabic and English",
-      webBanner: "Web demo: uses the rules and the word model. The Android app adds the on-device AI model and automatic alerts.", webApk: "Android app (APK)", webAbout: "About فَطِن",
+      webBanner: "This is the web version. The Android app adds the on-device AI model and automatic alerts.", webApk: "Download the app (APK)", hModel: "Model details", tTime: "Analysis time", webAbout: "About فَطِن",
       inputLabel: "Message text", placeholder: "Paste the message here…",
       check: "Check message", paste: "Paste & check", clear: "Clear", demos: "Demo messages",
-      hMessage: "Message", hint: "Highlighted parts are warning signs. Tap one to see why.", hWhy: "Why", hReassure: "Reassuring signs",
+      hMessage: "Message", hint: "Tap a highlighted part to see why.", hWhy: "Why", hReassure: "Reassuring signs",
       hTips: "What to do now", hTech: "How «فَطِن» decided", hHow: "How it works",
       how1: "<b>Rules &amp; link engine</b> spots OTP requests, card/password requests, urgency, threats, prizes, fake fees, job scams and look-alike or shortened links.",
       how2: "<b>Word model</b> (TF-IDF + Logistic Regression, trained on Saudi/Gulf Arabic and English messages) estimates the scam probability from the words.",
@@ -159,6 +159,7 @@
       b.addEventListener("click", () => {
         $("msg").value = d.text;
         $("checkBtn").disabled = false;
+        list.closest("details").open = false; // fold the list away once one is picked
         run();
       });
       list.appendChild(b);
@@ -287,7 +288,6 @@
     res.classList.add("v-" + rep.verdict);
     $("verdictPill").innerHTML = icon(rep.verdict === "scam" ? "stop" : rep.verdict === "suspicious" ? "alert" : "shield-check") + `<span>${escapeHtml(rep.label)}</span>`;
     $("summary").textContent = rep.summary;
-    $("timing").textContent = T("timing")(rep.ms < 1 ? "<1" : Math.round(rep.ms));
     animateScore(rep.score);
 
     // highlighted message
@@ -302,6 +302,7 @@
     const box = $("highlighted");
     box.innerHTML = html;
     $("spanReason").classList.add("hidden");
+    $("tapHint").classList.toggle("hidden", !rep.highlights.length);
     box.querySelectorAll("mark").forEach((m) => {
       const show = () => {
         const h = rep.highlights[+m.dataset.i];
@@ -316,18 +317,19 @@
     // warning cards
     const wrap = $("warnings");
     wrap.innerHTML = "";
-    if (!rep.warnings.length) wrap.innerHTML = `<div class="row safe">${icon("shield-check", "chip")}<h4>${T("noWarnTitle")}</h4><p>${T("noWarnBody")}</p></div>`;
+    if (!rep.warnings.length) wrap.innerHTML = `<div class="row safe flat">${icon("shield-check", "chip")}<h4>${T("noWarnTitle")}</h4></div>`;
     for (const w of rep.warnings) {
       const div = document.createElement("div");
       const sev = sevFromWeight(w.weight);
       div.className = "row sev-" + sev;
-      div.innerHTML = `${icon(sev === "low" ? "info" : "alert", "chip")}<h4>${escapeHtml(w.title)}</h4><p>${escapeHtml(w.explanation)}</p><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul>`;
+      // Title always visible; the explanation and the matched details fold open on tap.
+      div.innerHTML = `<details><summary>${icon(sev === "low" ? "info" : "alert", "chip")}<h4>${escapeHtml(w.title)}</h4><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary><div class="row-more"><p>${escapeHtml(w.explanation)}</p><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul></div></details>`;
       wrap.appendChild(div);
     }
     const rb = $("reassureBlock");
     if (rep.reassurances.length && rep.verdict !== "scam") {
       rb.classList.remove("hidden");
-      $("reassure").innerHTML = rep.reassurances.map((w) => `<div class="row safe">${icon("check", "chip")}<h4>${escapeHtml(w.title)}</h4><ul>${w.reasons.map((r) => `<li>${escapeHtml(r)}</li>`).join("")}</ul></div>`).join("");
+      $("reassure").innerHTML = rep.reassurances.map((w) => `<div class="row safe flat">${icon("check", "chip")}<h4>${escapeHtml(w.title)}</h4></div>`).join("");
     } else rb.classList.add("hidden");
 
     $("tips").innerHTML = rep.tips.map((t) => `<li>${escapeHtml(t)}</li>`).join("");
@@ -341,6 +343,7 @@
         <tr><td>${T("tClf")}</td><td dir="ltr"><b>${(rep.classifier_prob * 100).toFixed(1)}%</b></td></tr>
         <tr><td>${T("tRules")}</td><td dir="ltr"><b>${rep.rule_score.toFixed(1)}</b> / 100</td></tr>
         <tr><td>${T("tFinal")}</td><td><b>${rep.score}</b> = ${T("tFinalHow")(w)}</td></tr>
+        <tr><td>${T("tTime")}</td><td dir="ltr">${rep.ms < 1 ? "<1" : Math.round(rep.ms)} ms</td></tr>
         <tr><td>${T("tModel")}</td><td>${T(rep.model === "tx" ? "mTx" : "mTfidf")}</td></tr>
         ${rep.model === "tx" ? "" : `<tr><td>${T("tCues")}</td><td dir="auto">${top}</td></tr>`}
       </table>

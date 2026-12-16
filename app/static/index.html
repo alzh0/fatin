@@ -92,7 +92,7 @@
       </div>
 
       <div class="card input-card">
-        <label for="msg" class="label" data-i18n="inputLabel">الصق الرسالة</label>
+        <label for="msg" class="sr-only" data-i18n="inputLabel">نص الرسالة</label>
         <textarea id="msg" maxlength="5000" dir="auto" rows="5" data-i18n-placeholder="placeholder"></textarea>
         <div class="actions">
           <button id="checkBtn" class="primary" disabled data-i18n="check">افحص الرسالة</button>
@@ -102,10 +102,7 @@
 
       <section id="result" class="card result hidden" aria-live="polite">
         <div class="result-head">
-          <div class="verdict-row">
-            <span class="badge" id="verdictPill"></span>
-            <span class="meta" id="timing"></span>
-          </div>
+          <span class="badge" id="verdictPill"></span>
           <div class="score-row">
             <p class="score" dir="ltr"><b id="scoreNum">0</b><small>/100</small></p>
             <p class="score-label" data-i18n="riskLabel">درجة الخطر</p>
@@ -114,24 +111,24 @@
           <p id="summary" class="summary"></p>
         </div>
         <div class="result-body">
+          <h3 class="section-title" data-i18n="hTips">ماذا تفعل الآن؟</h3>
+          <ul id="tips" class="tips"></ul>
+
           <h3 class="section-title" data-i18n="hMessage">الرسالة</h3>
-          <p class="hint" data-i18n="hint">الأجزاء المظللة علامات خطر. اضغط على أي جزء لتعرف السبب.</p>
           <div id="highlighted" class="highlighted" dir="auto"></div>
+          <p class="hint tap-hint" id="tapHint" data-i18n="hint">اضغط على أي جزء مظلل لتعرف السبب.</p>
           <div id="spanReason" class="span-reason hidden"></div>
 
           <div id="warningsBlock">
             <h3 class="section-title" data-i18n="hWhy">لماذا؟</h3>
             <div id="warnings" class="rows"></div>
           </div>
-          <div id="reassureBlock" class="hidden">
-            <h3 class="section-title" data-i18n="hReassure">علامات مطمئنة</h3>
+          <details id="reassureBlock" class="fold hidden">
+            <summary><span data-i18n="hReassure">علامات مطمئنة</span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
             <div id="reassure" class="rows"></div>
-          </div>
+          </details>
 
-          <h3 class="section-title" data-i18n="hTips">ماذا تفعل الآن؟</h3>
-          <ul id="tips" class="tips"></ul>
-
-          <details class="tech">
+          <details class="tech fold">
             <summary><span data-i18n="hTech">كيف قرر «فَطِن»؟</span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
             <div id="techBody"></div>
           </details>
@@ -146,15 +143,12 @@
         </summary>
         <div id="demoList" class="demo-list"></div>
       </details>
-      <div class="web-banner card" id="webBanner">
-        <span class="chip" aria-hidden="true"><svg class="ic"><use href="#i-info"/></svg></span>
-        <div>
-          <p data-i18n="webBanner">نسخة الويب التجريبية: تستخدم القواعد ونموذج الكلمات. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي والتنبيهات التلقائية.</p>
-          <p class="links">
-            <a href="https://github.com/alzh0/fatin/releases/download/v1.0-final/fatin.apk"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="webApk">تطبيق أندرويد (APK)</span></a>
-            <a href="../" data-i18n="webAbout">عن فَطِن</a>
-          </p>
-        </div>
+      <div class="web-banner" id="webBanner">
+        <p data-i18n="webBanner">هذه نسخة الويب. تطبيق أندرويد يضيف نموذج الذكاء الاصطناعي والتنبيهات التلقائية.</p>
+        <p class="links">
+          <a href="https://github.com/alzh0/fatin/releases/download/v1.0-final/fatin.apk"><svg class="ic" aria-hidden="true"><use href="#i-download"/></svg><span data-i18n="webApk">تحميل التطبيق (APK)</span></a>
+          <a href="../" data-i18n="webAbout">عن فَطِن</a>
+        </p>
       </div>
     </section>
 
@@ -189,15 +183,15 @@
             </li>
           </ol>
         </div>
-        <div class="sub">
-          <p class="sub-title"><svg class="ic inline" aria-hidden="true"><use href="#i-bell"/></svg><span data-i18n="pTest">جرّب تنبيهاً تجريبياً</span></p>
+        <details class="sub fold">
+          <summary><span class="sub-title"><svg class="ic inline" aria-hidden="true"><use href="#i-bell"/></svg><span data-i18n="pTest">جرّب تنبيهاً تجريبياً</span></span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
           <div class="segmented">
             <button type="button" data-sim="sms" data-i18n="simSms">SMS</button>
             <button type="button" data-sim="wa" data-i18n="simWa">واتساب</button>
             <button type="button" data-sim="mail" data-i18n="simMail">بريد</button>
           </div>
           <p class="sent-note hidden" id="simSent" data-i18n="pTestSent"></p>
-        </div>
+        </details>
       </div>
     </section>
 
@@ -229,7 +223,10 @@
       </div>
       <footer>
         <p data-i18n="footer"></p>
-        <p class="small" id="modelInfo" dir="ltr"></p>
+        <details class="fold model-fold">
+          <summary><span data-i18n="hModel">معلومات النموذج</span><svg class="ic chev" aria-hidden="true"><use href="#i-chevron"/></svg></summary>
+          <p class="small" id="modelInfo" dir="ltr"></p>
+        </details>
       </footer>
     </section>
   </main>
